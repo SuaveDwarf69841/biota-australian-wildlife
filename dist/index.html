@@ -2617,6 +2617,457 @@ refs:[
 });
 
 </script>
+<script>/* s27-flying-fox.js */
+SPECIES.push({
+id:'flying-fox',name:'Grey-headed flying-fox',sci:'Pteropus poliocephalus',group:'Placental mammals',family:'Pteropodidae',
+iucn:'Vulnerable',epbc:'Vulnerable',
+tagline:'Australia\'s largest bat, a nomadic night-time gardener that carries pollen and seed for hundreds of kilometres.',
+summary:'The grey-headed flying-fox is a large fruit bat endemic to the forests of eastern Australia, from Queensland to Victoria and into South Australia. It feeds mainly on nectar and pollen of eucalypts and other myrtles, and on rainforest fruits. Because flowering is patchy and unpredictable, it travels long distances between roosting camps. It is very sensitive to extreme heat.',
+stats:[['Wingspan','up to ~1 m'],['Mass','~600–1000 g'],['Young','one per year'],['Nightly travel','often 20–50 km']],
+range:[[[153.6,-24.5],[153.6,-28.2],[153.1,-30.8],[152.5,-32.5],[151.3,-33.9],[150.4,-35.6],[149.9,-37.6],[147.5,-38],[145,-38.4],[143.5,-38.6],[141,-38.1],[139.5,-36.5],[138.4,-35],[138.8,-34.6],[141,-37],[143.5,-37.2],[145.5,-36.3],[147.8,-36.3],[148.8,-33.5],[149.8,-30.5],[150.6,-27.5],[151.5,-24.5],[152.8,-24]]],
+sections:[
+{h:'Built for powered flight',figs:['wing'],html:`
+<p>Bats are the only mammals capable of true <span class="key">powered flight</span>. The flying-fox wing is a skin membrane, the <span class="key">patagium</span>, stretched between greatly elongated finger bones, the arm, the body and the hind legs. Unlike a bird wing, the membrane contains muscle fibres and elastic fibres, and the bat can change its shape and tension during each wingbeat for fine control.</p>
+<p>The thumb stays short and clawed for climbing and handling food. Flying-foxes rely on large eyes and a keen sense of smell to find flowers and fruit at night; unlike most small bats, they do not use echolocation.</p>`},
+{h:'Hanging upside down',html:`
+<p>Roosting head-down saves energy. The toes close around a branch under the bat\'s own body weight using a <span class="key">tendon locking mechanism</span>: ridges on the flexor tendon engage with a sheath so the grip holds without continuous muscle effort. A flying-fox can sleep hanging, and needs to let go and drop to take off.</p>`},
+{h:'A nomad following the flowers',html:`
+<p>Eucalypts flower heavily in some years and places and hardly at all in others. Grey-headed flying-foxes track this patchy food supply by moving among a network of roosting <span class="key">camps</span>, sometimes travelling hundreds of kilometres in a few weeks (Eby 1991). Each night they fly out from the camp to feed, often 20 km or more.</p>
+<p>This makes them important <span class="key">long-distance pollinators</span> and seed dispersers. A bat feeding on nectar carries pollen on its fur between trees many kilometres apart, linking fragmented forest patches. Because they defecate seeds in flight, they also spread rainforest plants across cleared land.</p>`},
+{h:'Too hot to handle',figs:['heat'],html:`
+<p>Flying-foxes regulate body temperature at about 37 °C. When the air is hotter than that, they must lose heat by evaporation. They fan their wings, pant, lick their wrists and wing membranes and spread saliva, and move to shadier, lower branches. These are forms of <span class="key">evaporative cooling</span> and they cost water.</p>
+<p>On extreme days, above about 42 °C in the shade, these responses fail. Welbergen and colleagues (2008) documented mass deaths in camps during heat events, with tens of thousands of flying-foxes dying on single days; mothers and young were especially affected. Extreme heat events are now a major conservation threat to the species.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Reproduction',html:`
+<p>Mating peaks in autumn, and a single young is born in spring after about six months\' gestation. For the first few weeks the young clings to its mother\'s belly as she flies; later it is left in a crèche in the camp at night. With only one young a year and slow maturity, populations recover slowly from mass mortality.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Membrane wing',text:'Skin patagium on elongated fingers, with muscle and elastic fibres to control its shape.'},
+{type:'Structural',title:'Tendon locking feet',text:'Hold the bat on its roost without continuous muscle effort.'},
+{type:'Structural',title:'Large eyes and keen smell',text:'Find flowers and fruit at night without echolocation.'},
+{type:'Behavioural',title:'Nomadic movement',text:'Track unpredictable flowering across a network of camps.'},
+{type:'Behavioural',title:'Heat-stress behaviours',text:'Wing fanning, panting, saliva spreading and moving to shade.'},
+{type:'Physiological',title:'Fast digestion',text:'Food passes through the short gut quickly, keeping the bat light for flight.'}
+],
+diagrams:[
+{id:'wing',title:'The flying-fox wing',cap:'The wing membrane is supported mainly by the long bones of fingers 2 to 5. The thumb stays short and clawed. Schematic.',
+svg:`<svg viewBox="0 0 600 280" role="img" aria-label="Flying-fox wing diagram">
+<path d="M150,190 L230,120 L330,40 L470,70 L560,140 L520,190 L430,170 L360,230 L280,220 Z" class="ocf"/>
+<path class="ln" d="M150,190 L230,120"/><path class="ln" d="M230,120 L330,40"/><path class="ln" d="M230,120 L470,70"/><path class="ln" d="M230,120 L560,140"/><path class="ln" d="M230,120 L520,190"/><path class="ln" d="M230,120 L430,170"/>
+<path class="ac" d="M230,120 L214,96"/><circle cx="214" cy="96" r="4" class="acf"/>
+<ellipse cx="110" cy="210" rx="56" ry="26" class="lnf"/>
+<text x="20" y="40" class="a">Thumb with claw</text><path class="ac" d="M120,44 L208,92"/>
+<text x="350" y="30" class="s">Fingers 2–5 support the wing</text>
+<text x="290" y="262" class="o">Patagium (skin membrane)</text>
+<text x="40" y="262" class="s">Body</text>
+</svg>`},
+{id:'heat',title:'Heat stress responses as air temperature rises',cap:'As air temperature approaches and exceeds body temperature, flying-foxes escalate their cooling behaviour. Above about 42 °C, evaporative cooling cannot keep up and mass deaths can occur. After Welbergen et al. (2008). Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Heat stress response diagram">
+<defs><linearGradient id="ffh" x1="0" x2="1"><stop offset="0" stop-color="#3ef0c8" stop-opacity=".35"/><stop offset=".6" stop-color="#ffa24a" stop-opacity=".45"/><stop offset="1" stop-color="#ff6b7a" stop-opacity=".6"/></linearGradient></defs>
+<rect x="40" y="90" width="520" height="40" rx="10" fill="url(#ffh)"/>
+<text x="40" y="154" class="s">30 °C</text><text x="300" y="154" class="s" text-anchor="middle">37 °C</text><text x="560" y="154" class="s" text-anchor="end">42 °C +</text>
+<text x="40" y="70" class="a">Rest, shade</text><text x="300" y="70" class="o" text-anchor="middle">Fan wings, pant</text><text x="560" y="70" class="o" text-anchor="end">Lick, spread saliva</text>
+<text x="300" y="200" class="h" text-anchor="middle">Cooling fails above ~42 °C</text>
+<text x="300" y="222" class="s" text-anchor="middle">Mass mortality in camps</text>
+</svg>`}
+],
+terms:[
+['Powered flight','Flight driven by flapping wings, as opposed to gliding.'],
+['Patagium','A membrane of skin used for flight or gliding, as in bats and gliders.'],
+['Tendon locking mechanism','A ratchet-like engagement between a tendon and its sheath that holds the toes closed without continuous muscle contraction.'],
+['Camp','A communal daytime roost of flying-foxes, sometimes holding tens of thousands of bats.'],
+['Long-distance pollinators','Animals that carry pollen between plants far apart, linking separated plant populations.'],
+['Evaporative cooling','Heat loss from evaporating water from the skin or airways.']
+],
+quiz:[
+{q:'What supports most of the flying-fox wing membrane?',o:['The ribs','Elongated finger bones','Feathers','The tail'],a:1,e:'Fingers 2 to 5 are greatly elongated.'},
+{q:'Why do grey-headed flying-foxes move between camps?',o:['To escape predators','To track unpredictable eucalypt flowering','To hibernate','To find caves'],a:1,e:'Food supply is patchy in time and space.'},
+{q:'At what approximate shade temperature do mass deaths occur?',o:['30 °C','35 °C','Above about 42 °C','50 °C'],a:2,e:'Welbergen et al. (2008).'},
+{q:'How do flying-foxes find food at night?',o:['Echolocation','Large eyes and keen sense of smell','Electroreception','Heat sensing'],a:1,e:'Unlike most small bats, they do not echolocate.'}
+],
+refs:[
+'Welbergen, J.A., Klose, S.M., Markus, N. &amp; Eby, P. (2008). Climate change and the effects of temperature extremes on Australian flying-foxes. <i>Proceedings of the Royal Society B</i> 275: 419–425.',
+'Eby, P. (1991). Seasonal movements of grey-headed flying-foxes, <i>Pteropus poliocephalus</i> (Chiroptera: Pteropodidae), from two maternity camps in northern New South Wales. <i>Wildlife Research</i> 18: 547–559.',
+'Department of Climate Change, Energy, the Environment and Water (2021). <i>National Recovery Plan for the Grey-headed Flying-fox</i> Pteropus poliocephalus.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. Reed New Holland.'
+]
+});
+
+</script>
+<script>/* s28-sugar-glider.js */
+SPECIES.push({
+id:'sugar-glider',name:'Sugar glider',sci:'Petaurus breviceps',group:'Marsupials',family:'Petauridae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A pocket-sized marsupial that glides 50 metres between trees, eats sap and gum, and saves energy in torpor.',
+summary:'Sugar gliders are small, nocturnal, tree-dwelling possums of eastern Australian forests. A furred gliding membrane lets them sail between trees. They feed on plant exudates (sap, gum and nectar) and insects, live in family groups in tree hollows, and enter torpor when food is short or the weather is cold. Genetic work in 2020–21 split the former species into three; the name Petaurus breviceps now applies to the coastal south-eastern form.',
+stats:[['Head-body','~16–21 cm'],['Mass','~95–160 g'],['Glide','up to ~50 m'],['Group','up to ~7 adults']],
+range:[[[152.5,-25],[153.6,-28],[153,-31],[151.5,-33.5],[150.5,-35.5],[149.9,-37.5],[147.5,-37.9],[145.5,-38.3],[143.5,-38.6],[142,-38],[143,-37.3],[145.5,-37],[147.8,-36.5],[148.9,-34],[149.9,-31],[150.8,-27.5],[151.3,-25]]],
+sections:[
+{h:'Gliding',figs:['glide'],html:`
+<p>A sugar glider\'s <span class="key">patagium</span> is a furred skin membrane stretching from the fifth finger of the hand to the first toe of the foot. When the glider leaps and spreads its limbs, the membrane forms an aerofoil. This is <span class="key">gliding</span>, not powered flight: the animal trades height for horizontal distance.</p>
+<p>The <span class="key">glide ratio</span> is horizontal distance travelled divided by height lost. Sugar gliders can cover up to about 50 m in a single glide, steering by changing limb positions and membrane tension, and using the long, bushy tail for stability. Just before landing they swing the body upright, so the membrane acts as an air brake and they land feet-first on the trunk.</p>
+<p>Gliding is energetically cheap compared with climbing down one tree and up another, and it reduces exposure to ground predators.</p>`},
+{h:'A diet of sap and gum',html:`
+<p>Much of the sugar glider\'s diet is <span class="key">plant exudates</span>: acacia gum, eucalypt sap and manna, and nectar. Gliders bite through bark with their large lower incisors to start sap flowing, and return to the same wounds. Gum is a complex carbohydrate that is hard to digest; sugar gliders have a large <span class="key">caecum</span> where bacteria ferment it. In spring and summer they eat many insects, which supply the protein needed for breeding.</p>`},
+{h:'Torpor',figs:['torpor'],html:`
+<p>A 120-gram endotherm loses heat quickly on cold nights. When food is scarce or nights are cold, sugar gliders enter daily <span class="key">torpor</span>, a controlled drop in metabolic rate and body temperature. Körtner and Geiser (2000) recorded free-ranging gliders letting body temperature fall from about 36 °C to as low as about 10 °C for several hours, then rewarming.</p>
+<p>Group members also <span class="key">huddle</span> together in the nest hollow. Huddling reduces the surface area each animal exposes to cold air, so all of them use less energy.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Social life and breeding',html:`
+<p>Sugar gliders live in groups that share a leaf-lined tree hollow and defend a territory. The dominant male marks group members and the territory with scent from glands on the forehead and chest, so the group shares a common smell. One or two young are born after a gestation of about 16 days and spend about 70 days in the pouch.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Gliding membrane',text:'A furred patagium from wrist to ankle forms an aerofoil.'},
+{type:'Behavioural',title:'Gliding between trees',text:'Saves energy and avoids ground predators.'},
+{type:'Structural',title:'Gouging lower incisors',text:'Open bark wounds to harvest sap and gum.'},
+{type:'Physiological',title:'Caecal fermentation',text:'Bacteria in a large caecum digest complex gums.'},
+{type:'Physiological',title:'Daily torpor',text:'Body temperature and metabolism drop on cold or food-poor nights.'},
+{type:'Behavioural',title:'Huddling and scent-marked groups',text:'Shared nests save heat; scent identifies group members.'}
+],
+diagrams:[
+{id:'glide',title:'A sugar glider\'s glide path',cap:'The glider leaps, spreads its membrane and descends along a shallow path, then pitches up to brake before landing. Glide ratio is horizontal distance over height lost. Distances are illustrative.',
+svg:`<svg viewBox="0 0 600 280" role="img" aria-label="Glide path diagram">
+<rect x="40" y="30" width="16" height="230" class="dim"/><rect x="540" y="30" width="16" height="230" class="dim"/>
+<path d="M58,60 Q200,90 400,170 Q500,200 536,190" class="ac" fill="none" stroke-dasharray="6 5"/>
+<path d="M270,118 l-26,-10 l12,16 l-12,16 l26,-10 l26,10 l-12,-16 l12,-16 z" class="ocf"/>
+<line class="dim" x1="70" y1="60" x2="70" y2="190"/><line class="dim" x1="70" y1="225" x2="530" y2="225"/>
+<text x="80" y="130" class="s">Height lost</text>
+<text x="300" y="248" class="s" text-anchor="middle">Horizontal distance (up to ~50 m)</text>
+<text x="300" y="80" class="o">Membrane spread</text>
+<text x="530" y="160" class="a" text-anchor="end">Pitch up to brake</text>
+</svg>`},
+{id:'torpor',title:'Body temperature through a night of torpor (schematic)',cap:'On a cold night a sugar glider may lower its body temperature for several hours, then rewarm before dawn. After field data of Körtner and Geiser (2000). Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Torpor body temperature curve">
+<line class="ln" x1="60" y1="210" x2="560" y2="210"/><line class="ln" x1="60" y1="30" x2="60" y2="210"/>
+<path d="M60,60 L180,62 C220,70 240,170 280,175 L380,178 C410,176 430,70 460,62 L560,60" class="ac" fill="none" stroke-width="3"/>
+<text x="70" y="50" class="a">~36 °C active</text><text x="330" y="200" class="o" text-anchor="middle">torpor, as low as ~10 °C</text>
+<text x="470" y="50" class="a">rewarm</text>
+<text x="60" y="234" class="s">Dusk</text><text x="560" y="234" class="s" text-anchor="end">Dawn</text>
+<text x="310" y="234" class="s" text-anchor="middle">Time</text>
+</svg>`}
+],
+terms:[
+['Gliding','Moving through the air without flapping, using a lifting surface to trade height for horizontal distance.'],
+['Glide ratio','Horizontal distance travelled divided by height lost during a glide.'],
+['Plant exudates','Substances released by plants, such as sap, gum, manna and nectar.'],
+['Caecum','A blind pouch at the start of the large intestine where microbes ferment hard-to-digest food.'],
+['Torpor','A controlled, temporary reduction in metabolic rate and body temperature that saves energy.'],
+['Huddle','To cluster together for warmth, reducing the exposed surface area of each animal.']
+],
+quiz:[
+{q:'Where does the sugar glider\'s patagium attach?',o:['Shoulder to tail','Fifth finger to first toe','Neck to hip','Elbow to knee'],a:1,e:'It stretches from the hand to the foot.'},
+{q:'How do sugar gliders digest gum?',o:['Stomach acid only','Bacterial fermentation in a large caecum','They cannot digest it','Enzymes in saliva'],a:1,e:'Gum is a complex carbohydrate fermented by microbes.'},
+{q:'What is torpor?',o:['Sleep','A controlled drop in metabolic rate and body temperature','Fever','Migration'],a:1,e:'It saves energy on cold or food-poor nights.'},
+{q:'Why do sugar gliders huddle?',o:['To hide from owls','To reduce heat loss','To groom','To share food'],a:1,e:'Less exposed surface area per animal.'}
+],
+refs:[
+'Körtner, G. &amp; Geiser, F. (2000). Torpor and activity patterns in free-ranging sugar gliders <i>Petaurus breviceps</i> (Marsupialia). <i>Oecologia</i> 123: 350–357.',
+'Cremona, T., Baker, A.M., Cooper, S.J.B., Montague-Drake, R., Stobo-Wilson, A.M. &amp; Carthew, S.M. (2021). Integrative taxonomic investigation of <i>Petaurus breviceps</i> (Marsupialia: Petauridae) reveals three distinct species. <i>Zoological Journal of the Linnean Society</i> 191: 503–527.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. Reed New Holland.',
+'Jackson, S. (2003). <i>Australian Mammals: Biology and Captive Management</i>. CSIRO Publishing.'
+]
+});
+
+</script>
+<script>/* s29-lyrebird.js */
+SPECIES.push({
+id:'lyrebird',name:'Superb lyrebird',sci:'Menura novaehollandiae',group:'Birds',family:'Menuridae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'The forest\'s great mimic, which sings other birds\' songs in a choreographed dance and digs over the forest floor.',
+summary:'The superb lyrebird is a large, ground-dwelling songbird of the wet forests of south-eastern Australia, from south-east Queensland to Victoria (and introduced to Tasmania). Males are famous for their elaborate tail and for winter courtship displays packed with accurate imitations of other species. Both sexes forage by raking through leaf litter and soil, which reshapes the forest floor.',
+stats:[['Length','male ~80–100 cm incl. tail'],['Mass','~0.9–1.1 kg'],['Clutch','one egg'],['Display season','winter']],
+range:[[[152.4,-26.5],[153.2,-28.2],[152.7,-30.8],[152,-32.6],[151,-33.9],[150.3,-35.6],[149.9,-37.5],[148,-37.7],[146.5,-38.4],[145.4,-38],[145.8,-37.3],[147.6,-36.8],[148.5,-35.2],[149.6,-33.4],[150.6,-31],[151.5,-28.8],[151.8,-26.8]],[[145.5,-41.2],[147.2,-41.4],[147.5,-42.9],[146.2,-43.1],[145.4,-42.2]]],
+sections:[
+{h:'A master of vocal mimicry',figs:['repertoire'],html:`
+<p>Lyrebirds are <span class="key">oscine songbirds</span>, which learn their songs from others rather than inheriting them. The male\'s winter song is mostly <span class="key">vocal mimicry</span>: accurate copies of other birds such as kookaburras, pied currawongs, whipbirds and rosellas, delivered in a fairly fixed order along with the lyrebird\'s own sounds. Young males learn this repertoire mainly from older lyrebirds, not directly from the species being copied, so local mimicry "dialects" are passed down.</p>
+<p>The <span class="key">syrinx</span>, the bird\'s sound-producing organ where the trachea divides, gives fine independent control of two sound sources. This helps lyrebirds reproduce complex calls, including two-part calls of some species.</p>
+<p>Females also sing and mimic, mainly when defending the nest area, as described by Dalziell and Welbergen (2016).</p>`},
+{h:'Song and dance together',html:`
+<p>A displaying male clears a small mound in the forest, then spreads his tail forward over his head and back, a shimmering veil of fine filamentary feathers. Dalziell and colleagues (2013) showed that particular song types are matched to particular dance movements, a choreography reminiscent of human dance. In 2021 they also found that males imitate the sound of a mixed flock of small birds mobbing a predator, an <span class="key">acoustic illusion</span> produced especially when a female tries to leave during courtship.</p>`},
+{h:'Gardener of the forest floor',figs:['engineer'],html:`
+<p>Lyrebirds feed on invertebrates in the leaf litter and topsoil, scratching with very large, powerful feet and long claws. A study in the Central Highlands of Victoria estimated that they displace on average around 155 tonnes of litter and soil per hectare per year, more than any other digging animal measured (Maisey et al. 2021).</p>
+<p>This makes the lyrebird an <span class="key">ecosystem engineer</span>: by turning over litter, it speeds decomposition, buries litter that would otherwise fuel fires, alters seedling establishment and creates bare patches used by other species.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Breeding',html:`
+<p>Lyrebirds breed in winter. The female alone builds a large domed nest of sticks on the ground, a stump or a ledge, lays a single egg, incubates it for about seven weeks and raises the chick. The long incubation and single-egg clutch are unusual among songbirds and mean slow population growth.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Learned vocal mimicry',text:'Males learn accurate copies of other species\' calls from older lyrebirds.'},
+{type:'Structural',title:'Complex syrinx',text:'Fine control of two sound sources at the base of the trachea.'},
+{type:'Behavioural',title:'Choreographed display',text:'Specific dance moves are matched to specific song types.'},
+{type:'Structural',title:'Lyre-shaped tail',text:'Long, modified tail feathers thrown forward over the head in display.'},
+{type:'Structural',title:'Powerful digging feet',text:'Large feet and claws rake through litter and soil for invertebrates.'},
+{type:'Behavioural',title:'Ecosystem engineering',text:'Foraging turns over large volumes of litter and soil.'}
+],
+diagrams:[
+{id:'repertoire',title:'A male\'s winter song (schematic)',cap:'A male\'s song is a sequence of mimicked calls of other species, delivered in a fairly consistent order with the lyrebird\'s own song types. The species shown are examples commonly copied. Schematic, not a recording.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Lyrebird mimicry sequence">
+<line class="ln" x1="30" y1="160" x2="570" y2="160"/>
+${[['acf',30],['blf',120],['ocf',210],['lnf',300],['blf',390],['acf',480]].map(([c,x],i)=>`<rect x="${x}" y="${100+(i%2)*10}" width="80" height="${40-(i%2)*10}" rx="6" class="${c}"/>`).join('')}
+<text x="70" y="88" class="a" text-anchor="middle">Kookaburra</text><text x="160" y="200" class="b" text-anchor="middle">Currawong</text>
+<text x="250" y="88" class="o" text-anchor="middle">Whipbird</text><text x="340" y="200" class="s" text-anchor="middle">Own song</text>
+<text x="430" y="88" class="b" text-anchor="middle">Rosella</text><text x="520" y="200" class="a" text-anchor="middle">Mob flock</text>
+<text x="300" y="34" class="h" text-anchor="middle">Learned, mimicked call types in sequence</text>
+<text x="570" y="226" class="s" text-anchor="end">Time</text>
+</svg>`},
+{id:'engineer',title:'How lyrebird foraging changes the forest floor',cap:'Scratching for invertebrates mixes litter into the soil. This speeds decomposition, reduces surface fuel for fires and creates bare patches where some seedlings establish. After Maisey et al. (2021). Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Lyrebird ecosystem engineering">
+<defs><marker id="lya" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="220" y="20" width="160" height="44" rx="12" class="ocf"/><text x="300" y="47" class="o" text-anchor="middle">Lyrebird scratching</text>
+${[[90,'Faster decomposition'],[300,'Less surface fuel'],[510,'Bare seedbeds']].map(([x,t])=>`<path class="ac" d="M300,66 L${x},130" marker-end="url(#lya)"/><rect x="${x-90}" y="134" width="180" height="40" rx="10" class="acf"/><text x="${x}" y="159" class="a" text-anchor="middle">${t}</text>`).join('')}
+<text x="300" y="220" class="h" text-anchor="middle">~155 t litter and soil per ha per year</text>
+<text x="300" y="242" class="s" text-anchor="middle">average estimate, Central Highlands, Victoria</text>
+</svg>`}
+],
+terms:[
+['Oscine songbirds','Songbirds (suborder Passeri) that learn their songs from others.'],
+['Vocal mimicry','Imitation of the sounds of other species or the environment.'],
+['Syrinx','The vocal organ of birds, located where the trachea divides into the two bronchi.'],
+['Acoustic illusion','A sound produced to give a false impression, such as one bird imitating a whole flock.'],
+['Ecosystem engineer','An organism that substantially creates, modifies or maintains habitat for other species.']
+],
+quiz:[
+{q:'From whom do young male lyrebirds mainly learn their mimicry?',o:['Directly from the copied species','Older lyrebirds','They are born knowing it','Their mother only'],a:1,e:'Mimicry is culturally transmitted between lyrebirds.'},
+{q:'What is the syrinx?',o:['A tail feather','The bird\'s vocal organ','A digging claw','A nest type'],a:1,e:'Located at the base of the trachea.'},
+{q:'Why is the lyrebird called an ecosystem engineer?',o:['It builds dams','It turns over huge amounts of litter and soil','It pollinates trees','It eats pests'],a:1,e:'About 155 t per hectare per year (Maisey et al. 2021).'},
+{q:'How many eggs does a female lyrebird lay per clutch?',o:['One','Three','Five','Ten'],a:0,e:'A single egg, incubated for about seven weeks.'}
+],
+refs:[
+'Dalziell, A.H., Peters, R.A., Cockburn, A., Dorland, A.D., Maisey, A.C. &amp; Magrath, R.D. (2013). Dance choreography is coordinated with song repertoire in a complex avian display. <i>Current Biology</i> 23: 1132–1135.',
+'Dalziell, A.H. &amp; Welbergen, J.A. (2016). Elaborate mimetic vocal displays by female superb lyrebirds. <i>Frontiers in Ecology and Evolution</i> 4: 34.',
+'Dalziell, A.H., Maisey, A.C., Magrath, R.D. &amp; Welbergen, J.A. (2021). Male lyrebirds create a complex acoustic illusion of a mobbing flock during courtship and copulation. <i>Current Biology</i>. doi:10.1016/j.cub.2021.02.003.',
+'Maisey, A.C. et al. (2021). Foraging by an avian ecosystem engineer extensively modifies the litter and soil layer in forest ecosystems. <i>Ecological Applications</i>. PubMed 32810887.',
+'Higgins, P.J., Peter, J.M. &amp; Steele, W.K. (eds) (2001). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 5. Oxford University Press.'
+]
+});
+
+</script>
+<script>/* s30-dugong.js */
+SPECIES.push({
+id:'dugong',name:'Dugong',sci:'Dugong dugon',group:'Placental mammals',family:'Dugongidae',
+iucn:'Vulnerable',epbc:'Listed migratory and marine',
+tagline:'The only strictly marine plant-eating mammal, a slow-living grazer of seagrass meadows that "farms" its own food.',
+summary:'Dugongs are large marine mammals of shallow, warm coastal waters. Northern Australia, from Shark Bay to Moreton Bay, holds most of the world\'s dugongs. They eat almost nothing but seagrass, digging up whole plants including the roots. They live a long time and reproduce very slowly, so populations are vulnerable to hunting, boat strikes, nets and seagrass loss.',
+stats:[['Length','~2.5–3 m'],['Mass','up to ~400 kg'],['Lifespan','~70 years'],['Calving interval','~3–7 years']],
+range:[[[113.3,-26],[113.8,-24],[114,-21.8],[116.5,-20.6],[121,-19.2],[122.4,-16.8],[124.5,-15],[127.8,-14],[129.6,-14.8],[130.3,-12.4],[132.5,-11.3],[136.6,-11.8],[136,-13.6],[135.6,-15],[137.7,-16.3],[140.6,-17.4],[141.6,-15],[141.5,-12.6],[142.5,-10.7],[143.5,-12.5],[145.3,-15],[146.2,-18.8],[149,-21.5],[151,-23.7],[153.2,-25.3],[153.5,-27.5],[152.8,-27.6],[152.3,-25.4],[150.3,-23.4],[148.3,-21.2],[145.6,-18.3],[144.6,-15.2],[142.9,-12.9],[141.8,-15.6],[140.4,-17.8],[137.6,-17.1],[134.8,-15.6],[135.4,-12.3],[132.6,-12.1],[130,-13.6],[128,-15.2],[125,-16],[122.9,-17.8],[121,-19.8],[117,-21],[114.6,-22],[114.4,-25.2]]],
+sections:[
+{h:'A seagrass specialist',figs:['mouth'],html:`
+<p>Dugongs are strict <span class="key">herbivores</span> that feed almost entirely on seagrass, the flowering plants that form meadows in shallow, sheltered water. They prefer seagrasses such as <i>Halophila</i> and <i>Halodule</i>, which are low in fibre and high in nitrogen and starch, particularly the rhizomes (underground stems).</p>
+<p>The snout is turned sharply downward, ending in a broad, horseshoe-shaped <span class="key">rostral disc</span> covered in thick, sensitive bristles. A dugong ploughs along the bottom, using the muscular upper lip and bristles to grip and uproot whole plants, leaving a characteristic meandering <span class="key">feeding trail</span> in the sediment. Rough horny pads in the mouth, rather than chewing teeth, grind the food.</p>`},
+{h:'Cultivation grazing',figs:['cultivation'],html:`
+<p>When dugongs repeatedly graze an area, they remove the slower-growing, more fibrous seagrasses and leave patches of bare sediment. Fast-growing "pioneer" species such as <i>Halophila ovalis</i>, which dugongs prefer, recolonise first. Preen (1995) showed experimentally in Moreton Bay that intensive grazing by herds shifted meadows toward these more nutritious species. This feedback is called <span class="key">cultivation grazing</span>: by feeding, dugongs maintain the kind of meadow they like to eat.</p>`},
+{h:'Living in water as a mammal',html:`
+<p>Dugongs breathe air through valve-like nostrils on top of the snout, surfacing every few minutes. Their bones are very dense and heavy (<span class="key">pachyostosis</span>), which acts as ballast and helps them stay on the bottom while grazing without spending energy. The forelimbs are paddle-like flippers used for steering, and a horizontal, whale-like fluked tail provides thrust.</p>
+<p>Digesting seagrass relies on microbes. Dugongs are <span class="key">hindgut fermenters</span>: food passes through a very long intestine, and bacteria in the large intestine and caecum break down cellulose, releasing energy-rich fatty acids. Their metabolic rate is low for a mammal of their size, which suits a low-energy diet and limits them to warm water.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'A slow life history',html:`
+<p>Females may not breed until they are 6–17 years old, give birth to a single calf after a pregnancy of about 13–15 months, and suckle it for around 18 months. The interval between calves is typically 3–7 years, and longer when seagrass is scarce. With so few young, a dugong population can grow at most about 5% per year even under ideal conditions (Marsh et al. 2011). Losses of seagrass after cyclones and floods can cause starvation and stop breeding for years.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Down-turned rostral disc',text:'A bristled, muscular snout uproots whole seagrass plants.'},
+{type:'Structural',title:'Horny grinding pads',text:'Pads in the mouth grind seagrass in place of most teeth.'},
+{type:'Physiological',title:'Hindgut fermentation',text:'Microbes in a long gut digest cellulose.'},
+{type:'Structural',title:'Dense, heavy bones',text:'Pachyostotic bones act as ballast for bottom feeding.'},
+{type:'Behavioural',title:'Cultivation grazing',text:'Repeated grazing favours fast-growing, nutritious seagrass.'},
+{type:'Physiological',title:'Low metabolic rate',text:'Matches a low-energy diet but restricts dugongs to warm water.'}
+],
+diagrams:[
+{id:'mouth',title:'How a dugong feeds',cap:'The down-turned rostral disc ploughs the sediment. Bristles and the muscular lip grip seagrass and pull up rhizomes and roots, leaving a feeding trail. Schematic side view.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Dugong feeding diagram">
+<rect x="0" y="190" width="600" height="70" class="dim"/>
+<path d="M60,120 C120,70 330,70 420,110 C450,125 470,160 460,190 L420,190 C400,170 380,165 360,170 C300,180 140,180 60,150 Z" class="lnf"/>
+<path d="M60,120 L20,95 L30,135 L20,170 L60,150" class="lnf"/>
+<ellipse cx="440" cy="188" rx="24" ry="8" class="ocf"/>
+${[400,420,440,460,480,500,520,540].map((x,i)=>`<path d="M${x},200 q4,-${14+i%3*6} 8,-${18+i%3*6}" stroke="#3ef0c8" fill="none"/>`).join('')}
+<path d="M300,215 Q340,206 380,215 T460,215" class="oc" fill="none" stroke-dasharray="4 4"/>
+<text x="470" y="140" class="o">Rostral disc</text><text x="470" y="156" class="s">with bristles</text>
+<text x="300" y="244" class="o" text-anchor="middle">Feeding trail in sediment</text>
+<text x="570" y="244" class="a" text-anchor="end">Seagrass</text>
+</svg>`},
+{id:'cultivation',title:'Cultivation grazing feedback loop',cap:'Intensive grazing removes fibrous seagrass and opens bare patches, which are recolonised by fast-growing species that dugongs prefer. Based on Preen (1995).',
+svg:`<svg viewBox="0 0 600 280" role="img" aria-label="Cultivation grazing loop">
+<defs><marker id="dua" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="200" y="20" width="200" height="44" rx="12" class="ocf"/><text x="300" y="47" class="o" text-anchor="middle">Dugong herd grazes</text>
+<rect x="400" y="118" width="180" height="44" rx="12" class="lnf"/><text x="490" y="145" class="s" text-anchor="middle">Bare sediment patches</text>
+<rect x="200" y="216" width="200" height="44" rx="12" class="acf"/><text x="300" y="243" class="a" text-anchor="middle">Pioneer seagrass regrows</text>
+<rect x="20" y="118" width="180" height="44" rx="12" class="blf"/><text x="110" y="145" class="b" text-anchor="middle">Richer food for dugongs</text>
+<path class="ac" d="M400,50 L480,114" marker-end="url(#dua)"/><path class="ac" d="M480,166 L402,226" marker-end="url(#dua)"/>
+<path class="ac" d="M198,226 L120,166" marker-end="url(#dua)"/><path class="ac" d="M120,114 L198,52" marker-end="url(#dua)"/>
+</svg>`}
+],
+terms:[
+['Herbivore','An animal that feeds on plants.'],
+['Rostral disc','The broad, down-turned, bristled pad at the end of a dugong\'s snout used to grip and uproot seagrass.'],
+['Feeding trail','A meandering furrow left in the sediment where a dugong has uprooted seagrass.'],
+['Cultivation grazing','Grazing that changes a plant community in a way that improves future food for the grazer.'],
+['Pachyostosis','Thickening and increased density of bones, which acts as ballast in some aquatic animals.'],
+['Hindgut fermenter','An animal that digests plant fibre by microbial fermentation in the large intestine and caecum.']
+],
+quiz:[
+{q:'What do dugongs eat?',o:['Fish','Seagrass','Kelp only','Jellyfish'],a:1,e:'They are strict seagrass herbivores.'},
+{q:'What is cultivation grazing?',o:['Dugongs planting seeds','Grazing that favours the seagrass dugongs prefer','Farming by humans','Grazing at night'],a:1,e:'Preen (1995) showed it experimentally in Moreton Bay.'},
+{q:'What helps dugongs stay on the bottom while feeding?',o:['A swim bladder','Dense, heavy bones','Holding rocks','Air sacs'],a:1,e:'Pachyostotic bones act as ballast.'},
+{q:'Why do dugong populations recover slowly?',o:['They have large litters','Late maturity, one calf and long calving intervals','They migrate','They hibernate'],a:1,e:'Maximum growth is only about 5% a year.'}
+],
+refs:[
+'Marsh, H., O\'Shea, T.J. &amp; Reynolds, J.E. (2011). <i>Ecology and Conservation of the Sirenia: Dugongs and Manatees</i>. Cambridge University Press.',
+'Preen, A. (1995). Impacts of dugong foraging on seagrass habitats: observational and experimental evidence for cultivation grazing. <i>Marine Ecology Progress Series</i> 124: 201–213.',
+'Department of Climate Change, Energy, the Environment and Water. <i>Dugong dugon</i> in the Species Profile and Threats Database (SPRAT).'
+]
+});
+
+</script>
+<script>/* s31-golden-orb-weaver.js */
+SPECIES.push({
+id:'golden-orb-weaver',name:'Golden orb-weavers',sci:'Trichonephila (e.g. T. plumipes, T. edulis)',group:'Spiders',family:'Araneidae (Nephilinae)',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'Builders of huge, golden, semi-permanent webs from some of the toughest silk in nature, with tiny males that risk being eaten.',
+summary:'Golden orb-weavers are large, long-legged spiders that build big, strong orb webs with a golden tint, often a metre or more across, in forests, woodlands and gardens. Females are many times larger than males. They are widespread in Australia and are harmless to people. Their silk and their mating systems are classic subjects in spider biology.',
+stats:[['Female body','~2.5–4 cm'],['Male body','~0.5 cm'],['Web','often ~1 m across'],['Silk colour','golden yellow']],
+range:[[[113.6,-22],[114.5,-26],[115,-31.5],[115.3,-34.3],[118,-35],[121,-33.9],[116.7,-31.5],[116.5,-28.5],[117,-21],[121,-19.8],[124,-16.4],[128,-14.8],[130.4,-12],[136.6,-12],[135.8,-15],[139.5,-17.4],[141.5,-12.6],[142.5,-10.7],[145.3,-15],[146.3,-19],[149.5,-21.8],[153.2,-25.3],[153.6,-28.5],[152.5,-32.5],[150.5,-35.5],[149.9,-37.5],[147.5,-37.9],[145,-38.4],[143.8,-37.6],[146.5,-36.8],[148.6,-34.5],[149.3,-30],[148.5,-26],[146,-22],[143,-19.5],[140,-19.8],[136,-17.5],[131,-17.5],[126,-18.5],[121.5,-21.5],[117.5,-23],[115,-23.5]]],
+sections:[
+{h:'An engineered trap',figs:['web'],html:`
+<p>An orb web is built from several different silks, each made by a different set of <span class="key">silk glands</span> and spun through spigots on the <span class="key">spinnerets</span>. The frame and radial threads, and the dragline the spider hangs from, are <span class="key">major ampullate silk</span>: very strong and tough. The capture spiral is a stretchy flagelliform silk coated with sticky, glue-like droplets from the aggregate glands. Strong radials absorb the impact of a flying insect; the elastic, sticky spiral holds it.</p>
+<p>Spider silk starts as a liquid protein solution (dope) stored in the gland. As it flows down a narrowing, tapering duct, water is removed, the pH falls and the protein molecules are aligned and drawn into a solid fibre, a process Vollrath and Knight (2001) compared to industrial liquid-crystal spinning. The result can absorb more energy before breaking than steel or Kevlar of the same weight.</p>
+<p>Golden orb-weavers usually leave their webs up for long periods, repairing rather than rebuilding them, and the web often has an extra barrier network of threads on one or both sides that may protect against birds and other predators. The golden colour comes from pigments in the silk and may attract insects in sunlit patches or camouflage the web in shade.</p>`},
+{h:'Giant females, tiny males',figs:['dimorphism'],html:`
+<p>Golden orb-weavers show extreme <span class="key">sexual size dimorphism</span>: females can weigh well over 100 times as much as males. Several males often wait on a female\'s web. Because males are so small, the female often ignores them, and they can approach to mate while she is feeding.</p>
+<p>Some females kill and eat a male during or after mating, a behaviour called <span class="key">sexual cannibalism</span>. In <i>T. plumipes</i>, Elgar and Fahey (1996) found that cannibalism was frequent and that smaller males were more likely to survive mating. Males often break off parts of their copulatory organs (palps) inside the female, which can act as a <span class="key">mating plug</span> that reduces the success of later rivals.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Venom and life cycle',html:`
+<p>Golden orb-weavers use venom to subdue insects caught in the web, sometimes wrapping them in silk first. Bites to people are rare and cause only mild local pain. In southern Australia, females mature in late summer and autumn, lay eggs in silk-covered sacs and die with the onset of winter; the spiderlings hatch in spring.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Multiple silk glands',text:'Different glands produce frame, capture and wrapping silks with different properties.'},
+{type:'Physiological',title:'Controlled silk spinning',text:'Water removal and pH change in the duct turn liquid protein into a tough fibre.'},
+{type:'Structural',title:'Large, durable orb web',text:'A strong, semi-permanent trap with protective barrier threads.'},
+{type:'Behavioural',title:'Web repair',text:'Repairing rather than replacing the web saves silk protein and energy.'},
+{type:'Structural',title:'Tiny males',text:'Small size lets males approach females with less risk of being noticed.'},
+{type:'Behavioural',title:'Mating plugs',text:'Broken palps left in the female reduce sperm competition.'}
+],
+diagrams:[
+{id:'web',title:'Different silks in an orb web',cap:'Strong major ampullate silk forms the frame, radii and dragline. A stretchy, sticky capture spiral holds prey. Schematic.',
+svg:`<svg viewBox="0 0 600 300" role="img" aria-label="Orb web silk types">
+<g transform="translate(190,150)">
+<polygon points="-140,-120 140,-130 150,120 -150,125" fill="none" stroke="var(--oc)" stroke-width="2.5"/>
+${Array.from({length:16},(_,i)=>{const a=i*Math.PI/8;return `<line x1="0" y1="0" x2="${(Math.cos(a)*125).toFixed(1)}" y2="${(Math.sin(a)*115).toFixed(1)}" stroke="var(--oc)" stroke-width="1.5"/>`}).join('')}
+${[30,50,70,90,108].map(r=>`<ellipse cx="0" cy="0" rx="${r}" ry="${r*0.92}" fill="none" stroke="#3ef0c8" stroke-dasharray="1 4" stroke-width="2.5"/>`).join('')}
+<circle r="10" class="lnf"/></g>
+<text x="370" y="60" class="o">Frame and radii</text><text x="370" y="78" class="s">major ampullate silk: strong</text>
+<text x="370" y="130" class="a">Capture spiral</text><text x="370" y="148" class="s">flagelliform silk + glue droplets</text>
+<text x="370" y="200" class="h">Hub</text><text x="370" y="218" class="s">spider rests here</text>
+</svg>`},
+{id:'dimorphism',title:'Sexual size dimorphism',cap:'Female and male golden orb-weavers drawn to the same scale. The male is a tiny fraction of the female\'s mass. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Female and male size comparison">
+<g transform="translate(200,130)"><ellipse cx="0" cy="30" rx="34" ry="56" class="ocf"/><ellipse cx="0" cy="-40" rx="20" ry="18" class="lnf"/>
+${[-1,1].map(s=>[[-50,-110],[-30,-60],[10,-30],[40,10]].map(([y1,y2],i)=>`<path class="ln" d="M${s*14},${-40+i*8} L${s*(60+i*10)},${y1} L${s*(80+i*20)},${y2+i*30}"/>`).join('')).join('')}</g>
+<g transform="translate(420,150)"><ellipse cx="0" cy="4" rx="5" ry="8" class="blf"/><ellipse cx="0" cy="-8" rx="4" ry="4" class="lnf"/>
+${[-1,1].map(s=>`<path class="ln" d="M${s*3},-8 L${s*12},-16 L${s*16},-4"/><path class="ln" d="M${s*3},-4 L${s*12},4 L${s*16},14"/>`).join('')}</g>
+<text x="200" y="250" class="o" text-anchor="middle">Female</text><text x="420" y="250" class="b" text-anchor="middle">Male</text>
+<text x="420" y="110" class="s" text-anchor="middle">same scale</text>
+</svg>`}
+],
+terms:[
+['Silk glands','Abdominal glands that produce liquid silk protein; spiders have several types for different silks.'],
+['Spinnerets','Finger-like organs at the tip of a spider\'s abdomen bearing the spigots through which silk emerges.'],
+['Major ampullate silk','The strong, tough silk used for draglines and web frames and radii.'],
+['Sexual size dimorphism','A difference in body size between males and females of the same species.'],
+['Sexual cannibalism','A female killing and eating a male before, during or after mating.'],
+['Mating plug','Material left in the female\'s genital opening after mating that hinders later males.']
+],
+quiz:[
+{q:'Which silk forms the strong frame and radii of an orb web?',o:['Flagelliform silk','Major ampullate silk','Aggregate glue','Wrapping silk'],a:1,e:'Major ampullate silk is strong and tough.'},
+{q:'How does liquid silk become a solid fibre?',o:['Exposure to air only','Water removal, pH drop and molecular alignment in the duct','Heating','Chewing'],a:1,e:'Controlled processing in the tapering duct (Vollrath & Knight 2001).'},
+{q:'In T. plumipes, which males were more likely to survive mating?',o:['Larger males','Smaller males','Older males','Males without palps'],a:1,e:'Elgar & Fahey (1996).'},
+{q:'What is a mating plug?',o:['A web repair','Material left in the female that hinders rival males','A silk egg sac','A type of venom'],a:1,e:'Broken male palps can act as plugs.'}
+],
+refs:[
+'Vollrath, F. &amp; Knight, D.P. (2001). Liquid crystalline spinning of spider silk. <i>Nature</i> 410: 541–548.',
+'Elgar, M.A. &amp; Fahey, B.F. (1996). Sexual cannibalism, competition, and size dimorphism in the orb-weaving spider <i>Nephila plumipes</i> Latreille (Araneae: Araneoidea). <i>Behavioral Ecology</i> 7: 195–198.',
+'Foelix, R.F. (2011). <i>Biology of Spiders</i>, 3rd edn. Oxford University Press.',
+'Australian Museum. Golden orb-weaving spiders, <i>Trichonephila</i> species (fact sheet).'
+]
+});
+
+</script>
+<script>/* s32-bull-ant.js */
+SPECIES.push({
+id:'bull-ant',name:'Bull ants and jack jumpers',sci:'Genus Myrmecia',group:'Insects',family:'Formicidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'Large, sharp-eyed, solo-hunting ants with a powerful sting, found almost only in Australia.',
+summary:'Myrmecia is a genus of about 90 species of large ants, nearly all endemic to Australia. Unlike most ants, workers hunt alone and rely heavily on vision, with large eyes and long, toothed jaws. Their sting delivers a painful venom; in the jack jumper ant (M. pilosula) of south-eastern Australia and Tasmania, the venom causes serious allergic reactions in some people.',
+stats:[['Worker length','~8–40 mm by species'],['Species','~90'],['Colony size','~hundreds to ~2000'],['Foraging','solitary, visual']],
+range:[[[114.5,-28.5],[115,-31.5],[115.3,-34.3],[118,-35],[123,-33.8],[129,-31.6],[134,-32.6],[138,-35.5],[140.5,-38],[144,-38.4],[146.5,-39],[150,-37.4],[151,-33.6],[153.5,-28.5],[153,-25],[150.5,-22],[147,-19],[145.4,-15],[143.5,-10.8],[141.6,-12.6],[141.5,-17.5],[138,-20],[134,-24],[128,-26],[121,-26],[116,-26]],[[144.6,-40.7],[148.3,-40.8],[148.2,-43.2],[146,-43.6],[144.7,-41.5]]],
+sections:[
+{h:'Hunters that see',figs:['eyes'],html:`
+<p>Most ant workers find food by following chemical trails laid by nestmates. Bull ant workers instead forage alone, finding prey (mainly other insects) by sight and navigating using landmarks and the pattern of light in the sky. They have unusually large <span class="key">compound eyes</span> for ants, made of thousands of individual units called <span class="key">ommatidia</span>, plus three small simple eyes on top of the head, the <span class="key">ocelli</span>, which help with orientation and detecting light levels.</p>
+<p>Different <i>Myrmecia</i> species forage at different times of day, and their eyes are tuned to match. Greiner and colleagues (2007) compared closely related species and found that night-active species have larger facet lenses and wider light-receiving <span class="key">rhabdoms</span> that capture more light, while day-active species have smaller ones that give sharper vision in bright light.</p>`},
+{h:'Jaws and sting',html:`
+<p>Bull ants have long, straight <span class="key">mandibles</span> with rows of teeth, used to seize prey and to carry it. Like their wasp relatives, worker ants have a <span class="key">sting</span> that is a modified egg-laying tube (ovipositor), connected to a venom gland. Bull ants sting repeatedly and their venom contains small proteins (peptides) that cause intense pain, used to subdue prey and defend the nest.</p>
+<p>Jack jumpers (the <i>M. pilosula</i> species group) move with sudden jumps. In Tasmania and south-eastern Australia, around 2–3% of people are allergic to their venom, and stings can cause <span class="key">anaphylaxis</span>. Brown and colleagues (2003) showed in a controlled trial in Tasmania that <span class="key">venom immunotherapy</span> (gradually increasing injections of purified venom) protects allergic people.</p>`},
+{h:'Colony life',figs:['colony'],html:`
+<p>Colonies are founded by a single mated queen. In many species she starts alone, sealing herself into a small chamber and raising the first workers, but she leaves the nest to forage for food, unlike queens of many other ants. Colonies are small by ant standards, from a few hundred to about two thousand workers, living in underground nests often marked by a mound of soil and gravel.</p>
+<p>Like all ants, bull ants are <span class="key">eusocial</span>: there is a reproductive division of labour between the queen and sterile female workers, and overlapping generations cooperate to raise young.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'An unusual genome',html:`
+<p>The jack jumper ant <i>M. pilosula</i> is famous in genetics for having the smallest possible chromosome number. Males, which develop from unfertilised eggs (<span class="key">haplodiploidy</span>), can have just one chromosome in each cell, and females two. This is the lowest number known in any animal.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Large compound eyes',text:'Support visual hunting and landmark navigation.'},
+{type:'Structural',title:'Eyes tuned to activity time',text:'Night-active species have larger facets and rhabdoms to capture more light.'},
+{type:'Structural',title:'Long toothed mandibles',text:'Seize and carry insect prey.'},
+{type:'Physiological',title:'Peptide venom',text:'Causes intense pain to deter predators and subdue prey.'},
+{type:'Behavioural',title:'Solitary foraging',text:'Workers hunt alone rather than following chemical trails.'},
+{type:'Behavioural',title:'Eusocial colonies',text:'A queen reproduces while sterile workers forage and care for the brood.'}
+],
+diagrams:[
+{id:'eyes',title:'Day-active versus night-active bull ant eyes',cap:'Cross-sections of a few ommatidia. Night-active species have larger facet lenses and wider rhabdoms, gathering more light; day-active species have smaller facets for sharper vision. After Greiner et al. (2007). Schematic.',
+svg:`<svg viewBox="0 0 600 270" role="img" aria-label="Ommatidia comparison">
+<text x="150" y="30" class="h" text-anchor="middle">Day-active</text><text x="450" y="30" class="h" text-anchor="middle">Night-active</text>
+${[0,1,2,3,4].map(i=>`<path d="M${90+i*24},60 L${102+i*24},60 L${98+i*24},200 L${94+i*24},200 Z" class="lnf"/><ellipse cx="${96+i*24}" cy="58" rx="12" ry="6" class="acf"/><line x1="${96+i*24}" y1="90" x2="${96+i*24}" y2="196" stroke="#ff6b7a" stroke-width="2"/>`).join('')}
+${[0,1,2].map(i=>`<path d="M${380+i*44},60 L${416+i*44},60 L${404+i*44},200 L${392+i*44},200 Z" class="lnf"/><ellipse cx="${398+i*44}" cy="58" rx="22" ry="8" class="acf"/><line x1="${398+i*44}" y1="90" x2="${398+i*44}" y2="196" stroke="#ff6b7a" stroke-width="6"/>`).join('')}
+<text x="150" y="228" class="s" text-anchor="middle">small facets, narrow rhabdoms</text>
+<text x="450" y="228" class="s" text-anchor="middle">large facets, wide rhabdoms</text>
+<text x="300" y="256" class="a" text-anchor="middle">Facet lens (green)</text>
+<text x="300" y="140" class="o" text-anchor="middle">Rhabdom</text>
+</svg>`},
+{id:'colony',title:'A bull ant nest',cap:'A soil mound marks the entrance. Chambers below hold the queen, eggs, larvae and pupae; solitary foragers leave to hunt. Schematic.',
+svg:`<svg viewBox="0 0 600 270" role="img" aria-label="Bull ant nest diagram">
+<path d="M220,80 Q300,30 380,80 Z" class="ocf"/><line class="ln" x1="0" y1="80" x2="600" y2="80"/>
+<path class="ln" d="M300,80 L300,140 L220,180 M300,140 L390,190 M300,140 L300,230"/>
+<ellipse cx="220" cy="185" rx="46" ry="18" class="lnf"/><ellipse cx="390" cy="195" rx="46" ry="18" class="lnf"/><ellipse cx="300" cy="234" rx="52" ry="18" class="acf"/>
+<text x="300" y="239" class="a" text-anchor="middle">Queen</text><text x="220" y="190" class="s" text-anchor="middle">Larvae</text><text x="390" y="200" class="s" text-anchor="middle">Pupae</text>
+<text x="300" y="24" class="o" text-anchor="middle">Soil and gravel mound</text>
+<text x="40" y="66" class="s">Solitary foragers hunt by sight</text>
+</svg>`}
+],
+terms:[
+['Compound eyes','Eyes made of many repeated optical units (ommatidia), each with its own lens.'],
+['Ommatidia','The individual units of a compound eye, each with a lens and light-sensitive cells.'],
+['Ocelli','Small simple eyes on the top of the head of many insects, sensitive to light level and orientation.'],
+['Rhabdoms','The light-absorbing, pigment-containing core of each ommatidium.'],
+['Mandibles','The paired jaws of insects.'],
+['Sting','In ants, bees and wasps, a modified ovipositor connected to a venom gland.'],
+['Anaphylaxis','A severe, rapid, whole-body allergic reaction that can be life-threatening.'],
+['Venom immunotherapy','Treatment with gradually increasing doses of venom to reduce allergic reactions to stings.'],
+['Eusocial','Living in colonies with overlapping generations, cooperative care of young and a reproductive division of labour.'],
+['Haplodiploidy','A sex-determination system in which males develop from unfertilised eggs (haploid) and females from fertilised eggs (diploid).']
+],
+quiz:[
+{q:'How do bull ant workers mainly find prey?',o:['Following pheromone trails','By sight, foraging alone','By echolocation','In large raiding columns'],a:1,e:'They are visual, solitary hunters.'},
+{q:'What eye features do night-active Myrmecia species have?',o:['Smaller facets','Larger facets and wider rhabdoms','No eyes','Only ocelli'],a:1,e:'More light capture in dim conditions (Greiner et al. 2007).'},
+{q:'The ant sting is a modified:',o:['Mandible','Leg','Ovipositor','Antenna'],a:2,e:'Which is why only females sting.'},
+{q:'What treatment protects people allergic to jack jumper stings?',o:['Antibiotics','Venom immunotherapy','Antivenom','Vaccination against bacteria'],a:1,e:'Shown in a controlled trial by Brown et al. (2003).'}
+],
+refs:[
+'Greiner, B., Narendra, A., Reid, S.F., Dacke, M., Ribi, W.A. &amp; Zeil, J. (2007). Eye structure correlates with distinct foraging-bout timing in primitive ants. <i>Current Biology</i> 17: R879–R880.',
+'Brown, S.G.A., Wiese, M.D., Blackman, K.E. &amp; Heddle, R.J. (2003). Ant venom immunotherapy: a double-blind, placebo-controlled, crossover trial. <i>The Lancet</i> 361: 1001–1006.',
+'Crosland, M.W.J. &amp; Crozier, R.H. (1986). <i>Myrmecia pilosula</i>, an ant with only one pair of chromosomes. <i>Science</i> 231: 1278.',
+'Shattuck, S.O. (1999). <i>Australian Ants: Their Biology and Identification</i>. CSIRO Publishing.'
+]
+});
+
+</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
@@ -2755,7 +3206,7 @@ function review(){
   app.innerHTML=`<div class="view"><header class="top"><a class="logo" href="#home">${logo()}Biota</a></header>
   <h1>Review</h1><p style="color:var(--mute);max-width:60ch">Mixed practice across every lesson. Retrieval practice and spacing are the two most reliable ways to make this stick.</p>
   <div class="row2"><button class="btn solid" id="mq">10-question mixed quiz</button><button class="btn" id="fc">Flashcards</button></div><div id="rv"></div></div>`;
-  $('#mq').onclick=()=>{const pool=shuffle([...SP,...CO].flatMap(s=>(s.quiz||[]).map(q=>Object.assign({},q,{q:`<span class="pill" style="margin-right:6px">${esc(s.name)}</span>`+q.q})))).slice(0,10);
+  $('#mq').onclick=()=>{const pool=shuffle([...SP,...CO].flatMap(s=>(s.quiz||[]).map(q=>Object.assign({},q,{q:`<span class="pill" style="margin-right:6px;white-space:normal;max-width:100%">${esc(s.name)}</span>`+q.q})))).slice(0,10);
     $('#rv').innerHTML='<div class="quiz" id="mz" style="margin-top:14px"></div>';runQuiz($('#mz'),pool,null,()=>{$('#sc').insertAdjacentHTML('beforeend','<button class="btn" style="margin-left:auto" id="again">New set</button>');$('#again').onclick=()=>$('#mq').click()})};
   $('#fc').onclick=()=>{const T=shuffle(allTerms());let i=0,flip=false;
     const draw=()=>{const [t,v]=T[i];$('#rv').innerHTML=`<div class="card flash" id="fl" role="button" tabindex="0" aria-label="Flip card">${flip?`<div class="d">${v.d}</div><small>${v.src?esc(v.src.name):'Glossary'}</small>`:`<div class="t">${t}</div><small>Tap to reveal the definition</small>`}</div>

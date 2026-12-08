@@ -134,7 +134,7 @@ function review(){
   app.innerHTML=`<div class="view"><header class="top"><a class="logo" href="#home">${logo()}Biota</a></header>
   <h1>Review</h1><p style="color:var(--mute);max-width:60ch">Mixed practice across every lesson. Retrieval practice and spacing are the two most reliable ways to make this stick.</p>
   <div class="row2"><button class="btn solid" id="mq">10-question mixed quiz</button><button class="btn" id="fc">Flashcards</button></div><div id="rv"></div></div>`;
-  $('#mq').onclick=()=>{const pool=shuffle([...SP,...CO].flatMap(s=>(s.quiz||[]).map(q=>Object.assign({},q,{q:`<span class="pill" style="margin-right:6px">${esc(s.name)}</span>`+q.q})))).slice(0,10);
+  $('#mq').onclick=()=>{const pool=shuffle([...SP,...CO].flatMap(s=>(s.quiz||[]).map(q=>Object.assign({},q,{q:`<span class="pill" style="margin-right:6px;white-space:normal;max-width:100%">${esc(s.name)}</span>`+q.q})))).slice(0,10);
     $('#rv').innerHTML='<div class="quiz" id="mz" style="margin-top:14px"></div>';runQuiz($('#mz'),pool,null,()=>{$('#sc').insertAdjacentHTML('beforeend','<button class="btn" style="margin-left:auto" id="again">New set</button>');$('#again').onclick=()=>$('#mq').click()})};
   $('#fc').onclick=()=>{const T=shuffle(allTerms());let i=0,flip=false;
     const draw=()=>{const [t,v]=T[i];$('#rv').innerHTML=`<div class="card flash" id="fl" role="button" tabindex="0" aria-label="Flip card">${flip?`<div class="d">${v.d}</div><small>${v.src?esc(v.src.name):'Glossary'}</small>`:`<div class="t">${t}</div><small>Tap to reveal the definition</small>`}</div>
