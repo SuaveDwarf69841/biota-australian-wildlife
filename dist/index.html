@@ -5095,6 +5095,411 @@ refs:[
 });
 
 </script>
+<script>/* s63-brush-turkey.js */
+SPECIES.push({
+id:'brush-turkey',name:'Australian brush-turkey',sci:'Alectura lathami',group:'Birds',family:'Megapodiidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A bird that never sits on its eggs, incubating them instead in a giant compost heap.',
+summary:'The Australian brush-turkey is a megapode, one of a family of birds that incubate their eggs with heat from outside the body. Males rake leaf litter into mounds up to several metres across, and heat from decomposing plant material warms the eggs. The male tends the mound for months, adjusting it to hold the right temperature. Chicks hatch fully feathered, dig their way out and live independently from the first day.',
+stats:[['Length','~60–75 cm'],['Mound','up to ~4 m wide, ~1 m high'],['Heat source','microbial decomposition'],['Parental care after hatching','none']],
+range:[[[142.5,-11],[143.5,-14],[145.5,-16.5],[146.5,-19],[149,-21],[150.8,-23],[153.3,-27],[153.6,-29],[152.6,-32.5],[151,-34.5],[149.8,-34],[150.4,-30],[149,-26],[147,-22.5],[145,-18.5],[143,-15],[141.8,-11.8]]],
+sections:[
+{h:'A compost incubator',figs:['mound'],html:`
+<p>Most birds warm their eggs with their own bodies. <span class="key">Megapodes</span> instead use external heat. The male brush-turkey rakes leaf litter, twigs and soil into a large mound. Bacteria and fungi break down the moist plant material, and this <span class="key">microbial decomposition</span> releases heat. Females lay eggs in holes dug into the warm core and leave.</p>
+<p>The male checks the temperature by probing the mound with his bill and adds or removes material to keep the egg zone within a narrow range, usually around the low to mid 30s °C. This behavioural control of incubation temperature replaces the physiological warmth of brooding.</p>`},
+{h:'Temperature shapes the brood',figs:['sexratio'],html:`
+<p>Göth &amp; Booth (2005) incubated brush-turkey eggs at different constant temperatures. More males hatched at low temperatures and more females at high temperatures, with a 1:1 ratio at the average temperature found in natural mounds. The shift was explained by temperature-sensitive, sex-biased embryo mortality rather than by temperature deciding sex. Chicks from cooler eggs were also lighter. A well-tended mound therefore matters for both survival and the sex mix of the young.</p>`},
+{h:'Born ready',html:`
+<p>Brush-turkey chicks are <span class="key">superprecocial</span>: they hatch with flight feathers, dig up through as much as a metre of mound material, and can feed, hide and fly within hours. No parent ever cares for them. Large egg yolk reserves provide the energy for this long development and the climb out.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Suburban success',html:`
+<p>Brush-turkeys have spread into the suburbs of Brisbane and Sydney, where garden mulch provides ideal mound material. Large, strong feet built for raking leaf litter can move several tonnes of material in a season.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Mound building',text:'Males rake leaf litter into heat-producing incubation mounds.'},
+{type:'Behavioural',title:'Temperature control',text:'Adding or removing material keeps eggs in a narrow range.'},
+{type:'Structural',title:'Bill as thermometer',text:'Males probe the mound to sense temperature.'},
+{type:'Structural',title:'Powerful raking feet',text:'Move large volumes of litter and soil.'},
+{type:'Physiological',title:'Yolk-rich eggs',text:'Fuel long development and hatching without care.'},
+{type:'Physiological',title:'Superprecocial chicks',text:'Independent and able to fly within hours of hatching.'}
+],
+diagrams:[
+{id:'mound',title:'Inside an incubation mound',cap:'Decomposing leaf litter in the mound core produces heat; eggs are buried in the warm zone while the male adjusts the covering layer. Schematic.',
+svg:`<svg viewBox="0 0 600 250" role="img" aria-label="Brush-turkey mound cross-section">
+<path class="ln" d="M20,210 L580,210"/>
+<path class="ocf" d="M80,210 Q300,20 520,210 Z"/>
+<path class="acf" d="M170,210 Q300,90 430,210 Z"/>
+${[0,1,2,3,4].map(i=>`<ellipse cx="${230+i*35}" cy="${175-(i%2)*15}" rx="10" ry="14" fill="#f4eee0"/>`).join('')}
+<text x="300" y="130" class="a" text-anchor="middle">Warm core</text>
+<path class="ln" d="M380,165 L470,120"/><text x="475" y="118" class="s">Eggs</text>
+<path class="ln" d="M150,150 L90,100"/><text x="90" y="92" class="o" text-anchor="middle">Leaf litter cover</text>
+<text x="300" y="238" class="s" text-anchor="middle">Heat from microbial decomposition</text>
+</svg>`},
+{id:'sexratio',title:'Incubation temperature and hatchling sex',cap:'Cool incubation produced more males, warm incubation more females, with an even ratio near the average natural mound temperature. After Göth &amp; Booth (2005). Schematic, not real data.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Sex ratio versus temperature">
+<path class="ln" d="M90,30 L90,190 L560,190"/>
+<text x="40" y="110" class="s" text-anchor="middle" transform="rotate(-90 40 110)">Proportion male</text>
+<path class="ln" d="M90,110 L560,110" stroke-dasharray="4 4"/><text x="555" y="102" class="s" text-anchor="end">1:1</text>
+<path class="ac" d="M120,50 Q325,110 530,170" stroke-width="3"/>
+<text x="140" y="215" class="b" text-anchor="middle">Cooler</text><text x="325" y="215" class="s" text-anchor="middle">Mound average</text><text x="510" y="215" class="o" text-anchor="middle">Warmer</text>
+<circle cx="325" cy="110" r="6" fill="var(--ac)"/>
+</svg>`}
+],
+terms:[
+['Megapodes','Mound-building birds of the family Megapodiidae that incubate eggs with external heat sources rather than body heat.'],
+['Microbial decomposition','The breakdown of dead organic matter by bacteria and fungi, which releases heat.'],
+['Superprecocial','Describes young that hatch fully independent, needing no parental care at all.']
+],
+quiz:[
+{q:'What heats a brush-turkey mound?',o:['The male sitting on it','Microbial decomposition','Volcanic soil','Only sunlight'],a:1,e:'Decomposing plant material releases heat.'},
+{q:'How does the male control mound temperature?',o:['By panting','Adding or removing material','Pouring water','He cannot'],a:1,e:'He probes the mound and adjusts it.'},
+{q:'What did Göth & Booth (2005) find at cooler temperatures?',o:['More females','More males','No hatching','Larger chicks'],a:1,e:'Caused by sex-biased embryo mortality.'},
+{q:'What care do chicks receive after hatching?',o:['Both parents feed them','None','The male guards them','Females carry them'],a:1,e:'They are superprecocial.'}
+],
+refs:[
+'Göth, A. &amp; Booth, D.T. (2005). Temperature-dependent sex ratio in a bird. <i>Biology Letters</i> 1: 31–33.',
+'Jones, D.N., Dekker, R.W.R.J. &amp; Roselaar, C.S. (1995). <i>The Megapodes</i>. Oxford University Press, Oxford.'
+]
+});
+
+</script>
+<script>/* s64-little-penguin.js */
+SPECIES.push({
+id:'little-penguin',name:'Little penguin',sci:'Eudyptula minor',group:'Birds',family:'Spheniscidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'The world\'s smallest penguin, which fishes by day and waddles home across the beach after dark.',
+summary:'Little penguins breed along the southern coast of Australia and around Tasmania, from Western Australia to New South Wales. Standing about 33 cm tall, they are the smallest penguin species. They spend the day at sea hunting small schooling fish and return to burrows in the dunes after sunset. The colony at Phillip Island, Victoria, has been studied for more than 40 years and is one of the best-known seabird populations in the world.',
+stats:[['Height','~33 cm'],['Mass','~1 kg'],['Nest','burrow or rock crevice'],['Diet','small schooling fish, squid']],
+range:[],
+points:[[145.2,-38.5,'Phillip Island'],[115.7,-32.3,'Penguin Island'],[150.2,-36.25,'Montague Island'],[137.5,-35.8,'Kangaroo Island'],[147.3,-43.3,'Bruny Island']],
+sections:[
+{h:'A flying swimmer',figs:['body'],html:`
+<p>Penguin wings are stiff, flattened flippers that "fly" underwater. The body is <span class="key">fusiform</span>, a smooth spindle shape that reduces drag. Little penguins dive mostly in the top 10–20 m and pursue anchovies, pilchards and other small fish.</p>
+<p>The dark blue back and white belly are <span class="key">countershading</span>: from above, the bird blends with the deep water; from below, it blends with the bright surface. This helps both in approaching prey and in avoiding seals and sharks.</p>`},
+{h:'Keeping warm and drinking seawater',html:`
+<p>Dense, overlapping feathers trap a layer of air, and a layer of fat under the skin adds insulation in cold southern waters. Because little penguins drink seawater and eat salty prey, they excrete excess salt through <span class="key">salt glands</span> above the eyes, which drain through the nostrils.</p>`},
+{h:'Home after dark',figs:['day'],html:`
+<p>Little penguins leave their burrows before dawn and return after sunset, gathering offshore into groups called rafts before crossing the beach together. Coming ashore in darkness and in groups reduces the risk from gulls and other predators. Burrows keep eggs and chicks away from the sun and from predators; both parents incubate and take turns feeding chicks.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Climate and the colony',html:`
+<p>Dann &amp; Chambers (2013) used a 40-year demographic record from Phillip Island to assess climate change. Warmer seas are likely to improve recruitment, while extreme heat events and storms may slightly reduce survival, and rising seas threaten some infrastructure. Their analysis did not project an overall decline from existing data, but warned that ocean acidification could matter. Elsewhere, fox and dog attacks and disturbance at breeding sites are the main local threats.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Flipper wings',text:'Stiff wings propel the bird underwater.'},
+{type:'Structural',title:'Fusiform body',text:'A streamlined shape reduces drag.'},
+{type:'Structural',title:'Countershading',text:'Dark back and white belly for camouflage.'},
+{type:'Physiological',title:'Salt glands',text:'Remove excess salt from seawater and prey.'},
+{type:'Behavioural',title:'Night return in rafts',text:'Crossing the beach in groups after dark reduces predation.'},
+{type:'Behavioural',title:'Burrow nesting',text:'Shelters eggs and chicks from heat and predators.'}
+],
+diagrams:[
+{id:'body',title:'Countershading in the water',cap:'Seen from above, the dark back matches deep water; seen from below, the white belly matches the bright surface. Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Penguin countershading">
+<defs><marker id="lpa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="20" width="560" height="200" rx="12" class="blf"/>
+<path d="M200,120 Q300,70 410,115 Q300,125 200,120 Z" fill="#2d4a7a"/>
+<path d="M200,120 Q300,160 410,115 Q300,125 200,120 Z" fill="#eef2f7"/>
+<path class="ac" d="M300,40 L300,80" marker-end="url(#lpa)"/><text x="310" y="45" class="a">Predator above sees dark back</text>
+<path class="ac" d="M300,200 L300,155" marker-end="url(#lpa)"/><text x="310" y="205" class="a">Predator below sees pale belly</text>
+<text x="420" y="122" class="s">Fusiform body</text>
+</svg>`},
+{id:'day',title:'A breeding-season day',cap:'Adults leave before dawn, forage at sea all day, gather in rafts offshore at dusk and cross the beach together after dark. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Little penguin daily cycle">
+<defs><marker id="lpb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="80" width="120" height="50" rx="10" class="ocf"/><text x="80" y="110" class="o" text-anchor="middle">Burrow</text>
+<rect x="240" y="20" width="120" height="50" rx="10" class="blf"/><text x="300" y="50" class="b" text-anchor="middle">Forage at sea</text>
+<rect x="460" y="80" width="120" height="50" rx="10" class="lnf"/><text x="520" y="110" class="s" text-anchor="middle">Raft offshore</text>
+<rect x="240" y="150" width="120" height="50" rx="10" class="acf"/><text x="300" y="180" class="a" text-anchor="middle">Beach crossing</text>
+<path class="ac" d="M142,95 L236,55" marker-end="url(#lpb)"/><text x="160" y="62" class="s">pre-dawn</text>
+<path class="ac" d="M362,55 L456,95" marker-end="url(#lpb)"/>
+<path class="ac" d="M490,132 L364,170" marker-end="url(#lpb)"/><text x="465" y="165" class="s">after dark</text>
+<path class="ac" d="M238,175 L120,132" marker-end="url(#lpb)"/>
+</svg>`}
+],
+terms:[
+['Fusiform','Spindle-shaped and tapered at both ends, reducing drag in water or air.'],
+['Countershading','Colouring that is darker on top and paler underneath, which helps an animal blend into its background.']
+],
+quiz:[
+{q:'Why do little penguins come ashore after dark?',o:['To feed on insects','To reduce predation','Because tides are low','To find mates only'],a:1,e:'Darkness and group crossing reduce risk from gulls and others.'},
+{q:'What does countershading do?',o:['Keeps them warm','Camouflages them from above and below','Attracts mates','Reflects UV'],a:1,e:'Dark back, pale belly.'},
+{q:'How do little penguins remove excess salt?',o:['Kidneys only','Salt glands above the eyes','Through feathers','They avoid salt'],a:1,e:'Glands drain through the nostrils.'},
+{q:'Where is a 40-year study colony?',o:['Penguin Island','Phillip Island','Bruny Island','Lord Howe'],a:1,e:'Dann & Chambers (2013).'}
+],
+refs:[
+'Dann, P. &amp; Chambers, L. (2013). Ecological effects of climate change on little penguins <i>Eudyptula minor</i> and the potential economic impact on tourism. <i>Climate Research</i> 58: 67–79.',
+'Marchant, S. &amp; Higgins, P.J. (eds) (1990). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 1. Oxford University Press, Melbourne.'
+]
+});
+
+</script>
+<script>/* s65-shingleback.js */
+SPECIES.push({
+id:'shingleback',name:'Shingleback lizard',sci:'Tiliqua rugosa',group:'Reptiles',family:'Scincidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'An armoured, stumpy-tailed skink that keeps the same partner for decades.',
+summary:'The shingleback, also called the sleepy lizard or bobtail, is a large skink of southern Australia\'s dry woodlands and shrublands. It has heavy, overlapping scales, a short fat tail that looks like a second head, and a bright blue tongue it flashes at predators. Females give birth to one to three very large young. A field study begun by Michael Bull in South Australia in the early 1980s showed that pairs reunite each spring, some for more than 20 years.',
+stats:[['Length','~30–40 cm'],['Young','1–3, live-born'],['Diet','plants, fruit, flowers, invertebrates'],['Longest recorded pairing','27 years']],
+range:[[[114,-27],[117,-25.5],[121,-27],[126,-28],[131,-27.5],[136,-26],[141,-26],[146,-25],[150,-26],[150.5,-30],[148,-34],[145,-36.5],[141,-37.5],[138.5,-35.5],[136,-34.5],[134,-32.8],[128,-31.8],[124,-33.8],[117.5,-35.2],[115,-33.8],[114.8,-30]]],
+sections:[
+{h:'Armour and a decoy tail',figs:['body'],html:`
+<p>Shinglebacks are covered in thick, rough scales underlain by bony plates called <span class="key">osteoderms</span>, which make the body hard to bite. The short, broad tail stores fat for times when food is scarce, and its shape resembles the head. A predator that strikes the tail instead of the head is less likely to kill the lizard.</p>
+<p>When threatened, a shingleback turns to face the attacker, opens its mouth wide and flashes a broad blue tongue against a pink mouth lining. This sudden <span class="key">deimatic display</span> can startle a predator into hesitating.</p>`},
+{h:'Partners for decades',figs:['pairs'],html:`
+<p>Leu et al. (2015) analysed 31 years of field data. Partner change was below 34% over five years; 110 partnerships lasted more than 10 years, and the longest recorded pairing was 27 years and still going. Pairs walk together for several weeks before mating each spring, with the male following close behind the female. Familiar pairs mated earlier in the season than new pairs, supporting the idea that <span class="key">mate familiarity</span> improves breeding coordination.</p>
+<p>Long-term <span class="key">social monogamy</span> is rare in reptiles, making the shingleback an important model for understanding why pair bonds evolve.</p>`},
+{h:'Big babies',html:`
+<p>Shinglebacks are <span class="key">viviparous</span>. Young develop for about five months and are born very large, each up to about a third of the mother\'s mass. Large newborns can immediately eat the same food as adults and are less vulnerable to small predators.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Osteoderm armour',text:'Bony plates in the skin resist bites.'},
+{type:'Structural',title:'Fat-storing tail',text:'Energy reserve for lean times, shaped like a head.'},
+{type:'Behavioural',title:'Blue-tongue display',text:'Startles predators with sudden colour.'},
+{type:'Behavioural',title:'Long-term pairing',text:'Pairs reunite each spring for many years.'},
+{type:'Physiological',title:'Live birth of large young',text:'Few, very large offspring ready to feed.'},
+{type:'Behavioural',title:'Omnivorous diet',text:'Eats plants, fruit, flowers and invertebrates.'}
+],
+diagrams:[
+{id:'body',title:'Two-headed defence',cap:'The short, fat tail resembles the head, and bony osteoderms under the scales provide armour; the blue tongue is flashed in threat. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Shingleback body defences">
+<path class="ocf" d="M90,110 Q90,70 160,70 L440,70 Q520,70 520,110 Q520,150 440,150 L160,150 Q90,150 90,110 Z"/>
+${Array.from({length:14},(_,i)=>`<path class="oc" d="M${150+i*22},75 l10,15 l-10,15 l10,15 l-10,15"/>`).join('')}
+<circle cx="490" cy="100" r="5" fill="#000"/>
+<path d="M520,112 L575,105 L575,122 Z" fill="#4b7bff"/>
+<path class="ln" d="M120,110 L60,50"/><text x="60" y="40" class="s" text-anchor="middle">Fat tail, head-like</text>
+<path class="ln" d="M300,150 L300,190"/><text x="300" y="208" class="o" text-anchor="middle">Osteoderm scales</text>
+<text x="560" y="145" class="b" text-anchor="middle">Blue tongue</text>
+<text x="490" y="60" class="s" text-anchor="middle">Head</text>
+</svg>`},
+{id:'pairs',title:'How long shingleback pairs last',cap:'Of partnerships recorded in a 31-year study, 110 lasted more than 10 years and 31 more than 15; the longest was 27 years. After Leu et al. (2015).',
+svg:`<svg viewBox="0 0 600 230" role="img" aria-label="Pair duration bars">
+<path class="ln" d="M110,30 L110,190 L560,190"/>
+<rect x="150" y="30" width="80" height="160" class="acf"/><text x="190" y="22" class="a" text-anchor="middle">110</text>
+<rect x="300" y="146" width="80" height="44" class="acf"/><text x="340" y="138" class="a" text-anchor="middle">31</text>
+<rect x="450" y="186" width="80" height="4" class="ocf"/><text x="490" y="178" class="o" text-anchor="middle">1 (27 y)</text>
+<text x="190" y="212" class="s" text-anchor="middle">&gt;10 years</text><text x="340" y="212" class="s" text-anchor="middle">&gt;15 years</text><text x="490" y="212" class="s" text-anchor="middle">Longest</text>
+<text x="60" y="110" class="s" text-anchor="middle" transform="rotate(-90 60 110)">Partnerships</text>
+</svg>`}
+],
+terms:[
+['Osteoderms','Bony plates embedded in the skin of some reptiles and amphibians.'],
+['Deimatic display','A sudden display, such as flashing bright colours, that startles a predator.'],
+['Mate familiarity','Knowledge of a partner from previous breeding seasons, which can improve coordination of breeding.'],
+['Social monogamy','A breeding system in which one male and one female pair and associate, though not necessarily mating exclusively.']
+],
+quiz:[
+{q:'What is the shingleback\'s blue tongue used for?',o:['Smelling only','Startling predators','Catching insects','Cooling'],a:1,e:'A deimatic display.'},
+{q:'What was the longest recorded pairing?',o:['2 years','10 years','27 years','50 years'],a:2,e:'Leu et al. (2015).'},
+{q:'What advantage did familiar pairs have?',o:['Larger young','Mated earlier','Lived longer','Ate more'],a:1,e:'Supports the mate familiarity hypothesis.'},
+{q:'Why might a head-shaped tail help?',o:['Stores water','Misdirects predator attacks','Helps swimming','Attracts mates'],a:1,e:'Strikes to the tail are less deadly.'}
+],
+refs:[
+'Leu, S.T., Burzacott, D., Whiting, M.J. &amp; Bull, C.M. (2015). Mate familiarity affects pairing behaviour in a long-term monogamous lizard: evidence from detailed bio-logging and a 31-year field study. <i>Ethology</i> 121: 760–768.',
+'Bull, C.M. (1988). Mate fidelity in an Australian lizard <i>Trachydosaurus rugosus</i>. <i>Behavioral Ecology and Sociobiology</i> 23: 45–49.',
+'Cogger, H.G. (2014). <i>Reptiles and Amphibians of Australia</i>, 7th edn. CSIRO Publishing, Melbourne.'
+]
+});
+
+</script>
+<script>/* s66-tree-kangaroo.js */
+SPECIES.push({
+id:'tree-kangaroo',name:'Lumholtz\'s tree-kangaroo',sci:'Dendrolagus lumholtzi',group:'Marsupials',family:'Macropodidae',
+iucn:'Near Threatened',epbc:'Not listed (Near Threatened in Queensland)',
+tagline:'A kangaroo that went back up into the trees, trading long hopping legs for grip and balance.',
+summary:'Lumholtz\'s tree-kangaroo lives in the rainforests of the Atherton Tableland and nearby uplands of north Queensland. It is the smallest of the tree-kangaroos and one of two species found in Australia. Unlike ground kangaroos, its fore and hind limbs are more equal in length, its feet are broad with rough pads and curved claws, and a long tail acts as a counterweight. It feeds mainly on leaves and is active mostly at night.',
+stats:[['Mass','~5–10 kg'],['Tail','longer than head and body'],['Diet','mostly leaves'],['Habitat','upland rainforest']],
+range:[[[145.15,-16.5],[145.7,-16.6],[145.95,-17.5],[145.85,-18.1],[145.4,-18.1],[145.1,-17.4]]],
+points:[[145.55,-17.3,'Atherton Tableland']],
+sections:[
+{h:'Rebuilt for climbing',figs:['limbs'],html:`
+<p>Tree-kangaroos are macropods that returned to life in trees. Compared with a ground-dwelling wallaby, the hind feet are shorter and broader, with soft, rough soles that grip bark, and the forelimbs are long and strong with curved claws for hugging trunks. The long, non-prehensile tail is a <span class="key">counterbalance</span> that steadies the animal on branches. Tree-kangaroos climb by gripping with the forelimbs and walking or hopping the hind feet up the trunk, and come down tail first.</p>
+<p>Unusually for macropods, tree-kangaroos can move their hind legs independently, walking along branches rather than always hopping with both feet together.</p>`},
+{h:'A leaf diet',html:`
+<p>Lumholtz's tree-kangaroo is mainly a <span class="key">folivore</span>, eating the leaves of many rainforest trees and vines. Leaves are low in energy and often contain defensive chemicals. Like other kangaroos, it has a large, chambered forestomach where microbes ferment plant material before digestion, a form of <span class="key">foregut fermentation</span>. A low metabolic rate and long rest periods in the canopy save energy.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Threats on the Tableland',html:`
+<p>Much of the Atherton Tableland's rainforest was cleared for farming. Tree-kangaroos living in fragments must come to the ground to cross between patches, where they are hit by cars and attacked by dogs. Replanting corridors between fragments is a key conservation action.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Broad, padded hind feet',text:'Rough soles grip bark.'},
+{type:'Structural',title:'Strong forelimbs and claws',text:'Used to hug and climb trunks.'},
+{type:'Structural',title:'Counterbalancing tail',text:'Steadies the animal on branches.'},
+{type:'Behavioural',title:'Independent leg movement',text:'Can walk along branches, unlike most macropods.'},
+{type:'Physiological',title:'Foregut fermentation',text:'Microbes break down leaf material.'},
+{type:'Physiological',title:'Low energy use',text:'Long rests suit a low-energy leaf diet.'}
+],
+diagrams:[
+{id:'limbs',title:'Ground kangaroo versus tree-kangaroo',cap:'Ground kangaroos have long, narrow hind feet and small forelimbs for hopping; tree-kangaroos have shorter, broader hind feet, strong clawed forelimbs and a counterbalancing tail. Schematic, not to scale.',
+svg:`<svg viewBox="0 0 600 262" role="img" aria-label="Limb comparison">
+<ellipse cx="150" cy="110" rx="45" ry="60" class="lnf"/><circle cx="150" cy="40" r="18" class="lnf"/>
+<path class="ln" d="M130,95 L110,120" stroke-width="3"/><path class="ln" d="M150,170 L150,200 L230,205" stroke-width="5"/>
+<path class="ln" d="M190,150 Q250,165 265,200" stroke-width="5"/>
+<text x="150" y="248" class="s" text-anchor="middle">Ground kangaroo</text>
+<ellipse cx="430" cy="110" rx="45" ry="60" class="ocf"/><circle cx="430" cy="40" r="18" class="ocf"/>
+<path class="oc" d="M400,85 L360,40 M460,85 L500,40" stroke-width="5"/>
+<path class="oc" d="M410,170 L405,200 L440,205" stroke-width="7"/>
+<path class="oc" d="M450,165 Q470,220 520,230" stroke-width="4"/>
+<text x="430" y="248" class="o" text-anchor="middle">Tree-kangaroo</text>
+<text x="200" y="226" class="s" text-anchor="middle">Long narrow foot</text>
+<text x="352" y="32" class="o" text-anchor="end">Long, clawed forelimbs</text>
+<text x="520" y="215" class="s" text-anchor="middle">Tail</text>
+<text x="350" y="215" class="s" text-anchor="middle">Broad foot</text>
+</svg>`}
+],
+terms:[
+['Counterbalance','A weight, such as a long tail, that offsets the body\'s mass to aid balance.'],
+['Folivore','An animal that feeds mainly on leaves.'],
+['Foregut fermentation','Digestion of plant material by microbes in an enlarged stomach before it reaches the intestine.']
+],
+quiz:[
+{q:'What does the long tail of a tree-kangaroo do?',o:['Grips branches','Acts as a counterbalance','Stores fat','Signals mates'],a:1,e:'It is not prehensile.'},
+{q:'How do tree-kangaroos differ from ground kangaroos in movement?',o:['They cannot hop','They can move hind legs independently','They swim','They glide'],a:1,e:'They can walk along branches.'},
+{q:'What threatens tree-kangaroos in fragmented forest?',o:['Floods','Cars and dogs on the ground','Cold','Cane toads only'],a:1,e:'They must cross open ground between fragments.'}
+],
+refs:[
+'Martin, R. (2005). <i>Tree-Kangaroos of Australia and New Guinea</i>. CSIRO Publishing, Melbourne.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s67-giant-cuttlefish.js */
+SPECIES.push({
+id:'giant-cuttlefish',name:'Giant Australian cuttlefish',sci:'Sepia apama',group:'Marine invertebrates',family:'Sepiidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'The world\'s largest cuttlefish, whose small males win mates by disguising themselves as females.',
+summary:'Giant Australian cuttlefish live on rocky reefs and seagrass beds along Australia\'s southern coast. They can change colour, pattern and skin texture in a fraction of a second. Each winter, tens of thousands gather to spawn on rocky reef in northern Spencer Gulf, South Australia, the only known mass breeding aggregation of any cuttlefish. Large males compete with dazzling displays, while small males use disguise.',
+stats:[['Mantle length','up to ~50 cm'],['Lifespan','~1–2 years'],['Breeding','once, then die'],['Males per female at aggregation','~4 on average']],
+range:[],
+points:[[137.75,-33.0,'Northern Spencer Gulf aggregation']],
+sections:[
+{h:'Living colour',figs:['skin'],html:`
+<p>Cuttlefish skin contains thousands of <span class="key">chromatophores</span>, small sacs of pigment surrounded by muscles controlled directly by nerves. Expanding or shrinking them changes colour in under a second. Beneath them, <span class="key">iridophores</span> reflect light to produce shimmering structural colours, and white leucophores scatter light. Muscles can also raise small skin bumps called <span class="key">papillae</span>, changing texture to match rocks or weed.</p>
+<p>Cuttlefish use this system both to hide from predators such as dolphins and to communicate with each other.</p>`},
+{h:'Sneaky males',figs:['tactics'],html:`
+<p>At the Spencer Gulf aggregation there are on average about four males for every female, and sometimes as many as eleven. Large males guard females and fight rivals with striking displays. Hanlon et al. (2005) watched small males that hid their male arm patterns and posed as egg-laying females to slip past the guarding male. In 30 of 62 attempts these mimics got close to the female, and DNA testing showed that some fathered eggs. Such female mimicry is an example of an <span class="key">alternative mating tactic</span>.</p>`},
+{h:'Live fast, breed once',html:`
+<p>Giant cuttlefish live only one to two years and are <span class="key">semelparous</span>: they breed in a single season and then die. Females attach eggs one by one to the undersides of rocks, where they develop for several months. Because each generation is short and spawns in one place, the population is vulnerable to local disturbance, as happened when numbers at the aggregation fell sharply around 2011–2013.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Chromatophores',text:'Nerve-controlled pigment sacs change colour in under a second.'},
+{type:'Structural',title:'Skin papillae',text:'Raised bumps change texture for camouflage.'},
+{type:'Behavioural',title:'Female mimicry',text:'Small males pose as females to reach guarded mates.'},
+{type:'Behavioural',title:'Mass spawning aggregation',text:'Tens of thousands gather in Spencer Gulf each winter.'},
+{type:'Behavioural',title:'Competitive displays',text:'Large males flash patterns to deter rivals.'},
+{type:'Physiological',title:'Semelparity',text:'A single breeding season at the end of a short life.'}
+],
+diagrams:[
+{id:'skin',title:'Layers of cuttlefish skin',cap:'Chromatophores in the top layer change colour; iridophores below reflect structural colours; leucophores scatter white light. Muscles raise papillae for texture. Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Cuttlefish skin layers">
+<rect x="40" y="40" width="360" height="50" class="ocf"/>
+${[0,1,2,3,4,5].map(i=>`<circle cx="${70+i*60}" cy="65" r="${i%2?8:16}" fill="#a3642a"/>`).join('')}
+<rect x="40" y="90" width="360" height="45" class="blf"/>
+<rect x="40" y="135" width="360" height="45" class="lnf"/>
+<text x="410" y="70" class="o">Chromatophores</text>
+<text x="410" y="118" class="b">Iridophores</text>
+<text x="410" y="163" class="s">Leucophores</text>
+<text x="220" y="210" class="s" text-anchor="middle">Expanded and contracted pigment sacs</text>
+</svg>`},
+{id:'tactics',title:'Two ways to mate',cap:'Large males guard females and fight rivals; small males mimic females to sneak past the guard. After Hanlon et al. (2005). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Alternative mating tactics">
+<defs><marker id="gca" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="230" y="80" width="140" height="56" rx="10" class="acf"/><text x="300" y="113" class="a" text-anchor="middle">Female</text>
+<rect x="20" y="20" width="160" height="56" rx="10" class="ocf"/><text x="100" y="53" class="o" text-anchor="middle">Large guard male</text>
+<rect x="420" y="140" width="160" height="56" rx="10" class="blf"/><text x="500" y="173" class="b" text-anchor="middle">Small male mimic</text>
+<path class="ac" d="M182,50 L226,90" marker-end="url(#gca)"/><text x="160" y="110" class="s" text-anchor="middle">Guards, displays</text>
+<path class="ac" d="M418,160 L374,126" marker-end="url(#gca)"/><text x="470" y="115" class="s" text-anchor="middle">Disguised approach</text>
+</svg>`}
+],
+terms:[
+['Papillae','Small raised projections of skin; in cephalopods they can be erected to change skin texture.'],
+['Alternative mating tactic','A different way of obtaining mates used by some individuals of one sex, such as sneaking instead of fighting.']
+],
+quiz:[
+{q:'What changes cuttlefish skin colour so quickly?',o:['Hormones','Nerve-controlled chromatophores','Diet','Temperature'],a:1,e:'Muscles expand or shrink pigment sacs.'},
+{q:'How do small males reach females?',o:['They fight harder','They mimic females','They wait until guards die','They mate in summer'],a:1,e:'Hanlon et al. (2005).'},
+{q:'What does semelparous mean?',o:['Breeds every year','Breeds once, then dies','Lays no eggs','Breeds asexually'],a:1,e:'Giant cuttlefish breed in one season.'}
+],
+refs:[
+'Hanlon, R.T., Naud, M.-J., Shaw, P.W. &amp; Havenhand, J.N. (2005). Transient sexual mimicry leads to fertilization. <i>Nature</i> 433: 212.',
+'Hall, K.C. &amp; Hanlon, R.T. (2002). Principal features of the mating system of a large spawning aggregation of the giant Australian cuttlefish <i>Sepia apama</i>. <i>Marine Biology</i> 140: 533–545.',
+'Hanlon, R.T. &amp; Messenger, J.B. (2018). <i>Cephalopod Behaviour</i>, 2nd edn. Cambridge University Press.'
+]
+});
+
+</script>
+<script>/* s68-mulga.js */
+SPECIES.push({
+id:'mulga',name:'Mulga',sci:'Acacia aneura (complex)',group:'Plants',family:'Fabaceae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A desert wattle shaped like a funnel, catching rain and pouring it down its own trunk.',
+summary:'Mulga is a group of closely related wattles that dominates huge areas of arid and semi-arid Australia, forming open woodlands and shrublands. Instead of true leaves, mulga has narrow, upward-angled phyllodes. Its branches slope upwards and inwards, so rain running off the canopy is channelled down the stems to the base, a pattern studied by Pressland (1973). Mulga fixes nitrogen with root bacteria and survives long droughts.',
+stats:[['Height','~2–10 m'],['Leaves','phyllodes (flattened stalks)'],['Woodland cover','~20% of Australia'],['Nitrogen','fixed by root nodule bacteria']],
+range:[[[114,-23],[118,-22],[123,-21.5],[128,-20],[133,-20.5],[136,-21],[140,-22],[145,-23],[148,-25],[148.5,-28.5],[146,-31],[142,-32],[138,-31],[134,-30.5],[128,-29.5],[123,-30.5],[118.5,-30],[115,-28.5],[114,-25.5]]],
+sections:[
+{h:'Phyllodes instead of leaves',html:`
+<p>Seedlings have feathery true leaves, but adult mulga bears <span class="key">phyllodes</span>: flattened leaf stalks that do the work of leaves. They are narrow, thick and held nearly upright, so the midday sun strikes them at a low angle and they heat up less. Thick cuticle and sunken stomata reduce water loss. Fine hairs and resin in some forms add to this protection.</p>`},
+{h:'A funnel for rain',figs:['funnel'],html:`
+<p>Mulga\'s branches angle upward and inward, so rain falling on the canopy runs down phyllodes and branches to the trunk. This <span class="key">stemflow</span> delivers water to the soil right at the base of the tree, where it soaks deeper than rain falling on open ground. Pressland (1973) measured how mulga woodland splits rainfall into throughfall, stemflow and interception; stemflow volume increased with tree size. Concentrating water near the roots is a major advantage in a land of small, irregular falls.</p>`},
+{h:'Self-fertilising',figs:['nfix'],html:`
+<p>Like other wattles, mulga forms root nodules containing rhizobia bacteria that perform <span class="key">nitrogen fixation</span>, converting nitrogen gas into ammonia the plant can use. In nutrient-poor desert soils this gives mulga a supply of nitrogen, and its fallen phyllodes enrich the soil beneath it.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Mulga in the landscape',html:`
+<p>Mulga lands often form bands across gentle slopes, alternating with bare ground. Runoff from bare areas collects in the vegetated bands, supporting dense growth. Mulga seeds were ground into flour by Aboriginal people, and the hard wood was used for boomerangs and spear throwers. Mulga is sensitive to fire, so frequent fires can shift woodland towards grassland.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Upright phyllodes',text:'Reduce heat load and water loss.'},
+{type:'Structural',title:'Funnel-shaped canopy',text:'Channels rain down stems as stemflow.'},
+{type:'Structural',title:'Thick cuticle, sunken stomata',text:'Limit transpiration.'},
+{type:'Physiological',title:'Nitrogen fixation',text:'Root bacteria supply nitrogen in poor soils.'},
+{type:'Physiological',title:'Drought tolerance',text:'Survives long dry periods.'},
+{type:'Structural',title:'Deep and shallow roots',text:'Tap stemflow water and deeper soil moisture.'}
+],
+diagrams:[
+{id:'funnel',title:'How mulga funnels rain',cap:'Rain intercepted by upward-angled branches runs down the stems (stemflow) and soaks in at the base, while some falls through gaps (throughfall). After Pressland (1973). Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Mulga stemflow">
+<defs><marker id="mga" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac2)"/></marker></defs>
+<path class="ln" d="M20,200 L580,200"/>
+<path class="oc" d="M300,200 L300,140 M300,140 L220,60 M300,140 L380,60 M300,160 L250,90 M300,160 L350,90" stroke-width="4"/>
+<path class="acf" d="M200,60 Q300,20 400,60 L380,70 Q300,40 220,70 Z"/>
+${[0,1,2,3,4,5,6].map(i=>`<path class="bl" d="M${190+i*35},5 L${190+i*35},25"/>`).join('')}
+<path class="bl" d="M240,80 L295,150" marker-end="url(#mga)" stroke-dasharray="3 3"/>
+<path class="bl" d="M360,80 L305,150" marker-end="url(#mga)" stroke-dasharray="3 3"/>
+<ellipse cx="300" cy="212" rx="60" ry="11" class="blf"/>
+<text x="300" y="252" class="b" text-anchor="middle">Wet zone at the base</text>
+<text x="250" y="128" class="b" text-anchor="end">Stemflow</text>
+<path class="bl" d="M470,40 L470,190" stroke-dasharray="3 3"/><text x="480" y="180" class="s">Throughfall</text>
+</svg>`},
+{id:'nfix',title:'Nitrogen fixation in root nodules',cap:'Rhizobia in root nodules convert nitrogen gas into ammonia for the plant; the plant supplies sugars. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Root nodule nitrogen fixation">
+<defs><marker id="mgb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<path class="oc" d="M150,20 L150,200 M150,80 L80,140 M150,120 L230,180" stroke-width="3"/>
+<circle cx="110" cy="115" r="14" class="acf"/><circle cx="195" cy="150" r="14" class="acf"/>
+<rect x="300" y="40" width="260" height="60" rx="10" class="lnf"/><text x="430" y="76" class="s" text-anchor="middle">N2 from soil air</text>
+<rect x="300" y="130" width="260" height="60" rx="10" class="acf"/><text x="430" y="166" class="a" text-anchor="middle">NH3 to the plant</text>
+<path class="ac" d="M430,102 L430,126" marker-end="url(#mgb)"/>
+<path class="ln" d="M210,150 L296,160"/><text x="250" y="210" class="s" text-anchor="middle">Nodule with rhizobia</text>
+</svg>`}
+],
+terms:[
+['Phyllodes','Flattened leaf stalks that function as leaves, as in many Australian wattles.'],
+['Stemflow','Rainwater that runs down plant stems and trunks to the ground.'],
+['Nitrogen fixation','The conversion of atmospheric nitrogen gas into ammonia by bacteria, making nitrogen available to plants.']
+],
+quiz:[
+{q:'What are mulga phyllodes?',o:['Flowers','Flattened leaf stalks acting as leaves','Roots','Seed pods'],a:1,e:'They replace true leaves in adults.'},
+{q:'What does the funnel-shaped canopy do?',o:['Shades animals','Channels rain to the base','Catches insects','Spreads seed'],a:1,e:'Stemflow concentrates water at the roots.'},
+{q:'Which organisms fix nitrogen for mulga?',o:['Mycorrhizal fungi','Rhizobia bacteria','Termites','Algae'],a:1,e:'In root nodules.'}
+],
+refs:[
+'Pressland, A.J. (1973). Rainfall partitioning by an arid woodland (<i>Acacia aneura</i> F. Muell.) in south-western Queensland. <i>Australian Journal of Botany</i> 21: 235–245.',
+'Maslin, B.R. &amp; Reid, J.E. (2012). A taxonomic revision of mulga (<i>Acacia aneura</i> and its close relatives: Fabaceae) in Western Australia. <i>Nuytsia</i> 22: 129–267.'
+]
+});
+
+</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
