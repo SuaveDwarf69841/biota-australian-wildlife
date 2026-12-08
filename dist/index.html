@@ -7017,6 +7017,359 @@ refs:[
 });
 
 </script>
+<script>/* s93-crown-of-thorns.js */
+SPECIES.push({
+id:'crown-of-thorns',name:'Crown-of-thorns starfish',sci:'Acanthaster cf. solaris',group:'Marine invertebrates',family:'Acanthasteridae',
+iucn:'Not assessed',epbc:'Not listed',
+tagline:'A venomous, many-armed starfish that eats coral, and whose population booms can strip whole reefs.',
+summary:'The crown-of-thorns starfish is a large sea star with up to about 20 arms covered in sharp, venomous spines. It feeds on living coral by pushing its stomach out over the coral and digesting the tissue. At normal densities it is part of the reef community, but periodic population outbreaks on the Great Barrier Reef, first detected at Green Island in 1962, have killed large areas of coral. Babcock et al. (2016) assessed the leading explanations for these outbreaks.',
+stats:[['Diameter','typically ~25–35 cm'],['Arms','up to ~20'],['Spawning age','~2 years'],['Eggs','tens of millions per spawning']],
+range:[],
+points:[[145.95,-16.75,'Green Island'],[146.8,-18.5,'Central GBR'],[150.5,-21.5,'Southern GBR']],
+sections:[
+{h:'Eating coral from the outside',figs:['feed'],html:`
+<p>Crown-of-thorns starfish are <span class="key">corallivores</span>. A starfish climbs onto a coral colony, turns its stomach out through its mouth, and spreads it over the coral surface. Enzymes digest the living tissue, leaving a white coral skeleton behind. This <span class="key">extra-oral digestion</span> lets the starfish feed on prey much wider than its mouth.</p>
+<p>Many tube feet on the underside of each arm grip the reef and move the starfish slowly, operated by a hydraulic water vascular system.</p>`},
+{h:'Why outbreaks happen',figs:['outbreak'],html:`
+<p>Babcock et al. (2016) noted four waves of outbreaks on the Great Barrier Reef, beginning in 1962, 1979, 1993 and 2010. Adults spawn at about two years old and can release tens of millions of eggs, so small changes in larval survival can cause huge changes in numbers. The <span class="key">larval nutrition hypothesis</span> proposes that nutrient run-off fuels phytoplankton blooms that feed larvae: survival rose about eightfold for each doubling of chlorophyll in experiments. The predator removal hypothesis notes that outbreaks were more than three times as likely on fished reefs than on reefs protected from fishing.</p>`},
+{h:'Spines for defence',html:`
+<p>The long spines carry toxins that cause painful wounds, deterring most predators. Even so, many starfish show sublethal injuries, and a few fish, the giant triton snail and some crustaceans eat them. Like other sea stars, they can regrow lost arms.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Extra-oral digestion',text:'Stomach is pushed out over coral to digest it.'},
+{type:'Physiological',title:'Enormous fecundity',text:'Tens of millions of eggs per spawning.'},
+{type:'Structural',title:'Venomous spines',text:'Deter most predators.'},
+{type:'Structural',title:'Many tube feet',text:'Grip reef and move the body.'},
+{type:'Physiological',title:'Arm regeneration',text:'Regrows lost arms.'},
+{type:'Behavioural',title:'Night feeding and hiding',text:'Adults often shelter by day in reef crevices.'}
+],
+diagrams:[
+{id:'feed',title:'Digesting coral outside the body',cap:'The starfish everts its stomach over the coral surface and digests the living tissue, leaving bare white skeleton. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Extra-oral digestion">
+<path class="ln" d="M40,190 L560,190"/>
+<path class="acf" d="M140,190 Q160,110 220,120 Q260,60 320,110 Q380,80 420,130 Q460,140 460,190 Z"/>
+<path class="ocf" d="M200,120 Q300,70 400,120 L380,130 Q300,100 220,130 Z"/>
+${Array.from({length:12},(_,i)=>`<path class="oc" d="M${210+i*16},118 l0,-${14+(i%3)*4}"/>`).join('')}
+<path class="lnf" d="M240,128 Q300,150 360,128 L360,140 Q300,160 240,140 Z"/>
+<text x="300" y="60" class="o" text-anchor="middle">Starfish on coral</text>
+<text x="470" y="160" class="a">Living coral</text>
+<text x="300" y="175" class="s" text-anchor="middle">Everted stomach</text>
+</svg>`},
+{id:'outbreak',title:'Two leading explanations',cap:'Nutrient-fuelled plankton blooms may raise larval survival, while removal of predators by fishing may reduce mortality of young starfish. After Babcock et al. (2016). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Outbreak hypotheses">
+<defs><marker id="cot" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="30" width="190" height="56" rx="10" class="blf"/><text x="115" y="63" class="b" text-anchor="middle">Nutrient run-off</text>
+<rect x="20" y="130" width="190" height="56" rx="10" class="ocf"/><text x="115" y="163" class="o" text-anchor="middle">Fewer predators</text>
+<rect x="390" y="80" width="190" height="56" rx="10" class="acf"/><text x="485" y="113" class="a" text-anchor="middle">Outbreak</text>
+<path class="ac" d="M212,58 L386,100" marker-end="url(#cot)"/><path class="ac" d="M212,158 L386,118" marker-end="url(#cot)"/>
+<text x="300" y="50" class="s" text-anchor="middle">More larval food</text>
+<text x="300" y="185" class="s" text-anchor="middle">Less mortality</text>
+</svg>`}
+],
+terms:[
+['Corallivores','Animals that feed on living coral.'],
+['Extra-oral digestion','Digestion of food outside the body, for example by pushing the stomach out over prey.'],
+['Larval nutrition hypothesis','The idea that extra food for larvae, from nutrient-driven plankton blooms, triggers population outbreaks.']
+],
+quiz:[
+{q:'How does the crown-of-thorns starfish eat coral?',o:['Biting with teeth','Pushing its stomach out over the coral','Filtering plankton','Drilling holes'],a:1,e:'Extra-oral digestion.'},
+{q:'When was the first GBR outbreak detected?',o:['1912','1962','1998','2016'],a:1,e:'At Green Island.'},
+{q:'How much more likely were outbreaks on fished reefs?',o:['No difference','More than three times','Ten times less','Twice as unlikely'],a:1,e:'Supports the predator removal hypothesis.'}
+],
+refs:[
+'Babcock, R.C., Dambacher, J.M., Morello, E.B., Plagányi, É.E., Hayes, K.R., Sweatman, H.P.A. &amp; Pratchett, M.S. (2016). Assessing different causes of crown-of-thorns starfish outbreaks and appropriate responses for management on the Great Barrier Reef. <i>PLoS ONE</i> 11: e0169048.',
+'Hutchings, P., Kingsford, M. &amp; Hoegh-Guldberg, O. (eds) (2019). <i>The Great Barrier Reef: Biology, Environment and Management</i>, 2nd edn. CSIRO Publishing, Melbourne.'
+]
+});
+
+</script>
+<script>/* s94-mountain-ash.js */
+SPECIES.push({
+id:'mountain-ash',name:'Mountain ash',sci:'Eucalyptus regnans',group:'Plants',family:'Myrtaceae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'The world\'s tallest flowering plant, which must be killed by fire to regenerate.',
+summary:'Mountain ash grows in cool, wet forests of Victoria\'s Central Highlands and Tasmania and can exceed 100 m tall, making it the tallest flowering plant on Earth. Unlike most eucalypts, mature trees are usually killed by intense fire and regrow only from seed. Old trees develop hollows used by the endangered Leadbeater\'s possum and many other animals. Lindenmayer and colleagues (2011) showed how repeated fire and logging can push these forests into a "landscape trap".',
+stats:[['Height','commonly 70–90 m, record ~100 m'],['Fire response','killed; regrows from seed'],['Seed maturity','~15–20 years after germination'],['Habitat','cool, wet mountain forests']],
+range:[[[145.2,-37.3],[146.4,-37.2],[146.8,-37.9],[146.2,-38.3],[145.3,-38.0]],[[146.0,-41.1],[148.1,-41.0],[148.2,-42.5],[147.1,-43.3],[146.2,-42.5]]],
+sections:[
+{h:'Killed by fire, reborn from seed',figs:['cycle'],html:`
+<p>Mountain ash is an <span class="key">obligate seeder</span>. Intense fire kills mature trees, but heat opens the woody capsules stored in the canopy, releasing huge numbers of seeds onto the ash bed. This stored canopy seed is a form of <span class="key">serotiny</span>. Seedlings grow very fast in the open, nutrient-rich ash, producing an even-aged forest.</p>
+<p>The strategy fails if fires come too often: young trees need roughly 15–20 years before they produce enough seed. Two fires in quick succession can wipe out a stand entirely.</p>`},
+{h:'The landscape trap',figs:['trap'],html:`
+<p>Lindenmayer et al. (2011) described a <span class="key">landscape trap</span> in mountain ash forests. Logging and repeated fires produce extensive young forest, and young, dense regrowth is more flammable than old forest. More fire then keeps the landscape young, so it cannot return to mature forest with large hollow-bearing trees. The authors argued that such feedbacks can lock ecosystems into degraded states.</p>`},
+{h:'Racing for the light',html:`
+<p>Mountain ash invests in rapid height growth, shedding lower branches as the canopy rises. Smooth upper bark sheds in long ribbons. Very tall trees face the challenge of lifting water to their crowns, and their leaves near the top are smaller and thicker to cope with lower water pressure.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Obligate seeding',text:'Regenerates from seed after fire kills adults.'},
+{type:'Structural',title:'Canopy seed store',text:'Woody capsules release seed after fire.'},
+{type:'Physiological',title:'Rapid juvenile growth',text:'Seedlings race upward in the ash bed.'},
+{type:'Structural',title:'Self-pruning trunk',text:'Sheds lower branches as it grows.'},
+{type:'Structural',title:'Small, thick top leaves',text:'Cope with low water pressure high in the crown.'},
+{type:'Structural',title:'Hollows in old trees',text:'Provide habitat for many animals.'}
+],
+diagrams:[
+{id:'cycle',title:'Fire and regeneration',cap:'Fire kills mature trees and releases canopy seed; seedlings form a new even-aged stand, which needs about 15–20 years to produce seed. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Mountain ash fire cycle">
+<defs><marker id="mta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="10" y="70" width="135" height="56" rx="10" class="acf"/><text x="77" y="103" class="a" text-anchor="middle">Mature forest</text>
+<rect x="160" y="70" width="135" height="56" rx="10" class="ocf"/><text x="227" y="103" class="o" text-anchor="middle">Fire, seed fall</text>
+<rect x="310" y="70" width="135" height="56" rx="10" class="lnf"/><text x="377" y="103" class="s" text-anchor="middle">Seedlings</text>
+<rect x="460" y="70" width="130" height="56" rx="10" class="blf"/><text x="525" y="103" class="b" text-anchor="middle">Seed at 15–20 y</text>
+<path class="ac" d="M147,98 L156,98" marker-end="url(#mta)"/><path class="ac" d="M297,98 L306,98" marker-end="url(#mta)"/><path class="ac" d="M447,98 L456,98" marker-end="url(#mta)"/>
+<text x="300" y="170" class="o" text-anchor="middle">A second fire before seeding can eliminate the stand</text>
+</svg>`},
+{id:'trap',title:'A self-reinforcing loop',cap:'Fire and logging create young forest; young forest is more flammable; more fire keeps the forest young. After Lindenmayer et al. (2011). Schematic.',
+svg:`<svg viewBox="0 0 600 230" role="img" aria-label="Landscape trap feedback loop">
+<defs><marker id="mtb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="210" y="20" width="180" height="50" rx="10" class="ocf"/><text x="300" y="50" class="o" text-anchor="middle">Fire and logging</text>
+<rect x="400" y="150" width="180" height="50" rx="10" class="lnf"/><text x="490" y="180" class="s" text-anchor="middle">Young forest</text>
+<rect x="20" y="150" width="180" height="50" rx="10" class="acf"/><text x="110" y="180" class="a" text-anchor="middle">Higher flammability</text>
+<path class="ac" d="M392,60 L470,146" marker-end="url(#mtb)"/><path class="ac" d="M398,175 L204,175" marker-end="url(#mtb)"/><path class="ac" d="M130,146 L208,60" marker-end="url(#mtb)"/>
+</svg>`}
+],
+terms:[
+['Landscape trap','A state in which repeated feedbacks between disturbances lock a landscape into a degraded condition.']
+],
+quiz:[
+{q:'How does mountain ash regenerate after fire?',o:['Resprouting from trunks','From seed released from the canopy','From root suckers','It does not'],a:1,e:'It is an obligate seeder.'},
+{q:'Why are two fires close together dangerous?',o:['Seeds are not yet produced by young trees','Soil becomes too hot','Animals eat the seeds','Rain stops'],a:0,e:'Trees need about 15–20 years to seed.'},
+{q:'What is a landscape trap?',o:['A pitfall for animals','A self-reinforcing degraded state','A firebreak','A seed bank'],a:1,e:'Lindenmayer et al. (2011).'}
+],
+refs:[
+'Lindenmayer, D.B., Hobbs, R.J., Likens, G.E., Krebs, C.J. &amp; Banks, S.C. (2011). Newly discovered landscape traps produce regime shifts in wet forests. <i>Proceedings of the National Academy of Sciences</i> 108: 15887–15891.',
+'Ashton, D.H. (1976). The development of even-aged stands of <i>Eucalyptus regnans</i> F. Muell. in central Victoria. <i>Australian Journal of Botany</i> 24: 397–414.'
+]
+});
+
+</script>
+<script>/* s95-australian-fur-seal.js */
+SPECIES.push({
+id:'australian-fur-seal',name:'Australian fur seal',sci:'Arctocephalus pusillus doriferus',group:'Placental mammals',family:'Otariidae',
+iucn:'Least Concern',epbc:'Listed marine species',
+tagline:'A large eared seal that dives to the floor of Bass Strait to hunt and returns to feed its pup on land.',
+summary:'Australian fur seals breed on rocky islands in Bass Strait and nearby coasts of Victoria and Tasmania. Males can weigh over 300 kg, several times more than females. They have external ear flaps and can turn their hind flippers forward to walk on land. Arnould and Hindell (2001) tracked mothers from Kanowna Island and found they make repeated foraging trips of several days, diving to the sea floor of Bass Strait, then return to suckle their pups.',
+stats:[['Male mass','~220–360 kg'],['Female mass','~40–110 kg'],['Typical dive depth','~65–85 m'],['Foraging trip','~4–7 days']],
+range:[],
+points:[[145.1,-38.5,'Seal Rocks'],[148.3,-40.4,'Bass Strait islands']],
+sections:[
+{h:'Hunting on the sea floor',figs:['dive'],html:`
+<p>Arnould &amp; Hindell (2001) attached dive recorders to females from Kanowna Island. 78% of dives were U-shaped, reaching 65–85 m, about the depth of the Bass Strait sea floor, showing that these seals practise <span class="key">benthic foraging</span>, unusual among fur seals. Dives averaged 2–3.7 minutes, with a maximum of 8.9 minutes, and about 17% exceeded the estimated <span class="key">aerobic dive limit</span>. Females foraged almost entirely within Bass Strait.</p>`},
+{h:'Commuting mothers',figs:['trips'],html:`
+<p>Mothers alternate between feeding at sea and nursing ashore. Foraging trips lasted about 6.8 days in winter and 3.7 days in summer, while visits ashore lasted about 1.7 days. Pups fast while their mothers are away, relying on rich, fatty milk. This pattern of <span class="key">maternal attendance</span> lets mothers travel far to feed while still raising a pup for about a year.</p>`},
+{h:'Fur and flippers',html:`
+<p>Fur seals have two layers of hair: long guard hairs and dense underfur that traps air, keeping water away from the skin. A layer of blubber adds insulation. Large fore-flippers provide thrust in water, and rotating hind flippers let them walk and even gallop on rocks. Strong <span class="key">sexual dimorphism</span> in size reflects competition among males for breeding territories.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Benthic foraging',text:'Dives to the sea floor of Bass Strait.'},
+{type:'Physiological',title:'Extended dives',text:'Some dives exceed the aerobic dive limit.'},
+{type:'Behavioural',title:'Foraging trips',text:'Mothers alternate days at sea with nursing ashore.'},
+{type:'Physiological',title:'Rich milk',text:'Supports pups during long fasts.'},
+{type:'Structural',title:'Dense underfur',text:'Traps air for insulation.'},
+{type:'Structural',title:'Rotating hind flippers',text:'Allow walking on land.'}
+],
+diagrams:[
+{id:'dive',title:'A U-shaped dive to the sea floor',cap:'Most dives descended to 65–85 m, stayed near the bottom, then ascended, consistent with feeding on the sea floor. After Arnould &amp; Hindell (2001). Schematic.',
+svg:`<svg viewBox="0 0 600 230" role="img" aria-label="U-shaped dive profile">
+<path class="ln" d="M40,30 L560,30"/><text x="45" y="22" class="s">Surface</text>
+<rect x="40" y="170" width="520" height="40" class="ocf"/><text x="300" y="196" class="o" text-anchor="middle">Sea floor (~65–85 m)</text>
+<path class="ac" d="M100,30 L180,160 L420,160 L500,30" stroke-width="3"/>
+<text x="300" y="150" class="a" text-anchor="middle">Bottom phase: feeding</text>
+</svg>`},
+{id:'trips',title:'Trips at sea and time ashore',cap:'Foraging trips were longer in winter (~6.8 days) than summer (~3.7 days); time ashore with the pup was ~1.7 days. Data from Arnould &amp; Hindell (2001).',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Foraging trip durations">
+<path class="ln" d="M110,30 L110,180 L560,180"/>
+<rect x="150" y="45" width="90" height="135" class="blf"/><rect x="280" y="106" width="90" height="74" class="acf"/><rect x="410" y="146" width="90" height="34" class="ocf"/>
+<text x="195" y="38" class="b" text-anchor="middle">6.8 d</text><text x="325" y="99" class="a" text-anchor="middle">3.7 d</text><text x="455" y="139" class="o" text-anchor="middle">1.7 d</text>
+<text x="195" y="200" class="s" text-anchor="middle">Winter trip</text><text x="325" y="200" class="s" text-anchor="middle">Summer trip</text><text x="455" y="200" class="s" text-anchor="middle">Ashore</text>
+</svg>`}
+],
+terms:[
+['Maternal attendance','The pattern of time a mother spends with her young between foraging trips.']
+],
+quiz:[
+{q:'Where do Australian fur seals mostly feed?',o:['Open ocean surface','The sea floor of Bass Strait','Rivers','Under Antarctic ice'],a:1,e:'Arnould & Hindell (2001).'},
+{q:'How long were winter foraging trips?',o:['~1 day','~6.8 days','~30 days','~2 hours'],a:1,e:'Longer than in summer.'},
+{q:'What keeps fur seals warm?',o:['Feathers','Dense underfur and blubber','Scales','Shivering only'],a:1,e:'Underfur traps air.'}
+],
+refs:[
+'Arnould, J.P.Y. &amp; Hindell, M.A. (2001). Dive behaviour, foraging locations, and maternal-attendance patterns of Australian fur seals (<i>Arctocephalus pusillus doriferus</i>). <i>Canadian Journal of Zoology</i> 79: 35–48.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s96-regent-honeyeater.js */
+SPECIES.push({
+id:'regent-honeyeater',name:'Regent honeyeater',sci:'Anthochaera phrygia',group:'Birds',family:'Meliphagidae',
+iucn:'Critically Endangered',epbc:'Critically Endangered',
+tagline:'A black-and-gold honeyeater so rare that young males are forgetting their own song.',
+summary:'The regent honeyeater is a striking black-and-yellow honeyeater of the box-ironbark woodlands of south-eastern Australia. It follows the irregular flowering of a few key eucalypts across large areas. Clearing of fertile woodlands has reduced the wild population to perhaps a few hundred birds. Crates et al. (2021) found that with so few adults to learn from, many young males now sing the songs of other species instead, and this harms their breeding success.',
+stats:[['Length','~20–24 cm'],['Wild population','~200–400 birds'],['Diet','nectar, insects, lerps'],['Key trees','mugga ironbark, yellow box, white box']],
+range:[[[146.0,-36.6],[148.2,-35.4],[150.2,-32.8],[151.2,-30.0],[152.0,-28.3],[151.0,-28.0],[149.4,-30.8],[147.6,-33.8],[146.5,-35.6],[145.2,-36.8]]],
+sections:[
+{h:'Song is learned',figs:['song'],html:`
+<p>Like many songbirds, young male honeyeaters learn their song by listening to older males, a process called <span class="key">vocal learning</span>. Songs passed between generations form a <span class="key">vocal culture</span>. Crates et al. (2021) recorded wild males and found that 12% sang no regent honeyeater song at all, copying other species such as friarbirds instead, and 27% sang songs that differed from the regional norm.</p>`},
+{h:'Wrong song, fewer chicks',figs:['fitness'],html:`
+<p>Males with unusual songs were less likely to have a mate, and paired males with non-standard songs were less likely to get as far as laying eggs. When populations become very small and scattered, young birds may not hear enough adults to learn properly. Loss of culture can therefore become an extra threat on top of habitat loss. Captive-bred birds are now tutored with recordings of wild song before release.</p>`},
+{h:'Tracking the flowers',html:`
+<p>Regent honeyeaters rely on eucalypts that flower heavily but irregularly. Birds move long distances to find blooming trees, behaviour described as <span class="key">nomadic</span>. Their brush-tipped tongues collect nectar, and they also eat insects and sugary lerps. Large, old trees produce the most nectar, so clearing of fertile valleys removed their richest feeding sites.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Vocal learning',text:'Young males learn songs from adults.'},
+{type:'Behavioural',title:'Nomadic movement',text:'Follows irregular eucalypt flowering.'},
+{type:'Structural',title:'Brush-tipped tongue',text:'Collects nectar from flowers.'},
+{type:'Behavioural',title:'Mixed diet',text:'Nectar, insects and lerps.'},
+{type:'Structural',title:'Bold plumage',text:'Black-and-gold patterning used in signalling.'},
+{type:'Behavioural',title:'Aggressive defence of blossoms',text:'Defends rich flowering trees.'}
+],
+diagrams:[
+{id:'song',title:'How song culture breaks down',cap:'With many adults, young males learn the species\' song; with few adults, they may copy other species instead. After Crates et al. (2021). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Song learning">
+<defs><marker id="rgh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="20" width="200" height="60" rx="10" class="acf"/><text x="120" y="55" class="a" text-anchor="middle">Many adult tutors</text>
+<rect x="380" y="20" width="200" height="60" rx="10" class="acf"/><text x="480" y="55" class="a" text-anchor="middle">Normal song</text>
+<rect x="20" y="130" width="200" height="60" rx="10" class="ocf"/><text x="120" y="165" class="o" text-anchor="middle">Few adult tutors</text>
+<rect x="380" y="130" width="200" height="60" rx="10" class="ocf"/><text x="480" y="165" class="o" text-anchor="middle">Other species\' songs</text>
+<path class="ac" d="M222,50 L376,50" marker-end="url(#rgh)"/><path class="ac" d="M222,160 L376,160" marker-end="url(#rgh)"/>
+</svg>`},
+{id:'fitness',title:'Song type in wild males',cap:'Of wild males recorded, 12% sang only other species\' songs and 27% in total sang non-standard songs. Data from Crates et al. (2021).',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Song types bar chart">
+<path class="ln" d="M110,30 L110,180 L560,180"/>
+<rect x="150" y="70" width="100" height="110" class="acf"/><rect x="300" y="155" width="100" height="25" class="ocf"/><rect x="450" y="124" width="100" height="56" class="lnf"/>
+<text x="200" y="62" class="a" text-anchor="middle">73%</text><text x="350" y="147" class="o" text-anchor="middle">12%</text><text x="500" y="116" class="s" text-anchor="middle">27%</text>
+<text x="200" y="200" class="s" text-anchor="middle">Regional norm</text><text x="350" y="200" class="s" text-anchor="middle">Other species</text><text x="500" y="200" class="s" text-anchor="middle">All non-norm</text>
+</svg>`}
+],
+terms:[
+['Vocal learning','Acquiring songs or calls by listening to and copying others.'],
+['Vocal culture','Songs or calls passed between generations by learning, forming local traditions.']
+],
+quiz:[
+{q:'What share of wild males sang only other species\' songs?',o:['1%','12%','50%','90%'],a:1,e:'Crates et al. (2021).'},
+{q:'Why are young males losing their song?',o:['Noise from cities','Too few adults to learn from','Disease','Changes in diet'],a:1,e:'The population is tiny and scattered.'},
+{q:'How do regent honeyeaters find food?',o:['They stay in one tree','They move nomadically to flowering eucalypts','They eat seeds only','They hunt fish'],a:1,e:'Flowering is irregular.'}
+],
+refs:[
+'Crates, R., Langmore, N., Ranjard, L., Stojanovic, D., Rayner, L., Ingwersen, D. &amp; Heinsohn, R. (2021). Loss of vocal culture and fitness costs in a critically endangered songbird. <i>Proceedings of the Royal Society B</i> 288: 20210225.',
+'Higgins, P.J., Peter, J.M. &amp; Steele, W.K. (eds) (2001). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 5. Oxford University Press, Melbourne.'
+]
+});
+
+</script>
+<script>/* s97-saltbush.js */
+SPECIES.push({
+id:'saltbush',name:'Old man saltbush',sci:'Atriplex nummularia',group:'Plants',family:'Amaranthaceae',
+iucn:'Not assessed',epbc:'Not listed',
+tagline:'A silvery shrub of the inland that grows in salty soils by dumping salt into tiny balloons on its leaves.',
+summary:'Old man saltbush is a large, grey-green shrub of the semi-arid inland, growing on plains and floodplains with saline or alkaline soils. It is a halophyte, a plant that tolerates salt levels that would kill most crops. Its leaves are covered with tiny epidermal bladder cells, balloon-like hairs that store salt away from the working leaf tissue. Saltbush is valued as drought fodder and for revegetating salt-affected farmland.',
+stats:[['Height','up to ~3 m'],['Leaves','silvery, covered in bladder cells'],['Photosynthesis','C4'],['Soils','saline, alkaline, clay']],
+range:[[[138.5,-27],[143,-26],[147.5,-27.5],[148.5,-31],[146.5,-34.5],[143.5,-35.5],[140,-34.5],[137.5,-33],[135,-31],[134,-28.5]],[[116.5,-26],[121,-27],[123,-30.5],[120,-32.5],[117,-31.5]]],
+sections:[
+{h:'Salt balloons on the leaves',figs:['bladder'],html:`
+<p><span class="key">Halophytes</span> must cope with high sodium in soil water. Saltbush moves excess salt into <span class="key">epidermal bladder cells</span>, tiny swollen hairs on the leaf surface. Kiani-Pouya et al. (2017) showed in quinoa and <i>Atriplex</i> that gently brushing these cells off made plants sensitive to salt. The bladders act as a salt dump that stores sodium outside the leaf\'s photosynthetic cells, help those cells retain potassium, and store small organic molecules that balance water pressure.</p>
+<p>When old bladders burst or fall off, the stored salt is shed with them. The dense layer of bladders also reflects light, giving leaves their silvery look and reducing heat load.</p>`},
+{h:'Saving water in heat',html:`
+<p>Saltbush uses <span class="key">C4 photosynthesis</span>, concentrating carbon dioxide inside the leaf so that stomata can stay more closed in hot, dry weather. This improves water-use efficiency, important in the inland where rainfall is low and unreliable.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Useful to people',html:`
+<p>Because it grows where crops fail, saltbush is planted on salt-affected land to lower water tables and provide grazing during droughts. Aboriginal people ate the seeds and leaves. Its high salt content means livestock eating it need extra fresh water.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Epidermal bladder cells',text:'Store salt outside the photosynthetic tissue.'},
+{type:'Physiological',title:'Salt sequestration',text:'Moves sodium away from working cells.'},
+{type:'Physiological',title:'Potassium retention',text:'Keeps ion balance in leaf cells.'},
+{type:'Structural',title:'Silvery, reflective leaves',text:'Reduce heat load.'},
+{type:'Physiological',title:'C4 photosynthesis',text:'High water-use efficiency.'},
+{type:'Structural',title:'Deep roots',text:'Reach water in dry inland soils.'}
+],
+diagrams:[
+{id:'bladder',title:'Salt bladders on a saltbush leaf',cap:'Salt is moved from the leaf into balloon-like bladder cells on the surface, keeping it away from photosynthetic cells. After Kiani-Pouya et al. (2017). Schematic.',
+svg:`<svg viewBox="0 0 600 230" role="img" aria-label="Epidermal bladder cells">
+<defs><marker id="sbb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="40" y="130" width="520" height="70" class="acf"/>
+${Array.from({length:8},(_,i)=>`<path class="ln" d="M${80+i*62},130 L${80+i*62},112"/><circle cx="${80+i*62}" cy="88" r="24" class="lnf"/>${Array.from({length:4},(_,k)=>`<circle cx="${72+i*62+(k%2)*14}" cy="${82+Math.floor(k/2)*12}" r="2.5" fill="#fff"/>`).join('')}`).join('')}
+<path class="ac" d="M300,190 L300,140" marker-end="url(#sbb)"/>
+<text x="200" y="172" class="a" text-anchor="middle">Photosynthetic cells</text>
+<text x="300" y="40" class="s" text-anchor="middle">Bladder cells filled with salt</text>
+<text x="300" y="218" class="s" text-anchor="middle">Na+ moved out of working tissue</text>
+</svg>`}
+],
+terms:[
+['Halophytes','Plants adapted to grow in salty soils or water.'],
+['Epidermal bladder cells','Balloon-like modified hairs on leaf surfaces that store salt and other substances.']
+],
+quiz:[
+{q:'Where does saltbush store excess salt?',o:['In roots only','In epidermal bladder cells on the leaves','In flowers','It excludes all salt'],a:1,e:'Kiani-Pouya et al. (2017).'},
+{q:'What happened when bladder cells were brushed off?',o:['Plants grew faster','Plants became salt-sensitive','Nothing','Leaves turned red'],a:1,e:'Bladders are needed for salt tolerance.'},
+{q:'What is a halophyte?',o:['A water plant','A plant adapted to salty soils','A plant without leaves','A parasitic plant'],a:1,e:'Saltbush is a classic example.'}
+],
+refs:[
+'Kiani-Pouya, A., Roessner, U., Jayasinghe, N.S., Lutz, A., Rupasinghe, T., Bazihizina, N., Bohm, J., Alharbi, S., Hedrich, R. &amp; Shabala, S. (2017). Epidermal bladder cells confer salinity stress tolerance in the halophyte quinoa and <i>Atriplex</i> species. <i>Plant, Cell &amp; Environment</i> 40: 1900–1915.',
+'Flowers, T.J. &amp; Colmer, T.D. (2008). Salinity tolerance in halophytes. <i>New Phytologist</i> 179: 945–963.'
+]
+});
+
+</script>
+<script>/* s98-pink-cockatoo.js */
+SPECIES.push({
+id:'pink-cockatoo',name:'Pink cockatoo (Major Mitchell\'s)',sci:'Lophochroa leadbeateri',group:'Birds',family:'Cacatuidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A salmon-pink cockatoo of the arid inland that needs large territories and old tree hollows to breed.',
+summary:'The pink cockatoo, long known as Major Mitchell\'s cockatoo, is a soft pink and white cockatoo with a red-and-yellow banded crest. It lives in semi-arid woodlands and mallee across inland Australia. Pairs stay together all year and spread far apart to nest in tree hollows, then join small nomadic flocks outside the breeding season. Rowley and Chapman (1991) studied a population for many years on the edge of the Western Australian wheatbelt.',
+stats:[['Length','~35–40 cm'],['Clutch','usually 3–4 eggs'],['Nest spacing','never closer than ~1 km'],['Adult survival','~88% per year']],
+range:[[[114.5,-27],[118,-25],[123,-24.5],[128,-24],[133,-23.5],[138,-24],[143,-25],[147,-27],[148,-31],[146,-34.5],[142.5,-35.8],[139.5,-34.5],[137,-33],[134,-31.5],[128,-30.5],[122,-31.5],[117.5,-31.5]]],
+sections:[
+{h:'Spacing out to breed',figs:['spacing'],html:`
+<p>Rowley &amp; Chapman (1991) found that breeding pairs nested in the same area each year and never closer than about 1 km to another pair; the average distance to the nearest neighbouring nest was about 2.7 km. Such wide spacing probably ensures enough food within reach of each nest in a sparse, dry landscape. Pairs used tree hollows that were typically shallow (under 1 m deep) and high off the ground.</p>`},
+{h:'Breeding success',figs:['success'],html:`
+<p>Of eggs laid, 84% hatched and 64% of nestlings fledged, adding about 1.27 independent young per pair each autumn. Adult survival was high, about 88% a year. Long lives and steady but modest breeding are typical of large parrots, a <span class="key">slow life history</span> that makes populations sensitive to the loss of adults or of nesting trees.</p>`},
+{h:'Pairs and flocks',html:`
+<p>Pairs stay together all year. Outside the breeding season they join local nomadic flocks of 30–50 birds, which roam to find seeds, fruits and roots. Their strong, curved bill cracks hard seeds such as those of native melons and cypress pines, and the bold crest is raised in display and alarm.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Widely spaced nests',text:'At least ~1 km between breeding pairs.'},
+{type:'Behavioural',title:'Year-round pair bond',text:'Partners stay together.'},
+{type:'Behavioural',title:'Seasonal flocking',text:'Joins nomadic flocks of 30–50 outside breeding.'},
+{type:'Structural',title:'Powerful bill',text:'Cracks hard seeds.'},
+{type:'Structural',title:'Display crest',text:'Raised in courtship and alarm.'},
+{type:'Physiological',title:'Slow life history',text:'High adult survival, modest yearly breeding.'}
+],
+diagrams:[
+{id:'spacing',title:'Nest spacing in the wheatbelt',cap:'Breeding pairs nested at least about 1 km apart, with an average nearest-neighbour distance of about 2.7 km. After Rowley &amp; Chapman (1991). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Nest spacing">
+${[[100,70],[290,150],[470,60],[520,170],[180,170]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="45" class="lnf" stroke-dasharray="4 4"/><circle cx="${x}" cy="${y}" r="8" class="ocf"/>`).join('')}
+<path class="ac" d="M100,70 L180,170" stroke-width="2"/><text x="125" y="135" class="a" text-anchor="end">~2.7 km</text>
+<text x="300" y="30" class="s" text-anchor="middle">Each pair keeps its own area</text>
+</svg>`},
+{id:'success',title:'From egg to independent young',cap:'84% of eggs hatched and 64% of nestlings fledged, giving about 1.27 independent young per pair each year. Data from Rowley &amp; Chapman (1991).',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Breeding success funnel">
+<path class="ln" d="M110,30 L110,180 L560,180"/>
+<rect x="150" y="30" width="100" height="150" class="lnf"/><rect x="300" y="54" width="100" height="126" class="acf"/><rect x="450" y="99" width="100" height="81" class="ocf"/>
+<text x="200" y="22" class="s" text-anchor="middle">Eggs 100%</text><text x="350" y="47" class="a" text-anchor="middle">Hatched 84%</text><text x="500" y="92" class="o" text-anchor="middle">Fledged ~54%</text>
+<text x="330" y="205" class="s" text-anchor="middle">64% of hatchlings fledged</text>
+</svg>`}
+],
+terms:[
+['Slow life history','A pattern of long life, late maturity and few offspring per year.']
+],
+quiz:[
+{q:'How far apart did pink cockatoo pairs nest?',o:['Side by side','Never closer than ~1 km','Exactly 100 m','In colonies'],a:1,e:'Rowley & Chapman (1991).'},
+{q:'What was annual adult survival?',o:['~20%','~50%','~88%','100%'],a:2,e:'A slow life history.'},
+{q:'What do pairs do outside the breeding season?',o:['Separate','Join nomadic flocks of 30–50','Migrate overseas','Hibernate'],a:1,e:'Pairs stay together within flocks.'}
+],
+refs:[
+'Rowley, I. &amp; Chapman, G. (1991). The breeding biology, food, social organisation, demography and conservation of the Major Mitchell or pink cockatoo, <i>Cacatua leadbeateri</i>, on the margin of the Western Australian wheatbelt. <i>Australian Journal of Zoology</i> 39: 211–261.',
+'Higgins, P.J. (ed.) (1999). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 4. Oxford University Press, Melbourne.'
+]
+});
+
+</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
