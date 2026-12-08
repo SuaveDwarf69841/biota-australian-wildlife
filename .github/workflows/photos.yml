@@ -1,0 +1,30 @@
+name: Fetch species photos
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Re-download every photo (yes/no)'
+        required: false
+        default: 'no'
+
+permissions:
+  contents: write
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch photos from Wikimedia Commons
+        run: node tools/fetch-photos.js ${{ inputs.force == 'yes' && '--force' || '' }}
+      - name: Commit photos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add photos
+          git diff --cached --quiet || git commit -m "Update species photos"
+          git push

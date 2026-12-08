@@ -42,11 +42,14 @@ function home(){
   <div class="grid" id="grid"></div></div>`;
   const draw=()=>{const t=q.toLowerCase();const list=SP.filter(s=>(filt==='All'||s.group===filt)&&(!t||JSON.stringify([s.name,s.sci,s.group,s.summary,s.adaptations,s.terms]).toLowerCase().includes(t)));
     $('#cnt').textContent=list.length+' shown';
-    $('#grid').innerHTML=list.map(s=>`<a class="card sp-card" href="#sp-${s.id}">${st.read[s.id]?'<span class="done-dot" title="Studied"></span>':''}<div class="mini">${rangeMap(s,1)}</div><h3>${esc(s.name)}</h3><i>${esc(s.sci)}</i><p style="font-size:14px;color:#b9cfcc;margin:0">${esc(s.tagline)}</p><div class="row"><span class="pill">${esc(s.group)}</span>${statusPill(s.iucn)}${st.best[s.id]!=null?`<span class="pill ac">Quiz ${st.best[s.id]}%</span>`:''}</div></a>`).join('')||'<p style="color:var(--mute)">No matches. Try another word.</p>'};
+    $('#grid').innerHTML=list.map(s=>`<a class="card sp-card" href="#sp-${s.id}">${st.read[s.id]?'<span class="done-dot" title="Studied"></span>':''}<div class="mini">${photoThumb(s)||rangeMap(s,1)}</div><h3>${esc(s.name)}</h3><i>${esc(s.sci)}</i><p style="font-size:14px;color:#b9cfcc;margin:0">${esc(s.tagline)}</p><div class="row"><span class="pill">${esc(s.group)}</span>${statusPill(s.iucn)}${st.best[s.id]!=null?`<span class="pill ac">Quiz ${st.best[s.id]}%</span>`:''}</div></a>`).join('')||'<p style="color:var(--mute)">No matches. Try another word.</p>'};
   draw();
   $('#q').addEventListener('input',e=>{q=e.target.value;draw()});
   document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{filt=b.dataset.g;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));draw()}));
 }
+function photoOf(s){return (window.PHOTOS||{})[s.id]}
+function photoThumb(s){const p=photoOf(s);return p?`<img src="${p.src}" alt="${esc(s.name)}" loading="lazy">`:''}
+function photoFig(s){const p=photoOf(s);if(!p)return '';return `<figure class="photo card"><img src="${p.src}" alt="Photo of ${esc(s.name)}"><figcaption>Photo: ${esc(p.a)} · <a href="${esc(p.u||p.s)}" target="_blank" rel="noopener">${esc(p.l)}</a> · <a href="${esc(p.s)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`}
 function heroMap(){
   const id='hm';const pts=SP.map(s=>{const c=s.range&&s.range[0];if(!c)return'';const xs=c.map(p=>p[0]),ys=c.map(p=>p[1]);const [a,b]=proj([(Math.min(...xs)+Math.max(...xs))/2,(Math.min(...ys)+Math.max(...ys))/2]);return `<a href="#sp-${s.id}"><circle cx="${a}" cy="${b}" r="5" fill="var(--oc)"><title>${esc(s.name)}</title></circle><circle cx="${a}" cy="${b}" r="11" fill="none" stroke="var(--oc)" opacity=".4"/></a>`}).join('');
   return `<svg viewBox="0 0 ${A.W} ${A.H}" role="img" aria-label="Map of Australia with species in this app"><defs><clipPath id="${id}"><path d="${A.d}"/></clipPath><pattern id="hp" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r=".9" fill="var(--ac)" opacity=".55"/></pattern></defs>
@@ -71,6 +74,7 @@ function lesson(sp,isConcept){
   if(sp.refs){toc.push(['refs','Sources'])}
   app.innerHTML=`<div class="view">
   <a class="back" href="#${isConcept?'concepts':'home'}">← ${isConcept?'Concepts':'Species library'}</a>
+  ${isConcept?'':photoFig(sp)}
   <section class="hero" style="margin-top:6px"><div>
    <div class="row2" style="margin:0 0 10px">${isConcept?'<span class="pill ac">Foundation concept</span>':`<span class="pill">${esc(sp.group)}</span><span class="pill">${esc(sp.family)}</span>`}</div>
    <h1>${esc(sp.name)}</h1>${sp.sci?`<p style="margin-top:-6px"><i>${esc(sp.sci)}</i></p>`:''}
