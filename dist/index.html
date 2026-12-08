@@ -5901,6 +5901,387 @@ refs:[
 });
 
 </script>
+<script>/* s75-rainbow-lorikeet.js */
+SPECIES.push({
+id:'rainbow-lorikeet',name:'Rainbow lorikeet',sci:'Trichoglossus moluccanus',group:'Birds',family:'Psittaculidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A noisy, rainbow-coloured parrot with a brush on its tongue for mopping up nectar and pollen.',
+summary:'Rainbow lorikeets are brilliantly coloured parrots of eastern Australia\'s forests, woodlands and suburbs, and an introduced population lives around Perth. Unlike seed-eating parrots, lorikeets feed mostly on nectar and pollen from flowering eucalypts, banksias, grevilleas and other plants, along with fruit. Their tongue, gut and daily movements are all suited to this liquid, sugary diet, and they are important pollinators.',
+stats:[['Length','~25–30 cm'],['Diet','nectar, pollen, fruit'],['Tongue','brush-tipped (papillate)'],['Roosts','communal, sometimes thousands']],
+range:[[[142.5,-10.8],[143.8,-14],[145.5,-16.8],[146.5,-19],[149,-21],[150.8,-23],[153.3,-27],[153.6,-29],[152.6,-32.5],[151,-34.5],[150,-37],[147.5,-37.9],[145,-38.4],[141,-38],[138.5,-35],[140.5,-34.5],[145,-36],[148.5,-33],[150.2,-29],[149.5,-25],[147,-21],[145,-17.5],[142.8,-14.5]]],
+points:[[115.9,-31.95,'Perth (introduced)']],
+sections:[
+{h:'A tongue like a brush',figs:['tongue'],html:`
+<p>Lorikeets are <span class="key">nectarivores</span>. Richardson &amp; Wooller (1990) compared lorikeets with similar-sized seed-eating parrots. Lorikeet tongues were longer and narrower, with a rougher upper surface and a tip covered in fine projections called papillae. When the bird probes a flower, these brush-like projections soak up nectar and gather pollen grains, which are then scraped off inside the bill.</p>`},
+{h:'A gut for liquid food',figs:['gut'],html:`
+<p>Seeds need grinding, but nectar and pollen do not. Richardson &amp; Wooller (1990) found lorikeet gizzards were less muscular and intestines shorter than those of seed-eating parrots, and the gizzard openings lay in the same plane, which may let food pass through quickly. Pollen supplies protein, and nectar supplies sugar and water. Fast passage suits a diet that is mostly digested quickly.</p>`},
+{h:'Following the flowers',html:`
+<p>Eucalypts and other nectar plants flower at different times and places. Lorikeets travel daily from communal roosts to flowering trees, and move regionally to follow blooms. Their loud calls help flocks keep together and find food. By carrying pollen between trees on their head feathers and bills, they act as important <span class="key">pollinators</span>.</p>
+<p>In cities, lorikeets thrive on street-tree and garden flowers, and gather in very large evening roosts.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Brush-tipped tongue',text:'Papillae soak up nectar and gather pollen.'},
+{type:'Structural',title:'Light gizzard',text:'Little grinding needed for liquid food.'},
+{type:'Structural',title:'Short intestine',text:'Fast passage of nectar and pollen.'},
+{type:'Behavioural',title:'Nomadic feeding',text:'Tracks flowering across the landscape.'},
+{type:'Behavioural',title:'Communal roosting',text:'Large night roosts and noisy flocks.'},
+{type:'Behavioural',title:'Pollination',text:'Carries pollen between flowers on feathers and bill.'}
+],
+diagrams:[
+{id:'tongue',title:'Brush-tipped tongue',cap:'The lorikeet tongue tip is covered in fine papillae that mop up nectar and collect pollen. After Richardson &amp; Wooller (1990). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Lorikeet tongue">
+<path class="ocf" d="M80,80 Q200,40 300,90 L300,130 Q200,170 80,140 Z"/>
+<path class="acf" d="M250,105 Q360,95 430,110 Q360,125 250,115 Z"/>
+${Array.from({length:16},(_,i)=>`<path class="ac" d="M${390+(i%4)*12},${100+Math.floor(i/4)*5} l${8},-${6}"/>`).join('')}
+<path class="ln" d="M440,105 L500,60"/><text x="500" y="50" class="a" text-anchor="middle">Papillae</text>
+<text x="160" y="190" class="o" text-anchor="middle">Bill</text>
+<text x="330" y="160" class="s" text-anchor="middle">Long, narrow tongue</text>
+</svg>`},
+{id:'gut',title:'Lorikeet versus seed-eating parrot gut',cap:'Lorikeets have a weaker gizzard and shorter intestine than seed-eating parrots of similar size. After Richardson &amp; Wooller (1990). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Gut comparison">
+<text x="150" y="30" class="a" text-anchor="middle">Lorikeet</text><text x="450" y="30" class="o" text-anchor="middle">Seed-eating parrot</text>
+<ellipse cx="150" cy="80" rx="25" ry="18" class="acf"/><path class="ac" d="M150,98 Q120,140 150,160 Q180,180 150,195" stroke-width="3"/>
+<ellipse cx="450" cy="80" rx="40" ry="28" class="ocf"/><path class="oc" d="M450,108 Q400,130 450,145 Q500,160 450,170 Q400,180 450,190 Q500,200 450,205" stroke-width="3"/>
+<text x="220" y="84" class="s">Light gizzard</text>
+<text x="500" y="70" class="s">Muscular</text>
+<text x="210" y="160" class="s">Short gut</text><text x="510" y="170" class="s">Longer gut</text>
+</svg>`}
+],
+terms:[
+['Nectarivores','Animals that feed mainly on nectar.'],
+['Pollinators','Animals that carry pollen between flowers, enabling fertilisation.']
+],
+quiz:[
+{q:'What is special about the lorikeet tongue?',o:['It is forked','It has a brush-like papillate tip','It is very short','It has teeth'],a:1,e:'Richardson & Wooller (1990).'},
+{q:'Why is a muscular gizzard less needed?',o:['Nectar and pollen need little grinding','They swallow stones','They eat only seeds','They have teeth'],a:0,e:'Liquid food passes quickly.'},
+{q:'How do lorikeets help plants?',o:['Spread seeds only','Pollinate flowers','Fix nitrogen','Prune branches'],a:1,e:'Pollen sticks to feathers and bill.'}
+],
+refs:[
+'Richardson, K.C. &amp; Wooller, R.D. (1990). Adaptations of the alimentary tracts of some Australian lorikeets to a diet of pollen and nectar. <i>Australian Journal of Zoology</i> 38: 581–586.',
+'Higgins, P.J. (ed.) (1999). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 4. Oxford University Press, Melbourne.'
+]
+});
+
+</script>
+<script>/* s76-port-jackson-shark.js */
+SPECIES.push({
+id:'port-jackson-shark',name:'Port Jackson shark',sci:'Heterodontus portusjacksoni',group:'Sharks',family:'Heterodontidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A bottom-dwelling shark with crushing teeth that lays corkscrew-shaped eggs in rocky crevices.',
+summary:'The Port Jackson shark lives on rocky reefs, sand and seagrass around southern Australia, from southern Queensland to Western Australia. It is a slow-moving horn shark with a blunt head, a spine in front of each dorsal fin and harness-like dark markings. It feeds at night on sea urchins, crabs, molluscs and other hard-shelled prey, crushing them with flat back teeth. Each winter adults return to inshore breeding reefs, where females lay spiral egg capsules.',
+stats:[['Length','up to ~1.65 m'],['Breeding','winter, inshore reefs'],['Eggs','spiral (auger) capsules'],['Incubation','~10–11 months']],
+range:[],
+points:[[151.45,-33.45,'Terrigal (NSW)'],[144.9,-38.2,'Port Phillip'],[137.8,-35.2,'Gulf St Vincent'],[117.9,-35.05,'Albany'],[147.8,-42.9,'Tasmania']],
+sections:[
+{h:'Two kinds of teeth',figs:['teeth'],html:`
+<p>Port Jackson sharks have <span class="key">heterodont dentition</span>: different tooth shapes in different parts of the jaw. Small, pointed front teeth grip prey, while broad, flat rear teeth form crushing plates. Together with powerful jaw muscles, they let the shark crack sea urchins and crabs that most sharks cannot eat.</p>
+<p>The shark can also pump water over its gills while resting on the bottom by muscular pumping of the mouth and gill chambers, so it does not need to keep swimming to breathe. This <span class="key">buccal pumping</span> suits a life spent sitting in caves by day.</p>`},
+{h:'Screw-shaped eggs',figs:['egg'],html:`
+<p>Females lay pairs of tough, dark egg capsules with two spiral flanges. They wedge them into rock crevices, sometimes picking them up in the mouth to screw them in. The spiral shape grips the rock, protecting the embryo through about 10–11 months of development. Each embryo lives on its yolk sac during this time, an example of <span class="key">oviparity</span>.</p>
+<p>Even so, Powter &amp; Gladstone (2008) found annual embryonic mortality of about 0.78–0.90 at New South Wales sites, almost entirely due to predation on the capsules. Because the species is slow to mature and lays few eggs, such losses matter for conservation.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Returning to the same reef',html:`
+<p>Tagging studies show that many Port Jackson sharks return to the same breeding reefs year after year, migrating hundreds of kilometres along the coast between seasons. Dorsal fin spines deter predators that try to swallow them.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Crushing rear teeth',text:'Flat plates crack shells and urchin tests.'},
+{type:'Structural',title:'Gripping front teeth',text:'Pointed teeth hold prey.'},
+{type:'Physiological',title:'Buccal pumping',text:'Breathes while resting on the bottom.'},
+{type:'Structural',title:'Spiral egg capsules',text:'Wedged securely in rock crevices.'},
+{type:'Structural',title:'Dorsal fin spines',text:'Deter predators.'},
+{type:'Behavioural',title:'Breeding-site fidelity',text:'Returns to the same reefs each winter.'}
+],
+diagrams:[
+{id:'teeth',title:'Gripping and crushing teeth',cap:'Pointed front teeth grip prey; broad, flat rear teeth form crushing plates. Schematic jaw.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Heterodont dentition">
+<path class="ln" d="M80,120 Q300,20 520,120"/>
+${Array.from({length:6},(_,i)=>`<path class="acf" d="M${230+i*25},${70-(i>1&&i<4?8:0)} l8,18 l8,-18 z"/>`).join('')}
+${Array.from({length:5},(_,i)=>`<rect x="${100+i*22}" y="${110-i*12}" width="20" height="10" rx="3" class="ocf"/><rect x="${400+i*22}" y="${62+i*12}" width="20" height="10" rx="3" class="ocf"/>`).join('')}
+<text x="300" y="40" class="a" text-anchor="middle">Pointed front teeth</text>
+<text x="150" y="160" class="o" text-anchor="middle">Crushing plates</text><text x="450" y="160" class="o" text-anchor="middle">Crushing plates</text>
+<text x="300" y="195" class="s" text-anchor="middle">Upper jaw, viewed from below</text>
+</svg>`},
+{id:'egg',title:'The spiral egg capsule',cap:'Two spiral flanges let the capsule be screwed into a crevice, where it grips the rock for about 10–11 months. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Spiral egg capsule">
+<path class="lnf" d="M300,30 L420,20 L560,60 L560,190 L300,190 Z"/>
+<text x="480" y="130" class="s" text-anchor="middle">Rock crevice</text>
+<path class="ocf" d="M60,110 Q120,80 200,105 Q260,115 330,110 Q260,105 200,115 Q120,140 60,110 Z"/>
+${[0,1,2,3,4,5].map(i=>`<path class="oc" d="M${80+i*40},${90+(i%2)*4} q15,20 30,40"/>`).join('')}
+<text x="150" y="170" class="o" text-anchor="middle">Spiral flanges</text>
+<text x="150" y="60" class="s" text-anchor="middle">Embryo with yolk inside</text>
+</svg>`}
+],
+terms:[
+['Heterodont dentition','Having teeth of different shapes in different parts of the jaw, suited to different tasks.'],
+['Buccal pumping','Moving water over the gills by expanding and contracting the mouth and throat, allowing breathing at rest.'],
+['Oviparity','Reproduction by laying eggs that develop outside the mother\'s body.']
+],
+quiz:[
+{q:'What are the flat rear teeth used for?',o:['Cutting fish','Crushing hard-shelled prey','Filter feeding','Display'],a:1,e:'Sea urchins, crabs and molluscs.'},
+{q:'Why are the egg capsules spiral?',o:['To float','To screw into crevices','To attract males','To store water'],a:1,e:'The flanges grip rock.'},
+{q:'What caused most embryo deaths in Powter & Gladstone (2008)?',o:['Cold water','Predation on capsules','Disease','Storms'],a:1,e:'About 99% of mortality.'}
+],
+refs:[
+'Powter, D.M. &amp; Gladstone, W. (2008). Embryonic mortality and predation on egg capsules of the Port Jackson shark <i>Heterodontus portusjacksoni</i> (Meyer). <i>Journal of Fish Biology</i> 72: 573–584.',
+'Last, P.R. &amp; Stevens, J.D. (2009). <i>Sharks and Rays of Australia</i>, 2nd edn. CSIRO Publishing, Melbourne.'
+]
+});
+
+</script>
+<script>/* s77-ghost-bat.js */
+SPECIES.push({
+id:'ghost-bat',name:'Ghost bat',sci:'Macroderma gigas',group:'Placental mammals',family:'Megadermatidae',
+iucn:'Vulnerable',epbc:'Vulnerable',
+tagline:'Australia\'s only carnivorous bat, a pale night hunter that ambushes frogs, birds and even other bats.',
+summary:'The ghost bat is Australia\'s largest microbat, with a wingspan of up to about 60 cm, pale grey fur, huge ears joined at the base and large eyes. It lives in caves and old mines across northern Australia, from the Pilbara to Queensland. Unlike most microbats, it eats vertebrates as well as large insects, hunting from perches and carrying prey back to feeding roosts. Colonies depend on a small number of suitable warm, humid caves.',
+stats:[['Wingspan','up to ~60 cm'],['Mass','~75–165 g'],['Diet','vertebrates and large insects'],['Foraging area','~60 ha per bat']],
+range:[[[116.5,-20.5],[119.5,-20.3],[120,-22.5],[117,-23]],[[124,-16.5],[126,-14.5],[128.5,-15],[128,-17.5],[125,-18]],[[130.5,-12.3],[134,-12],[135,-13.5],[132.5,-15],[130.5,-14]],[[139,-18.5],[140.5,-17.5],[141,-20],[139.3,-21]],[[143.8,-14],[145.3,-15.5],[146.2,-19],[148.5,-21.5],[147.5,-22.5],[145,-19],[143.6,-16]]],
+sections:[
+{h:'Sit-and-wait hunting',figs:['forage'],html:`
+<p>Tidemann et al. (1985) radio-tracked ghost bats in the Northern Territory. Foraging areas were centred about 1.9 km from the day roost and averaged 61 ha, and individuals reused the same area night after night. Bats hunted mostly from vantage points, making short sallies to catch prey, especially ground-dwelling insects, then moved to a new perch about every 15 minutes, on average about 360 m away. This <span class="key">perch hunting</span> saves energy compared with continuous flight.</p>`},
+{h:'Eyes, ears and echoes',figs:['senses'],html:`
+<p>Ghost bats use <span class="key">echolocation</span>, producing calls through the nose that are focused by a prominent nose-leaf, and listening with enormous ears. But they also have large eyes and good night vision, and they can detect prey by the faint sounds it makes, a form of <span class="key">passive listening</span>. Combining senses lets them find frogs, geckos and rodents on the ground and birds or bats in flight.</p>
+<p>Prey is killed with strong bites and wrapped in the wings, then carried to a feeding roost, where discarded remains build up beneath.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Dependent on special caves',html:`
+<p>Ghost bats need maternity caves that are warm and humid, which reduces energy and water loss for mothers and young. Such caves are rare, so damage from mining or disturbance can remove whole colonies. Barbed-wire fences also kill ghost bats, which fly low while hunting.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Perch hunting',text:'Waits on vantage points and sallies at prey.'},
+{type:'Structural',title:'Large ears and nose-leaf',text:'Focus and receive echolocation calls.'},
+{type:'Structural',title:'Large eyes',text:'Good night vision for hunting.'},
+{type:'Behavioural',title:'Passive listening',text:'Hears sounds made by prey.'},
+{type:'Behavioural',title:'Feeding roosts',text:'Carries prey to a safe place to eat.'},
+{type:'Behavioural',title:'Warm, humid maternity caves',text:'Reduce energy and water loss for young.'}
+],
+diagrams:[
+{id:'forage',title:'A night of perch hunting',cap:'Bats commute about 1.9 km to a foraging area, hunt from a perch with short sallies, and move to a new perch about every 15 minutes. After Tidemann et al. (1985). Schematic.',
+svg:`<svg viewBox="0 0 600 230" role="img" aria-label="Ghost bat foraging">
+<defs><marker id="gba" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="80" width="110" height="56" rx="10" class="lnf"/><text x="75" y="113" class="s" text-anchor="middle">Day roost</text>
+<path class="ac" d="M132,108 L240,108" marker-end="url(#gba)"/><text x="186" y="96" class="s" text-anchor="middle">~1.9 km</text>
+<ellipse cx="410" cy="110" rx="160" ry="80" class="acf"/>
+${[[320,80],[400,140],[480,90]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="var(--oc)"/>`).join('')}
+<path class="ac" d="M327,84 L393,136 M407,136 L473,94" marker-end="url(#gba)" stroke-dasharray="4 4"/>
+<text x="410" y="55" class="a" text-anchor="middle">Foraging area ~61 ha</text>
+<text x="410" y="215" class="o" text-anchor="middle">Perches, ~360 m apart</text>
+</svg>`},
+{id:'senses',title:'Three senses for hunting',cap:'Ghost bats combine echolocation, vision and passive listening to locate prey. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Ghost bat senses">
+<circle cx="300" cy="110" r="45" class="lnf"/><text x="300" y="115" class="s" text-anchor="middle">Ghost bat</text>
+<rect x="20" y="30" width="170" height="50" rx="10" class="acf"/><text x="105" y="60" class="a" text-anchor="middle">Echolocation</text>
+<rect x="410" y="30" width="170" height="50" rx="10" class="blf"/><text x="495" y="60" class="b" text-anchor="middle">Large eyes</text>
+<rect x="215" y="170" width="170" height="40" rx="10" class="ocf"/><text x="300" y="195" class="o" text-anchor="middle">Passive listening</text>
+<path class="ln" d="M190,60 L262,92 M410,60 L338,92 M300,155 L300,170"/>
+</svg>`}
+],
+terms:[
+['Perch hunting','A foraging strategy of waiting on a vantage point and making short flights to catch prey.'],
+['Echolocation','Locating objects by emitting sounds and interpreting the returning echoes.'],
+['Passive listening','Locating prey by the sounds it makes rather than by echoes of the predator\'s own calls.']
+],
+quiz:[
+{q:'How far from the roost were ghost bat foraging areas centred?',o:['~100 m','~1.9 km','~20 km','~100 km'],a:1,e:'Tidemann et al. (1985).'},
+{q:'What makes the ghost bat unusual among Australian bats?',o:['It eats nectar','It is carnivorous','It cannot fly','It hibernates'],a:1,e:'It eats vertebrates.'},
+{q:'Why do ghost bats need warm, humid maternity caves?',o:['To find food','To reduce energy and water loss','To avoid light','To echo better'],a:1,e:'Such caves are rare.'}
+],
+refs:[
+'Tidemann, C.R., Priddel, D.M., Nelson, J.E. &amp; Pettigrew, J.D. (1985). Foraging behaviour of the Australian ghost bat, <i>Macroderma gigas</i> (Microchiroptera: Megadermatidae). <i>Australian Journal of Zoology</i> 33: 705–713.',
+'Churchill, S. (2008). <i>Australian Bats</i>, 2nd edn. Allen &amp; Unwin, Sydney.'
+]
+});
+
+</script>
+<script>/* s78-gippsland-earthworm.js */
+SPECIES.push({
+id:'gippsland-earthworm',name:'Giant Gippsland earthworm',sci:'Megascolides australis',group:'Invertebrates',family:'Megascolecidae',
+iucn:'Vulnerable',epbc:'Vulnerable',
+tagline:'An earthworm usually about a metre long that gurgles in its burrow and rarely sees daylight.',
+summary:'The giant Gippsland earthworm is one of the largest earthworms in the world, typically about 1 m long and up to about 3 m when stretched. It lives only in a small area of the Bass River valley in South Gippsland, Victoria, in deep, moist clay soils along creek banks and slopes. It spends almost its whole life in permanent burrows, feeding on roots and organic matter, and breeds very slowly. People often detect it by the gurgling sound it makes as it moves.',
+stats:[['Length','~1 m (up to ~3 m extended)'],['Mass','~200 g'],['Egg capsule','~4–7 cm, ~12 months to hatch'],['Maturity','~5 years']],
+range:[[[145.4,-38.25],[145.95,-38.3],[146.0,-38.55],[145.5,-38.6]]],
+points:[[145.65,-38.42,'Bass River valley']],
+sections:[
+{h:'A long body built for burrowing',figs:['burrow'],html:`
+<p>Earthworms move using a <span class="key">hydrostatic skeleton</span>: fluid-filled body segments surrounded by circular and longitudinal muscles. Contracting circular muscles makes a segment long and thin; contracting longitudinal muscles makes it short and fat. Waves of these changes, called <span class="key">peristalsis</span>, push the worm through its burrow, while tiny bristles anchor segments in place.</p>
+<p>Giant Gippsland earthworms live in burrows often around half a metre deep. Their skin must stay moist because they breathe through it, so they need permanently damp soil.</p>`},
+{h:'Slow life in wet clay',figs:['life'],html:`
+<p>Van Praagh (1992) studied the species\' biology. Breeding occurs mainly in the warmer months. Large egg capsules, about 4–7 cm long, are laid in the burrows and take around a year to hatch, producing young about 20 cm long. Worms take several years to mature. This slow <span class="key">life history</span> means populations recover very slowly from disturbance.</p>
+<p>Because the worms live in small, isolated colonies in particular soils, ploughing, drainage changes and heavy machinery can destroy whole colonies.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Hydrostatic skeleton',text:'Fluid-filled segments allow powerful burrowing.'},
+{type:'Behavioural',title:'Permanent burrows',text:'Spend almost all of life underground.'},
+{type:'Physiological',title:'Skin breathing',text:'Gas exchange through moist skin.'},
+{type:'Structural',title:'Large egg capsules',text:'Protect developing young for about a year.'},
+{type:'Physiological',title:'Slow growth and maturity',text:'Years to reach breeding age.'},
+{type:'Structural',title:'Segment bristles',text:'Anchor the body while other segments push forward.'}
+],
+diagrams:[
+{id:'burrow',title:'Moving by peristalsis',cap:'Circular muscles squeeze segments long and thin; longitudinal muscles shorten them; waves of change push the worm forward while bristles grip the burrow. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Earthworm peristalsis">
+<defs><marker id="gew" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="60" width="560" height="80" rx="40" class="lnf"/>
+${Array.from({length:14},(_,i)=>{const fat=(i>=4&&i<=7);return `<rect x="${50+i*36}" y="${fat?72:88}" width="32" height="${fat?56:24}" rx="${fat?14:10}" class="ocf"/>`}).join('')}
+<path class="ac" d="M460,40 L560,40" marker-end="url(#gew)"/><text x="510" y="30" class="a" text-anchor="middle">Direction</text>
+<text x="250" y="165" class="o" text-anchor="middle">Short, fat segments anchor</text>
+<text x="450" y="165" class="s" text-anchor="middle">Long, thin segments extend</text>
+</svg>`},
+{id:'life',title:'A slow life cycle',cap:'Egg capsules laid in burrows take about 12 months to hatch, and young take several years to mature. After Van Praagh (1992). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Earthworm life cycle">
+<defs><marker id="gex" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="70" width="160" height="56" rx="10" class="ocf"/><text x="100" y="103" class="o" text-anchor="middle">Egg capsule</text>
+<rect x="220" y="70" width="160" height="56" rx="10" class="acf"/><text x="300" y="103" class="a" text-anchor="middle">Hatchling ~20 cm</text>
+<rect x="420" y="70" width="160" height="56" rx="10" class="blf"/><text x="500" y="103" class="b" text-anchor="middle">Adult</text>
+<path class="ac" d="M182,98 L216,98" marker-end="url(#gex)"/><path class="ac" d="M382,98 L416,98" marker-end="url(#gex)"/>
+<text x="200" y="155" class="s" text-anchor="middle">~12 months</text><text x="400" y="155" class="s" text-anchor="middle">several years</text>
+</svg>`}
+],
+terms:[
+['Hydrostatic skeleton','Support provided by fluid under pressure in a body cavity, acted on by muscles.'],
+['Peristalsis','Waves of muscle contraction that move along a tube or body.'],
+['Life history','The pattern of growth, reproduction and survival over an organism\'s lifetime.']
+],
+quiz:[
+{q:'How does an earthworm move?',o:['With legs','By waves of muscle contraction (peristalsis)','By cilia','By jet propulsion'],a:1,e:'Acting on a hydrostatic skeleton.'},
+{q:'Why must the earthworm\'s soil stay moist?',o:['For food','It breathes through its skin','To cool down','To lay eggs only'],a:1,e:'Gas exchange needs moist skin.'},
+{q:'How long do egg capsules take to hatch?',o:['1 week','About 12 months','5 years','1 day'],a:1,e:'Van Praagh (1992).'}
+],
+refs:[
+'Van Praagh, B.D. (1992). Observations on the biology of the giant Gippsland earthworm <i>Megascolides australis</i> McCoy, 1878. <i>Soil Biology and Biochemistry</i> 24: 1463–1467.',
+'Van Praagh, B.D., Yen, A.L. &amp; Rosengren, N. (2007). The conservation of the giant Gippsland earthworm <i>Megascolides australis</i>. <i>The Victorian Naturalist</i> 124: 249–253.'
+]
+});
+
+</script>
+<script>/* s79-sawfish.js */
+SPECIES.push({
+id:'sawfish',name:'Largetooth sawfish',sci:'Pristis pristis',group:'Fish',family:'Pristidae',
+iucn:'Critically Endangered',epbc:'Vulnerable',
+tagline:'A ray with a toothed saw that senses hidden prey electrically and slashes like a sword.',
+summary:'Sawfishes are large rays with a long, flat snout, the rostrum, edged with tooth-like structures. Northern Australia is one of the last strongholds for the largetooth sawfish, which can exceed 6 m. Young sawfish grow up far upstream in rivers such as the Fitzroy in Western Australia, then move to estuaries and coastal waters as adults. Research by Wueringer and colleagues showed that the saw is both a sensory organ and a weapon.',
+stats:[['Length','up to ~6–7 m'],['Rostrum','~1/4 of body length'],['Nursery','freshwater rivers'],['Main threat','entanglement in nets']],
+range:[],
+points:[[123.6,-17.8,'Fitzroy River (WA)'],[130.5,-13.7,'Daly River (NT)'],[141.6,-15.5,'Gulf of Carpentaria rivers']],
+sections:[
+{h:'A saw that senses',figs:['saw'],html:`
+<p>The rostrum is covered with thousands of electroreceptors, the <span class="key">ampullae of Lorenzini</span>, especially on its underside. Wueringer et al. (2012) showed that sawfish respond to weak electric fields like those produced by hidden prey, including fields in open water, not only on the bottom. Pores of the <span class="key">lateral line</span> on the saw also detect water movement. The saw thus extends the sensory range of the fish far in front of its mouth.</p>`},
+{h:'A saw that strikes',figs:['strike'],html:`
+<p>In the same study, sawfish swiped the saw rapidly from side to side to impale or stun fish on the rostral teeth, then pinned prey against the bottom before turning to swallow it. Strikes were strong enough to cut dead fish in half. The saw was previously thought to be mainly a rake for digging in sand. The rostral "teeth" are modified scales, not true teeth, and are not replaced if lost.</p>`},
+{h:'Growing up in rivers',html:`
+<p>Largetooth sawfish give birth to live young in estuaries. Juveniles swim far upstream into fresh water, where they spend their first years in deep river pools with fewer large predators. Moving between fresh and salt water requires strong <span class="key">osmoregulation</span>. Adults return to coastal and marine habitats.</p>
+<p>The saw is easily tangled in fishing nets, which is the main reason sawfish have declined worldwide.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Toothed rostrum',text:'A saw edged with modified scales.'},
+{type:'Physiological',title:'Electroreceptive saw',text:'Ampullae of Lorenzini detect prey fields.'},
+{type:'Behavioural',title:'Side-to-side strikes',text:'Impale or stun prey with the saw.'},
+{type:'Structural',title:'Lateral line on rostrum',text:'Detects water movement ahead of the mouth.'},
+{type:'Physiological',title:'Osmoregulation',text:'Lives in fresh, brackish and salt water.'},
+{type:'Behavioural',title:'River nurseries',text:'Juveniles grow up far upstream.'}
+],
+diagrams:[
+{id:'saw',title:'Sensors on the saw',cap:'Thousands of electroreceptors and lateral line pores cover the rostrum, extending the sawfish\'s senses far ahead of its mouth. After Wueringer et al. (2012). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Sawfish rostrum sensors">
+<path class="lnf" d="M40,100 L300,95 L300,125 L40,120 Z"/>
+${Array.from({length:12},(_,i)=>`<path class="oc" d="M${50+i*21},98 l4,-10 l4,10 M${50+i*21},122 l4,10 l4,-10"/>`).join('')}
+${Array.from({length:30},(_,i)=>`<circle cx="${55+(i%15)*16}" cy="${105+Math.floor(i/15)*10}" r="2" fill="var(--ac)"/>`).join('')}
+<path class="blf" d="M300,80 Q400,40 520,90 Q560,110 520,130 Q400,180 300,140 Z"/>
+<text x="170" y="60" class="o" text-anchor="middle">Rostral teeth (modified scales)</text>
+<text x="170" y="170" class="a" text-anchor="middle">Electroreceptor pores</text>
+<text x="420" y="115" class="b" text-anchor="middle">Body</text>
+</svg>`},
+{id:'strike',title:'Hunting sequence',cap:'Detect prey with electroreceptors, strike with rapid side-to-side swipes, pin prey to the bottom, then swallow. After Wueringer et al. (2012). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Sawfish hunting sequence">
+<defs><marker id="sfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="10" y="70" width="130" height="56" rx="10" class="acf"/><text x="75" y="103" class="a" text-anchor="middle">Detect</text>
+<rect x="160" y="70" width="130" height="56" rx="10" class="ocf"/><text x="225" y="103" class="o" text-anchor="middle">Swipe saw</text>
+<rect x="310" y="70" width="130" height="56" rx="10" class="blf"/><text x="375" y="103" class="b" text-anchor="middle">Pin to bottom</text>
+<rect x="460" y="70" width="130" height="56" rx="10" class="lnf"/><text x="525" y="103" class="s" text-anchor="middle">Swallow</text>
+<path class="ac" d="M142,98 L156,98" marker-end="url(#sfa)"/><path class="ac" d="M292,98 L306,98" marker-end="url(#sfa)"/><path class="ac" d="M442,98 L456,98" marker-end="url(#sfa)"/>
+</svg>`}
+],
+terms:[
+['Osmoregulation','Control of water and salt balance in the body.']
+],
+quiz:[
+{q:'What did Wueringer et al. (2012) show about the saw?',o:['It is only for digging','It senses prey and strikes them','It is used for display only','It stores fat'],a:1,e:'Both a sensory organ and a weapon.'},
+{q:'What are rostral "teeth"?',o:['True teeth','Modified scales','Bone spikes','Cartilage rods'],a:1,e:'They are not replaced if lost.'},
+{q:'Where do young largetooth sawfish grow up?',o:['Deep ocean','Freshwater rivers','Coral reefs','Mangrove trees'],a:1,e:'Such as the Fitzroy River.'}
+],
+refs:[
+'Wueringer, B.E., Squire, L., Kajiura, S.M., Hart, N.S. &amp; Collin, S.P. (2012). The function of the sawfish\'s saw. <i>Current Biology</i> 22: R150–R151.',
+'Last, P.R. &amp; Stevens, J.D. (2009). <i>Sharks and Rays of Australia</i>, 2nd edn. CSIRO Publishing, Melbourne.'
+]
+});
+
+</script>
+<script>/* s80-water-dragon.js */
+SPECIES.push({
+id:'water-dragon',name:'Eastern water dragon',sci:'Intellagama lesueurii',group:'Reptiles',family:'Agamidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A creek-side lizard that dives to escape danger and chooses nest sites to balance its brood\'s sex ratio.',
+summary:'Eastern water dragons live along creeks, rivers and lakes of eastern Australia, from Cape York to Victoria, and are common in city parks. They bask on branches and rocks overhanging water and drop into it when threatened, swimming with their long, flattened tails and staying submerged for long periods. Females dig nests in open, sunny soil, and nest temperature affects the sex of the hatchlings.',
+stats:[['Length','up to ~1 m including tail'],['Tail','about two-thirds of total length'],['Clutch','~6–18 eggs'],['Habitat','beside fresh water']],
+range:[[[142.5,-11],[143.5,-14],[145.5,-16.5],[146.5,-19],[149,-21],[150.8,-23],[153.3,-27],[153.6,-29],[152.6,-32.5],[151,-34.5],[150,-37],[147.5,-37.9],[146,-38],[146.5,-36.5],[148.8,-35],[150,-31],[150.5,-27],[148.5,-23.5],[146,-20],[144.3,-17],[142.8,-13.5]]],
+sections:[
+{h:'Escape into water',figs:['escape'],html:`
+<p>Water dragons perch on branches above water, where they bask and watch for danger. When threatened, they drop into the water and swim away using their laterally flattened tail, then hide on the bottom. Like many diving reptiles, they can slow their heart rate and remain underwater for long periods, a <span class="key">dive response</span> that conserves oxygen.</p>`},
+{h:'Mothers choose the nest temperature',figs:['nest'],html:`
+<p>Water dragons have <span class="key">temperature-dependent sex determination</span>. Doody et al. (2006) compared populations across 19 degrees of latitude and 1,200 m of elevation. Although air and soil temperatures varied greatly, nest temperatures did not differ significantly among sites. At cooler sites, females chose more open nest sites that received more sun, and to a lesser degree nested at different times. This <span class="key">nest-site choice</span> compensated for climate and kept hatchling sex ratios balanced.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Signals and territories',html:`
+<p>Males defend territories along the water\'s edge, signalling with head-bobs, arm-waves and displays of their bright chest colours. Living in groups along creeks, water dragons can become very tolerant of people in parks.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Flattened swimming tail',text:'Propels the lizard underwater.'},
+{type:'Physiological',title:'Dive response',text:'Slowed heart rate extends time underwater.'},
+{type:'Behavioural',title:'Perching over water',text:'Allows instant escape by dropping in.'},
+{type:'Behavioural',title:'Nest-site choice',text:'Mothers select sunnier sites in cool climates.'},
+{type:'Physiological',title:'Temperature-dependent sex',text:'Nest temperature affects hatchling sex.'},
+{type:'Behavioural',title:'Visual displays',text:'Head-bobs and arm-waves signal territory.'}
+],
+diagrams:[
+{id:'escape',title:'Bask, drop and dive',cap:'A water dragon basks on a branch over a creek, drops into the water when threatened, and hides on the bottom. Schematic.',
+svg:`<svg viewBox="0 0 600 230" role="img" aria-label="Water dragon escape">
+<defs><marker id="wda" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="110" width="560" height="100" class="blf"/>
+<path class="oc" d="M20,50 L360,70" stroke-width="8"/>
+<path class="acf" d="M200,52 L260,56 L300,62 L260,66 L200,62 Z"/>
+<path class="ac" d="M280,72 Q320,100 330,150" marker-end="url(#wda)" stroke-dasharray="4 4"/>
+<path class="acf" d="M300,185 L360,188 L410,194 L360,198 L300,195 Z"/>
+<text x="140" y="30" class="o" text-anchor="middle">Basking branch</text>
+<text x="470" y="130" class="b" text-anchor="middle">Creek</text>
+<text x="450" y="185" class="a">Hides on bottom</text>
+</svg>`},
+{id:'nest',title:'Compensating for a cooler climate',cap:'At cool sites females choose more open, sunnier nest sites, so nest temperatures and sex ratios stay similar to those at warm sites. After Doody et al. (2006). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Nest site choice">
+<rect x="20" y="30" width="260" height="150" rx="12" class="ocf"/><text x="150" y="60" class="o" text-anchor="middle">Warm site</text>
+<text x="150" y="100" class="s" text-anchor="middle">Shadier nests</text><text x="150" y="130" class="s" text-anchor="middle">Nest ~ target temperature</text>
+<rect x="320" y="30" width="260" height="150" rx="12" class="blf"/><text x="450" y="60" class="b" text-anchor="middle">Cool site</text>
+<text x="450" y="100" class="s" text-anchor="middle">More open, sunnier nests</text><text x="450" y="130" class="s" text-anchor="middle">Nest ~ target temperature</text>
+<text x="300" y="205" class="a" text-anchor="middle">Similar sex ratios at both</text>
+</svg>`}
+],
+terms:[
+['Dive response','Physiological changes during diving, such as a slowed heart rate, that conserve oxygen.'],
+['Nest-site choice','Selection of a place to lay eggs, which can control the temperature and moisture eggs experience.']
+],
+quiz:[
+{q:'How do water dragons escape predators?',o:['Climb higher','Drop into water and dive','Play dead','Change colour'],a:1,e:'They hide on the bottom.'},
+{q:'What did Doody et al. (2006) find at cooler sites?',o:['Deeper nests','More open, sunnier nests','No nesting','More males'],a:1,e:'Nest choice compensated for climate.'},
+{q:'What helps water dragons stay underwater?',o:['Gills','A dive response that slows the heart','Air sacs in the tail','Skin gills'],a:1,e:'Conserves oxygen.'}
+],
+refs:[
+'Doody, J.S., Guarino, E., Georges, A., Corey, B. &amp; Murray, G. (2006). Nest site choice compensates for climate effects on sex ratios in a lizard with environmental sex determination. <i>Evolutionary Ecology</i> 20: 307–330.',
+'Cogger, H.G. (2014). <i>Reptiles and Amphibians of Australia</i>, 7th edn. CSIRO Publishing, Melbourne.'
+]
+});
+
+</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
