@@ -3068,6 +3068,432 @@ refs:[
 });
 
 </script>
+<script>/* s33-lace-monitor.js */
+SPECIES.push({
+id:'lace-monitor',name:'Lace monitor (goanna)',sci:'Varanus varius',group:'Reptiles',family:'Varanidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A two-metre tree-climbing goanna with a forked tongue that smells in stereo and a throat pump that boosts its breathing.',
+summary:'The lace monitor is one of Australia\'s largest lizards, found in forests and woodlands of eastern Australia. "Goanna" is the Australian name for monitor lizards (genus Varanus). Lace monitors are active, wide-ranging predators and scavengers that climb trees to raid nests. Unusually for lizards, monitors have high aerobic capacity, which supports long foraging walks.',
+stats:[['Length','up to ~2 m'],['Mass','up to ~14 kg'],['Clutch','~6–12 eggs'],['Nest site','often a termite mound']],
+range:[[[142.5,-10.8],[145.3,-15],[146.3,-19],[149.5,-21.8],[153.2,-25.3],[153.6,-28.5],[152.5,-32.5],[150.5,-35.5],[149.9,-37.5],[147.5,-37.9],[145,-38.4],[142,-38],[140.9,-36.5],[142.5,-35],[145,-33],[146.5,-30],[146.5,-26],[145,-22],[143.5,-17],[142,-13]]],
+sections:[
+{h:'Smelling with a forked tongue',figs:['tongue'],html:`
+<p>Monitors flick a long, deeply forked tongue in and out. The tongue picks up chemical particles from the air and ground and delivers them to the <span class="key">vomeronasal organ</span> (Jacobson\'s organ) in the roof of the mouth. Because each tip samples a slightly different place, comparing left and right signals can tell the lizard which side a scent trail is stronger on, a form of <span class="key">tropotaxis</span> ("smelling in stereo"). This lets a goanna follow a trail to carrion, eggs or prey over long distances.</p>`},
+{h:'Breathing while running',figs:['gular'],html:`
+<p>Most lizards use the same rib muscles for breathing and for bending the body side to side when they run, so they cannot breathe well while running (<span class="key">Carrier\'s constraint</span>). Monitors get around this with <span class="key">gular pumping</span>: they use the throat (gular) region as a pump, pushing extra air into the lungs. Owerkowicz and colleagues (1999) showed that when gular pumping was prevented, savannah monitors running on a treadmill breathed much less effectively, so the gular pump supplies much of the air during locomotion.</p>
+<p>Combined with a relatively large heart and partly divided ventricle that keeps high pressure in the body circulation, this gives monitors unusually high <span class="key">aerobic capacity</span> for a lizard.</p>`},
+{h:'A climbing predator and scavenger',html:`
+<p>Lace monitors have strong limbs, long curved claws and a long tail, and they climb trees readily to raid bird nests and possum dens. Their diet includes insects, reptiles, birds and eggs, mammals and carrion, especially road-killed animals (Guarino 2001). Serrated, backward-curved teeth slice flesh, and the skull and jaws are loosely jointed so large pieces can be swallowed. Monitors have oral glands that secrete toxic proteins; their role in subduing prey is still debated.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Eggs in a termite mound',html:`
+<p>Female lace monitors often dig into a termite mound and lay their eggs inside. The termites repair the hole, sealing the eggs into a chamber with stable, warm temperature and humidity, protected from predators. The young may take many months to hatch and dig their way out, sometimes helped by the female returning to open the mound.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Forked tongue',text:'Two tips sample scents on each side for trail following.'},
+{type:'Structural',title:'Vomeronasal organ',text:'Analyses chemicals delivered by the tongue.'},
+{type:'Physiological',title:'Gular pumping',text:'The throat pumps air into the lungs during running.'},
+{type:'Physiological',title:'High aerobic capacity',text:'Supports long, active foraging.'},
+{type:'Structural',title:'Climbing claws and serrated teeth',text:'Climb trees to raid nests and slice prey.'},
+{type:'Behavioural',title:'Termite-mound nesting',text:'Eggs incubate in a stable, protected chamber sealed by termites.'}
+],
+diagrams:[
+{id:'tongue',title:'Smelling in stereo',cap:'Each tongue tip samples air on one side. The vomeronasal organ compares left and right, so the lizard turns toward the stronger signal. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Forked tongue scent tracking">
+<path d="M60,130 L200,110 L250,130 L200,150 Z" class="lnf"/>
+<path class="oc" d="M250,130 L330,130 L380,100 M330,130 L380,160" stroke-width="3"/>
+<circle cx="386" cy="96" r="6" class="ocf"/><circle cx="386" cy="164" r="6" class="ocf"/>
+${[0,1,2,3,4,5].map(i=>`<circle cx="${430+i*18}" cy="${70+i*3}" r="${10-i}" fill="rgba(62,240,200,${.5-i*.06})"/>`).join('')}
+<text x="430" y="40" class="a">Strong scent (left)</text><text x="430" y="200" class="s">Weak scent (right)</text>
+<ellipse cx="210" cy="130" rx="16" ry="9" class="acf"/>
+<text x="130" y="200" class="a" text-anchor="middle">Vomeronasal organ</text><path class="ac" d="M150,188 L206,140"/>
+<text x="60" y="240" class="s">Lizard turns toward the stronger side</text>
+</svg>`},
+{id:'gular',title:'Two ways to fill the lungs',cap:'Rib (costal) breathing works at rest but is compromised during side-to-side running. A gular pump in the throat pushes additional air into the lungs. After Owerkowicz et al. (1999).',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Gular pumping diagram">
+<defs><marker id="lma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="40" y="90" width="140" height="60" rx="16" class="ocf"/><text x="110" y="125" class="o" text-anchor="middle">Gular pump</text>
+<rect x="330" y="70" width="230" height="100" rx="30" class="acf"/><text x="445" y="125" class="a" text-anchor="middle">Lungs</text>
+<path class="ac" d="M182,120 L326,120" marker-end="url(#lma)"/>
+<text x="255" y="108" class="s" text-anchor="middle">air pushed in</text>
+<text x="445" y="200" class="s" text-anchor="middle">Rib muscles busy bending body</text>
+<text x="445" y="218" class="s" text-anchor="middle">when running</text>
+<text x="110" y="200" class="o" text-anchor="middle">Throat floor</text>
+<text x="110" y="218" class="s" text-anchor="middle">lowers then raises</text>
+</svg>`}
+],
+terms:[
+['Vomeronasal organ','A chemical-sensing organ in the roof of the mouth of many reptiles and mammals; also called Jacobson\'s organ.'],
+['Tropotaxis','Orienting by comparing a stimulus received simultaneously by paired sense organs on the left and right.'],
+['Carrier\'s constraint','The conflict in lizards between using the trunk muscles for breathing and for bending the body during running.'],
+['Gular pumping','Using the throat region as a pump to push air into the lungs.'],
+['Aerobic capacity','The maximum rate at which an animal can use oxygen to produce energy.']
+],
+quiz:[
+{q:'What does the forked tongue deliver scent particles to?',o:['The nostrils','The vomeronasal organ','The ears','The lungs'],a:1,e:'Also called Jacobson\'s organ.'},
+{q:'What problem does gular pumping solve?',o:['Overheating','Breathing while running','Swallowing large prey','Drinking'],a:1,e:'It overcomes Carrier\'s constraint (Owerkowicz et al. 1999).'},
+{q:'Where do lace monitors often lay their eggs?',o:['In water','In termite mounds','In tree hollows only','On sand dunes'],a:1,e:'Termites seal the eggs in a stable chamber.'},
+{q:'How can a forked tongue tell direction?',o:['It hears sound','It compares scent on left and right tips','It feels heat','It sees light'],a:1,e:'Tropotaxis or "stereo smell".'}
+],
+refs:[
+'Owerkowicz, T., Farmer, C.G., Hicks, J.W. &amp; Brainerd, E.L. (1999). Contribution of gular pumping to lung ventilation in monitor lizards. <i>Science</i> 284: 1661–1663.',
+'Guarino, F. (2001). Diet of a large carnivorous lizard, <i>Varanus varius</i>. <i>Wildlife Research</i> 28: 627–630.',
+'Cogger, H.G. (2014). <i>Reptiles and Amphibians of Australia</i>, 7th edn. CSIRO Publishing.',
+'NSW National Parks and Wildlife Service. Lace monitor (fact sheet).'
+]
+});
+
+</script>
+<script>/* s34-leafy-seadragon.js */
+SPECIES.push({
+id:'leafy-seadragon',name:'Leafy seadragon',sci:'Phycodurus eques',group:'Fish',family:'Syngnathidae',
+iucn:'Least Concern',epbc:'Listed marine',
+tagline:'A drifting fish disguised as seaweed, where the father carries the eggs on his tail.',
+summary:'The leafy seadragon is a relative of seahorses and pipefishes found only in the cool waters of southern Australia, from South Australia to the south of Western Australia. Leaf-like skin appendages make it look like floating kelp. It feeds by sucking tiny crustaceans into a long snout, and, as in all syngnathids, the male cares for the eggs.',
+stats:[['Length','up to ~35 cm'],['Eggs per brood','~250–300'],['Brooding','~6–8 weeks'],['Home range','~35–80 m']],
+range:[[[115.6,-31.3],[115.3,-33.6],[115,-34.4],[118,-35.2],[121,-34],[124,-33.9],[129,-31.7],[134,-32.6],[136,-35.4],[137.7,-36],[138.7,-35.6],[138.2,-34.6],[136.6,-35],[135,-34.3],[131,-31.9],[126,-33.3],[121.5,-33.6],[118,-34.6],[115.8,-33.2],[115.8,-31.6]]],
+sections:[
+{h:'Camouflage as seaweed',figs:['camo'],html:`
+<p>The body is encased in rings of bony plates, from which grow leaf-like skin <span class="key">appendages</span>. These are not used for swimming; they break up the outline of the fish so it resembles drifting kelp or seagrass. The seadragon also sways with the water, an example of <span class="key">masquerade</span>, where an animal resembles an inedible object rather than simply matching its background.</p>
+<p>It moves slowly using small, almost transparent pectoral fins on the neck and a dorsal fin along the back, which beat rapidly and are hard to see. The tail is not prehensile, unlike that of a seahorse.</p>`},
+{h:'Suction feeding',html:`
+<p>Leafy seadragons eat mysids (tiny shrimp-like crustaceans) and other small animals. They have no teeth and no stomach. A rapid upward flick of the head and expansion of the mouth cavity creates a sudden drop in pressure, sucking prey into the long, tubular snout, a mechanism called <span class="key">pivot feeding</span>. Because they digest inefficiently, they must eat many small prey every day.</p>`},
+{h:'Fathers carry the eggs',figs:['brood'],html:`
+<p>In syngnathids, the male carries the fertilised eggs, a form of <span class="key">male pregnancy</span>. In seahorses the eggs go into an enclosed pouch, but in seadragons the female transfers around 250–300 eggs onto a spongy, blood-rich <span class="key">brood patch</span> on the underside of the male\'s tail, where they become partly embedded in cup-like pits. The male carries them for about six to eight weeks, then the young hatch over several days, already looking like miniature adults.</p>
+<p>Connolly and colleagues (2002) identified individual seadragons from their facial markings and found that they stayed within small home ranges of about 35–82 m for months, showing strong <span class="key">site fidelity</span>.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Conservation',html:`
+<p>Leafy seadragons are protected in South Australia and Western Australia and listed as marine species under the EPBC Act. Their slow movement, small home ranges and low numbers of young make them sensitive to habitat loss and to collection. They depend on healthy kelp and seagrass reefs, which are affected by pollution and marine heatwaves.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Leaf-like appendages',text:'Skin outgrowths mimic seaweed and break up the outline.'},
+{type:'Behavioural',title:'Swaying masquerade',text:'Drifts and sways like kelp in the swell.'},
+{type:'Structural',title:'Bony armour rings',text:'Protect the slender body.'},
+{type:'Structural',title:'Tubular snout',text:'Pivot feeding sucks in small crustaceans.'},
+{type:'Structural',title:'Male brood patch',text:'Blood-rich skin under the tail holds and supports the eggs.'},
+{type:'Behavioural',title:'Site fidelity',text:'Individuals stay in small home ranges for months.'}
+],
+diagrams:[
+{id:'camo',title:'Camouflage as seaweed',cap:'Leaf-like appendages on the head, body and tail resemble kelp fronds. The small fins that actually propel the fish are nearly transparent. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Leafy seadragon camouflage">
+<path d="M70,120 L130,112 Q200,90 260,120 Q330,150 400,140 Q470,130 520,170" fill="none" stroke="#ffa24a" stroke-width="10" stroke-linecap="round"/>
+${[[150,105,-1],[200,100,-1],[240,112,-1],[200,130,1],[300,140,1],[360,140,-1],[420,138,1],[470,140,-1],[500,160,1]].map(([x,y,s])=>`<path d="M${x},${y} q${-10},${s*30} ${10},${s*48} q10,${-s*20} ${-10},${-s*48}" class="ocf"/>`).join('')}
+<ellipse cx="270" cy="114" rx="8" ry="4" fill="none" stroke="#7fb8ff"/>
+<text x="40" y="210" class="o">Leaf-like appendages</text><text x="40" y="228" class="s">not used for swimming</text>
+<text x="300" y="60" class="b">Near-transparent fins</text><path class="ac" d="M320,66 L274,108" stroke="#7fb8ff"/>
+<text x="560" y="226" class="s" text-anchor="end">Tail</text><text x="60" y="100" class="s">Snout</text>
+</svg>`},
+{id:'brood',title:'The male\'s brood patch',cap:'Eggs from the female are embedded in a spongy brood patch on the underside of the male\'s tail, where they are oxygenated and protected until they hatch about six to eight weeks later. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Brood patch diagram">
+<path d="M40,80 Q300,60 560,110" fill="none" stroke="#ffa24a" stroke-width="18" stroke-linecap="round"/>
+${Array.from({length:16},(_,i)=>`<circle cx="${170+i*20}" cy="${92+i*1.6}" r="8" fill="rgba(255,162,74,.55)" stroke="#ffd29a"/>`).join('')}
+<text x="320" y="150" class="o" text-anchor="middle">~250–300 eggs embedded in the brood patch</text>
+<text x="40" y="40" class="s">Male\'s tail (side view)</text>
+<text x="320" y="190" class="s" text-anchor="middle">Young hatch as miniature adults</text>
+</svg>`}
+],
+terms:[
+['Appendages','Projecting parts of the body; in seadragons, leaf-like skin outgrowths.'],
+['Masquerade','Camouflage by resembling a specific inedible object, such as a leaf, twig or seaweed.'],
+['Pivot feeding','Rapid upward head rotation that brings a tubular snout to prey and sucks it in.'],
+['Male pregnancy','Carrying and nourishing fertilised eggs in or on the male\'s body until hatching.'],
+['Brood patch','In seadragons, a spongy, blood-rich area of skin under the male\'s tail that holds the eggs.'],
+['Site fidelity','The tendency of an animal to stay in, or return to, the same area.']
+],
+quiz:[
+{q:'What are the leaf-like appendages mainly for?',o:['Swimming','Camouflage as seaweed','Feeding','Breathing'],a:1,e:'They are masquerade, not propulsion.'},
+{q:'Where are seadragon eggs carried?',o:['In the female\'s mouth','In a closed pouch','On a brood patch under the male\'s tail','Buried in sand'],a:2,e:'Unlike seahorses, seadragons have an open brood patch.'},
+{q:'How does a seadragon catch prey?',o:['With teeth','By pivot (suction) feeding through its snout','With a sticky tongue','By filter feeding'],a:1,e:'A quick head flick sucks prey into the snout.'},
+{q:'What did tracking show about seadragon movement?',o:['They migrate thousands of km','They stay in small home ranges','They move daily between bays','They never move'],a:1,e:'About 35–82 m (Connolly et al. 2002).'}
+],
+refs:[
+'Connolly, R.M., Melville, A.J. &amp; Keesing, J.K. (2002). Abundance, movement and individual identification of leafy seadragons, <i>Phycodurus eques</i> (Pisces: Syngnathidae). <i>Marine and Freshwater Research</i> 53: 777–780.',
+'Kuiter, R.H. (2000). <i>Seahorses, Pipefishes and Their Relatives</i>. TMC Publishing.',
+'Bray, D.J. Leafy Seadragon, <i>Phycodurus eques</i>. In <i>Fishes of Australia</i>, Museums Victoria.',
+'Pollom, R. (2017). <i>Phycodurus eques</i>. The IUCN Red List of Threatened Species.'
+]
+});
+
+</script>
+<script>/* s35-red-crab.js */
+SPECIES.push({
+id:'red-crab',name:'Christmas Island red crab',sci:'Gecarcoidea natalis',group:'Crustaceans',family:'Gecarcinidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A land crab that breathes air, lives in rainforest and marches to the sea in its tens of millions to spawn.',
+summary:'Red crabs are land crabs found only on Christmas Island, an Australian territory in the Indian Ocean. Tens of millions live on the rainforest floor, where they eat leaf litter and seedlings and shape the forest. Each year, with the onset of the wet season, adults migrate to the coast to breed, timed to the phase of the moon.',
+stats:[['Carapace width','~10–12 cm'],['Population','tens of millions'],['Eggs per female','up to ~100 000'],['Habitat','rainforest floor']],
+range:[],points:[[112.6,-13.2,'◄ Christmas Island, ~1,550 km NW of Exmouth']],
+sections:[
+{h:'A crab that lives on land',figs:['gills'],html:`
+<p>Moving from sea to land poses two big problems: breathing air and avoiding drying out. Red crabs breathe air using their gill chambers, whose linings are richly supplied with blood vessels and function as <span class="key">branchiostegal lungs</span>. The gills themselves are reduced and stiffened so they do not collapse in air.</p>
+<p>To conserve water, crabs are active mainly during the wet season and in humid conditions, and shelter in burrows or crevices during the dry season, plugging the entrance to keep humidity high. They can reabsorb salts and water from their urine and "drink" by dipping into dew or pools.</p>`},
+{h:'The great migration',figs:['migration'],html:`
+<p>At the start of the wet season (usually October–December), rain triggers adults to leave the forest and walk to the coast, several kilometres in about a week. Adamczewska and Morris (2001) tracked migrating crabs and found they moved mainly in the morning and late afternoon, avoiding the hottest and driest periods, and that rain and humidity strongly controlled activity.</p>
+<p>The migration demands great endurance. During it, crabs switch to using stored glycogen and fat, and hormones (such as crustacean hyperglycaemic hormone) mobilise energy. Males arrive first and dig burrows on the shore terraces, where mating takes place. Females then stay in the burrows for about two weeks while their eggs develop.</p>
+<p>Spawning is precisely timed. Before dawn, around the turn of the high tide during the last quarter of the moon, females release their eggs into the sea, where they hatch instantly into larvae. This timing gives the smallest tidal range, so females are less likely to be washed away.</p>`},
+{h:'Rainforest engineers',html:`
+<p>With densities often above one crab per square metre, red crabs eat much of the fallen leaf litter and many seedlings. They speed up nutrient cycling and control which plants establish, so the forest floor is unusually bare. They are a <span class="key">keystone species</span> of Christmas Island\'s forests.</p>
+<p>The introduced yellow crazy ant forms "supercolonies" that spray formic acid and have killed tens of millions of red crabs. Where crabs disappeared, seedlings and litter built up and the forest changed, an <span class="key">invasional meltdown</span> described by O\'Dowd, Green and Lake (2003).</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Larvae and return',html:`
+<p>The larvae spend about a month developing at sea. In most years nearly all are eaten by fish, manta rays and whale sharks. In occasional good years, huge numbers of tiny juvenile crabs, about 5 mm across, emerge from the sea and walk inland to the forest, renewing the population.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Branchiostegal lungs',text:'Vascularised gill-chamber linings allow breathing air.'},
+{type:'Structural',title:'Stiffened, reduced gills',text:'Do not collapse out of water.'},
+{type:'Behavioural',title:'Burrow sheltering',text:'Plugged burrows keep humidity high in the dry season.'},
+{type:'Physiological',title:'Water and salt recovery',text:'Reabsorb salts and water from urine.'},
+{type:'Physiological',title:'Endurance metabolism',text:'Mobilise glycogen and fat during migration.'},
+{type:'Behavioural',title:'Lunar-timed spawning',text:'Release eggs at high tide in the last lunar quarter.'}
+],
+diagrams:[
+{id:'gills',title:'Breathing air in a gill chamber',cap:'The gill chamber lining under the carapace is richly supplied with blood vessels and works as a lung. Reduced, stiffened gills inside do not collapse in air. Schematic cross-section.',
+svg:`<svg viewBox="0 0 600 250" role="img" aria-label="Land crab gill chamber">
+<path d="M80,150 Q300,20 520,150 Z" class="ocf"/>
+<path d="M120,148 Q200,80 280,148 Z" fill="rgba(127,184,255,.12)" stroke="#7fb8ff"/>
+<path d="M320,148 Q400,80 480,148 Z" fill="rgba(127,184,255,.12)" stroke="#7fb8ff"/>
+${[150,170,190,210,230,250].map(x=>`<line x1="${x}" y1="146" x2="${x}" y2="${128-Math.abs(x-200)/4}" stroke="#3ef0c8" stroke-width="3"/>`).join('')}
+${[140,170,200,230,260].map(x=>`<path d="M${x},${148-(60-Math.abs(x-200))*0.9} q5,-6 10,0" stroke="#ff6b7a" fill="none"/>`).join('')}
+<text x="300" y="186" class="o" text-anchor="middle">Carapace</text>
+<text x="400" y="200" class="b">Gill chamber (air)</text><text x="400" y="218" class="s">lining rich in blood vessels</text>
+<text x="40" y="210" class="a">Stiffened gills</text>
+</svg>`},
+{id:'migration',title:'The breeding migration (schematic)',cap:'Rain at the start of the wet season triggers adults to walk to the coast. Males dig burrows and mate; females brood eggs and then release them into the sea before dawn on a high tide in the last quarter of the moon.',
+svg:`<svg viewBox="0 0 600 250" role="img" aria-label="Red crab migration timeline">
+<defs><marker id="rca" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+${[['Rain begins','blf'],['Walk to coast','ocf'],['Mating burrows','lnf'],['Females brood','acf'],['Spawn at sea','blf']].map(([t,c],i)=>`<rect x="${10+i*118}" y="90" width="108" height="50" rx="10" class="${c}"/><text x="${64+i*118}" y="120" class="s" text-anchor="middle">${t}</text>${i<4?`<path class="ac" d="M${120+i*118},115 L${126+i*118},115" marker-end="url(#rca)"/>`:''}`).join('')}
+<text x="300" y="50" class="h" text-anchor="middle">Oct–Dec, about 3 weeks</text>
+<text x="536" y="170" class="a" text-anchor="end">last lunar quarter,</text><text x="536" y="188" class="a" text-anchor="end">pre-dawn high tide</text>
+</svg>`}
+],
+terms:[
+['Branchiostegal lungs','Gill chambers of land crabs whose vascularised linings work as air-breathing lungs.'],
+['Keystone species','A species with a much larger effect on its ecosystem than its numbers alone would suggest.'],
+['Invasional meltdown','When one invasive species helps others establish or increases their impacts, accelerating ecosystem change.']
+],
+quiz:[
+{q:'How do red crabs breathe air?',o:['Through their legs','Vascularised gill-chamber linings','Through spiracles','Only underwater'],a:1,e:'Branchiostegal lungs.'},
+{q:'What triggers the breeding migration?',o:['Cold weather','Onset of wet-season rain','Full moon only','Food shortage'],a:1,e:'Rain and humidity control activity (Adamczewska & Morris 2001).'},
+{q:'When do females release their eggs?',o:['At midday','Before dawn at high tide in the last lunar quarter','At low tide during full moon','In the forest'],a:1,e:'This timing gives the smallest tidal range.'},
+{q:'Which invader has killed tens of millions of red crabs?',o:['Cane toad','Yellow crazy ant','Red fox','Black rat'],a:1,e:'An invasional meltdown (O\'Dowd et al. 2003).'}
+],
+refs:[
+'Adamczewska, A.M. &amp; Morris, S. (2001). Ecology and behavior of <i>Gecarcoidea natalis</i>, the Christmas Island red crab, during the annual breeding migration. <i>Biological Bulletin</i> 200: 305–320.',
+'O\'Dowd, D.J., Green, P.T. &amp; Lake, P.S. (2003). Invasional "meltdown" on an oceanic island. <i>Ecology Letters</i> 6: 812–817.',
+'Hicks, J.W. (1985). The breeding behaviour and migrations of the terrestrial crab <i>Gecarcoidea natalis</i> (Decapoda: Brachyura). <i>Australian Journal of Zoology</i> 33: 127–142.',
+'Parks Australia. Christmas Island National Park: red crab migration.'
+]
+});
+
+</script>
+<script>/* s36-cane-toad.js */
+SPECIES.push({
+id:'cane-toad',name:'Cane toad (invasive)',sci:'Rhinella marina',group:'Amphibians',family:'Bufonidae',
+iucn:'Least Concern (native range)',epbc:'Key threatening process',
+tagline:'A poisonous South American toad released in 1935 that has spread across northern Australia, killing native predators.',
+summary:'Cane toads were brought from Hawaii to Queensland in 1935 to control cane beetles, which they failed to do. Since then they have spread across more than a million square kilometres of northern and eastern Australia. Their skin glands contain potent toxins, and native predators that have never met toads, such as northern quolls, goannas and some snakes, die after eating them. Their spread is listed as a key threatening process under the EPBC Act.',
+stats:[['Length','usually 10–15 cm'],['Eggs per clutch','up to ~30 000'],['Introduced','1935, Queensland'],['Toxin','bufadienolides']],
+range:[[[113.8,-22],[116.5,-20.6],[121,-19.2],[122.4,-16.8],[124.5,-15],[127.8,-14],[129.6,-14.8],[130.3,-12.4],[132.5,-11.3],[136.6,-11.8],[136,-13.6],[135.6,-15],[137.7,-16.3],[140.6,-17.4],[141.6,-15],[141.5,-12.6],[142.5,-10.7],[143.5,-12.5],[145.3,-15],[146.2,-18.8],[149,-21.5],[151,-23.7],[153.2,-25.3],[153.6,-28.5],[153,-30.5],[152,-30.5],[150,-28],[148,-26],[146,-24],[143,-23],[140,-21],[136,-19.5],[132,-19],[128,-19],[124,-20],[120,-21.5],[116,-22.5]]],
+sections:[
+{h:'A chemical defence',figs:['toxin'],html:`
+<p>Behind each eye the toad has a large <span class="key">parotoid gland</span>, and smaller glands are scattered over the skin. They secrete a milky mix of toxins dominated by <span class="key">bufadienolides</span>, which are <span class="key">cardiac glycosides</span>. These inhibit the <span class="key">sodium–potassium pump</span> (Na<sup>+</sup>/K<sup>+</sup>-ATPase) in cell membranes. In the heart this disrupts the ion gradients that control contraction, causing irregular heartbeat and often death in a predator that bites or swallows a toad.</p>
+<p>Toads themselves are protected because their own sodium pumps carry amino-acid changes that stop the toxin binding, another example of <span class="key">target-site resistance</span>. Eggs and tadpoles are also toxic.</p>`},
+{h:'Why toads thrive in Australia',html:`
+<p>Cane toads are generalists: they eat almost any small animal, mainly insects, and live in many habitats, including disturbed land around towns and farms. Females can lay tens of thousands of eggs in one clutch, so populations grow quickly. In the hot, seasonal tropics they shelter by day in burrows and moist sites, and absorb water through a highly vascularised <span class="key">seat patch</span> of skin on the belly when sitting on damp ground. Few Australian predators or parasites can exploit them, an example of <span class="key">enemy release</span>.</p>`},
+{h:'Impacts on native predators',figs:['impact'],html:`
+<p>Shine (2010) reviewed decades of research. The largest impacts are on predators that try to eat toads and have no resistance: northern quolls, large goannas (monitor lizards), blue-tongued lizards, some elapid snakes and freshwater crocodiles. When toads arrive, these predators can decline sharply, by up to around 90% for some goanna and quoll populations. Many other native species are affected little, and some, such as small lizards preyed on by goannas, can increase when their predators decline.</p>`},
+{h:'Teaching quolls not to eat toads',html:`
+<p>One promising management tool uses <span class="key">conditioned taste aversion</span>. O\'Donnell, Webb and Shine (2010) fed young northern quolls small dead toads laced with a nausea-inducing chemical before release. Trained quolls learned to avoid toads and survived longer in the wild than untrained quolls. The method uses the quoll\'s own learning to protect it.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Parotoid glands',text:'Large skin glands behind the eyes store toxic secretions.'},
+{type:'Physiological',title:'Bufadienolide toxins',text:'Inhibit the sodium–potassium pump in predators.'},
+{type:'Physiological',title:'Resistant sodium pumps',text:'Toads are not poisoned by their own toxin.'},
+{type:'Structural',title:'Seat patch',text:'Vascularised belly skin absorbs water from damp ground.'},
+{type:'Physiological',title:'High fecundity',text:'Tens of thousands of eggs per clutch.'},
+{type:'Behavioural',title:'Generalist diet and habitat use',text:'Eats almost any small animal and uses disturbed land.'}
+],
+diagrams:[
+{id:'toxin',title:'How bufadienolides poison a predator\'s heart',cap:'The sodium–potassium pump moves 3 Na+ out and 2 K+ into cells, maintaining gradients needed for normal heart rhythm. Bufadienolides block the pump, disrupting the gradients. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Sodium potassium pump inhibition">
+<defs><marker id="cta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="30" y="110" width="540" height="40" class="dim"/><text x="40" y="100" class="s">Outside cell</text><text x="40" y="176" class="s">Inside cell</text>
+<rect x="140" y="100" width="60" height="60" rx="12" class="blf"/><text x="170" y="200" class="h" text-anchor="middle">Pump working</text>
+<path class="ac" d="M160,150 L160,74" marker-end="url(#cta)"/><path class="ac" d="M182,70 L182,148" marker-end="url(#cta)"/>
+<text x="120" y="60" class="a">3 Na+ out</text><text x="190" y="60" class="a">2 K+ in</text>
+<rect x="390" y="100" width="60" height="60" rx="12" class="blf"/><path d="M405,86 L435,86 L435,112 L420,122 L405,112 Z" fill="rgba(255,107,122,.55)" stroke="#ff6b7a"/>
+<text x="470" y="80" class="o">Bufadienolide</text><text x="470" y="96" class="o">binds and blocks</text>
+<text x="420" y="200" class="h" text-anchor="middle">Pump blocked</text><text x="420" y="220" class="s" text-anchor="middle">irregular heartbeat</text>
+</svg>`},
+{id:'impact',title:'Native animals most affected',cap:'Predators that attack toads and lack resistance suffer most. Some prey of those predators may increase. Simplified from Shine (2010).',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Cane toad impacts">
+<rect x="20" y="40" width="270" height="170" rx="14" fill="rgba(255,107,122,.12)" stroke="#ff6b7a"/>
+<text x="155" y="70" class="h" text-anchor="middle">Strong declines</text>
+<text x="40" y="104" class="s">Northern quoll</text><text x="40" y="128" class="s">Large goannas</text><text x="40" y="152" class="s">Blue-tongued lizards</text><text x="40" y="176" class="s">Some snakes, freshwater crocodile</text>
+<rect x="310" y="40" width="270" height="170" rx="14" class="acf"/>
+<text x="445" y="70" class="h" text-anchor="middle">Little effect or increase</text>
+<text x="330" y="104" class="s">Most small frogs</text><text x="330" y="128" class="s">Toad-tolerant predators</text><text x="330" y="152" class="s">Prey of affected goannas</text><text x="330" y="176" class="s">(e.g. some small lizards)</text>
+</svg>`}
+],
+terms:[
+['Parotoid gland','A large skin gland behind the eye of toads that secretes toxins.'],
+['Bufadienolides','Steroid toxins in toad skin that inhibit the sodium–potassium pump.'],
+['Cardiac glycosides','Compounds that act on the heart by inhibiting the sodium–potassium pump.'],
+['Sodium–potassium pump','A membrane enzyme (Na+/K+-ATPase) that pumps three sodium ions out and two potassium ions into a cell.'],
+['Seat patch','A specialised area of skin on a frog\'s or toad\'s belly that absorbs water.'],
+['Enemy release','The success of an introduced species because it has escaped its natural predators, parasites and diseases.'],
+['Conditioned taste aversion','Learned avoidance of a food after it has been associated with illness.']
+],
+quiz:[
+{q:'What do bufadienolides inhibit?',o:['Sodium channels','The sodium–potassium pump','Acetylcholinesterase','Calcium channels'],a:1,e:'Na+/K+-ATPase, disrupting heart rhythm.'},
+{q:'Which native animals suffer most from cane toads?',o:['Small insects','Predators that eat toads and lack resistance','Plants','Birds of prey only'],a:1,e:'Quolls, goannas and some snakes (Shine 2010).'},
+{q:'What is conditioned taste aversion?',o:['A toxin','Learned avoidance of a food linked to illness','A toad behaviour','A type of camouflage'],a:1,e:'Used to train northern quolls (O\'Donnell et al. 2010).'},
+{q:'What does the seat patch do?',o:['Produces toxin','Absorbs water from damp ground','Senses vibration','Attracts mates'],a:1,e:'A vascularised belly skin area.'}
+],
+refs:[
+'Shine, R. (2010). The ecological impact of invasive cane toads (<i>Bufo marinus</i>) in Australia. <i>Quarterly Review of Biology</i> 85: 253–291.',
+'O\'Donnell, S., Webb, J.K. &amp; Shine, R. (2010). Conditioned taste aversion enhances the survival of an endangered predator imperilled by a toxic invader. <i>Journal of Applied Ecology</i> 47: 558–565.',
+'Department of the Environment (2011). <i>Threat abatement plan for the biological effects, including lethal toxic ingestion, caused by cane toads</i>. Commonwealth of Australia.'
+]
+});
+
+</script>
+<script>/* s37-wedge-tailed-eagle.js */
+SPECIES.push({
+id:'wedge-tailed-eagle',name:'Wedge-tailed eagle',sci:'Aquila audax',group:'Birds',family:'Accipitridae',
+iucn:'Least Concern',epbc:'Endangered (Tasmanian subspecies)',
+tagline:'Australia\'s largest bird of prey, with some of the sharpest eyes ever measured and wings built for soaring.',
+summary:'The wedge-tailed eagle is found across mainland Australia, Tasmania and southern New Guinea. With a wingspan of up to about 2.3 m and a long, diamond-shaped tail, it soars for hours on rising air while searching for prey and carrion. It hunts rabbits, wallabies, birds and reptiles, and pairs may cooperate. Its vision is the most studied of any eagle.',
+stats:[['Wingspan','up to ~2.3 m'],['Mass','~3–5 kg (females larger)'],['Clutch','usually 2 eggs'],['Visual acuity','~2× human or more']],
+range:[[[113.5,-22],[114.5,-26],[115,-31.5],[115.3,-34.3],[118,-35],[123,-33.8],[129,-31.6],[134,-32.6],[138,-35.5],[140.5,-38],[144,-38.4],[146.5,-39],[150,-37.4],[151,-33.6],[153.5,-28.5],[153,-25],[150.5,-22],[147,-19],[145.4,-15],[143.5,-10.8],[141.6,-12.6],[141.3,-17],[139,-17.4],[136,-15],[136.8,-12],[132,-11.3],[129.5,-14.7],[126.5,-14],[122.5,-17],[120,-19.8],[117,-20.6]],[[144.6,-40.7],[148.3,-40.8],[148.2,-43.2],[146,-43.6],[144.7,-41.5]]],
+sections:[
+{h:'Exceptional eyesight',figs:['eye'],html:`
+<p>Reymond (1985) trained wedge-tailed eagles to choose between patterns of fine stripes and measured their <span class="key">visual acuity</span>, combined with optical and anatomical study of the eye. The eagles resolved much finer detail than humans, at least about twice as fine, among the highest acuity measured in any animal.</p>
+<p>Several features explain this. The eye is very large relative to the head, giving a long focal length and a large image on the retina. In the <span class="key">fovea</span>, a pit in the retina, cone photoreceptors are packed extremely densely. The central fovea of eagles is deep and steep-sided, which may magnify the image locally. Eagles also have a second, shallower temporal fovea used for looking forward with both eyes, so they have two areas of sharp vision in each eye.</p>`},
+{h:'Built for soaring',figs:['soar'],html:`
+<p>Wedge-tails spend much of the day soaring with little flapping. They use <span class="key">thermals</span>, columns of warm rising air, circling to gain height and then gliding across country. Long, broad wings with a large area for the bird\'s weight (low <span class="key">wing loading</span>) let them climb in weak thermals and fly slowly. The primary feathers at the wingtip separate into "fingers" (<span class="key">slotted wingtips</span>), which reduces drag from wingtip vortices and improves control at low speed. The long, wedge-shaped tail aids steering and lift.</p>`},
+{h:'Hunting and feeding',html:`
+<p>Eagles kill with their feet. Strong, curved <span class="key">talons</span> grip and pierce prey; the hooked beak tears flesh. Wedge-tails take live prey up to the size of young kangaroos and also eat carrion, including road kills, which exposes them to collisions with vehicles. Pairs and family groups sometimes hunt cooperatively, with one bird flushing prey towards another.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Breeding and conservation',html:`
+<p>Pairs build large stick nests high in trees and may use the same nest for many years, adding to it each time. Usually two eggs are laid, but often only one chick survives. The Tasmanian subspecies is listed as Endangered because of nest disturbance from forestry, collisions with wind turbines and power lines, and persecution.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Large eyes with deep fovea',text:'Densely packed cones give very high visual acuity.'},
+{type:'Structural',title:'Two foveae per eye',text:'Separate areas for sideways and forward sharp vision.'},
+{type:'Structural',title:'Low wing loading',text:'Large wings allow soaring in weak thermals.'},
+{type:'Structural',title:'Slotted wingtips',text:'Separated primaries reduce drag and improve low-speed control.'},
+{type:'Behavioural',title:'Thermal soaring',text:'Gains height without flapping, saving energy.'},
+{type:'Structural',title:'Talons and hooked beak',text:'Grip, kill and dismember prey.'}
+],
+diagrams:[
+{id:'eye',title:'Inside an eagle\'s eye',cap:'A large eye with a deep central fovea and a shallow temporal fovea. Cone density is greatest in the foveae. Schematic cross-section, not to scale.',
+svg:`<svg viewBox="0 0 600 270" role="img" aria-label="Eagle eye diagram">
+<circle cx="260" cy="135" r="110" class="lnf"/>
+<ellipse cx="160" cy="135" rx="18" ry="40" class="blf"/>
+<path d="M370,135 m0,-30 q-14,30 0,60" fill="none" stroke="#ffa24a" stroke-width="3"/>
+<path d="M340,212 q8,-10 16,0" fill="none" stroke="#3ef0c8" stroke-width="3"/>
+<line class="dim" x1="178" y1="135" x2="362" y2="135"/>
+<text x="90" y="60" class="b">Lens</text><path class="ac" d="M110,66 L156,104" stroke="#7fb8ff"/>
+<text x="400" y="110" class="o">Deep central fovea</text><text x="400" y="128" class="s">highest cone density</text>
+<text x="380" y="236" class="a">Shallow temporal fovea</text><text x="380" y="254" class="s">forward, binocular view</text>
+</svg>`},
+{id:'soar',title:'Thermal soaring',cap:'The eagle circles inside a thermal to gain height, then glides to the next thermal, covering long distances with little flapping. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Thermal soaring">
+<rect x="0" y="230" width="600" height="30" class="dim"/>
+${[100,400].map(x=>`<path d="M${x-30},228 C${x-40},160 ${x+40},100 ${x+10},30" fill="none" stroke="#ffa24a" stroke-dasharray="4 4"/><path d="M${x+30},228 C${x+40},160 ${x-30},100 ${x-10},30" fill="none" stroke="#ffa24a" stroke-dasharray="4 4"/>`).join('')}
+<path d="M100,200 c40,-10 40,-30 0,-30 c-40,0 -40,-20 0,-30 c40,-10 40,-30 0,-30 c-30,0 -30,-20 0,-30" class="ac" fill="none"/>
+<path d="M100,80 L400,200" class="ac" fill="none" stroke-dasharray="7 5"/>
+<text x="20" y="252" class="o">Warm ground</text><text x="150" y="40" class="o">Thermal: rising warm air</text>
+<text x="250" y="120" class="a">Glide to next thermal</text>
+</svg>`}
+],
+terms:[
+['Visual acuity','The ability to resolve fine detail, often measured as the finest stripe pattern that can be distinguished.'],
+['Fovea','A pit in the retina with tightly packed cone photoreceptors, giving the sharpest vision.'],
+['Thermals','Columns of rising warm air over sun-heated ground.'],
+['Wing loading','Body weight divided by wing area; low wing loading allows slow flight and soaring.'],
+['Slotted wingtips','Separated primary feathers at the wingtip that reduce induced drag.'],
+['Talons','The strong, curved claws of birds of prey.']
+],
+quiz:[
+{q:'What gives eagles their high visual acuity?',o:['Small eyes','Large eyes and densely packed cones in a deep fovea','Many rods','A third eye'],a:1,e:'Reymond (1985).'},
+{q:'How many foveae does an eagle have in each eye?',o:['None','One','Two','Four'],a:2,e:'A deep central fovea and a shallow temporal fovea.'},
+{q:'What allows eagles to soar in weak thermals?',o:['High wing loading','Low wing loading','Short wings','Heavy bones'],a:1,e:'Large wing area relative to weight.'},
+{q:'Which subspecies is listed as Endangered?',o:['Western Australian','Tasmanian','Northern Territory','Queensland'],a:1,e:'Aquila audax fleayi.'}
+],
+refs:[
+'Reymond, L. (1985). Spatial visual acuity of the eagle <i>Aquila audax</i>: a behavioural, optical and anatomical investigation. <i>Vision Research</i> 25: 1477–1491.',
+'Marchant, S. &amp; Higgins, P.J. (eds) (1993). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 2: Raptors to Lapwings. Oxford University Press.',
+'Department of Climate Change, Energy, the Environment and Water. <i>Aquila audax fleayi</i> in the Species Profile and Threats Database (SPRAT).'
+]
+});
+
+</script>
+<script>/* s38-tawny-frogmouth.js */
+SPECIES.push({
+id:'tawny-frogmouth',name:'Tawny frogmouth',sci:'Podargus strigoides',group:'Birds',family:'Podargidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A night bird that freezes into a broken branch by day and drops its body temperature on cold winter nights.',
+summary:'The tawny frogmouth is a widespread nocturnal bird found across almost all of Australia, in forests, woodlands and suburbs. Often mistaken for an owl, it is not closely related to owls. It catches prey with a huge, wide beak rather than with its feet, is a master of camouflage, and is one of the few birds known to use torpor.',
+stats:[['Length','~35–50 cm'],['Mass','~300–600 g'],['Clutch','2–3 eggs'],['Torpor Tb','down to ~29 °C']],
+range:[[[113.5,-22],[114.5,-26],[115,-31.5],[115.3,-34.3],[118,-35],[123,-33.8],[129,-31.6],[134,-32.6],[138,-35.5],[140.5,-38],[144,-38.4],[146.5,-39],[150,-37.4],[151,-33.6],[153.5,-28.5],[153,-25],[150.5,-22],[147,-19],[145.4,-15],[143.5,-10.8],[141.6,-12.6],[141.3,-17],[139,-17.4],[136,-15],[136.8,-12],[132,-11.3],[129.5,-14.7],[126.5,-14],[122.5,-17],[120,-19.8],[117,-20.6]],[[144.6,-40.7],[148.3,-40.8],[148.2,-43.2],[146,-43.6],[144.7,-41.5]]],
+sections:[
+{h:'Hiding in plain sight',figs:['pose'],html:`
+<p>By day, frogmouths roost on branches in the open. When disturbed, they adopt a <span class="key">cryptic posture</span>: they stretch upward, point the beak to the sky, flatten their feathers, narrow their eyes to slits and stay perfectly still. Mottled grey and brown plumage streaked like bark completes the disguise, so the bird looks like a broken branch stub. This is another example of <span class="key">masquerade</span>.</p>`},
+{h:'A wide-mouthed hunter',html:`
+<p>Frogmouths are sit-and-wait predators. They perch low and watch for insects, spiders, worms, snails, frogs and small mammals on the ground, then drop down and seize them with the broad, hooked beak. Unlike owls, they do not catch prey with their feet, which are relatively weak. Bristle-like feathers around the beak may protect the eyes and help sense prey.</p>`},
+{h:'Torpor in a large bird',figs:['torpor'],html:`
+<p>Torpor is common in small mammals and some small birds, but was thought unusual in birds as large as 500 g. Körtner, Brigham and Geiser (2000) used temperature transmitters on free-living tawny frogmouths in winter in the New England Tablelands of New South Wales. On cold nights, birds often allowed body temperature to fall from a normal 38–40 °C to as low as about 29 °C, in bouts lasting about seven hours at night, followed by shorter bouts around dawn. The birds often rewarmed partly by basking in the morning sun.</p>
+<p>Because insects are scarce on cold winter nights, lowering metabolic rate saves substantial energy. The study changed views on how widespread <span class="key">daily torpor</span> is among birds.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Breeding',html:`
+<p>Frogmouth pairs often stay together for years and defend a territory. They build a flimsy platform of sticks in a tree fork and both parents share incubation and care of the chicks; males often incubate by day.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Cryptic branch posture',text:'Stretches, points beak up and freezes to resemble a broken branch.'},
+{type:'Structural',title:'Bark-patterned plumage',text:'Mottled grey and brown feathers blend with tree bark.'},
+{type:'Structural',title:'Wide, hooked beak',text:'Seizes ground prey in a pounce.'},
+{type:'Physiological',title:'Daily torpor',text:'Body temperature drops to about 29 °C on cold winter nights.'},
+{type:'Behavioural',title:'Sun basking',text:'Uses the morning sun to help rewarm after torpor.'},
+{type:'Behavioural',title:'Sit-and-wait hunting',text:'Watches from a low perch and drops onto prey.'}
+],
+diagrams:[
+{id:'pose',title:'Resting versus cryptic posture',cap:'Left: relaxed roosting posture. Right: when alarmed, the frogmouth stretches upward with its beak pointing skyward and freezes, resembling a broken branch. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Frogmouth cryptic posture">
+<line class="ln" x1="40" y1="210" x2="260" y2="210" stroke-width="8"/><line class="ln" x1="340" y1="210" x2="560" y2="210" stroke-width="8"/>
+<ellipse cx="150" cy="160" rx="42" ry="48" class="ocf"/><circle cx="150" cy="108" r="28" class="ocf"/><path d="M178,112 L196,118 L178,124 Z" class="lnf"/>
+<path d="M450,206 C420,160 430,80 445,40 L455,40 C470,80 480,160 450,206 Z" class="ocf"/><path d="M445,40 L450,18 L455,40 Z" class="lnf"/>
+<line x1="440" y1="66" x2="448" y2="66" stroke="#fff" stroke-width="1.5"/>
+<text x="150" y="240" class="s" text-anchor="middle">Relaxed roost</text><text x="450" y="240" class="o" text-anchor="middle">Alarmed: "broken branch"</text>
+<text x="490" y="60" class="s">eyes narrowed</text><text x="490" y="30" class="s">beak skyward</text>
+</svg>`},
+{id:'torpor',title:'A winter night in torpor',cap:'Body temperature of a free-living tawny frogmouth on a cold winter night (schematic): a long night bout of torpor and a shorter dawn bout, with passive rewarming in the sun. Based on Körtner et al. (2000).',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Frogmouth torpor curve">
+<line class="ln" x1="60" y1="210" x2="560" y2="210"/><line class="ln" x1="60" y1="30" x2="60" y2="210"/>
+<path d="M60,60 L120,62 C150,70 170,160 200,165 L330,168 C350,165 360,70 380,66 L400,66 C420,72 430,130 450,132 L480,130 C500,120 510,70 530,62 L560,60" class="ac" fill="none" stroke-width="3"/>
+<text x="70" y="50" class="a">~38 °C</text><text x="265" y="190" class="o" text-anchor="middle">Night torpor ~7 h, ~29 °C</text>
+<text x="465" y="152" class="o" text-anchor="middle">Dawn bout</text>
+<text x="60" y="234" class="s">Dusk</text><text x="380" y="234" class="s" text-anchor="middle">Dawn</text><text x="560" y="234" class="s" text-anchor="end">Midday</text>
+</svg>`}
+],
+terms:[
+['Cryptic posture','A body position that enhances camouflage.'],
+['Daily torpor','Torpor lasting less than a day, usually a few hours, with daily foraging in between.']
+],
+quiz:[
+{q:'How does a frogmouth avoid detection by day?',o:['Hides in a burrow','Freezes in a branch-like posture','Flies away','Changes colour'],a:1,e:'Cryptic posture and masquerade.'},
+{q:'How does a frogmouth catch prey?',o:['With its talons','With its wide beak after dropping from a perch','By hawking insects at height','By filter feeding'],a:1,e:'Unlike owls, it does not use its feet.'},
+{q:'How low did frogmouth body temperature fall during winter torpor?',o:['~10 °C','~20 °C','~29 °C','~36 °C'],a:2,e:'Körtner et al. (2000).'},
+{q:'Why was this torpor study important?',o:['Torpor was thought unusual in birds this large','It found frogmouths hibernate for months','It showed frogmouths migrate','It showed they are owls'],a:0,e:'It showed daily torpor in a ~500 g bird.'}
+],
+refs:[
+'Körtner, G., Brigham, R.M. &amp; Geiser, F. (2000). Winter torpor in a large bird. <i>Nature</i> 407: 318.',
+'Higgins, P.J. (ed.) (1999). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 4: Parrots to Dollarbird. Oxford University Press.'
+]
+});
+
+</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
