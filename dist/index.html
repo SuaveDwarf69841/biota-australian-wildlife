@@ -5500,6 +5500,407 @@ refs:[
 });
 
 </script>
+<script>/* s69-satin-bowerbird.js */
+SPECIES.push({
+id:'satin-bowerbird',name:'Satin bowerbird',sci:'Ptilonorhynchus violaceus',group:'Birds',family:'Ptilonorhynchidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A bird that courts with architecture, decorating a stick avenue with blue treasures.',
+summary:'Male satin bowerbirds build a bower: two parallel walls of sticks forming an avenue, with a display court decorated with blue and yellow objects such as feathers, flowers, berries and, today, bottle caps and straws. Females visit several bowers, inspect them and watch the male\'s display before choosing a mate. The bower is not a nest; females build nests and raise the young alone. Gerald Borgia\'s experiments made this one of the classic study systems for female choice.',
+stats:[['Length','~27–33 cm'],['Adult male colour','glossy blue-black'],['Bower type','avenue'],['Male plumage maturity','~7 years']],
+range:[[[145.1,-16.6],[145.7,-16.8],[145.9,-17.6],[145.4,-17.9],[145.0,-17.3]],[[150.5,-24.5],[153.2,-26],[153.6,-28.5],[152.8,-32],[151,-34.5],[150,-37],[147.5,-37.9],[145.5,-38.2],[145.5,-37],[148.5,-35.5],[149.8,-32],[151,-28]]],
+sections:[
+{h:'A bower is a display stage',figs:['bower'],html:`
+<p>The bower is a <span class="key">courtship structure</span>, not a nest. The male weaves two walls of thin sticks into the ground and arranges decorations on a platform at one end. He may paint the inner walls with a mix of chewed plant material and saliva. Satin bowerbirds strongly prefer blue objects, which contrast with the forest floor, along with some yellow items.</p>
+<p>Borgia (1985) showed that males with better-built bowers and more decorations achieved more matings. When decorations were experimentally removed, mating success changed, showing that females use decorations as cues. This is a powerful case of <span class="key">sexual selection</span> by female choice.</p>`},
+{h:'Display and choice',figs:['choice'],html:`
+<p>When a female enters the avenue, the male performs a vigorous display on the court: puffing feathers, buzzing and mimicking calls of other birds while holding a decoration. Females typically visit several bowers before choosing. Experiments with robotic females showed that males adjust display intensity to female responses, toning down when females appear startled.</p>
+<p>Males also steal decorations from rivals and sometimes wreck their bowers. Decorations are therefore a costly signal that a male can defend his court.</p>`},
+{h:'Delayed plumage',html:`
+<p>Young males are green like females and do not acquire glossy blue-black plumage until about seven years of age. Green young males still build practice bowers and visit those of older males. This <span class="key">delayed plumage maturation</span> may reduce aggression from adult males while young birds learn building and display skills.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Bower building',text:'Males construct stick avenues as display stages.'},
+{type:'Behavioural',title:'Blue decorations',text:'Collected objects signal male quality to females.'},
+{type:'Behavioural',title:'Vocal mimicry in display',text:'Copies calls of other species during courtship.'},
+{type:'Behavioural',title:'Adjustable display intensity',text:'Males respond to female signals of alarm.'},
+{type:'Structural',title:'Glossy male plumage',text:'Blue-black feathers reflect ultraviolet and blue light.'},
+{type:'Physiological',title:'Delayed plumage maturation',text:'Young males stay green for years.'}
+],
+diagrams:[
+{id:'bower',title:'Anatomy of an avenue bower',cap:'Two parallel stick walls form the avenue; the male displays on the decorated court at the entrance while the female watches from inside. Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Satin bowerbird bower">
+${Array.from({length:10},(_,i)=>`<path class="oc" d="M${200+i*8},180 L${190+i*8},70"/><path class="oc" d="M${200+i*8},180 L${210+i*8},70"/>`).join('')}
+<path class="ln" d="M190,180 L290,180" stroke-dasharray="3 3"/>
+<ellipse cx="400" cy="185" rx="110" ry="25" class="lnf"/>
+${[0,1,2,3,4,5,6].map(i=>`<circle cx="${320+i*26}" cy="${180+(i%2)*10}" r="6" fill="#3d7bff"/>`).join('')}
+<circle cx="370" cy="175" r="5" fill="#ffd84a"/>
+<text x="240" y="55" class="o" text-anchor="middle">Stick walls (avenue)</text>
+<text x="400" y="140" class="b" text-anchor="middle">Decorated court</text>
+<text x="240" y="215" class="s" text-anchor="middle">Female watches inside</text>
+</svg>`},
+{id:'choice',title:'How a female chooses',cap:'Females visit several bowers, judge bower and decorations, then watch displays before mating with one male. After Borgia (1985). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Female choice sequence">
+<defs><marker id="sba" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="70" width="160" height="56" rx="10" class="lnf"/><text x="100" y="103" class="s" text-anchor="middle">Visit several bowers</text>
+<rect x="220" y="70" width="160" height="56" rx="10" class="blf"/><text x="300" y="103" class="b" text-anchor="middle">Inspect decorations</text>
+<rect x="420" y="70" width="160" height="56" rx="10" class="acf"/><text x="500" y="103" class="a" text-anchor="middle">Watch display, mate</text>
+<path class="ac" d="M182,98 L216,98" marker-end="url(#sba)"/><path class="ac" d="M382,98 L416,98" marker-end="url(#sba)"/>
+<text x="300" y="180" class="s" text-anchor="middle">Female then nests and raises young alone</text>
+</svg>`}
+],
+terms:[
+['Courtship structure','Something built by an animal, such as a bower, that is used to attract mates rather than to raise young.'],
+['Delayed plumage maturation','Retention of female-like or juvenile plumage by young males for one or more breeding seasons.']
+],
+quiz:[
+{q:'What is a bower used for?',o:['Nesting','Courtship display','Food storage','Roosting'],a:1,e:'Females nest elsewhere.'},
+{q:'Which colour do satin bowerbirds prefer for decorations?',o:['Red','Blue','White','Green'],a:1,e:'Blue contrasts with the forest floor.'},
+{q:'What did Borgia (1985) find?',o:['Decorations had no effect','Better bowers and more decorations meant more matings','Females chose by song only','Males share bowers'],a:1,e:'A classic case of female choice.'}
+],
+refs:[
+'Borgia, G. (1985). Bower quality, number of decorations and mating success of male satin bowerbirds (<i>Ptilonorhynchus violaceus</i>): an experimental analysis. <i>Animal Behaviour</i> 33: 266–271.',
+'Patricelli, G.L., Uy, J.A.C., Walsh, G. &amp; Borgia, G. (2002). Male displays adjusted to female\'s response. <i>Nature</i> 415: 279–280.',
+'Frith, C.B. &amp; Frith, D.W. (2004). <i>The Bowerbirds</i>. Oxford University Press, Oxford.'
+]
+});
+
+</script>
+<script>/* s70-green-turtle.js */
+SPECIES.push({
+id:'green-turtle',name:'Green sea turtle',sci:'Chelonia mydas',group:'Reptiles',family:'Cheloniidae',
+iucn:'Endangered',epbc:'Vulnerable',
+tagline:'A seagrass-grazing turtle whose nests decide the sex of its hatchlings by sand temperature.',
+summary:'Green turtles live in tropical and subtropical seas worldwide, and Australia hosts some of the largest breeding populations, including Raine Island on the northern Great Barrier Reef. Adults graze seagrass and algae, migrate hundreds to thousands of kilometres between feeding and nesting areas, and return to nest on beaches in the region where they hatched. The temperature of the sand determines the sex of the hatchlings, which makes the species highly sensitive to warming.',
+stats:[['Shell length','up to ~1.2 m'],['Mass','up to ~200 kg'],['Adult diet','seagrass and algae'],['Clutch','~100 eggs']],
+range:[],
+points:[[144.04,-11.6,'Raine Island'],[151.9,-23.44,'Heron Island'],[122.1,-16.85,'Lacepede Islands'],[113.7,-22.6,'Ningaloo']],
+sections:[
+{h:'Sand temperature sets sex',figs:['tsd'],html:`
+<p>Green turtles have <span class="key">temperature-dependent sex determination</span>. Eggs incubated below the <span class="key">pivotal temperature</span> (around 29 °C) produce mostly males, and those above it produce mostly females. Temperature acts during a sensitive window in the middle third of incubation.</p>
+<p>Jensen et al. (2018) used hormone and genetic methods to sex turtles foraging in the northern and southern Great Barrier Reef. Turtles from the cooler southern beaches had a moderate female bias, but over 99% of juvenile turtles from the warm northern beaches were female. Continued warming could leave some populations with too few males.</p>`},
+{h:'Grazing the seagrass meadows',html:`
+<p>Young green turtles drift in the open ocean and eat a mixed diet. As they grow, they settle in coastal waters and become <span class="key">herbivores</span>, grazing seagrass and algae. Their serrated jaw edges cut tough leaves, and microbes in the long hindgut ferment plant material. By cropping seagrass repeatedly, turtles keep meadows young and productive.</p>`},
+{h:'Long-distance navigators',figs:['migrate'],html:`
+<p>Adult females return every few years to nest in the region where they hatched, a behaviour called <span class="key">natal homing</span>. Experiments with other sea turtles indicate they use the Earth\'s magnetic field as a map. Females haul up beaches at night, dig a deep egg chamber with their hind flippers, lay about 100 eggs and return to the sea. Hatchlings emerge at night and orient toward the brighter sea horizon.</p>
+<p>Like other marine reptiles, green turtles remove excess salt using <span class="key">salt glands</span> near the eyes, which is why nesting turtles seem to cry.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Temperature-dependent sex',text:'Nest temperature sets hatchling sex.'},
+{type:'Structural',title:'Serrated jaws',text:'Cut seagrass and algae.'},
+{type:'Physiological',title:'Hindgut fermentation',text:'Microbes digest plant cell walls.'},
+{type:'Behavioural',title:'Natal homing',text:'Females return to their home region to nest.'},
+{type:'Physiological',title:'Salt glands',text:'Excrete excess salt near the eyes.'},
+{type:'Structural',title:'Flipper limbs',text:'Long front flippers for efficient long-distance swimming.'}
+],
+diagrams:[
+{id:'tsd',title:'Nest temperature and hatchling sex',cap:'Below the pivotal temperature (about 29 °C) mostly males hatch; above it mostly females. Schematic sigmoid curve.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Temperature-dependent sex determination">
+<path class="ln" d="M90,30 L90,190 L560,190"/>
+<text x="40" y="110" class="s" text-anchor="middle" transform="rotate(-90 40 110)">Proportion female</text>
+<path class="ac" d="M100,180 C280,180 260,40 520,40" stroke-width="3"/>
+<path class="ln" d="M300,30 L300,190" stroke-dasharray="4 4"/>
+<text x="300" y="212" class="s" text-anchor="middle">Pivotal ~29 °C</text>
+<text x="150" y="160" class="b" text-anchor="middle">Mostly male</text>
+<text x="460" y="70" class="o" text-anchor="middle">Mostly female</text>
+<text x="110" y="212" class="s">Cooler</text><text x="520" y="212" class="s" text-anchor="end">Warmer</text>
+</svg>`},
+{id:'migrate',title:'Feeding grounds to nesting beach',cap:'Adults feed on seagrass meadows, migrate to breed near their natal beach, nest, and return. Hatchlings drift offshore for years before settling in coastal feeding grounds. Schematic.',
+svg:`<svg viewBox="0 0 600 230" role="img" aria-label="Green turtle life cycle">
+<defs><marker id="gtm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="30" width="170" height="54" rx="10" class="acf"/><text x="105" y="62" class="a" text-anchor="middle">Seagrass feeding</text>
+<rect x="410" y="30" width="170" height="54" rx="10" class="ocf"/><text x="495" y="62" class="o" text-anchor="middle">Nesting beach</text>
+<rect x="215" y="150" width="170" height="54" rx="10" class="blf"/><text x="300" y="182" class="b" text-anchor="middle">Open-ocean juveniles</text>
+<path class="ac" d="M192,50 L406,50" marker-end="url(#gtm)"/><text x="300" y="40" class="s" text-anchor="middle">Breeding migration</text>
+<path class="ac" d="M406,66 L192,66" marker-end="url(#gtm)"/>
+<path class="ac" d="M480,86 L380,148" marker-end="url(#gtm)"/><path class="ac" d="M220,148 L120,86" marker-end="url(#gtm)"/>
+<text x="470" y="130" class="s">Hatchlings</text>
+</svg>`}
+],
+terms:[
+['Temperature-dependent sex determination','A system in which the incubation temperature of an egg determines the sex of the offspring.'],
+['Pivotal temperature','The constant incubation temperature that produces an equal ratio of male and female hatchlings.'],
+['Herbivores','Animals that feed mainly on plants or algae.'],
+['Natal homing','Returning to breed in the place or region where an animal was born or hatched.']
+],
+quiz:[
+{q:'Warm nests produce mostly',o:['Males','Females','Equal sexes','No hatchlings'],a:1,e:'Above the pivotal temperature.'},
+{q:'What did Jensen et al. (2018) find for northern GBR juveniles?',o:['Mostly male','Over 99% female','50:50','No juveniles'],a:1,e:'Linked to warm nesting beaches.'},
+{q:'What do adult green turtles mainly eat?',o:['Jellyfish','Seagrass and algae','Fish','Sponges'],a:1,e:'They are herbivores as adults.'},
+{q:'Why do nesting turtles appear to cry?',o:['Pain','Salt glands excrete salt','Sand in eyes only','Cooling'],a:1,e:'Salt glands near the eyes.'}
+],
+refs:[
+'Jensen, M.P., Allen, C.D., Eguchi, T. et al. (2018). Environmental warming and feminization of one of the largest sea turtle populations in the world. <i>Current Biology</i> 28: 154–159.',
+'Limpus, C.J. (2008). <i>A Biological Review of Australian Marine Turtles. 2. Green Turtle Chelonia mydas</i>. Queensland Environmental Protection Agency, Brisbane.'
+]
+});
+
+</script>
+<script>/* s71-northern-quoll.js */
+SPECIES.push({
+id:'northern-quoll',name:'Northern quoll',sci:'Dasyurus hallucatus',group:'Marsupials',family:'Dasyuridae',
+iucn:'Endangered',epbc:'Endangered',
+tagline:'A spotted marsupial hunter whose males breed once and die, now taught by scientists to refuse cane toads.',
+summary:'The northern quoll is the smallest of Australia\'s four quolls, a cat-sized carnivorous marsupial of rocky country and savanna across northern Australia. It eats insects, small vertebrates, fruit and nectar. Males live hard and fast: after a frantic first breeding season almost all of them die. The arrival of poisonous cane toads caused local extinctions, and experiments showed that quolls can be trained to avoid toads.',
+stats:[['Mass','~300–900 g'],['Male lifespan','~1 year'],['Female lifespan','~2–3 years'],['Litter','up to 8 young']],
+range:[[[116.5,-20.5],[119.5,-20.3],[120,-22],[117,-22.5]],[[123.5,-16.5],[126,-14.5],[128.5,-15],[128,-17.5],[125,-18]],[[130.5,-12.3],[134,-12],[135,-13.5],[132.5,-15],[130.5,-14]],[[143.5,-14],[145.4,-15],[146.5,-19],[149,-21.5],[151.5,-24.5],[150,-25.5],[146.5,-22],[144.5,-18.5]]],
+sections:[
+{h:'Breed once, then die',figs:['semel'],html:`
+<p>Oakwood, Bradley &amp; Cockburn (2001) followed a wild population in the Northern Territory. After the single, intense mating season, nearly all males died, with weight loss, anaemia and parasite loads typical of severe stress. Males are therefore <span class="key">semelparous</span>, while females can survive to breed in a second or third year. Northern quolls are the largest mammal known to show male die-off.</p>
+<p>Investing everything in one season makes sense when food is seasonal and male survival to a second year is unlikely anyway. Each male\'s best strategy is to mate with as many females as possible in his single chance.</p>`},
+{h:'Teaching quolls to avoid toads',figs:['cta'],html:`
+<p>Quolls attack cane toads as they would native frogs and are killed by the toads\' toxins. O\'Donnell, Webb &amp; Shine (2010) fed young quolls a dead toad laced with a nausea-inducing chemical. The quolls formed a <span class="key">conditioned taste aversion</span> and then avoided live toads. After release, toad-smart quolls survived much better: daily survival was 0.88 versus 0.58 for males and 0.94 versus 0.84 for females.</p>`},
+{h:'A generalist hunter',html:`
+<p>Northern quolls are mainly nocturnal and den in rock crevices and tree hollows. They have sharp teeth, strong jaws and a broad, mixed diet, which lets them use whatever food the season provides. Rough pads on the feet help them climb rocks and trees.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Male semelparity',text:'Males invest everything in one breeding season.'},
+{type:'Behavioural',title:'Learned toad avoidance',text:'Conditioned taste aversion protects trained quolls.'},
+{type:'Structural',title:'Carnivore dentition',text:'Sharp teeth for a mixed animal diet.'},
+{type:'Structural',title:'Ridged foot pads',text:'Grip rocks and tree trunks.'},
+{type:'Behavioural',title:'Rock-den use',text:'Shelters in crevices by day.'},
+{type:'Behavioural',title:'Generalist diet',text:'Eats insects, vertebrates, fruit and nectar.'}
+],
+diagrams:[
+{id:'semel',title:'Male die-off after breeding',cap:'Males and females are present through the first breeding season; afterwards nearly all males die while many females survive to breed again. After Oakwood, Bradley &amp; Cockburn (2001). Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Survival of male and female quolls">
+<path class="ln" d="M90,30 L90,190 L560,190"/>
+<text x="40" y="110" class="s" text-anchor="middle" transform="rotate(-90 40 110)">Animals alive</text>
+<path class="bl" d="M100,50 L300,60 L340,180 L540,186" stroke-width="3"/>
+<path class="oc" d="M100,60 L300,75 L360,110 L540,140" stroke-width="3"/>
+<rect x="250" y="30" width="80" height="160" fill="var(--ac)" opacity=".1"/>
+<text x="290" y="24" class="a" text-anchor="middle">Mating season</text>
+<text x="545" y="180" class="b" text-anchor="end">Males</text><text x="545" y="120" class="o" text-anchor="end">Females</text>
+<text x="325" y="212" class="s" text-anchor="middle">Time (first year to second year)</text>
+</svg>`},
+{id:'cta',title:'Toad-smart versus naive quolls',cap:'Mean daily apparent survival after release for quolls trained to avoid toads compared with untrained quolls. Data from O\'Donnell, Webb &amp; Shine (2010).',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Survival bar chart">
+<path class="ln" d="M90,30 L90,190 L560,190"/>
+<rect x="120" y="40" width="60" height="150" class="acf"/><rect x="190" y="56" width="60" height="134" class="lnf"/>
+<rect x="340" y="49" width="60" height="141" class="acf"/><rect x="410" y="103" width="60" height="87" class="lnf"/>
+<text x="150" y="34" class="a" text-anchor="middle">0.94</text><text x="220" y="50" class="s" text-anchor="middle">0.84</text>
+<text x="370" y="43" class="a" text-anchor="middle">0.88</text><text x="440" y="97" class="s" text-anchor="middle">0.58</text>
+<text x="185" y="212" class="s" text-anchor="middle">Females</text><text x="405" y="212" class="s" text-anchor="middle">Males</text>
+<rect x="490" y="40" width="14" height="14" class="acf"/><text x="510" y="52" class="a">Trained</text>
+<rect x="490" y="64" width="14" height="14" class="lnf"/><text x="510" y="76" class="s">Naive</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'What happens to most male northern quolls after their first breeding season?',o:['They migrate','They die','They hibernate','They become female'],a:1,e:'Male semelparity.'},
+{q:'How were quolls taught to avoid toads?',o:['Electric fences','Eating a toad laced with a nausea-causing chemical','Watching other quolls','Toad-shaped toys'],a:1,e:'Conditioned taste aversion.'},
+{q:'What was the daily survival of naive males?',o:['0.94','0.84','0.58','0.99'],a:2,e:'Compared with 0.88 for trained males.'}
+],
+refs:[
+'Oakwood, M., Bradley, A.J. &amp; Cockburn, A. (2001). Semelparity in a large marsupial. <i>Proceedings of the Royal Society B</i> 268: 407–411.',
+'O\'Donnell, S., Webb, J.K. &amp; Shine, R. (2010). Conditioned taste aversion enhances the survival of an endangered predator imperilled by a toxic invader. <i>Journal of Applied Ecology</i> 47: 558–565.'
+]
+});
+
+</script>
+<script>/* s72-olive-sea-snake.js */
+SPECIES.push({
+id:'olive-sea-snake',name:'Olive sea snake',sci:'Aipysurus laevis',group:'Reptiles',family:'Elapidae',
+iucn:'Least Concern',epbc:'Listed marine species',
+tagline:'A reef-dwelling sea snake that breathes air, drinks rain and can sense light with its tail.',
+summary:'The olive sea snake is a large, venomous sea snake of coral reefs in northern Australia, from the Great Barrier Reef to the Timor Sea. It spends its whole life at sea, surfacing to breathe air, and gives birth to live young in the water. It hunts fish and fish eggs in reef crevices. Remarkably, its tail tip contains light-sensitive cells that let it detect whether its tail is exposed.',
+stats:[['Length','up to ~2 m'],['Birth','live young at sea'],['Dive time','often over an hour at rest'],['Diet','fish, fish eggs, prawns']],
+range:[],
+points:[[146.2,-17.5,'Great Barrier Reef'],[123,-12.3,'Ashmore Reef'],[113.7,-22.6,'Ningaloo']],
+sections:[
+{h:'Built for the sea',figs:['body'],html:`
+<p>Sea snakes are fully marine. The tail is flattened sideways into a paddle, the body is compressed for swimming, and valves close the nostrils underwater. A single elongated lung extends most of the body length, storing air and helping with buoyancy. Olive sea snakes can also take up some oxygen across the skin, a form of <span class="key">cutaneous respiration</span>, which helps extend dives.</p>
+<p>Sea snakes are <span class="key">viviparous</span>, so they never need to come ashore to lay eggs.</p>`},
+{h:'A tail that sees light',figs:['tail'],html:`
+<p>Divers noticed that olive sea snakes pulled their tails into crevices when lit. Zimmerman &amp; Heatwole (1990) showed experimentally that the tail responds to light even when the head is shaded. Crowe-Riddell et al. (2019) found that this <span class="key">cutaneous photoreception</span> depends on melanopsin, a light-sensitive protein in the skin. Hiding a visible tail tip while resting may reduce attacks from predators.</p>`},
+{h:'Fresh water in a salty world',html:`
+<p>Although they live in the sea, sea snakes become dehydrated if they drink only seawater. They drink fresh water from rain lenses that form on the sea surface during storms. Sublingual <span class="key">salt glands</span> under the tongue remove some excess salt.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Paddle tail',text:'A flattened tail drives swimming.'},
+{type:'Structural',title:'Valved nostrils',text:'Seal out water during dives.'},
+{type:'Physiological',title:'Cutaneous respiration',text:'Some oxygen uptake through the skin.'},
+{type:'Physiological',title:'Tail photoreception',text:'Light-sensitive skin on the tail tip.'},
+{type:'Physiological',title:'Live birth at sea',text:'No need to come ashore.'},
+{type:'Behavioural',title:'Drinking rainwater',text:'Uses freshwater surface layers after rain.'}
+],
+diagrams:[
+{id:'body',title:'Sea snake body plan',cap:'The paddle-shaped tail, laterally compressed body, valved nostrils and a long lung adapt sea snakes to marine life. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Sea snake body plan">
+<path class="ocf" d="M60,110 Q150,70 260,110 T460,110 L540,80 L560,140 L460,120 Q360,150 260,120 T60,120 Z"/>
+<path class="bl" d="M110,112 L430,112" stroke-width="5" opacity=".6"/>
+<circle cx="70" cy="110" r="4" fill="#000"/>
+<path class="ln" d="M60,105 L40,60"/><text x="20" y="50" class="s">Valved nostrils</text>
+<path class="ln" d="M270,112 L270,175"/><text x="270" y="192" class="b" text-anchor="middle">Long single lung</text>
+<path class="ln" d="M540,90 L510,45"/><text x="510" y="36" class="o" text-anchor="middle">Paddle tail</text>
+</svg>`},
+{id:'tail',title:'Light sensing in the tail',cap:'When light falls on the tail tip, melanopsin in the skin triggers a signal and the snake withdraws its tail. After Zimmerman &amp; Heatwole (1990) and Crowe-Riddell et al. (2019). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Tail photoreception">
+<defs><marker id="osa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="70" width="140" height="56" rx="10" class="lnf"/><text x="90" y="103" class="s" text-anchor="middle">Light on tail</text>
+<rect x="225" y="70" width="150" height="56" rx="10" class="acf"/><text x="300" y="103" class="a" text-anchor="middle">Melanopsin in skin</text>
+<rect x="440" y="70" width="140" height="56" rx="10" class="ocf"/><text x="510" y="103" class="o" text-anchor="middle">Tail withdrawn</text>
+<path class="ac" d="M162,98 L221,98" marker-end="url(#osa)"/><path class="ac" d="M377,98 L436,98" marker-end="url(#osa)"/>
+<text x="300" y="180" class="s" text-anchor="middle">Works even when the head is shaded</text>
+</svg>`}
+],
+terms:[
+['Cutaneous respiration','Gas exchange through the skin rather than only through lungs or gills.'],
+['Cutaneous photoreception','Detection of light by sensory cells in the skin rather than the eyes.']
+],
+quiz:[
+{q:'What did Zimmerman & Heatwole (1990) discover?',o:['Sea snakes are deaf','The tail can sense light','Sea snakes lay eggs','They breathe water'],a:1,e:'Cutaneous photoreception.'},
+{q:'Which protein underlies tail light sensing?',o:['Haemoglobin','Melanopsin','Keratin','Collagen'],a:1,e:'Crowe-Riddell et al. (2019).'},
+{q:'How do sea snakes get fresh water?',o:['From fish','From rain layers on the sea surface','They need none','From coral'],a:1,e:'They dehydrate on seawater alone.'}
+],
+refs:[
+'Zimmerman, K. &amp; Heatwole, H. (1990). Cutaneous photoreception: a new sensory mechanism for reptiles. <i>Copeia</i> 1990: 860–862.',
+'Crowe-Riddell, J.M., Simões, B.F., Partridge, J.C. et al. (2019). Phototactic tails: evolution and molecular basis of a novel sensory trait in sea snakes. <i>Molecular Ecology</i> 28: 2013–2028.',
+'Heatwole, H. (1999). <i>Sea Snakes</i>, 2nd edn. UNSW Press, Sydney.'
+]
+});
+
+</script>
+<script>/* s73-murray-cod.js */
+SPECIES.push({
+id:'murray-cod',name:'Murray cod',sci:'Maccullochella peelii',group:'Fish',family:'Percichthyidae',
+iucn:'Vulnerable',epbc:'Vulnerable',
+tagline:'Australia\'s largest freshwater fish, an ambush predator whose fathers guard the eggs.',
+summary:'Murray cod live in the rivers of the Murray–Darling Basin and can grow to over a metre long and live for decades. They are ambush predators that lurk near snags, logs and undercut banks and can swallow prey up to a large fraction of their own size. In spring, as water warms, pairs spawn in hollow logs or against hard surfaces, and the male guards the eggs until they hatch. River regulation, snag removal and overfishing reduced populations last century.',
+stats:[['Length','commonly ~0.5–1 m (record ~1.8 m)'],['Lifespan','up to ~48 years'],['Spawning','spring, water ~16–21 °C'],['Parental care','male guards eggs']],
+range:[[[146.5,-25.5],[150,-26.5],[151.5,-28.5],[150.5,-31.5],[149.5,-34],[148.5,-36],[146,-36.8],[143.5,-36.5],[140.5,-35],[139.3,-34],[141,-33.5],[143,-31.5],[144.5,-29],[145.5,-27]]],
+sections:[
+{h:'An ambush predator in the snags',figs:['ambush'],html:`
+<p>Murray cod have a huge mouth, a broad head and a stout body. They rest in cover such as fallen timber, known as <span class="key">snags</span>, and lunge at passing prey, sucking it in by rapidly expanding the mouth cavity. This <span class="key">suction feeding</span> works on fish, crayfish, frogs and even ducklings. Mottled green and cream colouring breaks up the outline in dappled, tannin-stained water.</p>
+<p>The <span class="key">lateral line</span> lets cod sense the movement of prey in murky water, and they defend favoured snags as home sites for years.</p>`},
+{h:'Spawning cued by warmth',figs:['spawn'],html:`
+<p>Koehn &amp; Harrington (2006) tracked spawning in south-eastern Australian rivers. Murray cod spawned each spring at a consistent time when water temperatures rose through the high teens, regardless of whether the river was in flood. Adhesive eggs are laid on a hard surface inside a hollow log or under a rock ledge.</p>
+<p>The male then guards and fans the eggs, keeping them oxygenated and free of sediment until they hatch, a form of <span class="key">paternal care</span>. Larvae drift downstream for some days before settling.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Recovering a river giant',html:`
+<p>Returning snags to rivers, providing fish passage past weirs, size and bag limits, and environmental flows timed to the spring spawning period all help Murray cod. Cold-water releases from the bottom of large dams can delay or prevent spawning downstream.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Large mouth',text:'Swallows big prey whole.'},
+{type:'Physiological',title:'Suction feeding',text:'Rapid mouth expansion draws prey in.'},
+{type:'Structural',title:'Mottled camouflage',text:'Hides the fish among snags.'},
+{type:'Structural',title:'Lateral line',text:'Detects prey movement in murky water.'},
+{type:'Behavioural',title:'Temperature-cued spawning',text:'Breeds as spring water warms.'},
+{type:'Behavioural',title:'Paternal egg guarding',text:'Males fan and protect eggs in hollows.'}
+],
+diagrams:[
+{id:'ambush',title:'Ambush from the snag',cap:'A cod waits in cover under a fallen log and lunges at passing prey, expanding its mouth to suck it in. Schematic.',
+svg:`<svg viewBox="0 0 600 230" role="img" aria-label="Murray cod ambush">
+<defs><marker id="mca" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<path class="oc" d="M40,60 L380,150" stroke-width="14"/>
+<path class="oc" d="M150,90 L120,40 M260,120 L290,60" stroke-width="5"/>
+<path class="acf" d="M160,170 Q230,130 320,160 L345,145 L345,185 L320,172 Q230,200 160,170 Z"/>
+<circle cx="180" cy="165" r="4" fill="#000"/>
+<path class="blf" d="M60,170 Q80,160 100,170 Q80,180 60,170 Z"/>
+<path class="ac" d="M150,170 L108,170" marker-end="url(#mca)"/>
+<text x="80" y="200" class="b" text-anchor="middle">Prey</text>
+<text x="250" y="212" class="a" text-anchor="middle">Murray cod in cover</text>
+<text x="430" y="150" class="o">Fallen log (snag)</text>
+</svg>`},
+{id:'spawn',title:'From spring warming to larvae',cap:'Rising spring water temperature cues spawning in hollow logs; the male guards the eggs; larvae then drift downstream. After Koehn &amp; Harrington (2006). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Murray cod spawning sequence">
+<defs><marker id="mcb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="10" y="70" width="135" height="56" rx="10" class="ocf"/><text x="77" y="103" class="o" text-anchor="middle">Water warms</text>
+<rect x="160" y="70" width="135" height="56" rx="10" class="acf"/><text x="227" y="103" class="a" text-anchor="middle">Spawn in log</text>
+<rect x="310" y="70" width="135" height="56" rx="10" class="blf"/><text x="377" y="103" class="b" text-anchor="middle">Male guards</text>
+<rect x="460" y="70" width="130" height="56" rx="10" class="lnf"/><text x="525" y="103" class="s" text-anchor="middle">Larvae drift</text>
+<path class="ac" d="M147,98 L156,98" marker-end="url(#mcb)"/><path class="ac" d="M297,98 L306,98" marker-end="url(#mcb)"/><path class="ac" d="M447,98 L456,98" marker-end="url(#mcb)"/>
+<text x="300" y="180" class="s" text-anchor="middle">Spring, roughly October to December</text>
+</svg>`}
+],
+terms:[
+['Snags','Fallen trees, branches and logs in a river, which provide habitat for fish.'],
+['Suction feeding','Capturing prey by rapidly expanding the mouth cavity so water and prey are drawn in.'],
+['Paternal care','Care of eggs or young provided by the father.']
+],
+quiz:[
+{q:'What cued Murray cod spawning in Koehn & Harrington (2006)?',o:['Floods only','Rising spring water temperature','Full moon','Autumn rains'],a:1,e:'Spawning occurred at a consistent time each spring.'},
+{q:'Who guards Murray cod eggs?',o:['The female','The male','Both','Neither'],a:1,e:'Paternal care.'},
+{q:'Why are snags important?',o:['Food for cod','Cover for ambush and spawning sites','They warm the water','They filter salt'],a:1,e:'Cod live and breed in them.'}
+],
+refs:[
+'Koehn, J.D. &amp; Harrington, D.J. (2006). Environmental conditions and timing for the spawning of Murray cod (<i>Maccullochella peelii peelii</i>) and the endangered trout cod (<i>M. macquariensis</i>) in southeastern Australian rivers. <i>River Research and Applications</i> 22: 327–342.',
+'Lintermans, M. (2007). <i>Fishes of the Murray–Darling Basin: An Introductory Guide</i>. Murray–Darling Basin Commission, Canberra.'
+]
+});
+
+</script>
+<script>/* s74-wollemi-pine.js */
+SPECIES.push({
+id:'wollemi-pine',name:'Wollemi pine',sci:'Wollemia nobilis',group:'Plants',family:'Araucariaceae',
+iucn:'Critically Endangered',epbc:'Critically Endangered',
+tagline:'A tall conifer unknown to science until 1994, surviving as fewer than 100 adult trees in one hidden canyon.',
+summary:'The Wollemi pine was discovered in 1994 by bushwalker David Noble in a deep, sheltered sandstone gorge in Wollemi National Park, north-west of Sydney. Fewer than 100 mature trees grow in the wild, at a site kept secret. Trees have dark, bubbly bark and unusual branches that each end in a cone. They resprout repeatedly from the base, and genetic studies found almost no variation among individuals. In 2019–2020 firefighters protected the grove from the Gospers Mountain fire.',
+stats:[['Height','up to ~40 m'],['Wild adults','fewer than 100'],['Discovered','1994'],['Genetic variation','extremely low']],
+range:[],
+points:[[150.5,-33.0,'Wollemi National Park (site secret)']],
+sections:[
+{h:'Life in a sheltered canyon',html:`
+<p>The trees grow on ledges and the floor of a narrow, steep-sided gorge. Moist, shaded, cool conditions and protection from frequent fire allow a <span class="key">rainforest refugium</span> to persist within otherwise dry, fire-prone eucalypt country. The surrounding sandstone soils are poor in nutrients.</p>`},
+{h:'Many stems from one base',figs:['coppice'],html:`
+<p>Wollemi pines regularly produce new trunks from buds at the base of the tree, a process called <span class="key">coppicing</span>. A single plant may carry dozens of stems of different ages. When one trunk dies, others replace it, so an individual can persist far longer than any single stem. This also gives the tree a way to recover after fire, rockfall or storm damage.</p>
+<p>Branches are unusual: each primary branch stops growing once it produces a cone at its tip, and then the whole branch is shed. This <span class="key">self-pruning</span> keeps the crown narrow in the confined gorge.</p>`},
+{h:'Almost no genetic variation',figs:['genetic'],html:`
+<p>Peakall et al. (2003) screened hundreds of DNA markers across the wild population and found virtually no variation between trees. Such low <span class="key">genetic diversity</span> means one disease could affect every tree in the same way. The introduced root-rot pathogen <i>Phytophthora cinnamomi</i> has been detected at the site, which is why access is strictly controlled. Thousands of cultivated trees now grow in botanic gardens and homes worldwide as an insurance population.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Multiple stems',text:'Coppicing produces many trunks from one base.'},
+{type:'Physiological',title:'Basal resprouting',text:'Recovers after damage from fire or rockfall.'},
+{type:'Structural',title:'Self-pruning branches',text:'Branches end in cones and are then shed.'},
+{type:'Structural',title:'Bubbly bark',text:'Distinctive spongy, nodular bark.'},
+{type:'Structural',title:'Two foliage forms',text:'Juvenile and adult leaves differ in arrangement on the shoot.'},
+{type:'Physiological',title:'Shade tolerance as seedlings',text:'Young plants grow slowly under the canopy.'}
+],
+diagrams:[
+{id:'coppice',title:'A multi-stemmed Wollemi pine',cap:'Several trunks of different ages arise from one base; new stems replace old ones, so the individual persists long after any one trunk dies. Schematic.',
+svg:`<svg viewBox="0 0 600 266" role="img" aria-label="Coppicing Wollemi pine">
+<path class="ln" d="M60,220 L540,220"/>
+<ellipse cx="300" cy="220" rx="60" ry="12" class="ocf"/>
+<path class="oc" d="M280,220 L270,30" stroke-width="10"/>
+<path class="oc" d="M305,220 L315,70" stroke-width="7"/>
+<path class="oc" d="M325,220 L345,140" stroke-width="4"/>
+<path class="oc" d="M260,220 L240,175" stroke-width="3"/>
+${[40,60,80,100,120].map(y=>`<path class="ac" d="M270,${y} l-40,15 M270,${y} l40,15"/>`).join('')}
+<text x="160" y="60" class="s" text-anchor="middle">Oldest trunk</text>
+<text x="420" y="140" class="s">Younger stems</text>
+<path class="ln" d="M350,145 L415,140"/>
+<text x="300" y="252" class="o" text-anchor="middle">Shared base</text>
+</svg>`},
+{id:'genetic',title:'Genetic variation compared',cap:'Most conifer populations show substantial genetic variation; the wild Wollemi pine population shows almost none. After Peakall et al. (2003). Schematic, not real data.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Genetic variation comparison">
+<path class="ln" d="M110,30 L110,180 L540,180"/>
+<rect x="170" y="50" width="100" height="130" class="acf"/><rect x="380" y="174" width="100" height="6" class="ocf"/>
+<text x="220" y="200" class="s" text-anchor="middle">Typical conifer</text><text x="430" y="200" class="o" text-anchor="middle">Wollemi pine</text>
+<text x="60" y="105" class="s" text-anchor="middle" transform="rotate(-90 60 105)">Variation</text>
+</svg>`}
+],
+terms:[
+['Rainforest refugium','A small sheltered area where rainforest plants persist within a drier, more fire-prone landscape.'],
+['Coppicing','Producing multiple new stems from the base of a tree.'],
+['Self-pruning','The natural shedding of branches by a plant.'],
+['Genetic diversity','The amount of variation in DNA among individuals of a species or population.']
+],
+quiz:[
+{q:'When was the Wollemi pine discovered?',o:['1788','1924','1994','2019'],a:2,e:'By David Noble.'},
+{q:'What is coppicing?',o:['Shedding cones','Growing many stems from the base','Climbing other trees','Seed dormancy'],a:1,e:'Allows the plant to persist and recover.'},
+{q:'Why is low genetic diversity a risk?',o:['Trees grow slowly','One disease could affect all trees alike','Trees cannot reproduce','Seeds cannot disperse'],a:1,e:'Peakall et al. (2003).'}
+],
+refs:[
+'Jones, W.G., Hill, K.D. &amp; Allen, J.M. (1995). <i>Wollemia nobilis</i>, a new living Australian genus and species in the Araucariaceae. <i>Telopea</i> 6: 173–176.',
+'Peakall, R., Ebert, D., Scott, L.J., Meagher, P.F. &amp; Offord, C.A. (2003). Comparative genetic study confirms exceptionally low genetic variation in the ancient and endangered relictual conifer, <i>Wollemia nobilis</i> (Araucariaceae). <i>Molecular Ecology</i> 12: 2331–2343.'
+]
+});
+
+</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
