@@ -4677,6 +4677,424 @@ refs:[
 });
 
 </script>
+<script>/* s57-galah.js */
+SPECIES.push({
+id:'galah',name:'Galah',sci:'Eolophus roseicapillus',group:'Birds',family:'Cacatuidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A pink-and-grey cockatoo that turned the farming of inland Australia into an expanding empire.',
+summary:'Galahs are medium-sized cockatoos found across almost all of mainland Australia. They feed mostly on the ground on seeds of grasses and herbs, nest in tree hollows, and form long-term pair bonds. Ian Rowley\'s long-term study in the Western Australian wheatbelt showed how their breeding, flocking and juvenile crèches fit a landscape of seasonal grain and scarce water. Clearing for wheat and the spread of stock watering points let galahs expand into regions where they were once rare.',
+stats:[['Length','~35 cm'],['Mass','~270–400 g'],['Clutch','usually 3–5 eggs'],['Diet','seeds, mostly from the ground']],
+range:[[[114,-22],[118,-20],[123,-17],[129,-15],[135,-14.5],[141,-16.5],[145,-15],[147.5,-19],[150.5,-24],[152.5,-28.5],[151.5,-33],[149.5,-37],[146,-38.8],[141,-38.3],[138,-35],[134,-32.8],[128,-31.8],[124,-33.8],[117.5,-35.2],[115,-33.8],[114.5,-28]]],
+sections:[
+{h:'Living off seeds in an open land',figs:['day'],html:`
+<p>The galah is a <span class="key">granivore</span>: it eats seeds, mostly picked up from the ground in open country. Seeds are rich in energy but are scattered and seasonal, so flocks travel each day between roost trees, feeding grounds and water. A seed diet is dry, so galahs must drink daily, usually at dawn and late afternoon. They avoid the heat of the middle of the day by resting in shade.</p>
+<p>Their strong, hooked bill cracks hard seed coats, and a muscular tongue rotates the seed while the husk is stripped away. This <span class="key">seed husking</span> means only the energy-rich kernel is swallowed.</p>`},
+{h:'Pairs, hollows and crèches',figs:['creche'],html:`
+<p>Rowley (1990) found that galahs usually pair for life and both parents incubate and feed the young. Pairs nest in tree hollows and line them with fresh eucalypt leaves. They strip bark around the hollow entrance, which may make it harder for goannas and other climbing predators to get in.</p>
+<p>Once fledged, young galahs gather in a <span class="key">crèche</span>, a group of juveniles left in a tree near feeding grounds while parents forage. Parents return and find their own young by voice. After a few weeks the juveniles join wandering flocks of young birds.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Winners of land clearing',html:`
+<p>Before European farming, galahs were mainly birds of the inland. Grain crops, spilled seed and farm dams provided food and water where little had existed, and galahs spread towards the coasts. They are one of the native species that have benefited from agriculture, which is why they are sometimes treated as crop pests.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Seed-cracking bill',text:'A strong hooked bill and muscular tongue husk hard seeds.'},
+{type:'Behavioural',title:'Daily water trips',text:'Drinking at dawn and dusk offsets a dry seed diet.'},
+{type:'Behavioural',title:'Midday rest',text:'Resting in shade avoids the hottest part of the day.'},
+{type:'Behavioural',title:'Bark stripping at hollows',text:'May deter climbing predators from nest hollows.'},
+{type:'Behavioural',title:'Juvenile crèches',text:'Young are left together while parents forage.'},
+{type:'Behavioural',title:'Long-term pair bonds',text:'Both parents share incubation and feeding.'}
+],
+diagrams:[
+{id:'day',title:'A galah day in the wheatbelt',cap:'Flocks drink and feed in the cool morning, rest in shade through midday heat, and feed and drink again in the afternoon before returning to roost. After Rowley (1990). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Daily activity of galahs">
+<defs><marker id="gla" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<path class="ln" d="M40,170 L560,170"/>
+${['Dawn','Morning','Midday','Afternoon','Dusk'].map((t,i)=>`<text x="${60+i*120}" y="195" class="s" text-anchor="middle">${t}</text>`).join('')}
+<rect x="20" y="60" width="80" height="44" rx="8" class="blf"/><text x="60" y="87" class="b" text-anchor="middle">Drink</text>
+<rect x="130" y="60" width="100" height="44" rx="8" class="acf"/><text x="180" y="87" class="a" text-anchor="middle">Feed</text>
+<rect x="250" y="60" width="100" height="44" rx="8" class="lnf"/><text x="300" y="87" class="s" text-anchor="middle">Shade rest</text>
+<rect x="370" y="60" width="100" height="44" rx="8" class="acf"/><text x="420" y="87" class="a" text-anchor="middle">Feed</text>
+<rect x="490" y="60" width="90" height="44" rx="8" class="blf"/><text x="535" y="87" class="b" text-anchor="middle">Drink</text>
+<path class="o" d="M300,150 Q300,120 300,112" /><text x="300" y="140" class="o" text-anchor="middle">Hottest</text>
+<path class="ac" d="M535,52 Q300,24 60,52" marker-end="url(#gla)"/><text x="300" y="24" class="a" text-anchor="middle">Return to roost, out again next dawn</text>
+</svg>`},
+{id:'creche',title:'From nest hollow to crèche',cap:'Nestlings are raised in a leaf-lined hollow; fledglings wait in a crèche tree while parents forage, then join juvenile flocks. After Rowley (1990). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Galah breeding sequence">
+<defs><marker id="glb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="70" width="160" height="70" rx="10" class="ocf"/><text x="100" y="100" class="o" text-anchor="middle">Hollow nest</text><text x="100" y="122" class="s" text-anchor="middle">eucalypt leaf lining</text>
+<rect x="220" y="70" width="160" height="70" rx="10" class="acf"/><text x="300" y="100" class="a" text-anchor="middle">Crèche tree</text><text x="300" y="122" class="s" text-anchor="middle">parents find young by call</text>
+<rect x="420" y="70" width="160" height="70" rx="10" class="blf"/><text x="500" y="100" class="b" text-anchor="middle">Juvenile flock</text><text x="500" y="122" class="s" text-anchor="middle">wanders widely</text>
+<path class="ac" d="M182,105 L216,105" marker-end="url(#glb)"/><path class="ac" d="M382,105 L416,105" marker-end="url(#glb)"/>
+<text x="300" y="185" class="s" text-anchor="middle">Both parents incubate and feed the young</text>
+</svg>`}
+],
+terms:[
+['Granivore','An animal that feeds mainly on seeds.'],
+['Seed husking','Removing the hard outer coat of a seed before swallowing the kernel.'],
+['Crèche','A group of young animals gathered together, often guarded or left while parents forage.']
+],
+quiz:[
+{q:'Why must galahs drink every day?',o:['They eat nectar','Their seed diet is dry','They cannot store fat','They lack kidneys'],a:1,e:'Dry seeds supply little water.'},
+{q:'What is a crèche?',o:['A nest lining','A group of fledglings waiting together','A roost tree for adults','A type of call'],a:1,e:'Parents return to feed their own young.'},
+{q:'How did farming affect galahs?',o:['It caused declines everywhere','Grain and dams let them expand','It had no effect','It forced them offshore'],a:1,e:'A native species that benefited from clearing.'}
+],
+refs:[
+'Rowley, I. (1990). <i>Behavioural Ecology of the Galah, Eolophus roseicapillus, in the Wheatbelt of Western Australia</i>. Surrey Beatty &amp; Sons, Chipping Norton, with CSIRO.',
+'Higgins, P.J. (ed.) (1999). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 4. Oxford University Press, Melbourne.'
+]
+});
+
+</script>
+<script>/* s58-lord-howe-stick-insect.js */
+SPECIES.push({
+id:'lord-howe-stick-insect',name:'Lord Howe Island stick insect',sci:'Dryococelus australis',group:'Insects',family:'Phasmatidae',
+iucn:'Critically Endangered',epbc:'Critically Endangered',
+tagline:'A hand-sized, flightless "tree lobster" thought extinct for 80 years, found clinging to one shrub on a sea stack.',
+summary:'This large, heavy, flightless stick insect once lived on Lord Howe Island, 600 km east of the mainland. Black rats arrived from a shipwreck in 1918, and by the 1920s the insect had vanished from the island. In 2001 a survey team found a tiny population under a single patch of Melaleuca shrubs on Balls Pyramid, a volcanic sea stack 23 km away. A captive breeding programme begun in 2003 has since produced many thousands of insects.',
+stats:[['Length','up to ~15 cm'],['Wings','none'],['Active','night'],['Wild population','one shrub patch on Balls Pyramid']],
+range:[],
+points:[[153.6,-31.5,'Lord Howe Island, ~600 km E ►']],
+sections:[
+{h:'A heavy, flightless body',figs:['body'],html:`
+<p>Most stick insects are slender and many can fly. This species is bulky, wingless and dark, with stout legs; males have greatly thickened hind femora. On an island without ground-dwelling mammal predators, flight and extreme camouflage may have been less important than a large body. Large size can reduce water loss relative to body mass and supports the production of large eggs.</p>
+<p>Insects that lose flight on islands are a common pattern. It is an example of how <span class="key">island release from predators</span> can change which traits are useful.</p>`},
+{h:'Night feeders, day hiders',figs:['daynight'],html:`
+<p>Priddel et al. (2003) found the insects at night feeding on the leaves of <i>Melaleuca howeana</i>, a shrub growing on a small terrace about 65 m above sea level. During the day they sheltered in groups deep in the base of the shrub and in crevices. Being <span class="key">nocturnal</span> and hiding by day reduces exposure to seabirds and to heat and drying on bare rock.</p>`},
+{h:'Eggs that can skip the male',html:`
+<p>All three insects found in 2001 were female. Females of this species can lay fertile eggs without mating, a form of <span class="key">parthenogenesis</span>, although sexual reproduction is normal when males are present. Parthenogenesis lets a single female found a population, which is useful on an isolated rock.</p>
+<p>Eggs are large and are buried in soil or debris, where they take months to hatch. This slow, protected development spreads risk across time.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Saved from one shrub',html:`
+<p>The species survived on Balls Pyramid because rats never reached it. A pair collected in 2003 started a <span class="key">captive breeding</span> programme at Melbourne Zoo, and eggs and insects have since been held at several institutions. The long-term aim, now that rodents have been eradicated from Lord Howe Island, is to return the insect to its original home.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Large, heavy body',text:'Reduces relative water loss and supports large eggs.'},
+{type:'Structural',title:'Thickened hind legs (males)',text:'Stout femora, possibly used in grasping and defence.'},
+{type:'Behavioural',title:'Nocturnal feeding',text:'Feeds on Melaleuca leaves at night.'},
+{type:'Behavioural',title:'Group sheltering by day',text:'Hides deep in shrubs and crevices.'},
+{type:'Physiological',title:'Parthenogenesis',text:'Females can produce offspring without mating.'},
+{type:'Physiological',title:'Slow egg development',text:'Buried eggs take months to hatch.'}
+],
+diagrams:[
+{id:'body',title:'Body plan compared with a typical stick insect',cap:'A typical slender, winged stick insect (left) versus the bulky, wingless Lord Howe Island stick insect (right). Schematic, not to scale.',
+svg:`<svg viewBox="0 0 600 230" role="img" aria-label="Body plan comparison">
+<path class="ln" d="M40,110 L260,110" stroke-width="4"/>
+<path class="ln" d="M90,110 L60,70 M90,110 L60,150 M150,110 L150,60 M150,110 L150,160 M210,110 L240,70 M210,110 L240,150"/>
+<path class="blf" d="M110,108 Q170,60 240,104 Z"/>
+<text x="150" y="200" class="b" text-anchor="middle">Slender, winged</text>
+<rect x="340" y="95" width="220" height="30" rx="14" class="ocf"/>
+<path class="oc" d="M380,110 L350,70 M380,110 L350,150 M450,110 L450,62 M450,110 L450,158" stroke-width="3"/>
+<path class="oc" d="M520,110 Q560,60 580,72 M520,110 Q560,160 580,148" stroke-width="7"/>
+<text x="450" y="200" class="o" text-anchor="middle">Bulky, wingless</text>
+<text x="490" y="40" class="s" text-anchor="middle">Thick hind femora (male)</text>
+</svg>`},
+{id:'daynight',title:'Daily cycle on Balls Pyramid',cap:'At night insects climb out to feed on Melaleuca howeana leaves; by day they shelter in groups deep in the shrub base. After Priddel et al. (2003). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Day and night behaviour">
+<defs><marker id="lhs" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="30" y="40" width="240" height="130" rx="12" class="blf"/><text x="150" y="70" class="b" text-anchor="middle">Night</text>
+<text x="150" y="105" class="s" text-anchor="middle">Climb out onto foliage</text><text x="150" y="130" class="s" text-anchor="middle">Feed on Melaleuca leaves</text>
+<rect x="330" y="40" width="240" height="130" rx="12" class="ocf"/><text x="450" y="70" class="o" text-anchor="middle">Day</text>
+<text x="450" y="105" class="s" text-anchor="middle">Cluster in shrub base</text><text x="450" y="130" class="s" text-anchor="middle">Out of sun and seabirds</text>
+<path class="ac" d="M272,80 L326,80" marker-end="url(#lhs)"/><path class="ac" d="M326,140 L272,140" marker-end="url(#lhs)"/>
+<text x="300" y="205" class="s" text-anchor="middle">Terrace ~65 m above sea level</text>
+</svg>`}
+],
+terms:[
+['Island release from predators','The loss or reduction of predation pressure on an isolated island, which can change which traits are favoured.'],
+['Nocturnal','Active mainly at night.'],
+['Parthenogenesis','Reproduction in which offspring develop from unfertilised eggs.'],
+['Captive breeding','Breeding a threatened species in zoos or other facilities to build numbers for release.']
+],
+quiz:[
+{q:'What eliminated the stick insect from Lord Howe Island?',o:['Fire','Black rats','Drought','Over-collecting'],a:1,e:'Rats arrived in 1918; the insect was gone by the 1920s.'},
+{q:'Where was the species rediscovered in 2001?',o:['Norfolk Island','Balls Pyramid','Tasmania','Christmas Island'],a:1,e:'A sea stack 23 km from Lord Howe.'},
+{q:'What lets a lone female start a population?',o:['Metamorphosis','Parthenogenesis','Hibernation','Migration'],a:1,e:'Unfertilised eggs can develop.'},
+{q:'What do the insects eat on Balls Pyramid?',o:['Seabird eggs','Melaleuca howeana leaves','Algae','Fungi'],a:1,e:'Priddel et al. (2003).'}
+],
+refs:[
+'Priddel, D., Carlile, N., Humphrey, M. et al. (2003). Rediscovery of the \'extinct\' Lord Howe Island stick-insect (<i>Dryococelus australis</i> (Montrouzier)) (Phasmatodea) and recommendations for its conservation. <i>Biodiversity and Conservation</i> 12: 1391–1403.',
+'Department of Climate Change, Energy, the Environment and Water. <i>Dryococelus australis</i> — Species Profile and Threats Database (SPRAT).'
+]
+});
+
+</script>
+<script>/* s59-spinifex.js */
+SPECIES.push({
+id:'spinifex',name:'Spinifex',sci:'Triodia spp.',group:'Plants',family:'Poaceae',
+iucn:'Not assessed (genus)',epbc:'Not listed',
+tagline:'Spiky hummock grasses that cover a fifth of the continent and glue the desert together with resin.',
+summary:'Spinifex is the common name for about 70 species of Triodia, perennial grasses that form dome-shaped hummocks across arid and semi-arid Australia. Hummock grasslands are the largest vegetation type on the continent. Their tightly rolled, sharp-tipped leaves resist drought and grazing, many species produce resin, and the hummocks shelter a rich community of reptiles, small mammals and invertebrates. Aboriginal people have used spinifex resin as an adhesive for tens of thousands of years.',
+stats:[['Species','~70 (Triodia)'],['Growth form','hummock (dome)'],['Resinous species','~26 of 69 assessed'],['Cover','about one fifth of Australia']],
+range:[[[114,-21.5],[118,-19.5],[122,-17.5],[127,-16],[132,-16],[136,-17],[139,-19],[142,-20.5],[145,-21],[145,-25],[143,-28],[140,-30.5],[136,-31.5],[131,-30.5],[126,-31],[121,-30.5],[117,-28.5],[114.5,-26]]],
+sections:[
+{h:'Rolled leaves against drought',figs:['leaf'],html:`
+<p>Spinifex leaves are rolled lengthwise into a tight needle with the upper surface on the inside. The <span class="key">stomata</span> lie in grooves within the roll, where still, humid air slows water loss. The outer surface is thick-walled and heavily silicified, making the leaf hard and sharp. Such drought-resistant structure is called <span class="key">xeromorphy</span>.</p>
+<p>Spinifex uses <span class="key">C4 photosynthesis</span>, which concentrates CO<sub>2</sub> around the carbon-fixing enzyme. This lets the plant keep its stomata more closed in heat while still fixing carbon, saving water.</p>`},
+{h:'The hummock',figs:['hummock'],html:`
+<p>Spinifex grows outward from the centre to form a dome of interlocking, spiny leaves. As it ages, the centre may die and the hummock becomes a ring. The dense mass traps wind-blown sand and organic matter, creating cooler, moister microhabitats beneath it. Many lizards, dasyurids and hopping mice use hummocks for shelter from predators and heat.</p>
+<p>Hummock grasslands are highly flammable. Spinifex regenerates after fire from seed and, in some species, from surviving bases, and Aboriginal patch burning created mosaics of different-aged hummocks.</p>`},
+{h:'Desert glue',html:`
+<p>Gamage et al. (2012) reported that 26 of 69 Triodia species are resinous. The resin is produced by specialised cells in the outer leaf epidermis and coats the leaves. It may reduce water loss and deter herbivores. Aboriginal people heated the resin to make a strong adhesive for hafting stone tools, and used spinifex in shelters. These uses are a form of <span class="key">Indigenous biomaterials</span> knowledge now attracting materials-science research.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Rolled leaves',text:'Stomata sheltered inside the roll reduce water loss.'},
+{type:'Structural',title:'Silicified, spiny tips',text:'Hard, sharp leaves deter grazing.'},
+{type:'Physiological',title:'C4 photosynthesis',text:'Efficient carbon fixation with less water loss in heat.'},
+{type:'Physiological',title:'Leaf resin',text:'Resin from epidermal cells may cut water loss and deter herbivores.'},
+{type:'Structural',title:'Hummock growth form',text:'Traps sand and creates sheltered microhabitats.'},
+{type:'Physiological',title:'Post-fire regeneration',text:'Regrows from seed and surviving bases.'}
+],
+diagrams:[
+{id:'leaf',title:'Cross-section of a rolled spinifex leaf',cap:'The leaf is rolled with stomata on the inner, grooved surface, protected from drying wind; the outer surface is thick-walled and silicified. Schematic.',
+svg:`<svg viewBox="0 0 600 250" role="img" aria-label="Rolled leaf cross-section">
+<circle cx="220" cy="125" r="95" class="acf"/>
+<circle cx="220" cy="125" r="45" class="lnf"/>
+${Array.from({length:8},(_,i)=>{const a=i*Math.PI/4;return `<circle cx="${220+Math.cos(a)*52}" cy="${125+Math.sin(a)*52}" r="5" class="blf"/>`}).join('')}
+<path class="ln" d="M220,30 L220,80" stroke-dasharray="3 3"/>
+<text x="220" y="130" class="s" text-anchor="middle">Humid air</text>
+<path class="ln" d="M270,95 L410,70"/><text x="415" y="74" class="b">Stomata in grooves</text>
+<path class="ln" d="M305,150 L410,160"/><text x="415" y="164" class="a">Silicified outer wall</text>
+<path class="ln" d="M228,50 L410,30"/><text x="415" y="34" class="s">Edges roll inward</text>
+<text x="415" y="210" class="o">Drying wind outside</text>
+</svg>`},
+{id:'hummock',title:'A spinifex hummock and its residents',cap:'Dome-shaped hummocks trap sand and debris, shade the ground and shelter reptiles, small mammals and invertebrates. Older hummocks may die in the centre to form rings. Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Spinifex hummock">
+<path class="ln" d="M20,190 L580,190"/>
+<path class="acf" d="M60,190 Q170,40 280,190 Z"/>
+${Array.from({length:12},(_,i)=>`<path class="ac" d="M170,190 L${80+i*16},${190-Math.sin((i+0.5)/12*Math.PI)*120}"/>`).join('')}
+<ellipse cx="170" cy="180" rx="40" ry="8" class="ocf"/><text x="170" y="222" class="o" text-anchor="middle">Lizard shelter</text>
+<path class="acf" d="M340,190 Q380,110 420,190 Z"/><path class="acf" d="M480,190 Q520,110 560,190 Z"/>
+<text x="450" y="90" class="s" text-anchor="middle">Old hummock: dead centre, ring</text>
+<path class="ln" d="M420,190 L480,190" stroke-dasharray="3 3"/>
+<text x="450" y="182" class="s" text-anchor="middle">bare</text>
+</svg>`}
+],
+terms:[
+['Stomata','Pores in a leaf surface that open and close to exchange gases and release water vapour.'],
+['Xeromorphy','Structural features of plants that reduce water loss in dry environments.'],
+['C4 photosynthesis','A photosynthetic pathway that concentrates CO2 around the carbon-fixing enzyme, improving water and nitrogen use in hot conditions.'],
+['Indigenous biomaterials','Materials derived from plants or animals and developed through Indigenous knowledge, such as spinifex resin adhesive.']
+],
+quiz:[
+{q:'Why are spinifex stomata inside the rolled leaf?',o:['To trap insects','To reduce water loss','To absorb dew','To store resin'],a:1,e:'Still, humid air in the roll slows transpiration.'},
+{q:'About how many Triodia species are resinous?',o:['All of them','~26 of 69','None','Only one'],a:1,e:'Gamage et al. (2012).'},
+{q:'What did Aboriginal people use spinifex resin for?',o:['Food dye','Hafting adhesive','Medicine only','Fishing nets'],a:1,e:'Heated resin glued stone tools to handles.'},
+{q:'Which photosynthetic pathway does spinifex use?',o:['C3','C4','CAM','None'],a:1,e:'Saves water in heat.'}
+],
+refs:[
+'Gamage, H.K., Mondal, S., Wallis, L.A., Memmott, P., Martin, D., Wright, B.R. &amp; Schmidt, S. (2012). Indigenous and modern biomaterials derived from <i>Triodia</i> (\'spinifex\') grasslands in Australia. <i>Australian Journal of Botany</i> 60: 114–127.',
+'Atlas of Living Australia. <i>Triodia</i> species profiles.'
+]
+});
+
+</script>
+<script>/* s60-tiger-snake.js */
+SPECIES.push({
+id:'tiger-snake',name:'Tiger snake',sci:'Notechis scutatus',group:'Reptiles',family:'Elapidae',
+iucn:'Least Concern',epbc:'Not listed (some island forms listed by states)',
+tagline:'A cold-tolerant venomous snake whose island populations grow bigger heads to swallow bigger prey.',
+summary:'Tiger snakes live in the cool, wet south of Australia, from south-west Western Australia to south-east Queensland and Tasmania, and on many offshore islands. They often hunt frogs around wetlands. Their venom is strongly neurotoxic and coagulant. Island populations vary enormously in body size, and experiments by Aubret, Shine and Bonnet (2004) showed that head size responds to the size of prey eaten while young, a clear example of adaptive developmental plasticity.',
+stats:[['Length','usually ~1–1.5 m'],['Birth','live young'],['Main prey','frogs; chicks on some islands'],['Climate','cool temperate']],
+range:[[[114.8,-31],[116.5,-31.5],[118.5,-34.3],[117,-35.1],[115,-34.3]],[[137.5,-35],[139,-34.5],[141,-35],[143.5,-34],[146,-33.5],[148.5,-31.5],[150.5,-28],[153.2,-27.5],[153.6,-29],[152.5,-32.5],[151,-34],[150,-37],[147.5,-38],[145,-38.8],[142,-38.4],[140,-38],[138.5,-35.8]],[[144.6,-40.6],[148.3,-40.9],[148.3,-42.2],[147.2,-43.5],[145.2,-42.4]]],
+sections:[
+{h:'Built for the cool south',html:`
+<p>Tiger snakes are active at lower body temperatures than many other Australian elapids. They bask in the morning to warm up and can remain active in cool, cloudy weather, which suits temperate wetlands, highlands and Tasmania. Like other snakes in cold climates, they are <span class="key">viviparous</span>: females carry developing young in the body, where basking keeps them warm, and give birth to live young rather than laying eggs in cold soil.</p>`},
+{h:'Heads shaped by dinner',figs:['plastic'],html:`
+<p>On some islands, tiger snakes feed mainly on large seabird chicks; elsewhere they eat small prey. Aubret et al. (2004) raised newborn snakes from two populations on either large or small prey. Snakes fed large prey grew relatively larger jaws. Part of the difference between populations was genetic, but part was a direct response to diet: <span class="key">phenotypic plasticity</span>. The plastic response was larger in the island population that eats big prey.</p>
+<p>Because a snake swallows prey whole, the width of its <span class="key">gape</span> sets the largest meal it can take. Plasticity lets each snake match its jaws to the food actually available.</p>`},
+{h:'Venom',figs:['venom'],html:`
+<p>Tiger snake venom is rich in <span class="key">neurotoxin</span> components. Presynaptic toxins block the release of acetylcholine at nerve–muscle junctions, causing paralysis, along with procoagulant toxins that consume clotting factors and muscle-damaging myotoxins. Frogs and small vertebrates are subdued quickly. Bites to people are treated with tiger snake antivenom.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Cold tolerance',text:'Active at lower body temperatures than many elapids.'},
+{type:'Physiological',title:'Live birth',text:'Embryos are kept warm inside the basking mother.'},
+{type:'Structural',title:'Plastic jaw size',text:'Jaws grow larger when young snakes eat large prey.'},
+{type:'Physiological',title:'Neurotoxic venom',text:'Paralyses prey by blocking nerve signals to muscles.'},
+{type:'Behavioural',title:'Basking',text:'Morning basking raises body temperature for activity.'},
+{type:'Behavioural',title:'Wetland foraging',text:'Hunts frogs around swamps and creeks.'}
+],
+diagrams:[
+{id:'plastic',title:'Jaw size depends on diet',cap:'Newborn snakes raised on large prey developed relatively larger jaws than siblings raised on small prey; the effect was stronger in the island population that naturally eats large prey. After Aubret, Shine &amp; Bonnet (2004). Schematic, not real data.',
+svg:`<svg viewBox="0 0 600 250" role="img" aria-label="Plasticity in jaw size">
+<path class="ln" d="M90,30 L90,200 L560,200"/>
+<text x="40" y="120" class="s" text-anchor="middle" transform="rotate(-90 40 120)">Relative jaw size</text>
+<text x="200" y="225" class="s" text-anchor="middle">Small prey</text><text x="440" y="225" class="s" text-anchor="middle">Large prey</text>
+<path class="oc" d="M200,120 L440,50" stroke-width="3"/><circle cx="200" cy="120" r="6" fill="var(--oc)"/><circle cx="440" cy="50" r="6" fill="var(--oc)"/>
+<path class="bl" d="M200,170 L440,140" stroke-width="3"/><circle cx="200" cy="170" r="6" fill="var(--ac2)"/><circle cx="440" cy="140" r="6" fill="var(--ac2)"/>
+<text x="455" y="46" class="o">Island (big prey)</text>
+<text x="455" y="145" class="b">Mainland</text>
+</svg>`},
+{id:'venom',title:'Where the neurotoxin acts',cap:'Presynaptic neurotoxins damage the nerve terminal so acetylcholine is not released; without this signal the muscle cannot contract. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Neurotoxin at the neuromuscular junction">
+<defs><marker id="tsn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<path class="blf" d="M40,60 L250,60 Q300,60 300,110 Q300,160 250,160 L40,160 Z"/><text x="150" y="115" class="b" text-anchor="middle">Nerve terminal</text>
+${[0,1,2].map(i=>`<circle cx="${270}" cy="${85+i*25}" r="6" class="acf"/>`).join('')}
+<rect x="340" y="50" width="220" height="120" rx="12" class="lnf"/><text x="450" y="115" class="s" text-anchor="middle">Muscle fibre</text>
+<path class="ac" d="M290,110 L334,110" marker-end="url(#tsn)" stroke-dasharray="4 4"/>
+<text x="318" y="40" class="a" text-anchor="middle">Acetylcholine</text>
+<path class="oc" d="M200,195 L262,150" stroke-width="2"/><text x="200" y="212" class="o" text-anchor="middle">Toxin blocks release</text>
+</svg>`}
+],
+terms:[
+['Viviparous','Giving birth to live young that developed inside the mother\'s body.'],
+['Phenotypic plasticity','The ability of one genotype to produce different traits in different environments.'],
+['Gape','The maximum width a mouth can open; in snakes it limits the largest prey that can be swallowed.'],
+['Neurotoxin','A toxin that disrupts the nervous system, for example by blocking signals between nerves and muscles.']
+],
+quiz:[
+{q:'What did Aubret et al. (2004) find?',o:['Jaw size is fixed at birth','Jaws grew larger on a diet of large prey','Venom changed with diet','Island snakes were smaller'],a:1,e:'Adaptive developmental plasticity.'},
+{q:'Why is live birth useful in cold climates?',o:['Fewer young needed','Embryos stay warm in the basking mother','Eggs are too large','It avoids predators of adults'],a:1,e:'Cold soil would slow development.'},
+{q:'How do presynaptic neurotoxins paralyse prey?',o:['Dissolve muscle','Stop acetylcholine release','Clot blood','Block oxygen'],a:1,e:'Muscles receive no signal.'}
+],
+refs:[
+'Aubret, F., Shine, R. &amp; Bonnet, X. (2004). Adaptive developmental plasticity in snakes. <i>Nature</i> 431: 261–262.',
+'Cogger, H.G. (2014). <i>Reptiles and Amphibians of Australia</i>, 7th edn. CSIRO Publishing, Melbourne.',
+'White, J. (2013). <i>A Clinician\'s Guide to Australian Venomous Bites and Stings</i>. CSL Ltd, Melbourne.'
+]
+});
+
+</script>
+<script>/* s61-gouldian-finch.js */
+SPECIES.push({
+id:'gouldian-finch',name:'Gouldian finch',sci:'Chloebia gouldiae (syn. Erythrura gouldiae)',group:'Birds',family:'Estrildidae',
+iucn:'Near Threatened',epbc:'Endangered',
+tagline:'A rainbow-coloured finch of the tropical savanna where a bird\'s head colour sets its place in the pecking order.',
+summary:'Gouldian finches live in the tropical savanna woodlands of northern Australia. Adults have green backs, purple chests and yellow bellies, and their heads come in genetically fixed colour morphs: black, red and, rarely, yellow. Work by Pryke and Griffith showed that red-headed birds are more aggressive and dominant, while black-headed birds are less stressed and more common. The species nests in tree hollows and depends on a seasonal supply of grass seed.',
+stats:[['Length','~13–14 cm'],['Head morphs','black, red, yellow'],['Nest','tree hollows'],['Diet','grass seeds']],
+range:[[[121.5,-17.2],[124,-15.5],[127,-14.5],[129.5,-15],[131,-13],[134,-12.8],[136,-14.5],[138,-16.5],[141.5,-17],[143.5,-16],[144,-18],[141,-19.5],[136,-19],[132,-18.5],[128,-18.5],[124,-18.8]]],
+sections:[
+{h:'Heads that signal status',figs:['morphs'],html:`
+<p>The Gouldian finch shows <span class="key">colour polymorphism</span>: several distinct, inherited head colours coexist within the same population. Black is most common, red less so, and yellow is rare. Pryke &amp; Griffith (2006) found that red-headed birds win most contests over food and perches, regardless of body size. When black-headed birds were painted red they became more dominant, showing the red head itself works as a <span class="key">status signal</span>.</p>
+<p>Being dominant has costs. Red-headed birds have higher stress hormone levels and their aggression can reduce time spent caring for young. Different costs and benefits help explain why more than one morph persists.</p>`},
+{h:'Glowing mouths in dark hollows',figs:['gape'],html:`
+<p>Unusually for a finch, Gouldians nest in tree hollows and termite mounds. Inside, it is very dark. Nestlings have bright, light-reflecting <span class="key">gape tubercles</span> at the corners of the mouth and patterned mouth markings. These help parents locate and feed the begging chicks in the dark.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'A seed-dependent savanna bird',html:`
+<p>The finches feed on seeds of native grasses, especially sorghum, which ripen at different times through the year. The hardest period is the early wet season, when old seed has germinated and new seed is not yet ripe. Changed fire regimes and grazing that reduce grass seed supply are major threats, along with the loss of nesting hollows.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Red head as status signal',text:'Red-headed birds are dominant in contests.'},
+{type:'Physiological',title:'Morph-linked stress levels',text:'Black-headed birds are less stressed than red.'},
+{type:'Structural',title:'Reflective gape tubercles',text:'Help parents feed nestlings in dark hollows.'},
+{type:'Behavioural',title:'Hollow nesting',text:'Uses tree hollows and termite mounds for nests.'},
+{type:'Behavioural',title:'Tracking seed supply',text:'Moves locally to follow ripening grass seed.'}
+],
+diagrams:[
+{id:'morphs',title:'Head morphs and dominance',cap:'Approximate wild frequencies of head morphs and their relative dominance in contests. Red birds are rarer but dominant. After Pryke &amp; Griffith (2006). Schematic, not exact data.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Head morph frequency and dominance">
+<path class="ln" d="M80,30 L80,190 L560,190"/>
+<rect x="120" y="60" width="60" height="130" class="lnf"/><rect x="190" y="150" width="60" height="40" class="ocf"/>
+<rect x="280" y="120" width="60" height="70" class="ocf"/><rect x="350" y="50" width="60" height="140" class="ocf"/>
+<rect x="440" y="180" width="60" height="10" class="acf"/>
+<text x="185" y="215" class="s" text-anchor="middle">Black</text><text x="315" y="215" class="o" text-anchor="middle">Red</text><text x="470" y="215" class="a" text-anchor="middle">Yellow (rare)</text>
+<text x="150" y="52" class="s" text-anchor="middle">Frequency</text><text x="220" y="142" class="s" text-anchor="middle">Dominance</text>
+<text x="310" y="112" class="s" text-anchor="middle">Freq.</text><text x="380" y="42" class="s" text-anchor="middle">Dominance</text>
+</svg>`},
+{id:'gape',title:'A nestling\'s mouth markings',cap:'Reflective tubercles at the corners of the gape and dark spots on the palate make the begging mouth visible to parents in a dark hollow. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Nestling gape markings">
+<rect x="20" y="20" width="560" height="180" rx="16" fill="#05080d"/>
+<path class="ocf" d="M200,110 Q300,30 400,110 Q300,190 200,110 Z"/>
+<circle cx="198" cy="110" r="12" fill="#9ef" opacity=".9"/><circle cx="402" cy="110" r="12" fill="#9ef" opacity=".9"/>
+<circle cx="280" cy="85" r="6" fill="#000"/><circle cx="320" cy="85" r="6" fill="#000"/><circle cx="300" cy="130" r="6" fill="#000"/>
+<path class="ln" d="M402,110 L470,62"/><text x="470" y="52" class="b" text-anchor="middle">Reflective tubercles</text>
+<path class="ln" d="M300,130 L300,175"/><text x="300" y="190" class="s" text-anchor="middle">Palate spots</text>
+</svg>`}
+],
+terms:[
+['Colour polymorphism','The presence of two or more distinct, inherited colour forms within one population.'],
+['Status signal','A visible trait that advertises an individual\'s dominance or fighting ability.'],
+['Gape tubercles','Swellings at the corners of a nestling bird\'s mouth, in some species reflective, that help parents target food.']
+],
+quiz:[
+{q:'Which head morph is dominant in contests?',o:['Black','Red','Yellow','None'],a:1,e:'Pryke & Griffith (2006).'},
+{q:'What happened when black-headed birds were painted red?',o:['They were attacked more','They became more dominant','Nothing changed','They stopped feeding'],a:1,e:'The colour itself signals status.'},
+{q:'Why do Gouldian nestlings have reflective gape tubercles?',o:['Attract mates','Help parents feed them in dark hollows','Scare predators','Regulate temperature'],a:1,e:'Hollows are dark inside.'},
+{q:'When is food shortest for Gouldian finches?',o:['Late dry season','Early wet season','Mid-winter','Never'],a:1,e:'Old seed has germinated; new seed is not yet ripe.'}
+],
+refs:[
+'Pryke, S.R. &amp; Griffith, S.C. (2006). Red dominates black: agonistic signalling among head morphs in the colour polymorphic Gouldian finch. <i>Proceedings of the Royal Society B</i> 273: 949–957.',
+'Department of Climate Change, Energy, the Environment and Water. <i>Erythrura gouldiae</i> — Species Profile and Threats Database (SPRAT).'
+]
+});
+
+</script>
+<script>/* s62-corals.js */
+SPECIES.push({
+id:'reef-corals',name:'Reef-building corals',sci:'Order Scleractinia',group:'Marine invertebrates',family:'Various (e.g. Acroporidae)',
+iucn:'Many species threatened',epbc:'Great Barrier Reef: World Heritage Area',
+tagline:'Tiny animals farming sunlight-powered algae in their cells, together building the largest living structure on Earth.',
+summary:'Reef-building corals are colonial animals related to jellyfish. Each colony is made of thousands of small polyps that lay down a skeleton of calcium carbonate. Inside their cells live symbiotic dinoflagellate algae that photosynthesise and pass most of their sugars to the coral. This partnership lets corals thrive in clear, nutrient-poor tropical water and build reefs such as the Great Barrier Reef and Ningaloo. When water gets too warm, the partnership breaks down and corals bleach.',
+stats:[['Polyp size','mm to cm'],['Skeleton','aragonite (CaCO3)'],['Energy from algae','often most of daily needs'],['Great Barrier Reef','~2300 km long']],
+range:[],
+points:[[146.2,-17.5,'Great Barrier Reef'],[151.5,-23.2,'Southern GBR'],[123.7,-14,'Scott Reef'],[113.7,-22.6,'Ningaloo'],[113.8,-28.7,'Houtman Abrolhos']],
+sections:[
+{h:'Farmers of light',figs:['polyp'],html:`
+<p>A coral polyp is a small sac with a ring of tentacles around a mouth. Within the cells of its inner tissue layer live single-celled algae of the family Symbiodiniaceae, often called <span class="key">zooxanthellae</span>. The algae photosynthesise and pass much of the sugar they make to the coral. In return they receive shelter, carbon dioxide and nutrients from the coral\'s wastes. This <span class="key">mutualism</span> recycles nutrients tightly, which is why reefs can be so productive in clear, nutrient-poor seas.</p>
+<p>Corals still feed at night, catching zooplankton with stinging tentacles, which supplies nitrogen and phosphorus.</p>`},
+{h:'Building a reef',html:`
+<p>Polyps secrete a skeleton of aragonite, a form of calcium carbonate, beneath them. Photosynthesis by the algae speeds up <span class="key">calcification</span>, so corals grow fastest in bright light. Over thousands of years, skeletons accumulate and are cemented by coralline algae to form reef frameworks that support a huge diversity of fish and invertebrates.</p>
+<p>Many corals on the Great Barrier Reef reproduce by <span class="key">mass spawning</span>: on a few nights after the late-spring full moon, colonies release bundles of eggs and sperm at the same time. Synchronising spawning raises the chance of fertilisation and swamps egg predators.</p>`},
+{h:'Bleaching',figs:['bleach'],html:`
+<p>When sea temperatures stay above the usual summer maximum for weeks, the algae\'s photosynthetic machinery is damaged and produces harmful reactive oxygen. The coral expels the algae and turns white: <span class="key">coral bleaching</span>. Bleached corals can recover if temperatures fall quickly, but prolonged heat kills them.</p>
+<p>Hughes et al. (2017) mapped bleaching on the Great Barrier Reef in 1998, 2002 and 2016. The pattern of bleaching matched sea temperatures each time. Local protection, such as good water quality or fishing restrictions, gave little resistance to extreme heat, and reefs that had bleached before were not less affected in 2016. Limiting ocean warming is therefore essential for reef survival.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Algal symbiosis',text:'Photosynthetic algae in coral cells supply most energy.'},
+{type:'Structural',title:'Aragonite skeleton',text:'A calcium carbonate base that builds reefs.'},
+{type:'Physiological',title:'Light-enhanced calcification',text:'Algal photosynthesis speeds skeleton growth.'},
+{type:'Structural',title:'Stinging tentacles',text:'Capture zooplankton at night for nutrients.'},
+{type:'Behavioural',title:'Mass spawning',text:'Synchronised release of gametes after the spring full moon.'},
+{type:'Structural',title:'Colonial growth',text:'Thousands of linked polyps share resources.'}
+],
+diagrams:[
+{id:'polyp',title:'The coral–algae partnership',cap:'Algae inside the coral\'s inner tissue photosynthesise and pass sugars to the polyp; the coral supplies CO2 and nutrients. The polyp sits in a cup of aragonite skeleton. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Coral polyp and symbiotic algae">
+<defs><marker id="crl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<path class="lnf" d="M120,230 L120,170 L280,170 L280,230 Z"/><text x="200" y="250" class="s" text-anchor="middle">Aragonite skeleton</text>
+<path class="ocf" d="M140,170 Q130,90 170,80 L230,80 Q270,90 260,170 Z"/>
+${[0,1,2,3,4].map(i=>`<path class="oc" d="M${165+i*17},80 Q${150+i*25},40 ${140+i*30},30"/>`).join('')}
+${Array.from({length:10},(_,i)=>`<circle cx="${160+(i%5)*20}" cy="${110+Math.floor(i/5)*25}" r="5" class="acf"/>`).join('')}
+<path class="ln" d="M260,120 L360,90"/><text x="365" y="94" class="a">Algae in coral cells</text>
+<path class="ac" d="M370,140 L470,140" marker-end="url(#crl)"/><text x="420" y="130" class="a" text-anchor="middle">Sugars</text>
+<path class="ac" d="M470,170 L370,170" marker-end="url(#crl)"/><text x="420" y="195" class="s" text-anchor="middle">CO2, nutrients</text>
+<text x="525" y="145" class="a" text-anchor="middle">Coral</text><text x="325" y="160" class="s" text-anchor="middle">Algae</text>
+</svg>`},
+{id:'bleach',title:'From healthy to bleached',cap:'Prolonged heat damages the algae; the coral expels them and turns white. If heat stress ends quickly algae can return; if not, the coral dies and is overgrown by turf algae. After Hughes et al. (2017). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Coral bleaching sequence">
+<defs><marker id="crb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="60" width="150" height="60" rx="10" class="acf"/><text x="95" y="95" class="a" text-anchor="middle">Healthy</text>
+<rect x="225" y="60" width="150" height="60" rx="10" class="lnf"/><text x="300" y="95" class="s" text-anchor="middle">Bleached</text>
+<rect x="430" y="20" width="150" height="50" rx="10" class="acf"/><text x="505" y="50" class="a" text-anchor="middle">Recovers</text>
+<rect x="430" y="110" width="150" height="50" rx="10" class="ocf"/><text x="505" y="140" class="o" text-anchor="middle">Dies</text>
+<path class="ac" d="M172,90 L221,90" marker-end="url(#crb)"/><text x="196" y="80" class="o" text-anchor="middle">Heat</text>
+<path class="ac" d="M377,80 L426,50" marker-end="url(#crb)"/><path class="ac" d="M377,100 L426,130" marker-end="url(#crb)"/>
+<text x="300" y="195" class="s" text-anchor="middle">Short heat stress: recovery. Prolonged: mortality.</text>
+</svg>`}
+],
+terms:[
+['Zooxanthellae','Photosynthetic dinoflagellate algae (Symbiodiniaceae) living inside the cells of corals and some other animals.'],
+['Mutualism','A relationship between two species in which both benefit.'],
+['Calcification','The deposition of calcium carbonate to build a skeleton or shell.'],
+['Mass spawning','Synchronised release of eggs and sperm by many individuals over a few nights.'],
+['Coral bleaching','Loss of symbiotic algae from coral tissue, usually caused by heat stress, leaving the coral white.']
+],
+quiz:[
+{q:'What do zooxanthellae give the coral?',o:['Skeleton','Sugars from photosynthesis','Venom','Oxygen only at night'],a:1,e:'Most of the coral\'s energy in bright light.'},
+{q:'What mainly caused bleaching patterns in 1998, 2002 and 2016?',o:['Overfishing','Sea temperature','Water quality','Cyclones'],a:1,e:'Hughes et al. (2017).'},
+{q:'Why do many corals spawn on the same nights?',o:['To avoid storms','To raise fertilisation and swamp predators','Because of tides only','To feed fish'],a:1,e:'Synchrony improves the odds of eggs meeting sperm.'},
+{q:'What is the coral skeleton made of?',o:['Silica','Aragonite','Chitin','Keratin'],a:1,e:'A form of calcium carbonate.'}
+],
+refs:[
+'Hughes, T.P., Kerry, J.T., Álvarez-Noriega, M. et al. (2017). Global warming and recurrent mass bleaching of corals. <i>Nature</i> 543: 373–377.',
+'Harrison, P.L., Babcock, R.C., Bull, G.D., Oliver, J.K., Wallace, C.C. &amp; Willis, B.L. (1984). Mass spawning in tropical reef corals. <i>Science</i> 223: 1186–1189.',
+'Hutchings, P., Kingsford, M. &amp; Hoegh-Guldberg, O. (eds) (2019). <i>The Great Barrier Reef: Biology, Environment and Management</i>, 2nd edn. CSIRO Publishing, Melbourne.'
+]
+});
+
+</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
