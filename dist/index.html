@@ -6654,6 +6654,369 @@ refs:[
 });
 
 </script>
+<script>/* s87-shark-bay-seagrass.js */
+SPECIES.push({
+id:'shark-bay-seagrass',name:'Poseidon\'s ribbon weed (Shark Bay)',sci:'Posidonia australis',group:'Plants',family:'Posidoniaceae',
+iucn:'Least Concern',epbc:'Not listed (Shark Bay World Heritage Area)',
+tagline:'A seagrass meadow in Shark Bay that turned out to be a single plant spanning at least 180 km.',
+summary:'Seagrasses are flowering plants that live fully submerged in the sea. Poseidon\'s ribbon weed forms dense meadows in sheltered bays of southern and western Australia. In 2022, Edgeloe and colleagues found that most of the Posidonia australis in Shark Bay belongs to one polyploid clone stretching at least 180 km, the largest known clone of any organism. Seagrass meadows stabilise sediment, store carbon and feed dugongs and green turtles.',
+stats:[['Clone extent','at least 180 km'],['Estimated age','up to ~4,500 years'],['Chromosomes','2n = 40 (tetraploid)'],['Growth','spreading rhizomes']],
+range:[],
+points:[[113.6,-26.0,'Shark Bay'],[115.7,-32.2,'Cockburn Sound'],[137.8,-35.2,'Gulf St Vincent'],[151.2,-33.0,'Lake Macquarie']],
+sections:[
+{h:'A plant that spreads by rhizomes',figs:['rhizome'],html:`
+<p>Seagrasses grow horizontal underground stems called <span class="key">rhizomes</span>, which send up leaf shoots and down roots at intervals. As rhizomes extend, a single plant can cover an ever-larger area, producing genetically identical shoots. This <span class="key">clonal growth</span> lets a successful genotype occupy a whole meadow without sexual reproduction.</p>
+<p>Roots and rhizomes anchor the plant in soft sediment, and long, ribbon-like leaves bend with waves and currents rather than breaking.</p>`},
+{h:'One clone, 180 km',figs:['clone'],html:`
+<p>Edgeloe et al. (2022) sampled 10 meadows across Shark Bay. Nine were the same single clone, a <span class="key">polyploid</span> with double the usual number of chromosomes (2n = 40 instead of 20) and a genome about 1.7 times larger. The clone spans at least 180 km and is estimated to be up to about 4,500 years old, having spread after Shark Bay was flooded by rising seas.</p>
+<p>Shark Bay is unusually salty and its temperatures vary widely. Polyploidy may give the clone extra genetic flexibility to tolerate these variable, stressful conditions.</p>`},
+{h:'Life under water',html:`
+<p>Seagrass leaves have thin cuticles so they can take up carbon dioxide and nutrients directly from seawater. Internal air channels carry oxygen from the leaves down to the roots, which lie in sediment with little oxygen. Seagrasses also flower and release pollen into the water.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Spreading rhizomes',text:'Allow one plant to cover a huge area.'},
+{type:'Physiological',title:'Polyploidy',text:'Extra chromosome sets may aid tolerance of variable conditions.'},
+{type:'Structural',title:'Ribbon leaves',text:'Bend with water movement.'},
+{type:'Structural',title:'Internal air channels',text:'Carry oxygen to roots in low-oxygen sediment.'},
+{type:'Physiological',title:'Uptake from seawater',text:'Thin leaf cuticles absorb CO2 and nutrients.'},
+{type:'Physiological',title:'Underwater pollination',text:'Pollen is carried by water.'}
+],
+diagrams:[
+{id:'rhizome',title:'Clonal spread by rhizomes',cap:'A horizontal rhizome grows through the sediment, sending up genetically identical leaf shoots and roots at intervals. Schematic.',
+svg:`<svg viewBox="0 0 600 230" role="img" aria-label="Seagrass rhizome growth">
+<rect x="20" y="20" width="560" height="130" class="blf"/><rect x="20" y="150" width="560" height="60" class="ocf"/>
+<path class="oc" d="M60,165 L540,165" stroke-width="6"/>
+${[0,1,2,3,4].map(i=>`<path class="ac" d="M${90+i*105},165 Q${85+i*105},90 ${95+i*105},40 M${100+i*105},165 Q${110+i*105},100 ${125+i*105},55" stroke-width="3"/><path class="ln" d="M${95+i*105},168 l-8,22 M${95+i*105},168 l8,22"/>`).join('')}
+<text x="300" y="203" class="o" text-anchor="middle">Rhizome in sediment</text>
+<text x="575" y="14" class="a" text-anchor="end">Leaf shoots</text>
+</svg>`},
+{id:'clone',title:'One genotype across a bay',cap:'Nine of ten sampled meadows in Shark Bay were the same polyploid clone, spanning at least 180 km; one site held a separate diploid plant. After Edgeloe et al. (2022). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Clone extent">
+${Array.from({length:9},(_,i)=>`<circle cx="${70+i*52}" cy="${90+(i%2)*30}" r="16" class="acf"/>`).join('')}
+<circle cx="545" cy="90" r="16" class="ocf"/>
+<path class="ac" d="M70,160 L510,160" stroke-dasharray="5 5"/>
+<text x="290" y="185" class="a" text-anchor="middle">Same clone, at least 180 km</text>
+<text x="545" y="60" class="o" text-anchor="middle">Diploid</text>
+</svg>`}
+],
+terms:[
+['Rhizomes','Horizontal underground stems that produce new shoots and roots.'],
+['Clonal growth','Growth that produces genetically identical shoots or individuals from one parent.'],
+['Polyploid','Having more than two complete sets of chromosomes.']
+],
+quiz:[
+{q:'How large is the Shark Bay seagrass clone?',o:['~1 km','At least 180 km','~10 m','The whole coast'],a:1,e:'Edgeloe et al. (2022).'},
+{q:'What lets one seagrass plant cover a huge area?',o:['Seeds only','Spreading rhizomes','Floating leaves','Animal dispersal'],a:1,e:'Clonal growth.'},
+{q:'How do seagrass roots get oxygen?',o:['From sediment','Through internal air channels from leaves','From bubbles','They need none'],a:1,e:'Sediment has little oxygen.'}
+],
+refs:[
+'Edgeloe, J.M., Severn-Ellis, A.A., Bayer, P.E., Mehravi, S., Breed, M.F., Krauss, S.L., Batley, J., Kendrick, G.A. &amp; Sinclair, E.A. (2022). Extensive polyploid clonality was a successful strategy for seagrass to expand into a newly submerged environment. <i>Proceedings of the Royal Society B</i> 289: 20220538.',
+'Larkum, A.W.D., Kendrick, G.A. &amp; Ralph, P.J. (eds) (2018). <i>Seagrasses of Australia</i>. Springer, Cham.'
+]
+});
+
+</script>
+<script>/* s88-weedy-seadragon.js */
+SPECIES.push({
+id:'weedy-seadragon',name:'Weedy seadragon',sci:'Phyllopteryx taeniolatus',group:'Fish',family:'Syngnathidae',
+iucn:'Least Concern',epbc:'Listed marine species',
+tagline:'A slow-swimming relative of seahorses that hides among kelp and whose males carry the eggs.',
+summary:'The weedy seadragon, also called the common seadragon, lives on rocky reefs, kelp and seagrass along southern Australia from Western Australia to New South Wales and Tasmania. It has a long tubular snout, leafy skin flaps and bright red, yellow and purple markings dotted with blue. Like seahorses, males carry the eggs. Sanchez-Camara and Booth (2004) tagged 92 seadragons near Sydney and found that they stay in small home ranges.',
+stats:[['Length','up to ~45 cm'],['Swimming','slow, using small fins'],['Diet','mysid shrimps, small crustaceans'],['Egg care','male carries eggs under tail']],
+range:[],
+points:[[151.25,-34.0,'Sydney'],[147.3,-43.1,'Tasmania'],[144.8,-38.3,'Port Phillip Heads'],[138.5,-35.6,'Fleurieu Peninsula'],[115.7,-32.4,'Rottnest–Perth']],
+sections:[
+{h:'Hiding in the weed',figs:['crypsis'],html:`
+<p>Weedy seadragons drift slowly among kelp and seaweed. Leaf-like skin flaps and mottled colours make them resemble floating algae, a type of camouflage called <span class="key">masquerade</span>. Their bony body rings provide armour, and the body is held rigid while small, almost transparent dorsal and pectoral fins provide gentle propulsion.</p>`},
+{h:'Suction from a tube',html:`
+<p>The long, toothless snout works like a pipette. The seadragon creeps close to small shrimps, then rapidly expands its head and snout cavity, sucking prey in from a short distance. This is the same <span class="key">pivot feeding</span> used by seahorses and pipefish, in which a quick upward flick of the head brings the mouth to the prey.</p>`},
+{h:'Fathers carry the eggs',figs:['brood'],html:`
+<p>The female transfers about 100–250 bright pink eggs onto a spongy <span class="key">brood patch</span> under the male\'s tail, where each egg sits in a small cup of tissue. The male carries them for about a month until they hatch. This <span class="key">male pregnancy</span> protects eggs from predators while the female produces more eggs.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Homebodies',html:`
+<p>Sanchez-Camara &amp; Booth (2004) marked 92 individuals with fluorescent tags and followed them for a year. Seadragons used small home ranges and showed strong <span class="key">site fidelity</span>, and movement patterns did not differ between males and females. Staying in one area means local habitat damage can affect a population directly.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Leafy appendages',text:'Resemble seaweed for camouflage.'},
+{type:'Structural',title:'Bony body rings',text:'Armour against predators.'},
+{type:'Structural',title:'Tubular snout',text:'Sucks in small prey.'},
+{type:'Behavioural',title:'Pivot feeding',text:'Quick head flick and suction.'},
+{type:'Physiological',title:'Male pregnancy',text:'Males carry eggs on a brood patch.'},
+{type:'Behavioural',title:'Site fidelity',text:'Stays in small home ranges.'}
+],
+diagrams:[
+{id:'crypsis',title:'Masquerade among the kelp',cap:'Leaf-like flaps and mottled colour make the seadragon resemble drifting algae. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Seadragon among kelp">
+${[80,150,450,520].map(x=>`<path class="ac" d="M${x},210 Q${x-20},140 ${x+10},80 Q${x+30},40 ${x},20" stroke-width="5"/>`).join('')}
+<path class="ocf" d="M200,110 L380,100 Q400,100 405,108 L440,104 L405,116 Q400,120 380,118 L200,120 Z"/>
+${[230,270,310,350].map(x=>`<path class="ocf" d="M${x},104 l-6,-22 l14,8 z M${x},118 l-6,22 l14,-8 z"/>`).join('')}
+<text x="300" y="170" class="o" text-anchor="middle">Leaf-like skin flaps</text>
+<text x="480" y="98" class="s">Snout</text>
+</svg>`},
+{id:'brood',title:'Eggs on the male\'s tail',cap:'The female deposits eggs onto the male\'s brood patch, where they are carried for about a month until hatching. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Male brood patch">
+<path class="lnf" d="M60,90 L460,80 Q500,80 520,88 L520,100 Q500,108 460,106 L60,104 Z"/>
+${Array.from({length:14},(_,i)=>`<circle cx="${90+i*14}" cy="${112+(i%2)*6}" r="6" fill="#f08aa8"/>`).join('')}
+<text x="185" y="150" class="o" text-anchor="middle">Eggs in brood patch</text>
+<text x="490" y="70" class="s" text-anchor="middle">Head</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'Which parent carries weedy seadragon eggs?',o:['Female','Male','Both alternately','Neither'],a:1,e:'On a brood patch under the tail.'},
+{q:'How many seadragons did Sanchez-Camara & Booth (2004) tag?',o:['12','92','920','2'],a:1,e:'Followed for a year.'},
+{q:'What camouflage strategy do weedy seadragons use?',o:['Countershading','Masquerade as seaweed','Warning colours','Transparency'],a:1,e:'Leaf-like flaps.'}
+],
+refs:[
+'Sanchez-Camara, J. &amp; Booth, D.J. (2004). Movement, home range and site fidelity of the weedy seadragon <i>Phyllopteryx taeniolatus</i> (Teleostei: Syngnathidae). <i>Environmental Biology of Fishes</i> 70: 31–41.',
+'Bray, D.J. Common Seadragon, <i>Phyllopteryx taeniolatus</i>. In: <i>Fishes of Australia</i>. Museums Victoria.'
+]
+});
+
+</script>
+<script>/* s89-rakali.js */
+SPECIES.push({
+id:'rakali',name:'Rakali (water rat)',sci:'Hydromys chrysogaster',group:'Placental mammals',family:'Muridae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A native rodent built like a small otter, which has learned to eat cane toads by cutting out the safe parts.',
+summary:'The rakali is one of Australia\'s native rodents, found in rivers, lakes, estuaries and coasts across much of the continent and Tasmania. It is large for a rodent, with partly webbed hind feet, dense waterproof fur and a thick tail with a white tip. A skilled predator, it eats fish, crayfish, mussels, frogs and waterbirds. Parrott et al. (2019) showed that rakali in the Kimberley target large cane toads and eat only the non-toxic organs.',
+stats:[['Length','~30–35 cm plus ~30 cm tail'],['Mass','~400–1300 g'],['Feet','partly webbed hind feet'],['Activity','mostly dusk and night']],
+range:[[[114.5,-21.5],[118,-20.2],[123,-17],[129,-15],[135,-12.5],[141,-12.5],[145,-15],[147.5,-19],[150.5,-24],[152.5,-28.5],[151.5,-33],[149.5,-37],[146,-38.8],[141,-38.3],[138,-35],[140,-33],[144,-31],[146,-27],[141,-24],[135,-22],[128,-21],[121,-22]],[[144.6,-40.6],[148.3,-40.9],[148.3,-42.2],[147.2,-43.5],[145.2,-42.4]],[[114.8,-30.5],[116.5,-31],[118.5,-34.3],[117,-35.1],[115,-34.3]]],
+sections:[
+{h:'A rodent shaped for water',figs:['body'],html:`
+<p>Rakali have a flattened head, small ears that fold shut, and broad, partly webbed hind feet that provide thrust when swimming. Their fur is dense and water-repellent, trapping air that insulates the body in cold water. The thick tail acts as a rudder. These traits are a striking case of <span class="key">convergent form</span>: rakali look and behave much like small otters, though they are rodents.</p>`},
+{h:'Surgical toad-eaters',figs:['toad'],html:`
+<p>Cane toads carry toxins in skin glands, especially the large parotoid glands behind the head. Parrott et al. (2019) found that rakali in the Kimberley preferentially targeted larger toads, flipped them over and opened the chest to eat the heart and liver, avoiding the toxic skin and glands. The authors suggested the rats either learned this quickly or adapted the handling methods they use on native frogs. Such <span class="key">prey handling</span> lets rakali exploit a toxic invader that kills many other predators.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Feeding tables',html:`
+<p>Rakali often carry prey to a favourite rock or log, called a feeding table, where shells and scraps pile up. They are mainly active at dusk and night, avoiding birds of prey, and shelter in burrows in banks.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Webbed hind feet',text:'Power swimming strokes.'},
+{type:'Structural',title:'Water-repellent fur',text:'Traps air for insulation.'},
+{type:'Structural',title:'Rudder tail',text:'Steers while swimming.'},
+{type:'Behavioural',title:'Selective toad eating',text:'Eats heart and liver, avoids toxic skin.'},
+{type:'Behavioural',title:'Feeding tables',text:'Carries prey to a safe spot to eat.'},
+{type:'Behavioural',title:'Crepuscular activity',text:'Active at dusk and night.'}
+],
+diagrams:[
+{id:'body',title:'Otter-like body plan',cap:'Flattened head, folding ears, partly webbed hind feet, dense fur and a thick rudder-like tail suit a semi-aquatic life. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Rakali body plan">
+<path class="lnf" d="M80,110 Q90,70 160,70 L330,75 Q380,80 390,110 Q380,135 330,140 L160,145 Q90,145 80,110 Z"/>
+<path class="ocf" d="M390,105 L560,95 L560,110 L390,120 Z"/><rect x="540" y="94" width="20" height="17" fill="#fff"/>
+<path class="acf" d="M300,140 l-10,30 l40,0 z"/>
+<circle cx="105" cy="95" r="4" fill="#000"/>
+<text x="470" y="80" class="o" text-anchor="middle">Rudder tail, white tip</text>
+<text x="310" y="190" class="a" text-anchor="middle">Webbed hind foot</text>
+<text x="210" y="55" class="s" text-anchor="middle">Dense, water-repellent fur</text>
+</svg>`},
+{id:'toad',title:'Avoiding the toxin',cap:'Toxins are concentrated in the skin and parotoid glands; rakali open the chest and eat the heart and liver. After Parrott et al. (2019). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Cane toad organs">
+<ellipse cx="300" cy="110" rx="160" ry="80" class="ocf"/>
+<ellipse cx="200" cy="65" rx="40" ry="16" fill="var(--bad,#e05050)" opacity=".7"/><ellipse cx="400" cy="65" rx="40" ry="16" fill="var(--bad,#e05050)" opacity=".7"/>
+<circle cx="290" cy="115" r="16" class="acf"/><ellipse cx="335" cy="135" rx="28" ry="16" class="acf"/>
+<text x="300" y="30" class="o" text-anchor="middle">Toxic parotoid glands and skin</text>
+<text x="300" y="210" class="a" text-anchor="middle">Heart and liver eaten</text>
+</svg>`}
+],
+terms:[
+['Convergent form','Similar body shape in unrelated animals that share a similar way of life.'],
+['Prey handling','The way a predator manipulates and eats prey, which can avoid defences such as toxins.']
+],
+quiz:[
+{q:'Which parts of cane toads do rakali eat?',o:['Skin','Heart and liver','Parotoid glands','Whole toad'],a:1,e:'Parrott et al. (2019).'},
+{q:'Which toads did rakali prefer?',o:['Small toads','Larger toads','Juveniles only','Dead toads'],a:1,e:'They preferentially targeted larger toads.'},
+{q:'What helps rakali swim?',o:['Flippers','Partly webbed hind feet','Fins','Gills'],a:1,e:'Plus a rudder-like tail.'}
+],
+refs:[
+'Parrott, M.L., Doody, J.S., McHenry, C. &amp; Clulow, S. (2019). Eat your heart out: choice and handling of novel toxic prey by predatory water rats. <i>Australian Mammalogy</i> 42: 235–239.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s90-waratah.js */
+SPECIES.push({
+id:'waratah',name:'Waratah',sci:'Telopea speciosissima',group:'Plants',family:'Proteaceae',
+iucn:'Not assessed',epbc:'Not listed',
+tagline:'A blazing red flower head built for honeyeaters, on a shrub that resprouts after bushfire.',
+summary:'The waratah is a shrub of the sandstone country around Sydney and the state flower of New South Wales. Each spring it carries a large dome of red flowers surrounded by red bracts. The flowers produce copious nectar and are pollinated mainly by honeyeaters and other birds. After fire, waratahs resprout from a woody base. Whelan and Denham (2009) investigated why fruits form mostly at the top of the flower head.',
+stats:[['Height','~2–4 m'],['Flower head','~10–15 cm across'],['Pollinators','mainly honeyeaters'],['Fire response','resprouts from lignotuber']],
+range:[[[150.0,-32.6],[151.5,-32.8],[151.4,-34.2],[150.7,-35.4],[150.2,-35.2],[150.2,-33.8]]],
+sections:[
+{h:'Built for birds',figs:['head'],html:`
+<p>Waratah flowers show classic <span class="key">bird pollination</span> features: bright red colour, which birds see well but many insects do not, robust structure that supports perching birds, and large amounts of dilute nectar. Each flower\'s style carries pollen on a platform near its tip, called a <span class="key">pollen presenter</span>, so a bird probing for nectar gets pollen dusted onto its forehead and carries it to the next plant.</p>`},
+{h:'Fruit at the top',figs:['fruit'],html:`
+<p>Whelan &amp; Denham (2009) studied why waratah fruits are concentrated at the top of each flower head. Hand-pollination did not increase fruit set, so fruit set was not generally limited by pollen. In <i>T. speciosissima</i> the top flowers open last, so being first did not explain their success. The authors concluded that some other process, possibly resource allocation within the inflorescence, limits fruit to the uppermost flowers.</p>`},
+{h:'Rising from the ashes',html:`
+<p>Waratahs grow from a <span class="key">lignotuber</span>, a woody swelling at the stem base packed with buds and stored reserves. After fire kills the stems, new shoots grow from the lignotuber, and plants often flower strongly in the years after a burn, when competition is reduced and light is abundant.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Red flower heads',text:'Highly visible to birds.'},
+{type:'Physiological',title:'Copious nectar',text:'Rewards honeyeater visits.'},
+{type:'Structural',title:'Pollen presenters',text:'Place pollen on visiting birds.'},
+{type:'Structural',title:'Sturdy inflorescence',text:'Supports perching birds.'},
+{type:'Structural',title:'Lignotuber',text:'Resprouts after fire.'},
+{type:'Physiological',title:'Post-fire flowering',text:'Flowers strongly after a burn.'}
+],
+diagrams:[
+{id:'head',title:'How a honeyeater pollinates a waratah',cap:'Probing for nectar, a honeyeater brushes against pollen presenters at the style tips and carries pollen to other flower heads. Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Bird pollination of waratah">
+<ellipse cx="250" cy="120" rx="90" ry="70" class="ocf"/>
+${Array.from({length:12},(_,i)=>{const a=-Math.PI*0.9+i*Math.PI*0.15;return `<path class="oc" d="M250,120 L${250+Math.cos(a)*105},${120+Math.sin(a)*90}"/><circle cx="${250+Math.cos(a)*105}" cy="${120+Math.sin(a)*90}" r="4" fill="#ffd84a"/>`}).join('')}
+<path class="lnf" d="M420,70 Q470,50 510,70 Q520,90 490,100 L440,95 Z"/><path class="ln" d="M420,80 L360,85" stroke-width="3"/>
+<text x="470" y="130" class="s" text-anchor="middle">Honeyeater</text>
+<text x="90" y="30" class="a">Pollen presenters</text>
+<text x="250" y="225" class="o" text-anchor="middle">Red bracts and flowers</text>
+</svg>`},
+{id:'fruit',title:'Where fruits form',cap:'In waratah flower heads most fruits develop from the topmost flowers, even though these open last in T. speciosissima. After Whelan &amp; Denham (2009). Schematic.',
+svg:`<svg viewBox="0 0 600 230" role="img" aria-label="Fruit position on inflorescence">
+<path class="ln" d="M300,210 L300,30"/>
+${Array.from({length:8},(_,i)=>`<ellipse cx="${i%2?330:270}" cy="${50+i*20}" rx="14" ry="8" class="${i<3?'acf':'lnf'}"/>`).join('')}
+<text x="360" y="70" class="a">Top: most fruits</text>
+<text x="360" y="180" class="s">Lower: few fruits</text>
+</svg>`}
+],
+terms:[
+['Bird pollination','Pollination carried out by birds, usually associated with red, robust, nectar-rich flowers.'],
+['Pollen presenter','The tip of the style that holds the plant\'s own pollen for collection by visitors.']
+],
+quiz:[
+{q:'Which animals mainly pollinate waratahs?',o:['Bees','Honeyeaters','Moths','Wind'],a:1,e:'Classic bird-pollinated flowers.'},
+{q:'Did hand pollination increase fruit set?',o:['Yes, greatly','No','Only at the base','Only after fire'],a:1,e:'Whelan & Denham (2009).'},
+{q:'How do waratahs recover after fire?',o:['Seeds only','Resprout from a lignotuber','They die','Root suckers from neighbours'],a:1,e:'Woody base with buds.'}
+],
+refs:[
+'Whelan, R.J. &amp; Denham, A. (2009). Causes of spatial patterns of fruit set in waratah: temporal vs. spatial interactions between flowers on an inflorescence. <i>Austral Ecology</i> 34: 24–34.'
+]
+});
+
+</script>
+<script>/* s91-australian-bustard.js */
+SPECIES.push({
+id:'australian-bustard',name:'Australian bustard',sci:'Ardeotis australis',group:'Birds',family:'Otididae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'One of Australia\'s heaviest flying birds, a grassland wanderer whose males boom from inflated throat pouches.',
+summary:'The Australian bustard is a large, long-legged bird of open grasslands and savannas, with males weighing up to about 8 kg. It walks slowly through grass eating seeds, fruit, insects and small vertebrates, and flies strongly when needed. Ziembicki and Woinarski (2007) used landholder surveys and satellite data to map where bustards live and how they move: they are resident in northern savannas and irregular visitors in the south.',
+stats:[['Male mass','up to ~8 kg'],['Height','~1 m'],['Diet','omnivorous'],['Display','inflated throat sac']],
+range:[[[114,-22],[118,-20],[123,-17],[129,-14],[135,-12.5],[141,-12.5],[145,-15],[147.5,-19],[150.5,-24],[151,-28],[148.5,-31],[144,-33],[139,-32],[134,-30],[128,-29],[122,-29],[116,-27]]],
+sections:[
+{h:'Living on the move',figs:['move'],html:`
+<p>Ziembicki &amp; Woinarski (2007) combined mail surveys of landholders with rainfall and vegetation greenness data. Bustards were most abundant in northern savannas, parts of the Pilbara and cleared lands of the Brigalow Belt in Queensland, with permanent populations in the north and mainly short, irregular visits in the south. Seasonal patterns were clearer where seasons were predictable. Movements seemed largely <span class="key">nomadic</span> within regions rather than across the continent.</p>
+<p>Landholders linked bustard arrivals with fire, grasshopper outbreaks and crops, all of which create sudden food supplies.</p>`},
+{h:'Booming males',figs:['display'],html:`
+<p>In the breeding season, a male inflates a large throat sac that hangs nearly to the ground, raises his tail and struts while giving deep booming calls. Males display at traditional sites, and females visit to choose mates. The inflated <span class="key">gular pouch</span> makes the male look bigger and amplifies his call over open country.</p>`},
+{h:'Built for open country',html:`
+<p>Bustards are ground birds with long legs for walking, three forward-facing toes and no hind toe, which suits running on open ground. Cryptic grey-brown plumage hides them when they crouch, and a single egg is laid on bare ground with no nest.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Nomadic movement',text:'Tracks fire, rain and insect outbreaks.'},
+{type:'Behavioural',title:'Booming display',text:'Males strut and call at display sites.'},
+{type:'Structural',title:'Inflatable throat sac',text:'Enlarges appearance and amplifies calls.'},
+{type:'Structural',title:'Long legs, no hind toe',text:'Efficient walking in open country.'},
+{type:'Structural',title:'Cryptic plumage',text:'Hides crouching birds.'},
+{type:'Behavioural',title:'Omnivorous diet',text:'Takes seeds, fruit, insects and small animals.'}
+],
+diagrams:[
+{id:'move',title:'Resident north, visitors south',cap:'Bustards are resident in northern savannas and occur mainly as irregular visitors in the south, moving within regions in response to food. After Ziembicki &amp; Woinarski (2007). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Bustard residency pattern">
+<rect x="20" y="30" width="560" height="70" rx="12" class="acf"/><text x="300" y="70" class="a" text-anchor="middle">Northern savannas: permanent populations</text>
+<rect x="20" y="120" width="560" height="70" rx="12" class="lnf"/><text x="300" y="160" class="s" text-anchor="middle">Southern Australia: short, irregular visits</text>
+</svg>`},
+{id:'display',title:'The male\'s display',cap:'The male inflates a throat sac that hangs toward the ground, raises his tail and booms. Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Bustard display">
+<path class="ln" d="M40,215 L560,215"/>
+<ellipse cx="300" cy="110" rx="90" ry="45" class="lnf"/>
+<path class="lnf" d="M390,100 L480,40 L470,110 Z"/>
+<path class="ln" d="M280,155 L270,215 M320,155 L330,215" stroke-width="3"/>
+<path class="ln" d="M220,95 L200,40" stroke-width="5"/><circle cx="198" cy="35" r="10" class="lnf"/>
+<path class="ocf" d="M205,60 Q170,120 205,190 Q240,120 210,60 Z"/>
+<text x="120" y="140" class="o" text-anchor="middle">Throat sac</text>
+<text x="500" y="35" class="s" text-anchor="middle">Raised tail</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'Where are bustards resident year-round?',o:['Tasmania','Northern savannas','Southern coasts','Alpine areas'],a:1,e:'Ziembicki & Woinarski (2007).'},
+{q:'What does the male inflate when displaying?',o:['Air sacs in wings','A throat sac','Its crest','Its tail'],a:1,e:'The gular pouch.'},
+{q:'What attracts bustards to an area?',o:['Snow','Fire, grasshoppers and crops','Tall forest','Coral reefs'],a:1,e:'Sudden food supplies.'}
+],
+refs:[
+'Ziembicki, M. &amp; Woinarski, J.C.Z. (2007). Monitoring continental movement patterns of the Australian Bustard <i>Ardeotis australis</i> through community-based surveys and remote sensing. <i>Pacific Conservation Biology</i> 13: 128–142.',
+'Marchant, S. &amp; Higgins, P.J. (eds) (1993). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 2. Oxford University Press, Melbourne.'
+]
+});
+
+</script>
+<script>/* s92-giant-kelp.js */
+SPECIES.push({
+id:'giant-kelp',name:'Giant kelp',sci:'Macrocystis pyrifera',group:'Algae',family:'Laminariaceae',
+iucn:'Not assessed',epbc:'Endangered community',
+tagline:'A fast-growing brown alga that once formed towering underwater forests off Tasmania.',
+summary:'Giant kelp is a large brown alga, not a true plant, that grows from rocky seabeds up to the surface in cool, nutrient-rich water. In Tasmania it formed dense forests that sheltered fish, lobsters and many invertebrates. Johnson et al. (2011) documented how strengthening of the warm, nutrient-poor East Australian Current has driven the decline of these forests, and how a range-expanding sea urchin is creating barren reefs. The giant kelp forests of south-eastern Australia are now listed as an endangered ecological community.',
+stats:[['Length','up to ~30 m or more'],['Growth','up to tens of cm per day'],['Floats','gas-filled bladders'],['Needs','cool, nutrient-rich water']],
+range:[],
+points:[[147.9,-42.6,'Tasmanian coasts']],
+sections:[
+{h:'Built to reach the light',figs:['parts'],html:`
+<p>Giant kelp anchors to rock with a branching <span class="key">holdfast</span>, which grips the surface but does not absorb nutrients like a root. Long, flexible stipes rise from it, carrying blades held up toward the light by gas-filled bladders called <span class="key">pneumatocysts</span>. Near the surface the blades form a floating canopy where photosynthesis is fastest.</p>`},
+{h:'Fast growth in cold water',html:`
+<p>Kelp grows from tissues near the base of each blade, and can add many centimetres a day in good conditions. It takes up nitrate and other nutrients directly from seawater across all its surfaces. Cool water upwelled from depth or brought by sub-Antarctic currents is rich in these nutrients, so giant kelp thrives where water stays cold.</p>`},
+{h:'Forests in retreat',figs:['cascade'],html:`
+<p>Johnson et al. (2011) reported that the East Australian Current has strengthened and extended further south, bringing warmer, nutrient-poor water to eastern Tasmania. Dense giant kelp beds declined regionally. At the same time the long-spined sea urchin <i>Centrostephanus rodgersii</i> expanded its range south and overgrazed reefs, creating urchin <span class="key">barrens</span>. The authors described these barrens as the largest biologically driven threat to shallow Tasmanian reefs. Restoring predators such as large rock lobsters can help reduce urchins, a form of <span class="key">trophic cascade</span>.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Holdfast',text:'Anchors the kelp to rock.'},
+{type:'Structural',title:'Gas bladders',text:'Float blades toward the light.'},
+{type:'Structural',title:'Flexible stipes',text:'Bend with waves without breaking.'},
+{type:'Physiological',title:'Rapid growth',text:'Tens of centimetres a day in good conditions.'},
+{type:'Physiological',title:'Whole-surface uptake',text:'Absorbs nutrients across all tissues.'},
+{type:'Physiological',title:'Cold-water dependence',text:'Needs nutrient-rich cool water.'}
+],
+diagrams:[
+{id:'parts',title:'Anatomy of giant kelp',cap:'A holdfast anchors the alga; stipes rise toward the surface carrying blades buoyed by gas bladders, forming a canopy. Schematic.',
+svg:`<svg viewBox="0 0 600 250" role="img" aria-label="Giant kelp anatomy">
+<rect x="20" y="20" width="560" height="200" class="blf"/>
+<path class="ocf" d="M240,225 Q260,205 300,205 Q340,205 360,225 Z"/>
+${[270,300,330].map((x,i)=>`<path class="ac" d="M${x},208 Q${x+(i-1)*40},120 ${x+(i-1)*60},30" stroke-width="3"/>`).join('')}
+${[0,1,2,3,4].map(i=>`<circle cx="${270+i*2}" cy="${180-i*30}" r="5" class="acf"/><path class="ac" d="M${275+i*2},${180-i*30} q30,-5 50,8" stroke-width="2"/>`).join('')}
+<path class="ac" d="M200,30 Q300,22 400,30" stroke-width="6"/>
+<text x="440" y="34" class="a">Surface canopy</text>
+<path class="ln" d="M280,150 L420,140"/><text x="425" y="144" class="s">Gas bladders</text>
+<text x="300" y="242" class="o" text-anchor="middle">Holdfast on rock</text>
+</svg>`},
+{id:'cascade',title:'Warming and urchins',cap:'A stronger East Australian Current brings warm, nutrient-poor water and urchin larvae south; kelp declines and urchin barrens spread. After Johnson et al. (2011). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Kelp decline cascade">
+<defs><marker id="gkc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="10" y="80" width="170" height="56" rx="10" class="ocf"/><text x="95" y="113" class="o" text-anchor="middle">Stronger EAC</text>
+<rect x="215" y="20" width="170" height="56" rx="10" class="lnf"/><text x="300" y="53" class="s" text-anchor="middle">Warm, low nutrients</text>
+<rect x="215" y="140" width="170" height="56" rx="10" class="lnf"/><text x="300" y="173" class="s" text-anchor="middle">Urchins arrive</text>
+<rect x="420" y="80" width="170" height="56" rx="10" class="acf"/><text x="505" y="113" class="a" text-anchor="middle">Kelp declines</text>
+<path class="ac" d="M182,98 L212,60" marker-end="url(#gkc)"/><path class="ac" d="M182,118 L212,158" marker-end="url(#gkc)"/>
+<path class="ac" d="M387,48 L417,92" marker-end="url(#gkc)"/><path class="ac" d="M387,168 L417,124" marker-end="url(#gkc)"/>
+</svg>`}
+],
+terms:[
+['Holdfast','The root-like structure that anchors a seaweed to rock, without absorbing nutrients.'],
+['Pneumatocysts','Gas-filled bladders that keep seaweed blades buoyant.'],
+['Barrens','Areas of reef where sea urchins have grazed away kelp and other seaweeds.']
+],
+quiz:[
+{q:'What keeps giant kelp blades near the surface?',o:['Roots','Gas-filled bladders','Wind','Fish'],a:1,e:'Pneumatocysts.'},
+{q:'What change has driven kelp decline off eastern Tasmania?',o:['Colder water','A stronger, warmer East Australian Current','More rain','Less sunlight'],a:1,e:'Johnson et al. (2011).'},
+{q:'What creates urchin barrens?',o:['Storms','Overgrazing by sea urchins','Kelp disease','Sand'],a:1,e:'Long-spined urchins expanded south.'}
+],
+refs:[
+'Johnson, C.R., Banks, S.C., Barrett, N.S. et al. (2011). Climate change cascades: shifts in oceanography, species\' ranges and subtidal marine community dynamics in eastern Tasmania. <i>Journal of Experimental Marine Biology and Ecology</i> 400: 17–32.',
+'Womersley, H.B.S. (1987). <i>The Marine Benthic Flora of Southern Australia</i>, Part II. South Australian Government Printing Division, Adelaide.'
+]
+});
+
+</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
