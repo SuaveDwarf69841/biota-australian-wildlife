@@ -3902,6 +3902,395 @@ refs:[
 });
 
 </script>
+<script>/* s45-magpie.js */
+SPECIES.push({
+id:'magpie',name:'Australian magpie',sci:'Gymnorhina tibicen',group:'Birds',family:'Artamidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A clever, group-living songbird with a carolling song, a fierce nest defence and a brain shaped by its social life.',
+summary:'The Australian magpie is a black-and-white songbird found across most of Australia, from farmland to city parks. It lives in territorial groups that defend their area year-round with loud, complex carolling songs. Magpies forage on the ground for invertebrates, remember individual people, and in spring some males swoop intruders near the nest. Research on wild magpies links group size to cognitive performance.',
+stats:[['Length','~37–43 cm'],['Mass','~220–350 g'],['Group size','2 to ~12+'],['Lifespan','~20+ years recorded']],
+range:[[[113.5,-22],[114.5,-26],[115,-31.5],[115.3,-34.3],[118,-35],[123,-33.8],[129,-31.6],[134,-32.6],[138,-35.5],[140.5,-38],[144,-38.4],[146.5,-39],[150,-37.4],[151,-33.6],[153.5,-28.5],[153,-25],[150.5,-22],[147,-19],[145.4,-15],[143.5,-10.8],[141.6,-12.6],[141.3,-17],[139,-17.4],[136,-15],[136.8,-12],[132,-11.3],[129.5,-14.7],[126.5,-14],[122.5,-17],[120,-19.8],[117,-20.6]],[[144.6,-40.7],[148.3,-40.8],[148.2,-43.2],[146,-43.6],[144.7,-41.5]]],
+sections:[
+{h:'Clever birds in bigger groups',figs:['cognition'],html:`
+<p>Ashton, Ridley, Edwards and Thornton (2018) gave wild magpies in Western Australia four puzzle tasks testing <span class="key">inhibitory control</span> (resisting an obvious but wrong response), associative learning, reversal learning and spatial memory. Individual scores were correlated across tasks, suggesting a shared factor of general cognitive performance.</p>
+<p>Birds living in larger groups performed better. In young birds this difference appeared during development, between about 100 and 200 days after fledging, consistent with the idea that the demands of social life shape cognitive development (the <span class="key">social intelligence hypothesis</span>). Females that performed better also raised more young, linking cognition to reproductive success.</p>`},
+{h:'Song and territory',html:`
+<p>Magpies are songbirds with a complex <span class="key">syrinx</span>. Group members sing together in a loud chorus called <span class="key">carolling</span>, often at dawn, to advertise and defend their territory against neighbouring groups. They can also mimic other species and sounds. Territories are held for years, and groups patrol their boundaries.</p>`},
+{h:'Swooping',figs:['swoop'],html:`
+<p>During the breeding season (about August to November in the south), a minority of magpies, mostly males, swoop people, cyclists and animals that come near the nest. Swooping is a form of <span class="key">nest defence</span>. Magpies recognise individual human faces and may target the same people repeatedly while ignoring others they have learned are harmless. Swooping usually stops once chicks leave the nest.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Ground foraging',html:`
+<p>Magpies walk across open ground and probe the soil with their strong, straight bills for beetle larvae, worms and other invertebrates. They often tilt their head as if listening, and can detect larvae moving under the surface before digging them out.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Group living',text:'Larger groups are linked to better cognitive performance.'},
+{type:'Behavioural',title:'Carolling',text:'Group chorus song advertises and defends territory.'},
+{type:'Behavioural',title:'Nest defence by swooping',text:'Deters potential predators near the nest.'},
+{type:'Behavioural',title:'Individual face recognition',text:'Distinguishes threatening from harmless people.'},
+{type:'Structural',title:'Strong probing bill',text:'Extracts invertebrates from soil.'},
+{type:'Structural',title:'Complex syrinx',text:'Produces rich, varied song and mimicry.'}
+],
+diagrams:[
+{id:'cognition',title:'Group size and cognitive performance',cap:'Magpies from larger groups scored higher on a set of cognitive tasks, and the difference developed as juveniles grew. Schematic trend after Ashton et al. (2018), not real data points.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Group size vs cognition">
+<line class="ln" x1="70" y1="210" x2="560" y2="210"/><line class="ln" x1="70" y1="30" x2="70" y2="210"/>
+<path d="M90,190 L540,60" class="ac" fill="none" stroke-width="3"/>
+${[[110,180],[170,170],[220,150],[270,155],[330,120],[380,118],[430,95],[490,80],[520,70]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="6" class="blf"/>`).join('')}
+<text x="315" y="244" class="s" text-anchor="middle">Group size (number of magpies)</text>
+<text x="80" y="24" class="s">Cognitive score</text>
+<text x="540" y="46" class="a" text-anchor="end">larger groups score higher</text>
+</svg>`},
+{id:'swoop',title:'Swooping season',cap:'Swooping peaks when there are eggs and chicks in the nest and stops after the young fledge. Timing varies with location; shown for southern Australia. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Magpie swooping season">
+<line class="ln" x1="40" y1="160" x2="570" y2="160"/>
+${['J','F','M','A','M','J','J','A','S','O','N','D'].map((m,i)=>`<text x="${62+i*44}" y="184" class="s" text-anchor="middle">${m}</text>`).join('')}
+<rect x="370" y="100" width="150" height="40" rx="10" class="ocf"/><text x="445" y="125" class="o" text-anchor="middle">Swooping</text>
+<rect x="330" y="50" width="220" height="34" rx="10" class="acf"/><text x="440" y="72" class="a" text-anchor="middle">Nesting season</text>
+</svg>`}
+],
+terms:[
+['Inhibitory control','The ability to suppress an automatic or tempting response in favour of a more appropriate one.'],
+['Social intelligence hypothesis','The idea that the challenges of living in social groups drive the development of cognitive abilities.'],
+['Syrinx','The vocal organ of birds, located where the trachea divides into the two bronchi.'],
+['Carolling','The loud, melodious group song of Australian magpies.'],
+['Nest defence','Behaviour that protects eggs or young from predators.']
+],
+quiz:[
+{q:'Which magpies performed best on cognitive tasks?',o:['Those in smaller groups','Those in larger groups','Only males','Only juveniles'],a:1,e:'Ashton et al. (2018).'},
+{q:'What was cognitive performance linked to in females?',o:['Plumage','Reproductive success','Body size','Song length'],a:1,e:'Better-performing females raised more young.'},
+{q:'Why do magpies swoop?',o:['To catch prey','To defend nests during breeding','For fun','To migrate'],a:1,e:'It stops once chicks fledge.'},
+{q:'What is carolling?',o:['A swooping display','A group territorial song','A begging call','A courtship dance'],a:1,e:'It advertises the group\'s territory.'}
+],
+refs:[
+'Ashton, B.J., Ridley, A.R., Edwards, E.K. &amp; Thornton, A. (2018). Cognitive performance is linked to group size and affects fitness in Australian magpies. <i>Nature</i> 554: 364–367.',
+'Kaplan, G. (2019). <i>Australian Magpie: Biology and Behaviour of an Unusual Songbird</i>, 2nd edn. CSIRO Publishing.'
+]
+});
+
+</script>
+<script>/* s46-pelican.js */
+SPECIES.push({
+id:'pelican',name:'Australian pelican',sci:'Pelecanus conspicillatus',group:'Birds',family:'Pelecanidae',
+iucn:'Least Concern',epbc:'Listed marine',
+tagline:'A huge-billed waterbird that scoops fish in a stretchy pouch and roams the continent to breed on desert lakes after floods.',
+summary:'The Australian pelican is a large waterbird found on coasts, rivers and lakes throughout Australia. It has the longest bill of any bird, with a large, expandable throat pouch. Pelicans soar efficiently over long distances, and when floods fill inland salt lakes such as Kati Thanda–Lake Eyre, tens of thousands may gather to breed.',
+stats:[['Wingspan','~2.3–2.6 m'],['Bill length','up to ~50 cm'],['Mass','~4–8 kg'],['Recorded movement','up to ~3200 km']],
+range:[[[113.5,-22],[114.5,-26],[115,-31.5],[115.3,-34.3],[118,-35],[123,-33.8],[129,-31.6],[134,-32.6],[138,-35.5],[140.5,-38],[144,-38.4],[146.5,-39],[150,-37.4],[151,-33.6],[153.5,-28.5],[153,-25],[150.5,-22],[147,-19],[145.4,-15],[143.5,-10.8],[141.6,-12.6],[141.3,-17],[139,-17.4],[136,-15],[136.8,-12],[132,-11.3],[129.5,-14.7],[126.5,-14],[122.5,-17],[120,-19.8],[117,-20.6]],[[144.6,-40.7],[148.3,-40.8],[148.2,-43.2],[146,-43.6],[144.7,-41.5]]],
+sections:[
+{h:'A bill built as a scoop',figs:['pouch'],html:`
+<p>The pelican\'s lower jaw consists of two thin, flexible bones that bow outward when the bill opens, stretching the elastic skin <span class="key">gular pouch</span> between them into a large scoop. A pelican plunges its bill into the water, traps fish along with several litres of water, then closes the bill and tilts its head to drain the water out of the sides before swallowing the fish. The pouch is a net, not a storage bag.</p>
+<p>Pelicans often feed cooperatively, swimming in a line or a horseshoe to herd fish into shallow water, then dipping their bills together. This <span class="key">cooperative foraging</span> raises the catch per bird.</p>`},
+{h:'Soaring across the continent',html:`
+<p>With a wingspan of up to about 2.6 m and a light skeleton containing many air spaces (<span class="key">pneumatised bones</span>), pelicans can soar on thermals for hours with little flapping, climbing to thousands of metres. Johnston, Waterman and Manning (2015) analysed recoveries of more than 14 000 pelicans banded in South Australia and found movements of up to about 3200 km, with young birds crossing the species\' whole range within a year of fledging.</p>`},
+{h:'Boom and bust breeding',figs:['boom'],html:`
+<p>Much of inland Australia is dry for years at a time. When rare floods fill ephemeral lakes, fish and invertebrates multiply rapidly. Pelicans respond with <span class="key">opportunistic breeding</span>: large colonies form on islands in these lakes and breed while food lasts. As the water evaporates and becomes saltier, fish die and colonies can fail or be abandoned. This "boom and bust" strategy suits an unpredictable environment where breeding in fixed seasons would often fail.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Keeping cool and staying salty',html:`
+<p>On hot days, pelicans flutter the thin, well-supplied skin of the pouch (<span class="key">gular fluttering</span>) to lose heat by evaporation. Like many seabirds they have <span class="key">salt glands</span> above the eyes that excrete excess salt, letting them feed and drink in salty coastal and inland waters.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Expandable gular pouch',text:'Scoops fish and water; water is drained before swallowing.'},
+{type:'Structural',title:'Flexible lower jaw',text:'Thin jaw bones bow outward to open the pouch.'},
+{type:'Behavioural',title:'Cooperative fishing',text:'Groups herd fish into shallows.'},
+{type:'Structural',title:'Pneumatised skeleton and long wings',text:'Allow energy-efficient soaring.'},
+{type:'Behavioural',title:'Opportunistic breeding',text:'Breeds on inland lakes after rare floods.'},
+{type:'Physiological',title:'Salt glands and gular fluttering',text:'Remove excess salt and shed heat.'}
+],
+diagrams:[
+{id:'pouch',title:'How the pouch works',cap:'1: The bill plunges and the flexible lower jaw bows open, stretching the pouch. 2: Fish and water are trapped. 3: The bill closes and tilts to drain water, then fish are swallowed. Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Pelican pouch feeding">
+${[0,1,2].map(i=>`<g transform="translate(${30+i*190},40)"><path d="M10,40 L160,${i==2?20:40}" stroke="#ffa24a" stroke-width="6" stroke-linecap="round"/><path d="M10,46 Q85,${i==0?120:i==1?140:70} 160,${i==2?26:46}" class="ocf"/>${i==1?'<ellipse cx="80" cy="90" rx="16" ry="6" class="blf"/><ellipse cx="110" cy="82" rx="12" ry="5" class="blf"/>':''}${i==2?'<path d="M60,74 l-6,18 M90,70 l-4,18" stroke="#7fb8ff" stroke-width="2"/>':''}</g>`).join('')}
+<text x="115" y="200" class="s" text-anchor="middle">1. Plunge, pouch opens</text><text x="305" y="200" class="s" text-anchor="middle">2. Fish trapped</text><text x="495" y="200" class="s" text-anchor="middle">3. Drain, then swallow</text>
+</svg>`},
+{id:'boom',title:'Boom and bust breeding on an inland lake',cap:'Floods fill the lake, fish multiply, pelicans arrive and breed. As the lake dries and turns salty, fish die and the colony disperses. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Boom and bust cycle">
+<path d="M40,170 C120,170 140,50 240,50 C340,50 380,120 460,170 L560,170" class="ac" fill="none" stroke-width="3"/>
+<text x="80" y="200" class="b">Flood fills lake</text><text x="240" y="36" class="a" text-anchor="middle">Fish boom, pelicans breed</text>
+<text x="470" y="140" class="o">Lake dries,</text><text x="470" y="158" class="o">colony disperses</text>
+<line class="ln" x1="40" y1="180" x2="560" y2="180"/>
+</svg>`}
+],
+terms:[
+['Gular pouch','An expandable skin pouch in the throat, between the lower jaw bones.'],
+['Cooperative foraging','Individuals hunting together in a coordinated way.'],
+['Pneumatised bones','Bones with internal air spaces connected to the respiratory system, reducing weight.'],
+['Opportunistic breeding','Breeding whenever conditions become suitable rather than in a fixed season.'],
+['Gular fluttering','Rapid vibration of the throat skin to increase evaporative heat loss.'],
+['Salt glands','Glands that excrete concentrated salt solution, allowing animals to drink salty water.']
+],
+quiz:[
+{q:'What is the pelican\'s pouch used for?',o:['Storing fish for days','Scooping fish and water like a net','Breathing','Display only'],a:1,e:'Water is drained before swallowing.'},
+{q:'How far have banded Australian pelicans been recorded moving?',o:['About 30 km','About 300 km','Up to about 3200 km','They do not move'],a:2,e:'Johnston et al. (2015).'},
+{q:'When do pelicans breed on inland lakes?',o:['Every spring','After floods fill the lakes','Only in drought','Never'],a:1,e:'Opportunistic, boom-and-bust breeding.'},
+{q:'How do pelicans cope with salty water?',o:['They cannot','Salt glands excrete excess salt','They filter it through feathers','They avoid drinking'],a:1,e:'Salt glands above the eyes.'}
+],
+refs:[
+'Johnston, G.R., Waterman, M.H. &amp; Manning, C.E. (2015). Movement and mortality of Australian pelicans (<i>Pelecanus conspicillatus</i>) banded at inland and coastal breeding sites in South Australia. <i>Pacific Conservation Biology</i> 21: 271–276.',
+'Marchant, S. &amp; Higgins, P.J. (eds) (1990). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 1: Ratites to Ducks. Oxford University Press.'
+]
+});
+
+</script>
+<script>/* s47-shearwater.js */
+SPECIES.push({
+id:'shearwater',name:'Short-tailed shearwater (muttonbird)',sci:'Ardenna tenuirostris',group:'Birds',family:'Procellariidae',
+iucn:'Least Concern',epbc:'Listed migratory and marine',
+tagline:'A seabird that nests in burrows on southern Australian islands and flies a loop around the Pacific every year.',
+summary:'Short-tailed shearwaters breed in huge colonies on islands and headlands of south-eastern Australia, especially Tasmania and Bass Strait, where they nest in burrows. After breeding they migrate to the North Pacific, as far as Japan and the Bering Sea, and return each spring with remarkable punctuality. They are among Australia\'s most abundant seabirds and have been harvested as "muttonbirds" by Tasmanian Aboriginal people for thousands of years.',
+stats:[['Length','~40–45 cm'],['Mass','~0.5–0.8 kg'],['Clutch','one egg'],['Return','late September']],
+range:[[[136.5,-35.8],[138.5,-35.9],[140.5,-38.2],[144,-38.6],[146.5,-39.2],[148.6,-37.8],[150.2,-36.8],[151,-33.8],[152.6,-32],[152.8,-31.6],[151.3,-33.4],[150,-36],[148.2,-37.6],[146,-38.8],[143.5,-38.4],[140.7,-37.9],[138.8,-35.6],[136.8,-35.3]],[[144.6,-40.7],[148.3,-40.8],[148.3,-43.3],[146,-43.6],[144.7,-41.5]]],
+sections:[
+{h:'An ocean-wide loop',figs:['route'],html:`
+<p>Carey, Phillips, Silk and Shaffer (2014) attached small light-level <span class="key">geolocators</span> to shearwaters breeding on Great Dog Island, Tasmania. After breeding, birds first flew south of the Antarctic Polar Front to a previously unknown stopover area for several weeks, then travelled rapidly north through the western Pacific to waters off Japan. Many spent the northern summer there or further north in the Bering Sea, then returned south through the central Pacific, completing a loop.</p>
+<p>This <span class="key">trans-equatorial migration</span> lets the birds exploit the productive summer seas of both hemispheres. They time their movements to follow seasonal blooms of krill, fish and squid.</p>`},
+{h:'Built for the open ocean',html:`
+<p>Shearwaters are <span class="key">tubenoses</span> (order Procellariiformes). Their nostrils sit in tubes on the bill, connected to a well-developed sense of smell that helps them find food over featureless ocean by detecting compounds such as dimethyl sulphide released when plankton are grazed. Long, narrow wings allow <span class="key">dynamic soaring</span>, gaining energy from the change in wind speed close to the waves, so they can travel huge distances cheaply. Salt glands remove excess salt from food and seawater.</p>
+<p>They also dive, using their wings to "fly" underwater to depths of tens of metres to catch krill and small fish.</p>`},
+{h:'Burrows, one egg and stomach oil',figs:['oil'],html:`
+<p>Pairs return to the same burrow year after year. Each female lays a single egg, and most eggs in a colony are laid within a few days of each other in late November, an exceptionally synchronised timetable. Parents take turns incubating and making long foraging trips, sometimes to Antarctic waters.</p>
+<p>Shearwaters convert much of their catch into energy-dense <span class="key">stomach oil</span> in the proventriculus. Feeding chicks on concentrated oil allows parents to carry more energy over long distances. Chicks become very fat, heavier than their parents, before being left in the burrow; they then fledge alone and migrate without the adults. Stomach oil can also be spat at intruders in defence.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Trans-equatorial loop migration',text:'Exploits summer productivity in both hemispheres.'},
+{type:'Structural',title:'Tubular nostrils',text:'Linked to a keen sense of smell for finding food at sea.'},
+{type:'Structural',title:'Long, narrow wings',text:'Allow dynamic soaring over waves.'},
+{type:'Physiological',title:'Stomach oil',text:'Energy-dense food for chicks and a defensive spray.'},
+{type:'Behavioural',title:'Synchronised breeding',text:'Eggs laid within days of each other each year.'},
+{type:'Physiological',title:'Salt glands',text:'Excrete excess salt.'}
+],
+diagrams:[
+{id:'route',title:'Migration loop (schematic)',cap:'From Tasmania, birds go south to Antarctic waters, then north through the western Pacific to Japan and the Bering Sea, and return south through the central Pacific. After Carey et al. (2014). Schematic, not a map.',
+svg:`<svg viewBox="0 0 600 280" role="img" aria-label="Shearwater migration loop">
+<defs><marker id="swa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<line class="dim" x1="20" y1="140" x2="580" y2="140"/><text x="574" y="132" class="s" text-anchor="end">Equator</text>
+<circle cx="140" cy="220" r="8" class="ocf"/><text x="40" y="224" class="o">Tasmania</text>
+<path class="ac" fill="none" d="M146,226 C180,270 240,268 250,250" marker-end="url(#swa)"/>
+<path class="ac" fill="none" d="M250,246 C200,200 150,120 200,50" marker-end="url(#swa)"/>
+<path class="ac" fill="none" d="M206,46 C280,20 360,20 400,40" marker-end="url(#swa)"/>
+<path class="ac" fill="none" d="M404,46 C460,120 380,200 160,218" marker-end="url(#swa)"/>
+<text x="258" y="262" class="s">Antarctic stopover</text><text x="100" y="40" class="a">Japan</text><text x="410" y="34" class="a">Bering Sea</text>
+<text x="430" y="170" class="s">central Pacific return</text>
+</svg>`},
+{id:'oil',title:'Stomach oil: concentrated energy',cap:'Prey is partly digested into a lipid-rich oil in the proventriculus. By mass, oil carries far more energy than fresh prey, so parents deliver more energy per trip. Illustrative comparison.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Stomach oil energy density">
+<line class="ln" x1="80" y1="180" x2="560" y2="180"/>
+<rect x="150" y="130" width="100" height="50" rx="8" class="blf"/><text x="200" y="204" class="b" text-anchor="middle">Fresh prey</text>
+<rect x="360" y="40" width="100" height="140" rx="8" class="ocf"/><text x="410" y="204" class="o" text-anchor="middle">Stomach oil</text>
+<text x="320" y="24" class="h" text-anchor="middle">Energy per gram (illustrative)</text>
+</svg>`}
+],
+terms:[
+['Geolocators','Small devices that record light levels over time, from which an animal\'s approximate position can be calculated.'],
+['Trans-equatorial migration','Migration that crosses the equator between breeding and non-breeding areas.'],
+['Tubenoses','Seabirds of the order Procellariiformes, with tubular nostrils on the bill.'],
+['Dynamic soaring','Flight that extracts energy from differences in wind speed at different heights, such as close to waves.'],
+['Stomach oil','An energy-rich oil made from partly digested prey in the stomach of tubenose seabirds.']
+],
+quiz:[
+{q:'Where do short-tailed shearwaters spend the northern summer?',o:['Antarctica','Off Japan and in the Bering Sea','Indian Ocean','Mediterranean'],a:1,e:'Carey et al. (2014).'},
+{q:'What is stomach oil used for?',o:['Waterproofing only','Energy-dense chick food and defence','Buoyancy','Navigation'],a:1,e:'It concentrates energy for long foraging trips.'},
+{q:'How do tubenoses find food over open ocean?',o:['Echolocation','A keen sense of smell','Electroreception','Following ships only'],a:1,e:'They detect odours such as dimethyl sulphide.'},
+{q:'How many eggs does a shearwater lay each year?',o:['One','Two','Four','Six'],a:0,e:'A single egg in a burrow.'}
+],
+refs:[
+'Carey, M.J., Phillips, R.A., Silk, J.R.D. &amp; Shaffer, S.A. (2014). Trans-equatorial migration of Short-tailed Shearwaters revealed by geolocators. <i>Emu</i> 114: 352–359.',
+'Marchant, S. &amp; Higgins, P.J. (eds) (1990). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 1: Ratites to Ducks. Oxford University Press.'
+]
+});
+
+</script>
+<script>/* s48-honeypot-ant.js */
+SPECIES.push({
+id:'honeypot-ant',name:'Honeypot ant',sci:'Camponotus inflatus',group:'Insects',family:'Formicidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'Desert ants in which some workers become living storage jars, swollen with honey to feed the colony through drought.',
+summary:'Honeypot ants live in the arid and semi-arid interior of Australia. Deep underground, special workers called repletes hang from the ceilings of nest chambers with abdomens swollen into golden spheres of stored food. The honey has long been a valued food and medicine for Aboriginal people, and research has found it has unusual antimicrobial activity.',
+stats:[['Replete size','abdomen ~grape-sized'],['Nest depth','often 1–2 m'],['Habitat','mulga woodland, desert'],['Food source','plant sugars, honeydew']],
+range:[[[116,-22.5],[121,-22.5],[126,-20.5],[131,-19.5],[136,-20],[140,-22],[142.5,-25.5],[144,-29],[143,-32],[139,-32],[135.5,-30.5],[131,-29.5],[126,-29.5],[121,-29.5],[117,-28],[115.5,-25]]],
+sections:[
+{h:'Living storage jars',figs:['replete'],html:`
+<p>Food in the desert arrives in pulses: plants produce nectar and aphids and scale insects produce sugary <span class="key">honeydew</span> mainly after rain. Honeypot ant colonies store this surplus inside the bodies of special workers called <span class="key">repletes</span>. Foraging workers bring sugary liquid back to the nest and pass it mouth-to-mouth (<span class="key">trophallaxis</span>) to repletes, which keep accepting it until their abdomens swell to many times their normal size.</p>
+<p>This is possible because the insect abdomen is built of hard plates (sclerites) joined by folded, stretchy <span class="key">intersegmental membranes</span>. In repletes these membranes unfold and stretch enormously, and the crop, a storage sac in the gut, expands to fill most of the abdomen. The hard plates end up as small dark bands on a translucent golden sphere.</p>`},
+{h:'A colony pantry',html:`
+<p>Repletes are too heavy to walk and hang motionless from the roofs of deep, cool nest chambers, often a metre or more underground, where temperature and humidity stay stable and evaporation is low. When food runs short, hungry workers stroke a replete, which regurgitates droplets of stored food. This shared store lets the colony survive long dry periods, an example of <span class="key">division of labour</span> in a eusocial insect.</p>`},
+{h:'Antimicrobial honey',html:`
+<p>Dong and colleagues (2023) tested honey from <i>C. inflatus</i> repletes collected with local Indigenous guides near Kurnalpi in the Goldfields of Western Australia. It strongly inhibited the bacterium <i>Staphylococcus aureus</i> and fungi such as <i>Aspergillus</i> and <i>Cryptococcus</i>, but had little effect on several other bacteria. Its activity profile differed from manuka honey, and it produced very little hydrogen peroxide, suggesting other compounds, possibly from microbes in the honey, are involved. This supports traditional Aboriginal medicinal use of the honey.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Stretchable abdomen',text:'Intersegmental membranes unfold so repletes swell enormously.'},
+{type:'Structural',title:'Expandable crop',text:'Stores liquid food for the colony.'},
+{type:'Behavioural',title:'Trophallaxis',text:'Liquid food is passed mouth-to-mouth between ants.'},
+{type:'Behavioural',title:'Replete caste',text:'Specialised workers act as living food stores.'},
+{type:'Behavioural',title:'Deep, cool nests',text:'Reduce heat stress and evaporation.'},
+{type:'Physiological',title:'Antimicrobial stored honey',text:'Resists spoilage by bacteria and fungi.'}
+],
+diagrams:[
+{id:'replete',title:'Normal worker versus replete',cap:'In a replete, the crop fills with food and the stretchy membranes between the hard abdominal plates unfold, so the plates become narrow dark bands on a swollen, translucent abdomen. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Replete comparison">
+<g transform="translate(130,140)"><ellipse cx="-40" cy="0" rx="14" ry="12" class="lnf"/><ellipse cx="-12" cy="0" rx="16" ry="10" class="lnf"/><ellipse cx="26" cy="0" rx="26" ry="18" class="ocf"/>
+${[14,26,38].map(x=>`<line x1="${x}" y1="-16" x2="${x}" y2="16" stroke="#2a1606" stroke-width="3"/>`).join('')}</g>
+<g transform="translate(400,140)"><ellipse cx="-90" cy="0" rx="14" ry="12" class="lnf"/><ellipse cx="-62" cy="0" rx="16" ry="10" class="lnf"/><circle cx="20" cy="0" r="76" fill="rgba(255,190,90,.5)" stroke="#ffa24a"/>
+${[-30,0,30,60].map(x=>`<line x1="${x}" y1="-12" x2="${x}" y2="12" stroke="#2a1606" stroke-width="4"/>`).join('')}</g>
+<text x="130" y="200" class="s" text-anchor="middle">Normal worker</text><text x="420" y="242" class="o" text-anchor="middle">Replete: crop full of honey</text>
+<text x="20" y="40" class="s">Hard plates joined by folded membranes</text>
+</svg>`}
+],
+terms:[
+['Honeydew','Sugary liquid excreted by sap-feeding insects such as aphids and scale insects.'],
+['Repletes','Worker ants whose abdomens swell with stored liquid food for the colony.'],
+['Trophallaxis','Transfer of liquid food between individuals, mouth-to-mouth or from the gut.'],
+['Intersegmental membranes','Flexible membranes connecting the hard plates of an insect\'s exoskeleton.'],
+['Division of labour','Specialisation of different individuals or castes for different tasks within a colony.']
+],
+quiz:[
+{q:'What are repletes?',o:['Queens','Workers that store food in swollen abdomens','Males','Soldier ants'],a:1,e:'Living storage jars.'},
+{q:'What allows the replete abdomen to swell?',o:['Growing new plates','Stretchy intersegmental membranes','Air sacs','Fat bodies'],a:1,e:'The hard plates become separated bands.'},
+{q:'What is trophallaxis?',o:['Mouth-to-mouth food sharing','A type of sting','Nest digging','Moulting'],a:0,e:'Used to fill and empty repletes.'},
+{q:'What did Dong et al. (2023) find about honeypot ant honey?',o:['It is toxic','It has unusual antimicrobial activity','It is pure sucrose','It contains no sugar'],a:1,e:'Active against S. aureus and some fungi.'}
+],
+refs:[
+'Dong, A.Z., Cokcetin, N., Carter, D.A. &amp; Fernandes, K.E. (2023). Unique antimicrobial activity in honey from the Australian honeypot ant (<i>Camponotus inflatus</i>). <i>PeerJ</i> 11: e15645.',
+'Shattuck, S.O. (1999). <i>Australian Ants: Their Biology and Identification</i>. CSIRO Publishing.'
+]
+});
+
+</script>
+<script>/* s49-eastern-brown-snake.js */
+SPECIES.push({
+id:'eastern-brown-snake',name:'Eastern brown snake',sci:'Pseudonaja textilis',group:'Reptiles',family:'Elapidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A fast, alert elapid whose venom hijacks the blood-clotting system, and the leading cause of snakebite deaths in Australia.',
+summary:'The eastern brown snake is a slender, fast-moving venomous snake of eastern Australia, common in farmland and on the edges of towns, where it hunts mice and rats. Its venom contains a powerful prothrombin activator that triggers runaway clotting in prey and people. Brown snakes cause most of Australia\'s snakebite deaths, but deaths are rare overall thanks to first aid and antivenom.',
+stats:[['Length','usually ~1.5 m, up to ~2 m'],['Prey','mainly rodents'],['Clutch','~10–35 eggs'],['Venom','procoagulant + neurotoxins']],
+range:[[[142.5,-10.8],[145.3,-15],[146.3,-19],[149.5,-21.8],[153.2,-25.3],[153.6,-28.5],[152.5,-32.5],[150.5,-35.5],[149.9,-37.5],[147.5,-37.9],[145,-38.4],[141,-38.1],[139.5,-36],[137.8,-35.2],[137.5,-33],[136.5,-31],[138,-28],[139,-24],[136,-19.5],[133,-14],[131.5,-12],[133,-11.8],[136,-12],[136.5,-15.5],[140,-17.4],[141.6,-12.6]]],
+sections:[
+{h:'Venom that clots blood',figs:['clot'],html:`
+<p>Normal blood clotting is a cascade of enzymes. Near the end, an enzyme complex made of <span class="key">factor Xa</span> and its partner factor Va converts the inactive protein <span class="key">prothrombin</span> into the active enzyme thrombin, which turns soluble fibrinogen into a fibrin clot.</p>
+<p>Brown snake venom contains <span class="key">pseutarin C</span>, a large prothrombin activator. Rao and Kini (2002) showed that it is made of two subunits that closely resemble mammalian factor Xa and factor Va, so the venom carries a ready-made version of the body\'s own prothrombin-activating complex. Injected into the blood, it converts prothrombin to thrombin rapidly, consuming clotting factors. In a mouse this can cause sudden collapse; in people it leads to <span class="key">venom-induced consumption coagulopathy</span> (VICC): once the clotting factors are used up, the blood no longer clots and bleeding becomes a risk.</p>`},
+{h:'What happens in human bites',html:`
+<p>The Australian Snakebite Project studied 149 confirmed brown snake bites (Allen et al. 2012). Every envenomed patient developed VICC, but neurotoxic paralysis was rare and mild, even though brown snake venom contains neurotoxins that are potent in laboratory tests. About a quarter of envenomed patients had an early collapse, and the few deaths mostly followed early cardiac arrest. One vial of antivenom appeared to be enough.</p>
+<p>First aid is the <span class="key">pressure immobilisation bandage</span>: a firm bandage over the whole limb and a splint to keep it still. Venom spreads mainly through the lymphatic system, which is moved by muscle activity; compression and immobility slow its spread until the patient reaches hospital.</p>`},
+{h:'An active, alert hunter',html:`
+<p>Brown snakes are active by day, especially in warm weather, and hunt by actively searching rather than ambushing. They use sight and a flicking tongue to find rodents in burrows and grass. When threatened they rear up in an S-shaped posture with the mouth open and may strike repeatedly. Their prey of introduced house mice and rats is abundant on farmland, which is one reason brown snakes thrive near people.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Prothrombin activator venom',text:'Pseutarin C mimics the factor Xa–Va complex and causes rapid clotting.'},
+{type:'Structural',title:'Front fangs',text:'Short, fixed hollow fangs at the front of the jaw inject venom.'},
+{type:'Behavioural',title:'Active foraging',text:'Searches for rodents by day.'},
+{type:'Behavioural',title:'Defensive S-posture',text:'Rears up and strikes when cornered.'},
+{type:'Structural',title:'Slender, fast body',text:'Allows rapid movement and escape.'},
+{type:'Physiological',title:'Rapid prey subjugation',text:'Venom acts quickly on small mammals.'}
+],
+diagrams:[
+{id:'clot',title:'How brown snake venom hijacks clotting',cap:'Normally, the factor Xa–Va complex activates prothrombin at the end of a regulated cascade. Pseutarin C contains subunits resembling Xa and Va, so it activates prothrombin directly and massively, using up clotting factors. Based on Rao and Kini (2002). Schematic.',
+svg:`<svg viewBox="0 0 600 270" role="img" aria-label="Venom and clotting cascade">
+<defs><marker id="bsa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="30" width="170" height="44" rx="10" class="lnf"/><text x="105" y="57" class="s" text-anchor="middle">Regulated cascade</text>
+<rect x="20" y="110" width="170" height="44" rx="10" class="blf"/><text x="105" y="137" class="b" text-anchor="middle">Factor Xa + Va</text>
+<rect x="380" y="30" width="200" height="44" rx="10" class="ocf"/><text x="480" y="57" class="o" text-anchor="middle">Venom pseutarin C</text>
+<rect x="215" y="180" width="170" height="44" rx="10" class="acf"/><text x="300" y="207" class="a" text-anchor="middle">Prothrombin → thrombin</text>
+<path class="ac" d="M105,76 L105,106" marker-end="url(#bsa)"/><path class="ac" d="M150,156 L250,178" marker-end="url(#bsa)"/>
+<path class="ac" d="M470,76 L350,176" marker-end="url(#bsa)" stroke-width="4"/>
+<text x="460" y="130" class="o">direct, massive</text><text x="460" y="148" class="o">activation</text>
+<text x="300" y="252" class="s" text-anchor="middle">Clotting factors used up: blood stops clotting (VICC)</text>
+</svg>`}
+],
+terms:[
+['Factor Xa','An activated clotting enzyme that, with factor Va, converts prothrombin to thrombin.'],
+['Prothrombin','An inactive blood protein that is converted into the clotting enzyme thrombin.'],
+['Pseutarin C','A prothrombin activator in brown snake venom made of subunits resembling factors Xa and Va.'],
+['Venom-induced consumption coagulopathy','Loss of the blood\'s ability to clot after venom has used up clotting factors; VICC.'],
+['Pressure immobilisation bandage','First aid for Australian snakebite: a firm bandage over the whole limb plus a splint to slow lymphatic spread of venom.']
+],
+quiz:[
+{q:'What does pseutarin C resemble?',o:['Insulin','The factor Xa–Va complex','Haemoglobin','Acetylcholine'],a:1,e:'Rao & Kini (2002).'},
+{q:'What is VICC?',o:['Paralysis','Loss of clotting after factors are used up','Muscle damage','Kidney failure only'],a:1,e:'It occurred in every envenomed patient in ASP-14.'},
+{q:'Why does pressure immobilisation work?',o:['It neutralises venom','It slows lymphatic spread of venom','It cools the bite','It removes venom'],a:1,e:'Lymph moves with muscle activity.'},
+{q:'In human brown snake bites, neurotoxic paralysis is:',o:['Common and severe','Rare and mild','The main cause of death','Always present'],a:1,e:'Allen et al. (2012).'}
+],
+refs:[
+'Rao, V.S. &amp; Kini, R.M. (2002). Pseutarin C, a prothrombin activator from <i>Pseudonaja textilis</i> venom: its structural and functional similarity to mammalian coagulation factor Xa-Va complex. <i>Thrombosis and Haemostasis</i> 88: 611–619.',
+'Allen, G.E., Brown, S.G.A., Buckley, N.A., O\'Leary, M.A., Page, C.B., Currie, B.J., White, J. &amp; Isbister, G.K. (2012). Clinical effects and antivenom dosing in brown snake (<i>Pseudonaja</i> spp.) envenoming: Australian Snakebite Project (ASP-14). <i>PLoS ONE</i> 7: e53188.',
+'Cogger, H.G. (2014). <i>Reptiles and Amphibians of Australia</i>, 7th edn. CSIRO Publishing.'
+]
+});
+
+</script>
+<script>/* s50-banksia.js */
+SPECIES.push({
+id:'banksia',name:'Banksias',sci:'Genus Banksia',group:'Plants',family:'Proteaceae',
+iucn:'Varies by species',epbc:'Some species listed',
+tagline:'Iconic shrubs and trees with bottlebrush flower spikes, fire-triggered seed release and special roots for phosphorus-poor soils.',
+summary:'Banksias are a genus of about 170 species of woody plants, almost all endemic to Australia, with the greatest diversity in the south-west of Western Australia. Their large flower spikes feed honeyeaters, possums and insects. Many species hold seeds in woody cones for years until a fire releases them, and all have cluster roots that help them extract phosphorus from some of the poorest soils on Earth.',
+stats:[['Species','~170'],['Centre of diversity','south-west WA'],['Pollinators','birds, mammals, insects'],['Seed storage','woody follicles']],
+range:[[[114.5,-27],[115,-31.5],[115.3,-34.3],[118,-35],[123,-33.8],[124,-32.5],[121,-31],[117.5,-29.5],[116,-27.5]],[[137.5,-35.5],[140.5,-38],[144,-38.4],[146.5,-39],[150,-37.4],[151,-33.6],[153.5,-28.5],[153,-25],[150.5,-22],[147,-19],[145.4,-15],[143.5,-10.8],[142,-13],[145,-19],[148,-23],[150.5,-27],[150,-31],[148.5,-35],[145.5,-37],[141,-37],[138.5,-35]],[[144.6,-40.7],[148.3,-40.8],[148.2,-43.2],[146,-43.6],[144.7,-41.5]]],
+sections:[
+{h:'Seeds waiting for fire',figs:['serotiny'],html:`
+<p>In many banksias, each fertilised flower develops into a woody <span class="key">follicle</span> sealed with resin, and these follicles stay closed on the plant for years. Seeds are released in large numbers only after the follicles are heated by fire or the branch dies. This is <span class="key">serotiny</span>, canopy seed storage. Lamont, Le Maitre, Cowling and Enright (1991) reviewed how serotiny suits fire-prone landscapes with nutrient-poor soils: seeds are protected from seed-eating animals until a fire clears the ground of competitors and leaves an ash bed rich in nutrients, ideal for seedlings.</p>
+<p>Some banksias are killed by fire and rely entirely on this seed release (<span class="key">obligate seeders</span>). Others survive fire and resprout from a woody underground <span class="key">lignotuber</span> or from buds under thick bark.</p>`},
+{h:'Cluster roots for poor soils',figs:['roots'],html:`
+<p>South-western Australian soils are ancient and weathered, with extremely low phosphorus. Banksias, like most Proteaceae, form <span class="key">cluster roots</span> (proteoid roots): dense bottlebrush-like clusters of short rootlets that grow in the topsoil, often after rain. Lamont (2003) reviewed their structure and function. Over a few days, the clusters release large amounts of <span class="key">carboxylates</span> such as citrate, which free phosphate bound to iron and aluminium in the soil so the roots can absorb it. Cluster roots take the place of the fungal partnerships (mycorrhizas) that most plants rely on.</p>`},
+{h:'Flowers for birds and mammals',html:`
+<p>A banksia flower spike contains hundreds to thousands of individual flowers, producing abundant nectar. Honeyeaters, lorikeets, possums, honey possums and even small rodents feed on the nectar and carry pollen between plants. The long, stiff styles of each flower hold pollen at the tip (<span class="key">pollen presenter</span>), where it brushes onto the face or fur of visiting animals.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Threats',html:`
+<p>Many banksias are threatened by the introduced soil-borne pathogen <i>Phytophthora cinnamomi</i>, which causes dieback by rotting roots, and by fire regimes that are too frequent for obligate seeders to build up a new seed bank between fires.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Woody, resin-sealed follicles',text:'Protect seeds in the canopy for years.'},
+{type:'Physiological',title:'Serotiny',text:'Heat from fire triggers mass seed release.'},
+{type:'Structural',title:'Lignotuber (some species)',text:'Stores buds and reserves for resprouting after fire.'},
+{type:'Structural',title:'Cluster roots',text:'Dense rootlet clusters in the topsoil.'},
+{type:'Physiological',title:'Carboxylate exudation',text:'Releases citrate to free phosphate from soil.'},
+{type:'Structural',title:'Pollen presenters',text:'Styles hold pollen where visiting animals pick it up.'}
+],
+diagrams:[
+{id:'serotiny',title:'Serotiny: fire-triggered seed release',cap:'Seeds are held in closed woody follicles for years. Fire heats the follicles, they split open and release seeds onto a cleared, nutrient-rich ash bed. Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Serotiny diagram">
+<defs><marker id="bka" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+${[0,1,2].map(i=>`<g transform="translate(${90+i*200},100)"><ellipse rx="40" ry="62" class="${i==1?'ocf':'lnf'}"/>${[-30,-10,10,30].map(y=>`<path d="M-26,${y} q${i==2?-20:-8},-6 0,-12 M26,${y} q${i==2?20:8},-6 0,-12" class="ln" fill="none"/>`).join('')}</g>`).join('')}
+<path class="ac" d="M140,100 L236,100" marker-end="url(#bka)"/><path class="ac" d="M340,100 L436,100" marker-end="url(#bka)"/>
+${[0,1,2,3,4].map(i=>`<circle cx="${450+i*18}" cy="${190+(i%2)*8}" r="4" class="acf"/>`).join('')}
+<text x="90" y="200" class="s" text-anchor="middle">Closed follicles</text><text x="290" y="200" class="o" text-anchor="middle">Fire heats cone</text><text x="490" y="226" class="a" text-anchor="middle">Seeds released</text>
+</svg>`},
+{id:'roots',title:'How cluster roots release phosphorus',cap:'Cluster roots release carboxylates such as citrate into the soil. Citrate binds iron and aluminium, freeing phosphate that the roots then absorb. After Lamont (2003). Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Cluster root phosphorus uptake"><defs><marker id="bkr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<line class="ln" x1="140" y1="20" x2="140" y2="240" stroke-width="5"/>
+${Array.from({length:14},(_,i)=>`<line x1="140" y1="${70+i*8}" x2="${i%2?178:102}" y2="${66+i*8}" class="ln"/>`).join('')}
+<text x="60" y="56" class="s">Cluster root</text>
+<rect x="250" y="60" width="140" height="40" rx="10" class="acf"/><text x="320" y="85" class="a" text-anchor="middle">Citrate released</text>
+<rect x="420" y="60" width="160" height="40" rx="10" class="ocf"/><text x="500" y="85" class="o" text-anchor="middle">Fe/Al–phosphate</text>
+<rect x="330" y="170" width="190" height="40" rx="10" class="blf"/><text x="425" y="195" class="b" text-anchor="middle">Free phosphate</text>
+<path class="ac" d="M390,80 L414,80" marker-end="url(#bkr)"/><path class="ac" d="M480,102 L442,164" marker-end="url(#bkr)"/><path class="ac" d="M330,190 L194,142" marker-end="url(#bkr)"/>
+<text x="240" y="236" class="s">absorbed by rootlets</text>
+</svg>`}
+],
+terms:[
+['Follicle','A dry fruit that splits open along one side; in banksias, woody and often sealed with resin.'],
+['Serotiny','Storage of seeds in closed fruits on the plant until an environmental trigger, often fire, releases them.'],
+['Obligate seeders','Plants killed by fire that regenerate only from seed.'],
+['Lignotuber','A woody swelling at the base of the stem containing buds and food reserves for resprouting.'],
+['Cluster roots','Dense clusters of short rootlets that release chemicals to mobilise nutrients; also called proteoid roots.'],
+['Carboxylates','Organic acid anions, such as citrate and malate, released by roots to mobilise phosphate.'],
+['Pollen presenter','The tip of the style where pollen is placed for collection by pollinators.']
+],
+quiz:[
+{q:'What is serotiny?',o:['Seed storage in soil','Seed storage on the plant until a trigger such as fire','Flowering at night','Leaf shedding'],a:1,e:'Lamont et al. (1991).'},
+{q:'What do cluster roots release to obtain phosphorus?',o:['Oxygen','Carboxylates such as citrate','Nitrogen gas','Sugar'],a:1,e:'Citrate frees phosphate bound to iron and aluminium.'},
+{q:'Why might fire too often threaten obligate seeders?',o:['They need fire every year','They cannot build up a new seed bank between fires','They resprout too fast','They have no seeds'],a:1,e:'They regenerate only from seed.'},
+{q:'Which animals pollinate banksias?',o:['Only bees','Birds, mammals and insects','Wind only','Bats only'],a:1,e:'Including honeyeaters and honey possums.'}
+],
+refs:[
+'Lamont, B.B., Le Maitre, D.C., Cowling, R.M. &amp; Enright, N.J. (1991). Canopy seed storage in woody plants. <i>Botanical Review</i> 57: 277–317.',
+'Lamont, B.B. (2003). Structure, ecology and physiology of root clusters: a review. <i>Plant and Soil</i> 248: 1–19.',
+'George, A.S. (1984). <i>The Banksia Book</i>. Kangaroo Press.'
+]
+});
+
+</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
