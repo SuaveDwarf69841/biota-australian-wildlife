@@ -4291,6 +4291,392 @@ refs:[
 });
 
 </script>
+<script>/* s51-lungfish.js */
+SPECIES.push({
+id:'lungfish',name:'Australian lungfish',sci:'Neoceratodus forsteri',group:'Fish',family:'Ceratodontidae',
+iucn:'Endangered',epbc:'Vulnerable',
+tagline:'A heavy-scaled river fish with gills and a lung that gulps air at the surface, found naturally in just a few Queensland rivers.',
+summary:'The Australian lungfish lives in slow-flowing rivers of south-east Queensland, naturally in the Burnett and Mary rivers. It can breathe both with gills and with a single lung, has large overlapping scales and paddle-like fins, and may live for many decades. Its breeding depends on shallow, plant-filled riverbanks, which dams and weirs have reduced.',
+stats:[['Length','up to ~1.5 m'],['Mass','up to ~40 kg'],['Lifespan','many decades'],['Native rivers','Burnett, Mary']],
+range:[[[151.6,-24.6],[152.5,-24.9],[153.1,-25.9],[152.9,-26.6],[152.4,-26.5],[151.8,-26.2],[151,-25.6],[150.8,-25]]],
+sections:[
+{h:'Two ways to breathe',figs:['breathe'],html:`
+<p>The Australian lungfish has functional gills and a single, elongated <span class="key">air-breathing lung</span> lying above the gut. The lung is a sac with a richly vascularised, folded inner wall, connected to the throat. The fish rises to the surface, opens its mouth, and gulps air, which is pushed into the lung by the floor of the mouth (<span class="key">buccal pumping</span>).</p>
+<p>Unlike African and South American lungfishes, the Australian lungfish cannot survive out of water or by burrowing in mud; it is a <span class="key">facultative air breather</span>, mainly relying on its gills. Grigg (1965) studied lungfish in the Burnett and Mary rivers and found that air breathing was associated with activity, especially at night, rather than only with stagnant, oxygen-poor water. In the laboratory, fish allowed to surface used more oxygen than fish restricted to gills alone, so the lung supplements gill uptake when demand is high.</p>`},
+{h:'Built for the river bottom',html:`
+<p>Lungfish move slowly along the bottom using their fleshy, paddle-shaped pectoral and pelvic fins, and they can "walk" with them. They feed on plants, snails, shrimps, worms and other small animals. Instead of separate teeth they have broad <span class="key">tooth plates</span> with ridges that crush shells and plant material. A sensitive <span class="key">lateral line</span> and electroreceptors help them find prey in murky water at night.</p>`},
+{h:'Breeding in weedy shallows',html:`
+<p>Lungfish spawn in spring, scattering eggs among dense aquatic plants in shallow water. The eggs and young need well-oxygenated, stable, plant-rich habitat. Dams and weirs flood or change these shallows, and water level changes can strand eggs, so breeding success has declined in impounded reaches. Because adults are very long-lived, populations can look stable for decades while recruitment of young fish is poor.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Single vascularised lung',text:'Allows air breathing alongside the gills.'},
+{type:'Physiological',title:'Facultative air breathing',text:'Gulps air when activity raises oxygen demand.'},
+{type:'Structural',title:'Paddle-like fins',text:'Used to move slowly along the river bottom.'},
+{type:'Structural',title:'Crushing tooth plates',text:'Grind snails, shrimps and plant material.'},
+{type:'Structural',title:'Large, heavy scales',text:'Protect the body.'},
+{type:'Physiological',title:'Long lifespan',text:'Adults may breed over many decades.'}
+],
+diagrams:[
+{id:'breathe',title:'Gills and lung',cap:'Water passes over the gills for gas exchange; at the surface the fish gulps air, which buccal pumping pushes into the single lung above the gut. Schematic side view.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Lungfish gills and lung">
+<path d="M40,120 Q120,60 300,70 Q480,80 560,120 Q480,165 300,170 Q120,175 40,120 Z" class="lnf"/>
+<path d="M150,95 Q320,70 470,100 Q320,115 150,108 Z" class="acf"/>
+${[95,105,115].map(x=>`<path d="M${x},100 q6,20 0,40" stroke="#7fb8ff" stroke-width="3" fill="none"/>`).join('')}
+<line class="dim" x1="40" y1="30" x2="560" y2="30"/><path class="ac" d="M60,30 L60,110" stroke-dasharray="4 4"/>
+<text x="310" y="58" class="a" text-anchor="middle">Single lung</text><text x="100" y="196" class="b" text-anchor="middle">Gills</text>
+<text x="70" y="24" class="s">Surface: gulp air</text>
+</svg>`}
+],
+terms:[
+['Air-breathing lung','A gas-filled organ connected to the throat that allows a fish to absorb oxygen from air.'],
+['Buccal pumping','Using movements of the mouth floor to push air or water into the lungs or over the gills.'],
+['Facultative air breather','An animal that can breathe air but does not depend on it to survive.'],
+['Tooth plates','Broad, fused dental plates used for crushing food.'],
+['Lateral line','A sensory system of canals along the head and body that detects water movement and pressure changes.']
+],
+quiz:[
+{q:'How does the Australian lungfish breathe?',o:['Lungs only','Gills and a single lung','Through its skin only','Gills only'],a:1,e:'It is a facultative air breather.'},
+{q:'What did Grigg (1965) link air breathing to?',o:['Only stagnant water','Activity, especially at night','Feeding on land','Cold water'],a:1,e:'The lung supplements the gills when demand is high.'},
+{q:'Why have dams harmed lungfish breeding?',o:['They make water too warm','They change the shallow, weedy spawning habitat','They add oxygen','They block air'],a:1,e:'Eggs need stable, plant-rich shallows.'},
+{q:'What are tooth plates used for?',o:['Filter feeding','Crushing shells and plants','Display','Breathing'],a:1,e:'They replace separate teeth.'}
+],
+refs:[
+'Grigg, G.C. (1965). Studies on the Queensland lungfish, <i>Neoceratodus forsteri</i> (Krefft). 3. Aerial respiration in relation to habits. <i>Australian Journal of Zoology</i> 13: 413–422.',
+'Department of Climate Change, Energy, the Environment and Water. <i>Neoceratodus forsteri</i> in the Species Profile and Threats Database (SPRAT).',
+'Bray, D.J. Australian Lungfish, <i>Neoceratodus forsteri</i>. In <i>Fishes of Australia</i>, Museums Victoria.'
+]
+});
+
+</script>
+<script>/* s52-bogong-moth.js */
+SPECIES.push({
+id:'bogong-moth',name:'Bogong moth',sci:'Agrotis infusa',group:'Insects',family:'Noctuidae',
+iucn:'Endangered',epbc:'Not listed',
+tagline:'A night-flying moth that migrates up to 1000 km to alpine caves it has never seen, steering by the stars.',
+summary:'Each spring, billions of bogong moths fly from the plains of southern Queensland, New South Wales and western Victoria to the Australian Alps, where they shelter in cool caves and rock crevices over summer in a dormant state. In autumn they return to breed. The moths are an important food for mountain pygmy-possums and were traditionally harvested by Aboriginal people. Numbers crashed during the 2017–2019 drought.',
+stats:[['Wingspan','~4–5 cm'],['Migration','up to ~1000 km'],['Summer refuge','alpine caves'],['Active','night']],
+range:[[[141,-26],[146,-25.5],[150.5,-26.5],[151.5,-30],[150.3,-33.5],[149,-36.5],[147.5,-37.2],[145.5,-37.8],[143,-37.8],[141,-37]]],
+points:[[148.3,-36.4,'Australian Alps (summer caves)']],
+sections:[
+{h:'A stellar compass',figs:['compass'],html:`
+<p>Young moths have never been to the Alps, yet they fly in the right direction on their first migration. Dreyer and colleagues (2025) tethered moths in a flight simulator under a projected starry sky with the Earth\'s magnetic field cancelled. Moths flew south in spring and roughly north-north-west in autumn. When the sky was rotated 180°, they reversed direction; when the stars were scrambled, they lost their bearing. Neurons in the brain\'s visual and navigation centres responded to the orientation of the starry sky. This is the first evidence of an invertebrate using the stars for long-distance navigation.</p>
+<p>When stars are hidden by cloud, moths can still orient using the <span class="key">geomagnetic field</span>. Earlier work by Dreyer et al. (2018) showed that moths combine magnetic cues with visual landmarks, an example of <span class="key">multimodal navigation</span>.</p>`},
+{h:'Summer in a cave',figs:['cycle'],html:`
+<p>Hot lowland summers would be lethal and food-poor for adult moths. Instead they spend summer packed densely on the walls of cool alpine caves in a state of <span class="key">aestivation</span>: reduced activity and metabolism, living on stored fat. Packing together may help keep a stable microclimate. In autumn they fly back to the lowlands, mate and lay eggs. Larvae (cutworms) feed on low plants over winter.</p>`},
+{h:'Eyes for the dark',html:`
+<p>Bogong moths have <span class="key">superposition compound eyes</span>, in which light from many facets is focused onto each photoreceptor. This makes the eye far more sensitive in dim light than the apposition eyes of day-active insects, which is essential for seeing faint stars and landmarks at night.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'A keystone food',html:`
+<p>Arriving in the Alps in their billions, bogong moths carry large amounts of fat and nutrients from the lowlands to the mountains. They are a crucial spring food for the critically endangered mountain pygmy-possum, and for birds and other animals. Their recent collapse is linked to drought, which reduced food for larvae, and possibly to light pollution and pesticides.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Long-distance migration',text:'Up to 1000 km to alpine refuges never visited before.'},
+{type:'Physiological',title:'Stellar compass',text:'Brain neurons respond to the orientation of the starry sky.'},
+{type:'Physiological',title:'Magnetic sense',text:'Backup compass when stars are hidden.'},
+{type:'Behavioural',title:'Aestivation in caves',text:'Dormant through hot summers on fat stores.'},
+{type:'Structural',title:'Superposition eyes',text:'Highly sensitive vision for night flight.'},
+{type:'Physiological',title:'Fat storage',text:'Fuel for migration and summer dormancy.'}
+],
+diagrams:[
+{id:'compass',title:'Testing the stellar compass',cap:'Under a natural starry sky moths fly in their seasonal direction. Rotating the sky by 180° reverses their heading; scrambling the stars disorients them. After Dreyer et al. (2025). Schematic.',
+svg:`<svg viewBox="0 0 600 250" role="img" aria-label="Stellar compass experiment">
+<defs><marker id="bma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+${[0,1,2].map(i=>`<circle cx="${100+i*200}" cy="110" r="70" class="lnf"/>${Array.from({length:9},(_,k)=>`<circle cx="${100+i*200+Math.cos(k*0.7+i*(i==2?k:1))*50}" cy="${110+Math.sin(k*1.3+i*(i==2?k*2:1))*50}" r="2" fill="#fff"/>`).join('')}`).join('')}
+<path class="ac" d="M100,110 L100,168" marker-end="url(#bma)" stroke-width="3"/>
+<path class="ac" d="M300,110 L300,52" marker-end="url(#bma)" stroke-width="3"/>
+<path class="ac" d="M500,110 L530,90 M500,110 L470,140 M500,110 L520,150" stroke-dasharray="3 3"/>
+<text x="100" y="212" class="a" text-anchor="middle">Natural sky: south</text><text x="300" y="212" class="o" text-anchor="middle">Rotated 180°: reversed</text><text x="500" y="212" class="s" text-anchor="middle">Scrambled: disoriented</text>
+<text x="300" y="242" class="s" text-anchor="middle">Spring migration, magnetic field cancelled</text>
+</svg>`},
+{id:'cycle',title:'The annual cycle',cap:'Spring migration to the Alps, summer aestivation in caves, autumn return to the lowlands to breed, and larval growth over winter. Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Bogong moth annual cycle">
+<defs><marker id="bmc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="210" y="20" width="180" height="44" rx="10" class="blf"/><text x="300" y="47" class="b" text-anchor="middle">Summer: alpine caves</text>
+<rect x="410" y="100" width="170" height="44" rx="10" class="ocf"/><text x="495" y="127" class="o" text-anchor="middle">Autumn: fly back</text>
+<rect x="210" y="176" width="180" height="44" rx="10" class="acf"/><text x="300" y="203" class="a" text-anchor="middle">Winter: larvae grow</text>
+<rect x="20" y="100" width="170" height="44" rx="10" class="lnf"/><text x="105" y="127" class="s" text-anchor="middle">Spring: fly to Alps</text>
+<path class="ac" d="M392,46 L470,96" marker-end="url(#bmc)"/><path class="ac" d="M470,148 L392,190" marker-end="url(#bmc)"/>
+<path class="ac" d="M208,196 L120,148" marker-end="url(#bmc)"/><path class="ac" d="M120,96 L208,50" marker-end="url(#bmc)"/>
+</svg>`}
+],
+terms:[
+['Geomagnetic field','The Earth\'s magnetic field, which some animals sense and use for orientation.'],
+['Multimodal navigation','Combining information from more than one sense to navigate.'],
+['Aestivation','A dormant state of reduced activity and metabolism during hot or dry periods.'],
+['Superposition compound eyes','Compound eyes in which light from many facets is focused onto each photoreceptor, increasing sensitivity in dim light.']
+],
+quiz:[
+{q:'What happened when the projected sky was rotated 180°?',o:['Moths stopped flying','Moths reversed their heading','Nothing changed','Moths flew in circles'],a:1,e:'Dreyer et al. (2025).'},
+{q:'What do bogong moths do in alpine caves over summer?',o:['Breed','Aestivate','Feed on nectar','Moult'],a:1,e:'Dormant on fat stores.'},
+{q:'Why are superposition eyes useful at night?',o:['Sharper vision','Much higher light sensitivity','Colour vision','UV detection only'],a:1,e:'Light from many facets reaches each receptor.'},
+{q:'Which endangered mammal relies on bogong moths?',o:['Koala','Mountain pygmy-possum','Wombat','Bilby'],a:1,e:'A key spring food in the Alps.'}
+],
+refs:[
+'Dreyer, D. et al. (2025). Bogong moths use a stellar compass for long-distance navigation at night. <i>Nature</i>. doi:10.1038/s41586-025-09135-3.',
+'Dreyer, D., Frost, B., Mouritsen, H., Günther, A., Green, K., Whitehouse, M., Johnsen, S., Heinze, S. &amp; Warrant, E. (2018). The Earth\'s magnetic field and visual landmarks steer migratory flight behavior in the nocturnal Australian bogong moth. <i>Current Biology</i> 28: 2160–2166.',
+'Warrant, E. et al. (2016). The Australian bogong moth <i>Agrotis infusa</i>: a long-distance nocturnal navigator. <i>Frontiers in Behavioral Neuroscience</i> 10: 77.'
+]
+});
+
+</script>
+<script>/* s53-pygmy-possum.js */
+SPECIES.push({
+id:'pygmy-possum',name:'Mountain pygmy-possum',sci:'Burramys parvus',group:'Marsupials',family:'Burramyidae',
+iucn:'Critically Endangered',epbc:'Endangered',
+tagline:'The only Australian mammal restricted to alpine country, which hibernates under the snow for up to seven months.',
+summary:'The mountain pygmy-possum is a mouse-sized marsupial that lives only in boulder fields above about 1400 m in the Australian Alps of Victoria and New South Wales. It hibernates through the long alpine winter in insulated spaces among rocks beneath the snow, and in spring depends heavily on migrating bogong moths for food. It is one of the most threatened mammals in Australia.',
+stats:[['Mass','~30–80 g'],['Habitat','alpine boulder fields'],['Hibernation','up to ~7 months'],['Lifespan','females up to ~12 years']],
+range:[[[147.1,-36.75],[147.5,-36.7],[148.2,-36.3],[148.6,-36.2],[148.5,-36.6],[147.8,-37.0],[147.2,-37.0]]],
+points:[[148.3,-36.4,'Australian Alps']],
+sections:[
+{h:'Hibernation under snow',figs:['torpor'],html:`
+<p>In autumn, pygmy-possums feed heavily and almost double their body mass by laying down fat. Then, in the cold months, they enter <span class="key">hibernation</span>: a series of long torpor bouts in which body temperature falls to just above the temperature of the surroundings (as low as a few degrees Celsius) and metabolic rate drops to a small fraction of normal. Broome and Geiser (1995) tracked free-living possums with temperature-sensitive radio-collars. Torpor bouts averaged about eight days (up to 17) and lengthened as winter progressed. Between bouts, animals spontaneously rewarmed for about a day before re-entering torpor.</p>
+<p>Snow is essential. A deep snowpack over the boulder field acts as an insulating blanket, keeping the spaces underneath at a stable temperature near 2 °C. Without enough snow, the possums are exposed to colder, fluctuating temperatures and use up their fat too quickly.</p>`},
+{h:'Fuelled by moths',html:`
+<p>When pygmy-possums emerge in spring, millions of <span class="key">bogong moths</span> arrive from the lowlands to shelter in the same boulder fields. The fat-rich moths are the possums\' main spring food and fuel breeding. The collapse of bogong moth numbers during drought caused food shortages for possums and led to captive breeding and supplementary feeding with "bogong bikkies".</p>`},
+{h:'Teeth for a mixed diet',html:`
+<p>Pygmy-possums have a large, serrated, blade-like premolar used to crack seeds and the hard bodies of insects. They also eat fruits of alpine shrubs and cache seeds for later. Food storing is rare in marsupials and helps them through periods of scarcity.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Threats',html:`
+<p>Climate change is reducing snow cover in the Alps. Ski resorts and roads have fragmented boulder habitat, and feral cats and foxes prey on possums. Conservation actions include predator control, protecting and restoring boulder fields, building tunnels under roads ("tunnels of love") so males can reach females, and captive breeding.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Hibernation',text:'Multi-day torpor bouts through winter save energy.'},
+{type:'Physiological',title:'Autumn fattening',text:'Body mass almost doubles before hibernation.'},
+{type:'Behavioural',title:'Snow-insulated refuges',text:'Hibernates in boulder spaces kept near 2 °C by snow.'},
+{type:'Behavioural',title:'Bogong moth feeding',text:'Exploits a seasonal glut of fat-rich prey in spring.'},
+{type:'Structural',title:'Serrated premolar',text:'Cracks seeds and hard insects.'},
+{type:'Behavioural',title:'Seed caching',text:'Stores food for later use.'}
+],
+diagrams:[
+{id:'torpor',title:'A winter of torpor bouts',cap:'Body temperature during hibernation (schematic). Long torpor bouts close to the temperature under the snow are separated by brief spontaneous arousals. Bouts lengthen through winter. Based on Broome and Geiser (1995).',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Hibernation torpor bouts">
+<line class="ln" x1="50" y1="200" x2="570" y2="200"/><line class="ln" x1="50" y1="30" x2="50" y2="200"/>
+<path d="M50,50 L80,50 L88,180 L140,182 L146,50 L152,50 L158,180 L240,182 L246,50 L252,50 L258,180 L360,182 L366,50 L372,50 L378,180 L500,182 L506,50 L570,50" class="ac" fill="none" stroke-width="2"/>
+<text x="60" y="40" class="a">~35 °C active</text><text x="300" y="196" class="o" text-anchor="middle">torpor: a few °C</text>
+<text x="50" y="224" class="s">Autumn</text><text x="570" y="224" class="s" text-anchor="end">Spring</text>
+</svg>`}
+],
+terms:[
+['Hibernation','A seasonal sequence of multi-day torpor bouts during which body temperature and metabolism fall greatly.'],
+['Bogong moths','Migratory moths that shelter in alpine caves and boulder fields over summer; an important food for alpine animals.']
+],
+quiz:[
+{q:'How long were typical torpor bouts in free-living pygmy-possums?',o:['A few hours','About 8 days','About 2 months','A whole year'],a:1,e:'Broome & Geiser (1995).'},
+{q:'Why is snow important to pygmy-possums?',o:['They eat it','It insulates their hibernation sites','It hides them from moths','It provides water only'],a:1,e:'Spaces under snow stay near 2 °C.'},
+{q:'What is the main spring food of pygmy-possums?',o:['Grass','Bogong moths','Eucalypt leaves','Fish'],a:1,e:'Fat-rich migrating moths.'},
+{q:'What is the "tunnel of love"?',o:['A burrow','A tunnel under a road connecting habitat','A cave','A nest box'],a:1,e:'Lets males reach females across roads.'}
+],
+refs:[
+'Broome, L.S. &amp; Geiser, F. (1995). Hibernation in free-living mountain pygmy-possums, <i>Burramys parvus</i> (Marsupialia: Burramyidae). <i>Australian Journal of Zoology</i> 43: 373–379.',
+'Department of Climate Change, Energy, the Environment and Water. <i>Burramys parvus</i> in the Species Profile and Threats Database (SPRAT).',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. Reed New Holland.'
+]
+});
+
+</script>
+<script>/* s54-whale-shark.js */
+SPECIES.push({
+id:'whale-shark',name:'Whale shark',sci:'Rhincodon typus',group:'Sharks',family:'Rhincodontidae',
+iucn:'Endangered',epbc:'Vulnerable',
+tagline:'The largest fish in the world, a gentle filter feeder that gathers each year at Ningaloo Reef.',
+summary:'Whale sharks are found in warm seas worldwide. One of the best-known aggregations is at Ningaloo Reef in Western Australia, where they appear each year from about March to July, coinciding with a seasonal pulse of plankton after mass coral spawning. Despite their size, they feed on tiny plankton and small fish by filtering water through their gills.',
+stats:[['Length','commonly ~4–12 m'],['Mass','many tonnes'],['Diet','plankton, krill, small fish'],['Ningaloo season','~March–July']],
+range:[[[113.3,-21.6],[114.2,-21.8],[114.1,-23.5],[113.6,-24.3],[113.2,-23]]],
+points:[[113.8,-22.6,'Ningaloo Reef']],
+sections:[
+{h:'Filtering giants',figs:['filter'],html:`
+<p>Whale sharks are <span class="key">filter feeders</span>. They swim with the huge mouth open (<span class="key">ram filtration</span>) or hang vertically and suck in water (<span class="key">active suction feeding</span>). Water passes out through the gills, but food is trapped by <span class="key">filter pads</span>: spongy, mesh-like plates that span the gill openings inside the mouth. Particles smaller than a millimetre are retained and swallowed. Tiny teeth in the jaws play no part in feeding.</p>
+<p>Filter feeding lets a very large animal live on very small but abundant food. Large size reduces the energy cost of swimming per kilogram, and the enormous mouth processes hundreds of cubic metres of water each hour.</p>`},
+{h:'Following the food to Ningaloo',html:`
+<p>At Ningaloo, whale sharks arrive as plankton blooms after mass coral spawning in autumn, when krill and other zooplankton concentrate along the reef edge. Meekan and colleagues (2006) used photo-identification of each shark\'s unique pattern of spots and stripes behind the gills to estimate that a population of roughly 300–500 sharks visited the reef. Most identified sharks were juvenile males, and some individuals returned over more than a decade. Satellite tags show that whale sharks travel thousands of kilometres across the Indian Ocean between seasons.</p>`},
+{h:'Diving deep',html:`
+<p>Although they are often seen at the surface, whale sharks regularly dive to hundreds of metres and sometimes more than 1000 m. Their huge body mass retains heat (<span class="key">thermal inertia</span>), so they can make deep dives into cold water and then return to warm surface water to rewarm.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Reproduction and conservation',html:`
+<p>Whale sharks are thought to grow slowly and mature late, at 25 years or more. Females carry hundreds of embryos at different stages, which hatch inside the mother (<span class="key">aplacental viviparity</span>). Ship strikes and fishing elsewhere in their range have reduced global numbers, and the species is listed as Endangered. At Ningaloo, regulated ecotourism provides strong economic reasons to protect them.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Filter pads',text:'Spongy mesh across the gills traps tiny food particles.'},
+{type:'Structural',title:'Huge terminal mouth',text:'Processes vast volumes of water.'},
+{type:'Behavioural',title:'Ram and suction feeding',text:'Switches method to suit food density.'},
+{type:'Behavioural',title:'Seasonal aggregation',text:'Gathers at Ningaloo when plankton blooms.'},
+{type:'Physiological',title:'Thermal inertia',text:'Large body retains heat on deep dives.'},
+{type:'Structural',title:'Unique spot patterns',text:'Disruptive patterning; also allows photo-identification.'}
+],
+diagrams:[
+{id:'filter',title:'How filter feeding works',cap:'Water enters the mouth, passes through the filter pads and leaves through the gill slits. Food particles caught on the pads are swallowed. Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Whale shark filter feeding">
+<defs><marker id="wsa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#7fb8ff"/></marker></defs>
+<path d="M60,90 L200,60 Q400,40 560,120 Q400,190 200,170 L60,150 Z" class="lnf"/>
+<rect x="60" y="94" width="40" height="52" rx="8" fill="rgba(5,13,16,.9)" stroke="#7fb8ff"/>
+${[170,190,210,230,250].map(x=>`<line x1="${x}" y1="80" x2="${x}" y2="160" stroke="#ffa24a" stroke-width="3"/>`).join('')}
+<path d="M20,120 L58,120" stroke="#7fb8ff" stroke-width="3" marker-end="url(#wsa)"/>
+<path d="M210,165 L230,212" stroke="#7fb8ff" stroke-width="3" marker-end="url(#wsa)"/>
+<text x="20" y="80" class="b">Water in</text><text x="250" y="226" class="b">Water out through gills</text>
+<text x="210" y="40" class="o" text-anchor="middle">Filter pads trap plankton</text>
+</svg>`}
+],
+terms:[
+['Filter feeders','Animals that feed by straining small food particles from water.'],
+['Ram filtration','Filter feeding by swimming forward with the mouth open.'],
+['Active suction feeding','Drawing water into the mouth by expanding the mouth cavity.'],
+['Filter pads','Spongy, mesh-like structures across the gill openings of whale sharks that trap food.'],
+['Thermal inertia','Resistance of a large body to changes in temperature.'],
+['Aplacental viviparity','Giving birth to live young that are nourished in the uterus without a placenta.']
+],
+quiz:[
+{q:'What traps food in a whale shark\'s mouth?',o:['Teeth','Filter pads across the gills','Baleen','Tentacles'],a:1,e:'Spongy mesh retains tiny particles.'},
+{q:'How were Ningaloo whale sharks counted?',o:['Aerial photos only','Photo-ID of unique spot patterns','Tagging every shark','Sonar'],a:1,e:'Meekan et al. (2006).'},
+{q:'Why do whale sharks gather at Ningaloo in autumn?',o:['To breed','Plankton blooms after coral spawning','Cold water','To escape predators'],a:1,e:'They follow the food.'},
+{q:'Most whale sharks identified at Ningaloo were:',o:['Adult females','Juvenile males','Newborns','Adult males only'],a:1,e:'Meekan et al. (2006).'}
+],
+refs:[
+'Meekan, M.G., Bradshaw, C.J.A., Press, M., McLean, C., Richards, A., Quasnichka, S. &amp; Taylor, J.G. (2006). Population size and structure of whale sharks <i>Rhincodon typus</i> at Ningaloo Reef, Western Australia. <i>Marine Ecology Progress Series</i> 319: 275–285.',
+'Department of Climate Change, Energy, the Environment and Water. <i>Rhincodon typus</i> in the Species Profile and Threats Database (SPRAT).'
+]
+});
+
+</script>
+<script>/* s55-humpback.js */
+SPECIES.push({
+id:'humpback',name:'Humpback whale',sci:'Megaptera novaeangliae',group:'Placental mammals',family:'Balaenopteridae',
+iucn:'Least Concern',epbc:'Not listed (delisted 2022)',
+tagline:'A singing baleen whale that migrates between Antarctic feeding grounds and Australia\'s warm coasts, fasting for months on the way.',
+summary:'Two large humpback whale populations migrate along Australia\'s coasts each year: one along the east coast to the Great Barrier Reef, and one along the west coast to the Kimberley. They feed on krill in Antarctic waters in summer, then travel thousands of kilometres north to give birth and mate in warm, shallow waters in winter. After whaling ended, both populations recovered strongly.',
+stats:[['Length','~14–16 m'],['Mass','~30–40 t'],['Migration','~5000 km each way'],['Calving','winter, tropics']],
+range:[[[153.6,-28],[153.4,-25],[151.5,-23],[149.5,-20.5],[146.5,-18],[147.5,-18.5],[150,-21],[152.4,-24],[153.6,-26.5],[153.3,-30],[152,-33],[150.5,-35.5],[150,-37.5],[149.2,-37.6],[150.1,-35.5],[151.3,-33],[152.6,-30]],[[113.3,-22],[113.2,-25],[114.5,-29],[115,-32],[114.9,-34.5],[114.3,-34.3],[114.3,-32],[113.8,-29],[112.8,-25],[112.9,-22],[116,-20.2],[121,-18.8],[123.5,-16],[124.4,-15],[123.8,-16.4],[121.3,-19.3],[116,-20.7]]],
+sections:[
+{h:'Feeding with baleen',figs:['baleen'],html:`
+<p>Humpbacks have no teeth. Instead, hundreds of plates of <span class="key">baleen</span>, made of keratin, hang from the upper jaw. A humpback takes a huge mouthful of water and krill in a <span class="key">lunge</span>: pleats in the throat skin (ventral grooves) unfold so the throat balloons out. The whale then closes its mouth and pushes the water out through the baleen with its tongue, trapping the krill on the fringed inner edges of the plates.</p>
+<p>Humpbacks sometimes cooperate in <span class="key">bubble-net feeding</span>, blowing rings of bubbles that herd and concentrate krill or fish, then lunging up through the middle.</p>`},
+{h:'Migration and fasting',figs:['migration'],html:`
+<p>Food is abundant in the Southern Ocean in summer, but water there is too cold for newborn calves with little blubber. Warm, calm tropical waters are safer for calves but have little food for whales. Humpbacks solve this by migrating. They feed intensively in summer, store energy as <span class="key">blubber</span>, and then largely <span class="key">fast</span> during migration and the winter breeding season, for several months. Mothers produce fat-rich milk from these reserves while fasting.</p>`},
+{h:'A song that changes',html:`
+<p>Male humpbacks sing long, complex, repeated songs during the breeding season. All males in a population sing roughly the same song, which gradually changes over time. Noad and colleagues (2000) recorded east Australian humpbacks between 1995 and 1998. A completely new song, matching the song of the west Australian population, appeared in just two of 82 singers in 1995 and, by 1998, had entirely replaced the old song. This rapid, population-wide change is evidence of <span class="key">cultural transmission</span> of song between whales.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Long flippers',html:`
+<p>Humpbacks have the longest flippers of any whale, up to a third of body length. Bumps called <span class="key">tubercles</span> on the leading edge help the flipper keep lift at steep angles, improving manoeuvrability when turning tightly to catch prey.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Baleen plates',text:'Keratin plates strain krill from water.'},
+{type:'Structural',title:'Expandable throat pleats',text:'Allow enormous mouthfuls in a lunge.'},
+{type:'Behavioural',title:'Bubble-net feeding',text:'Bubbles herd prey for a group lunge.'},
+{type:'Behavioural',title:'Long-distance migration',text:'Feed in Antarctic waters; breed in warm coastal waters.'},
+{type:'Physiological',title:'Fasting on blubber',text:'Months of reduced feeding powered by fat reserves.'},
+{type:'Behavioural',title:'Culturally transmitted song',text:'Males share and change songs across populations.'}
+],
+diagrams:[
+{id:'baleen',title:'A lunge-feeding cycle',cap:'The whale engulfs a mouthful of water and krill as its throat pleats expand, then pushes water out through the baleen, trapping the krill. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Baleen lunge feeding">
+<path d="M40,90 Q200,50 300,90 L300,110 Q200,190 40,130 Z" class="lnf"/>
+${[100,130,160,190,220,250].map(x=>`<line x1="${x}" y1="${74+Math.abs(x-170)/12}" x2="${x}" y2="96" stroke="#ffa24a" stroke-width="2"/>`).join('')}
+<path d="M60,140 Q170,200 290,130" class="ac" fill="none" stroke-dasharray="4 4"/>
+<text x="330" y="80" class="o">Baleen plates from upper jaw</text>
+<text x="330" y="150" class="a">Throat pleats expand</text>
+<text x="330" y="190" class="s">Water expelled; krill trapped</text>
+</svg>`},
+{id:'migration',title:'The east Australian migration',cap:'Humpbacks feed in Antarctic waters in summer and travel north along the coast to breed and calve in warm waters in winter, then return south. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Humpback migration">
+<defs><marker id="hma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="40" y="200" width="520" height="40" rx="10" class="blf"/><text x="300" y="225" class="b" text-anchor="middle">Antarctic: summer feeding on krill</text>
+<rect x="160" y="20" width="280" height="40" rx="10" class="ocf"/><text x="300" y="45" class="o" text-anchor="middle">Tropics: winter calving and mating</text>
+<path class="ac" d="M250,196 L250,64" marker-end="url(#hma)"/><path class="ac" d="M350,64 L350,196" marker-end="url(#hma)"/>
+<text x="240" y="130" class="s" text-anchor="end">North: fasting</text><text x="360" y="130" class="s">South with calves</text>
+</svg>`}
+],
+terms:[
+['Baleen','Keratin plates hanging from the upper jaw of baleen whales, used to filter food from water.'],
+['Lunge','A rapid forward surge with mouth open to engulf a large volume of water and prey.'],
+['Bubble-net feeding','Using exhaled bubbles to herd and trap prey before lunging.'],
+['Blubber','A thick layer of fat under the skin of marine mammals, used for insulation and energy storage.'],
+['Fast','To go without food for an extended period.'],
+['Cultural transmission','Passing behaviour between individuals by social learning.'],
+['Tubercles','Rounded bumps, such as those on the leading edge of a humpback\'s flipper.']
+],
+quiz:[
+{q:'What do humpbacks use to filter krill?',o:['Teeth','Baleen plates','Gill rakers','Tentacles'],a:1,e:'Made of keratin.'},
+{q:'Why do humpbacks migrate to tropical waters?',o:['To feed','To calve and breed in warm, calm water','To escape ice only','To moult'],a:1,e:'They largely fast while there.'},
+{q:'What did Noad et al. (2000) show?',o:['Songs never change','East coast males adopted the west coast song within two years','Females sing','Songs are genetic'],a:1,e:'Cultural transmission of song.'},
+{q:'What powers humpbacks during migration?',o:['Feeding on the way','Stored blubber','Photosynthesis','Fish caught in the tropics'],a:1,e:'They fast for months.'}
+],
+refs:[
+'Noad, M.J., Cato, D.H., Bryden, M.M., Jenner, M.-N. &amp; Jenner, K.C.S. (2000). Cultural revolution in whale songs. <i>Nature</i> 408: 537.',
+'Department of Climate Change, Energy, the Environment and Water. <i>Megaptera novaeangliae</i> in the Species Profile and Threats Database (SPRAT).'
+]
+});
+
+</script>
+<script>/* s56-mangroves.js */
+SPECIES.push({
+id:'mangroves',name:'Mangroves',sci:'e.g. Avicennia marina, Rhizophora stylosa',group:'Plants',family:'Various',
+iucn:'Varies by species',epbc:'Not listed',
+tagline:'Trees that grow in salt water and waterlogged mud, with roots that breathe air and seeds that sprout on the parent.',
+summary:'Mangroves are trees and shrubs that grow in the intertidal zone of tropical and warm-temperate coasts. Australia has around 40 mangrove species, the most diverse in the north. They stabilise shorelines, trap sediment, store large amounts of carbon and are nurseries for fish and prawns. To live where roots are flooded by seawater twice a day, they have remarkable adaptations for salt, low oxygen and reproduction.',
+stats:[['Species in Australia','~40'],['Habitat','intertidal coasts'],['Southernmost','Victoria (Avicennia)'],['Role','fish nurseries, carbon store']],
+range:[[[113.7,-22],[114.2,-26],[114.6,-28.5],[113.5,-24.5],[116,-20.7],[121,-19.5],[122.5,-17],[125,-14.5],[128,-14.5],[130.3,-12.4],[132.5,-11.3],[136.6,-11.8],[135.6,-15],[140,-17.4],[141.6,-12.6],[142.5,-10.7],[145.3,-15],[146.3,-19],[149.5,-21.8],[153.2,-25.3],[153.4,-28],[152.5,-32],[151,-34],[150.2,-36],[149.9,-37.5],[147.8,-38],[145.5,-38.4],[144,-38.2],[138.5,-35],[137.6,-33],[136,-34.5],[137.6,-34.8],[138.4,-34.4],[143.8,-38],[147.6,-37.8],[149.5,-37.2],[150,-35.5],[151.4,-33],[153,-28.5],[152.8,-25.6],[150.8,-23.5],[148.8,-20.8],[145.8,-18],[144.4,-14.4],[142.8,-12.6],[141.2,-15.8],[140.2,-17.8],[136.6,-15.8],[135.2,-12.6],[132,-12.3],[129.2,-15.2],[126.5,-14.8],[123.7,-17.2],[121.6,-19.6],[117,-21],[114.6,-22.4]]],
+sections:[
+{h:'Living with salt',figs:['salt'],html:`
+<p>Seawater is about 3.5% salt, which would dehydrate and poison the tissues of most plants. Mangroves deal with salt in three main ways. <span class="key">Salt exclusion</span>: the roots of species such as <i>Rhizophora</i> filter out more than 90% of the salt as water is taken up, using ultrafiltration across cell membranes. <span class="key">Salt secretion</span>: species such as the grey mangrove (<i>Avicennia marina</i>) take up more salt but excrete it through <span class="key">leaf salt glands</span>; salt crystals can often be seen on the leaf surface. <span class="key">Salt accumulation</span>: some species store salt in older leaves and bark and shed them.</p>
+<p>Mangrove leaves are also thick, waxy and water-conserving, like those of desert plants, because obtaining fresh water from salty soil is so costly.</p>`},
+{h:'Roots that breathe',figs:['roots'],html:`
+<p>Waterlogged mud contains almost no oxygen, so roots cannot breathe in the usual way. Mangroves grow special aerial roots. The grey mangrove sends up hundreds of pencil-like <span class="key">pneumatophores</span> from shallow cable roots; they poke out of the mud and are exposed to air at low tide. Their surfaces have pores called <span class="key">lenticels</span> through which air enters and diffuses down through spongy tissue (<span class="key">aerenchyma</span>) to the buried roots. Red mangroves (<i>Rhizophora</i>) instead have arching stilt roots that brace the tree and also carry lenticels.</p>`},
+{h:'Seeds that sprout on the tree',html:`
+<p>Many mangroves show <span class="key">vivipary</span>: the seed germinates while still attached to the parent tree. In <i>Rhizophora</i> a long, pencil-shaped seedling (propagule) grows from the fruit before dropping. Propagules float, can survive weeks to months at sea, and root quickly once stranded in mud. This gives seedlings a head start in a harsh, shifting environment.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Dieback and change',html:`
+<p>In late 2015 to early 2016, mangroves died along about 1000 km of the Gulf of Carpentaria coast, more than 7400 hectares (Duke et al. 2017). The event coincided with severe drought, unusually high temperatures and a temporary drop in sea level, suggesting the trees died of moisture stress. It showed that even salt-adapted mangroves have limits under extreme climate events.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Salt exclusion',text:'Roots filter out most salt during water uptake.'},
+{type:'Structural',title:'Leaf salt glands',text:'Excrete excess salt onto the leaf surface.'},
+{type:'Structural',title:'Pneumatophores and stilt roots',text:'Aerial roots with lenticels take in air.'},
+{type:'Structural',title:'Aerenchyma',text:'Spongy tissue carries air down to buried roots.'},
+{type:'Physiological',title:'Vivipary',text:'Seeds germinate on the parent tree.'},
+{type:'Structural',title:'Floating propagules',text:'Disperse by sea and root quickly when stranded.'}
+],
+diagrams:[
+{id:'salt',title:'Three ways of handling salt',cap:'Mangroves exclude salt at the roots, secrete it from leaf glands, or store it in leaves that are later shed. Many species combine strategies. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Mangrove salt strategies">
+${[['Exclusion','Roots filter out salt','acf','a'],['Secretion','Leaf glands excrete salt','ocf','o'],['Accumulation','Salt stored, leaves shed','blf','b']].map(([t,d,c,tc],i)=>`<rect x="${20+i*195}" y="50" width="175" height="110" rx="14" class="${c}"/><text x="${107+i*195}" y="90" class="${tc}" text-anchor="middle">${t}</text><text x="${107+i*195}" y="120" class="s" text-anchor="middle">${d}</text>`).join('')}
+<text x="300" y="200" class="s" text-anchor="middle">e.g. Rhizophora (exclusion), Avicennia (secretion)</text>
+</svg>`},
+{id:'roots',title:'Pneumatophores',cap:'Shallow cable roots send up pencil-like pneumatophores. Air enters through lenticels at low tide and diffuses through aerenchyma to the roots in oxygen-poor mud. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Pneumatophores diagram">
+<rect x="0" y="150" width="600" height="110" class="dim"/>
+<line x1="0" y1="120" x2="600" y2="120" stroke="#7fb8ff" stroke-dasharray="6 4"/>
+<path d="M60,200 L540,200" stroke="#ffa24a" stroke-width="6"/>
+${[160,200,240,280,320,360,400,440].map(x=>`<line x1="${x}" y1="200" x2="${x}" y2="${100+(x%3)*8}" stroke="#ffa24a" stroke-width="5"/><circle cx="${x}" cy="${110+(x%3)*8}" r="2" fill="#3ef0c8"/>`).join('')}
+<text x="20" y="112" class="b">High tide</text><text x="40" y="240" class="s">Oxygen-poor mud</text>
+<text x="560" y="224" class="o" text-anchor="end">Cable root</text>
+<text x="300" y="60" class="a" text-anchor="middle">Lenticels take in air at low tide</text>
+</svg>`}
+],
+terms:[
+['Salt exclusion','Preventing salt from entering the plant at the roots.'],
+['Salt secretion','Actively excreting salt from the plant, for example through leaf glands.'],
+['Leaf salt glands','Glands on mangrove leaves that excrete excess salt onto the leaf surface.'],
+['Salt accumulation','Storing salt in tissues such as older leaves that are later shed.'],
+['Pneumatophores','Aerial roots that grow upward out of waterlogged soil and take in air.'],
+['Lenticels','Small pores in bark or root surfaces that allow gas exchange.'],
+['Aerenchyma','Plant tissue with large air spaces that allows air to move to submerged parts.'],
+['Vivipary','In plants, germination of a seed while still attached to the parent.']
+],
+quiz:[
+{q:'How does the grey mangrove (Avicennia) get rid of salt?',o:['It cannot','Leaf salt glands secrete it','It stores it in seeds','Through flowers'],a:1,e:'Salt crystals can be seen on the leaves.'},
+{q:'What are pneumatophores for?',o:['Anchoring only','Taking in air for roots in oxygen-poor mud','Storing salt','Reproduction'],a:1,e:'Air enters through lenticels.'},
+{q:'What is vivipary in mangroves?',o:['Live birth','Seeds germinating on the parent tree','Flowering underwater','Wind pollination'],a:1,e:'Propagules drop and float.'},
+{q:'What coincided with the 2015–16 Gulf of Carpentaria dieback?',o:['A cyclone','Drought, heat and a temporary drop in sea level','An oil spill','Disease'],a:1,e:'Duke et al. (2017).'}
+],
+refs:[
+'Duke, N.C., Kovacs, J.M., Griffiths, A.D., Preece, L., Hill, D.J.E., van Oosterzee, P., Mackenzie, J., Morning, H.S. &amp; Burrows, D. (2017). Large-scale dieback of mangroves in Australia\'s Gulf of Carpentaria: a severe ecosystem response, coincidental with an unusually extreme weather event. <i>Marine and Freshwater Research</i> 68: 1816–1829.',
+'Tomlinson, P.B. (2016). <i>The Botany of Mangroves</i>, 2nd edn. Cambridge University Press.',
+'Duke, N.C. (2006). <i>Australia\'s Mangroves</i>. University of Queensland.'
+]
+});
+
+</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
