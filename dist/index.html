@@ -3494,6 +3494,414 @@ refs:[
 });
 
 </script>
+<script>/* s39-cockatoo.js */
+SPECIES.push({
+id:'cockatoo',name:'Sulphur-crested cockatoo',sci:'Cacatua galerita',group:'Birds',family:'Cacatuidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A loud, long-lived, big-brained parrot whose Sydney flocks have learned, and spread, the trick of opening wheelie bins.',
+summary:'Sulphur-crested cockatoos are large white parrots of eastern and northern Australia, now common in cities. They live in noisy flocks, roost communally, nest in tree hollows and can live for decades. Their strong beaks, dexterous feet and large brains make them flexible foragers, and in Sydney they have developed a socially learned "culture" of opening household rubbish bins.',
+stats:[['Length','~45–50 cm'],['Mass','~0.8–1 kg'],['Lifespan','decades; 40+ years'],['Nest','tree hollow']],
+range:[[[142.5,-10.8],[145.3,-15],[146.3,-19],[149.5,-21.8],[153.2,-25.3],[153.6,-28.5],[152.5,-32.5],[150.5,-35.5],[149.9,-37.5],[147.5,-37.9],[145,-38.4],[141,-38.1],[139.5,-36],[138.5,-34.8],[140.5,-34],[143,-34.5],[145,-32],[147,-28],[147,-24],[144,-20],[140,-18],[137.7,-16.3],[135.6,-15],[136.6,-11.8],[132.5,-11.3],[130.3,-12.4],[129.6,-14.8],[127.8,-14],[125,-15.2],[124,-17],[127,-18.5],[131,-17],[136,-17.8],[140.6,-17.4],[141.6,-12.6]],[[144.6,-40.7],[148.3,-40.8],[148.2,-43.2],[146,-43.6],[144.7,-41.5]]],
+sections:[
+{h:'A beak and foot toolkit',figs:['beak'],html:`
+<p>The cockatoo\'s hooked upper beak is powerful enough to crack hard seeds and nuts and to strip bark and chew wood. The lower beak works against it like a chisel, and a thick, muscular tongue manipulates food. Parrots have a hinged upper jaw (<span class="key">cranial kinesis</span>) that increases gape and force.</p>
+<p>Parrot feet are <span class="key">zygodactyl</span>: two toes point forward and two backward. This gives a strong, pincer-like grip, and cockatoos routinely hold food up to the beak with one foot, much as we use a hand. Most individuals consistently favour one foot, a form of <span class="key">lateralisation</span>.</p>`},
+{h:'A culture of bin opening',figs:['culture'],html:`
+<p>Opening a wheelie bin requires a sequence of actions: the bird uses its beak to prise up the lid, walks along the edge to push it open, and then flips it back. Klump and colleagues (2021) combined community science reports with direct observation in Sydney. Bin opening spread from 3 suburbs to 44 within a few years, mainly to neighbouring suburbs, the pattern expected if birds learn by watching others (<span class="key">social learning</span>) rather than each inventing it independently. Birds in different areas used slightly different techniques, so local "styles" formed, a sign of <span class="key">animal culture</span>.</p>`},
+{h:'Flocks, sentinels and long lives',html:`
+<p>Cockatoos forage in flocks, often on the ground. Some birds perch in trees above the flock and give harsh alarm screeches when a predator appears, a <span class="key">sentinel</span> system that lets the rest feed more safely. Large, long-lived birds with complex social lives tend to have large forebrains relative to body size, and parrots and corvids are among the most cognitively flexible birds studied.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Breeding and hollows',html:`
+<p>Pairs nest in hollows in large old trees, especially eucalypts, laying about two eggs. Suitable hollows take a century or more to form, so tree clearing limits breeding sites for cockatoos and many other hollow-dependent animals.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Powerful hooked beak',text:'Cracks seeds and nuts and strips wood.'},
+{type:'Structural',title:'Zygodactyl feet',text:'Two toes forward and two back give a hand-like grip.'},
+{type:'Behavioural',title:'Social learning',text:'New foraging skills, such as bin opening, spread through the population.'},
+{type:'Behavioural',title:'Sentinel behaviour',text:'Lookouts warn foraging flocks of predators.'},
+{type:'Behavioural',title:'Lateralised foot use',text:'Most birds consistently favour one foot for handling food.'},
+{type:'Structural',title:'Large forebrain',text:'Supports flexible problem solving.'}
+],
+diagrams:[
+{id:'beak',title:'Zygodactyl foot and hooked beak',cap:'Two toes forward and two back give a pincer grip; the hooked upper beak works against the chisel-like lower beak. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Cockatoo foot and beak">
+<path d="M90,70 Q170,40 200,110 Q170,95 150,110 Q130,120 110,110 Z" class="lnf"/><path d="M115,112 Q150,150 180,120 Q160,140 120,128 Z" class="ocf"/>
+<text x="210" y="80" class="h">Hooked upper beak</text><text x="210" y="140" class="o">Chisel-like lower beak</text>
+<circle cx="440" cy="150" r="14" class="acf"/>
+<path class="ln" d="M440,150 L400,100 M440,150 L470,96 M440,150 L405,205 M440,150 L480,206" stroke-width="5"/>
+<text x="500" y="100" class="a">2 toes forward</text><text x="500" y="210" class="a">2 toes back</text>
+<text x="440" y="246" class="s" text-anchor="middle">Zygodactyl foot</text>
+</svg>`},
+{id:'culture',title:'Spread of bin opening in Sydney',cap:'Bin opening was first reported in 3 suburbs and spread to 44, mostly to neighbouring suburbs, consistent with social learning. Simplified from Klump et al. (2021). Schematic map, not to scale.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Spread of bin opening">
+${Array.from({length:42},(_,i)=>{const c=i%7,r=Math.floor(i/7);const d=Math.hypot(c-3,r-2.5);const cls=d<1.2?'ocf':d<2.4?'acf':d<3.3?'blf':'lnf';return `<rect x="${130+c*50}" y="${20+r*36}" width="44" height="30" rx="6" class="${cls}"/>`}).join('')}
+<text x="20" y="60" class="o">Origin</text><text x="20" y="110" class="a">Early spread</text><text x="20" y="160" class="b">Later</text><text x="20" y="210" class="s">Not yet</text>
+<text x="480" y="250" class="s" text-anchor="middle">suburbs</text>
+</svg>`}
+],
+terms:[
+['Cranial kinesis','Movement between bones of the skull, such as the hinged upper jaw of parrots.'],
+['Zygodactyl','Having two toes pointing forward and two backward.'],
+['Lateralisation','Consistent preference for using one side of the body or brain for a task.'],
+['Social learning','Learning by observing or interacting with other individuals.'],
+['Animal culture','Behaviour shared within a group and maintained by social learning, which may differ between groups.'],
+['Sentinel','An individual that watches for predators while others feed, and warns them.']
+],
+quiz:[
+{q:'What foot arrangement do cockatoos have?',o:['Three forward, one back','Zygodactyl: two forward, two back','All four forward','Webbed'],a:1,e:'A pincer-like grip.'},
+{q:'How did bin opening spread in Sydney?',o:['Each bird invented it independently','Mainly by social learning between neighbouring suburbs','Through genes','It did not spread'],a:1,e:'From 3 to 44 suburbs (Klump et al. 2021).'},
+{q:'What is a sentinel in a cockatoo flock?',o:['The oldest bird','A lookout that warns of predators','The leader of migration','A nest guard'],a:1,e:'Sentinels perch above the feeding flock.'},
+{q:'Why does tree clearing limit cockatoo breeding?',o:['They nest on the ground','Large hollows take a century or more to form','They eat leaves','They need dead grass'],a:1,e:'Hollows form only in old trees.'}
+],
+refs:[
+'Klump, B.C., Martin, J.M., Wild, S., Hörsch, J.K., Major, R.E. &amp; Aplin, L.M. (2021). Innovation and geographic spread of a complex foraging culture in an urban parrot. <i>Science</i> 373: 456–460.',
+'Higgins, P.J. (ed.) (1999). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 4: Parrots to Dollarbird. Oxford University Press.',
+'Gibbons, P. &amp; Lindenmayer, D. (2002). <i>Tree Hollows and Wildlife Conservation in Australia</i>. CSIRO Publishing.'
+]
+});
+
+</script>
+<script>/* s40-sea-lion.js */
+SPECIES.push({
+id:'sea-lion',name:'Australian sea lion',sci:'Neophoca cinerea',group:'Placental mammals',family:'Otariidae',
+iucn:'Endangered',epbc:'Endangered',
+tagline:'A deep-diving, sea-floor-hunting seal with an unusual 17½-month breeding cycle found nowhere else.',
+summary:'The Australian sea lion is endemic to southern and western Australia, breeding on islands and remote beaches from the Houtman Abrolhos in Western Australia to the Pages Islands in South Australia. It is an eared seal (family Otariidae) that feeds on the sea floor. Its numbers have declined substantially, partly because of entanglement in fishing nets, and it is listed as Endangered.',
+stats:[['Male length','up to ~2.5 m'],['Female mass','~60–100 kg'],['Breeding cycle','~17.5 months'],['Dives','commonly ~40–100 m']],
+range:[[[113.8,-28.5],[114.6,-30],[115.2,-32.5],[115,-34.3],[118,-35.2],[121,-34],[124,-33.9],[129,-31.7],[134,-32.6],[136,-35.4],[137.7,-36],[138.7,-35.6],[138.2,-34.6],[136.6,-35],[135,-34.3],[131,-31.9],[126,-33.3],[121.5,-33.6],[118,-34.6],[115.6,-33.4],[115.4,-31.5],[114.6,-29]]],
+sections:[
+{h:'Built for diving',figs:['dive'],html:`
+<p>Diving mammals must hold their breath while working hard underwater. Sea lions store much of their oxygen in the blood and muscles rather than the lungs, thanks to a large blood volume, a high concentration of <span class="key">haemoglobin</span> and muscles rich in <span class="key">myoglobin</span>. During a dive the <span class="key">dive response</span> slows the heart (bradycardia) and narrows blood vessels to less essential organs, saving oxygen for the brain and heart.</p>
+<p>The <span class="key">aerobic dive limit</span> is the longest dive possible before lactic acid starts to build up because oxygen runs short. Costa and Gales (2003) measured diving and field metabolic rates of female Australian sea lions and found that they hunt mainly on the sea floor (<span class="key">benthic foraging</span>), with many dives close to or beyond their calculated aerobic dive limit. This suggests they work near their physiological maximum, leaving little reserve when food is scarce.</p>`},
+{h:'Eared seals on land',html:`
+<p>As otariids, sea lions have small external ear flaps and can rotate their hind flippers forward under the body, so they "walk" on all four limbs on land and can climb rocks and dunes. Underwater they swim mainly with their large front flippers, like underwater wings, steering with the hind flippers. Insulation comes from a layer of <span class="key">blubber</span> and dense fur.</p>`},
+{h:'An unusual breeding cycle',figs:['cycle'],html:`
+<p>Almost all seals breed every year at the same season. Australian sea lions instead breed about every 17.5 months, and different colonies are out of step with each other, so pups may be born in any month somewhere in the range. Gestation is about 14 months, including a delay of several months in which the embryo stops developing before implanting in the uterus (<span class="key">embryonic diapause</span>, or delayed implantation). Pups are suckled for about 15–18 months, much longer than in most seals.</p>
+<p>The long cycle may suit an environment where food is relatively poor but stable throughout the year, so slow, steady investment in each pup works better than a short, intense lactation.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Conservation',html:`
+<p>Females rarely move away from the colony where they were born (<span class="key">natal philopatry</span>), so each colony is largely isolated and small colonies cannot easily be rescued by immigrants. Deaths in gillnets set for sharks, entanglement in marine debris, and disease such as hookworm in pups have contributed to declines. Fishery closures around colonies aim to reduce bycatch.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'High oxygen stores',text:'Large blood volume, haemoglobin and muscle myoglobin.'},
+{type:'Physiological',title:'Dive response',text:'Slowed heart rate and restricted blood flow conserve oxygen.'},
+{type:'Behavioural',title:'Benthic foraging',text:'Hunts prey on the sea floor, often near the aerobic dive limit.'},
+{type:'Structural',title:'Rotating hind flippers',text:'Allow walking on land.'},
+{type:'Physiological',title:'Delayed implantation',text:'Embryonic diapause adjusts the timing of birth.'},
+{type:'Behavioural',title:'Long lactation',text:'Pups are suckled for 15–18 months.'}
+],
+diagrams:[
+{id:'dive',title:'A benthic dive profile (schematic)',cap:'A typical dive: descent to the sea floor, a long bottom phase searching for prey, and ascent. Many dives approach the aerobic dive limit. Based on Costa and Gales (2003). Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Sea lion dive profile">
+<rect x="0" y="210" width="600" height="50" class="dim"/>
+<line class="ln" x1="40" y1="30" x2="560" y2="30"/>
+<path d="M60,30 L150,195 L420,198 L510,30" class="ac" fill="none" stroke-width="3"/>
+<text x="60" y="20" class="s">Surface</text><text x="285" y="186" class="a" text-anchor="middle">Bottom phase: hunting on the sea floor</text>
+<text x="300" y="236" class="o" text-anchor="middle">Sea floor (~40–100 m)</text>
+<text x="30" y="120" class="s">Descent</text><text x="478" y="120" class="s">Ascent</text>
+<text x="285" y="90" class="b" text-anchor="middle">heart rate slowed during the dive</text>
+</svg>`},
+{id:'cycle',title:'Annual versus 17.5-month breeding',cap:'Most seals give birth every 12 months at the same season. Australian sea lions breed about every 17.5 months, so the breeding season shifts through the calendar. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Breeding cycle comparison">
+<line class="ln" x1="40" y1="80" x2="570" y2="80"/><line class="ln" x1="40" y1="160" x2="570" y2="160"/>
+${[0,1,2,3].map(i=>`<circle cx="${60+i*120}" cy="80" r="9" class="blf"/>`).join('')}
+${[0,1,2].map(i=>`<circle cx="${60+i*175}" cy="160" r="9" class="acf"/>`).join('')}
+<text x="40" y="60" class="b">Typical seal: every 12 months</text>
+<text x="40" y="140" class="a">Australian sea lion: every ~17.5 months</text>
+<text x="300" y="200" class="s" text-anchor="middle">Time (years) →</text>
+</svg>`}
+],
+terms:[
+['Haemoglobin','The oxygen-carrying protein in red blood cells.'],
+['Myoglobin','An oxygen-storing protein in muscle.'],
+['Dive response','A reflex during breath-hold diving that slows heart rate and restricts blood flow to non-essential tissues.'],
+['Aerobic dive limit','The longest dive that can be made without a build-up of lactic acid from anaerobic metabolism.'],
+['Benthic foraging','Feeding on or near the sea floor.'],
+['Blubber','A thick layer of fat under the skin of marine mammals, used for insulation and energy storage.'],
+['Embryonic diapause','A pause in embryo development before implantation; also called delayed implantation.'],
+['Natal philopatry','The tendency to stay at or return to the place of birth to breed.']
+],
+quiz:[
+{q:'Where do diving sea lions store most of their oxygen?',o:['In the lungs','In blood and muscle','In the stomach','In blubber'],a:1,e:'High haemoglobin and myoglobin.'},
+{q:'What did Costa & Gales (2003) find about foraging dives?',o:['They are shallow and short','Many are benthic and near the aerobic dive limit','They feed only at the surface','They never dive at night'],a:1,e:'They work near their physiological maximum.'},
+{q:'How long is the Australian sea lion breeding cycle?',o:['6 months','12 months','About 17.5 months','3 years'],a:2,e:'Unique among seals.'},
+{q:'Why are small colonies vulnerable?',o:['Females disperse widely','Females stay at their birth colony, so colonies are isolated','Males eat pups','They migrate'],a:1,e:'Natal philopatry.'}
+],
+refs:[
+'Costa, D.P. &amp; Gales, N.J. (2003). Energetics of a benthic diver: seasonal foraging ecology of the Australian sea lion, <i>Neophoca cinerea</i>. <i>Ecological Monographs</i> 73: 27–43.',
+'Department of Climate Change, Energy, the Environment and Water. <i>Neophoca cinerea</i> in the Species Profile and Threats Database (SPRAT).',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. Reed New Holland.'
+]
+});
+
+</script>
+<script>/* s41-green-tree-frog.js */
+SPECIES.push({
+id:'green-tree-frog',name:'Green tree frog',sci:'Litoria caerulea',group:'Amphibians',family:'Pelodryadidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A plump, sticky-toed frog that grips glass with wet toe pads and seals in moisture with a waxy coat.',
+summary:'The green tree frog (also called White\'s tree frog) is a large, long-lived frog of northern and eastern Australia and New Guinea. It is famous for living around houses, in water tanks and downpipes. Wide adhesive toe pads let it climb smooth surfaces, and its skin and behaviour help it survive in places with long dry seasons.',
+stats:[['Length','~7–11 cm'],['Lifespan','up to ~20 years (captivity)'],['Eggs','~200–2000 per clutch'],['Call','deep "crawk"']],
+range:[[[122.4,-16.8],[124.5,-15],[127.8,-14],[129.6,-14.8],[130.3,-12.4],[132.5,-11.3],[136.6,-11.8],[136,-13.6],[135.6,-15],[137.7,-16.3],[140.6,-17.4],[141.6,-15],[141.5,-12.6],[142.5,-10.7],[143.5,-12.5],[145.3,-15],[146.2,-18.8],[149,-21.5],[151,-23.7],[153.2,-25.3],[153.6,-28.5],[152.8,-31.5],[151.5,-33.5],[150,-33],[148,-31],[146,-28],[143,-25],[140,-22],[136,-20],[132,-19],[128,-18.5],[124,-18.5]]],
+sections:[
+{h:'Toe pads that grip when wet',figs:['toepad'],html:`
+<p>Each toe ends in an enlarged, disc-shaped <span class="key">toe pad</span>. Under the microscope, the pad surface is a mosaic of flat, roughly hexagonal epidermal cells about 10 µm wide, separated by narrow channels. Mucus glands open into the channels, keeping the pad wet.</p>
+<p>It was long thought that tree frogs stick by <span class="key">wet adhesion</span>, like a wet beer mat on a table, using the surface tension of a fluid film. Federle and colleagues (2006) tested this in <i>Litoria caerulea</i> using interference microscopy. They found that the fluid layer under the cell centres was extremely thin, only a few nanometres, so parts of the pad touch the surface almost directly. Friction was far higher than a lubricating fluid film could explain. They concluded that grip comes mainly from <span class="key">boundary friction</span>: the channels drain excess mucus away, allowing the soft pad to press into very close contact with the surface.</p>`},
+{h:'Saving water',html:`
+<p>Frog skin is permeable, which allows <span class="key">cutaneous respiration</span> but also rapid water loss. Green tree frogs reduce evaporation by spreading lipid secretions over the skin with their limbs, forming a waxy, water-resistant layer, and by sitting in a <span class="key">water-conserving posture</span> with limbs tucked under the body to reduce exposed surface area. They also shelter by day in moist, cool places such as tree hollows, rock crevices, tanks and pipes, and can store water in the bladder.</p>`},
+{h:'Skin peptides',html:`
+<p>The skin glands of <i>L. caerulea</i> and related frogs secrete a variety of small <span class="key">antimicrobial peptides</span> (such as caerins), which can kill bacteria and fungi on contact. These form part of the frog\'s innate immune defence in damp environments rich in microbes. Even so, many Australian frogs, including this species in some areas, are affected by chytridiomycosis, a skin disease caused by the chytrid fungus.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Adhesive toe pads',text:'Hexagonal cells and mucus channels give strong wet grip.'},
+{type:'Physiological',title:'Boundary friction',text:'Pads press into near-direct contact once excess mucus drains.'},
+{type:'Physiological',title:'Waxy skin secretions',text:'Lipids spread on the skin reduce evaporation.'},
+{type:'Behavioural',title:'Water-conserving posture',text:'Limbs tucked in to reduce exposed skin.'},
+{type:'Behavioural',title:'Moist daytime refuges',text:'Sheltering in hollows, tanks and pipes.'},
+{type:'Physiological',title:'Antimicrobial skin peptides',text:'Defend against bacteria and fungi.'}
+],
+diagrams:[
+{id:'toepad',title:'Tree frog toe pad surface',cap:'Hexagonal epidermal cells about 10 µm across are separated by channels that carry mucus. The channels drain fluid so the cells can make close contact. After Federle et al. (2006). Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Toe pad hexagonal cells">
+${Array.from({length:30},(_,i)=>{const c=i%6,r=Math.floor(i/6);const x=60+c*62+(r%2)*31,y=40+r*42;return `<polygon points="${[0,1,2,3,4,5].map(k=>{const a=Math.PI/3*k+Math.PI/6;return (x+28*Math.cos(a)).toFixed(1)+','+(y+28*Math.sin(a)).toFixed(1)}).join(' ')}" class="acf"/>`}).join('')}
+<text x="480" y="70" class="a">Epidermal cells</text><text x="480" y="88" class="s">~10 µm across</text>
+<text x="480" y="140" class="b">Channels</text><text x="480" y="158" class="s">drain mucus</text>
+<text x="480" y="210" class="s">Face view</text>
+</svg>`}
+],
+terms:[
+['Toe pad','An enlarged, adhesive pad at the tip of a tree frog\'s toe.'],
+['Wet adhesion','Sticking caused by surface tension and viscosity of a thin liquid film between two surfaces.'],
+['Boundary friction','Friction when two surfaces are separated by only a molecule-thin layer of fluid or are in near-direct contact.'],
+['Cutaneous respiration','Gas exchange through the skin.'],
+['Water-conserving posture','A body position that reduces the area of skin exposed to air.'],
+['Antimicrobial peptides','Short proteins that kill or inhibit microbes, part of innate immunity.']
+],
+quiz:[
+{q:'What did Federle et al. (2006) find about tree frog toe pads?',o:['They use suction','Grip comes mainly from boundary friction with a very thin fluid layer','They use claws','They use dry hairs'],a:1,e:'The fluid film is only nanometres thick.'},
+{q:'What role do the channels between pad cells play?',o:['Produce venom','Drain mucus so cells can make close contact','Sense heat','Pump blood'],a:1,e:'They spread and remove fluid.'},
+{q:'How do green tree frogs reduce water loss?',o:['They have scales','Waxy lipid secretions and a tucked posture','They drink seawater','They avoid shade'],a:1,e:'Both physiological and behavioural strategies.'},
+{q:'What do caerin peptides do?',o:['Digest food','Kill bacteria and fungi','Make the frog green','Help it jump'],a:1,e:'Part of innate immunity.'}
+],
+refs:[
+'Federle, W., Barnes, W.J.P., Baumgartner, W., Drechsler, P. &amp; Smith, J.M. (2006). Wet but not slippery: boundary friction in tree frog adhesive toe pads. <i>Journal of the Royal Society Interface</i> 3: 689–697.',
+'Anstis, M. (2017). <i>Tadpoles and Frogs of Australia</i>, 2nd edn. New Holland.',
+'Cogger, H.G. (2014). <i>Reptiles and Amphibians of Australia</i>, 7th edn. CSIRO Publishing.'
+]
+});
+
+</script>
+<script>/* s42-trapdoor-spider.js */
+SPECIES.push({
+id:'trapdoor-spider',name:'Trapdoor spiders',sci:'e.g. Gaius villosus (Idiopidae)',group:'Spiders',family:'Idiopidae and others',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'Long-lived ambush hunters that spend their whole lives in one silk-lined burrow, including the oldest spider ever recorded.',
+summary:'Trapdoor spiders are mygalomorph spiders that live in burrows sealed with a hinged lid. Australia has a great diversity of them, many with tiny ranges. Females may stay in the same burrow for decades. A female Gaius villosus studied in Western Australia from 1974 lived to 43 years, the oldest spider on record.',
+stats:[['Body length','~1.5–3 cm'],['Record age','43 years'],['Lifestyle','sedentary, burrowing'],['Males','wander to find females']],
+range:[[[114.5,-28.5],[115,-31.5],[115.3,-34.3],[118,-35],[123,-33.8],[129,-31.6],[134,-32.6],[138,-35.5],[140.5,-38],[144,-38.4],[146.5,-39],[150,-37.4],[151,-33.6],[153.5,-28.5],[153,-25],[150.5,-22],[147,-19],[145.4,-15],[143.5,-10.8],[141.6,-12.6],[141.5,-17.5],[138,-20],[134,-24],[128,-26],[121,-26],[116,-26]]],
+sections:[
+{h:'A burrow with a door',figs:['burrow'],html:`
+<p>The female digs a vertical burrow, lines it with silk to stop the walls collapsing and to control humidity, and builds a lid of soil and silk on a silk hinge. The lid fits snugly and is camouflaged with surface debris. Inside, the burrow stays cooler and more humid than the surface, buffering the spider against heat and drought.</p>
+<p>At night the spider waits just under the partly opened lid. Many species lay silk <span class="key">trip lines</span> or twigs radiating from the entrance. When an insect touches them, vibrations alert the spider, which lunges out, grabs the prey and drags it inside. This <span class="key">ambush predation</span> needs very little energy.</p>`},
+{h:'Mygalomorph features',html:`
+<p>Trapdoor spiders belong to the <span class="key">Mygalomorphae</span>, with funnel-webs and tarantulas. Their fangs point straight down and strike in parallel (<span class="key">orthognath</span> chelicerae), unlike the pincer-like, crossing fangs of most other spiders. They have two pairs of book lungs. Many species have a <span class="key">rastellum</span>, a rake of stout spines on the chelicerae used for digging.</p>`},
+{h:'A very long life',figs:['life'],html:`
+<p>In 1974 the arachnologist Barbara York Main began monitoring a population of <i>Gaius villosus</i> at North Bungulla Reserve in the Western Australian wheatbelt. One female, known as "Number 16", was still alive in her burrow until about 2016, and was 43 years old when she died (Mason et al. 2018). Long life, slow growth, late maturity, low dispersal and staying in one burrow suit a stable environment and a low-energy, sit-and-wait way of life.</p>
+<p>Because young spiderlings disperse only a short distance from their mother\'s burrow, many trapdoor species are <span class="key">short-range endemics</span>, known from areas of only a few thousand square kilometres or less, and vulnerable to land clearing.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Burrow with hinged lid',text:'Shelter and ambush site, camouflaged with debris.'},
+{type:'Structural',title:'Silk lining',text:'Stabilises walls and keeps the burrow humid.'},
+{type:'Behavioural',title:'Trip-line ambush',text:'Detects prey by vibration with minimal energy use.'},
+{type:'Structural',title:'Rastellum',text:'Spines on the chelicerae for digging.'},
+{type:'Physiological',title:'Low metabolic rate and long life',text:'Survives long periods without food; can live for decades.'},
+{type:'Behavioural',title:'Burrow fidelity',text:'Females may stay in one burrow for life.'}
+],
+diagrams:[
+{id:'burrow',title:'A trapdoor spider burrow',cap:'A silk-lined vertical burrow with a hinged lid. Trip lines radiate from the entrance and transmit vibrations from passing prey. Schematic.',
+svg:`<svg viewBox="0 0 600 270" role="img" aria-label="Trapdoor burrow diagram">
+<rect x="0" y="80" width="600" height="190" class="dim"/>
+<path d="M280,80 L280,240 Q300,262 320,240 L320,80" fill="rgba(255,162,74,.12)" stroke="var(--oc)" stroke-width="3"/>
+<path d="M280,80 L320,66" stroke="#ffa24a" stroke-width="6"/>
+<path class="ln" d="M320,80 L460,82 M320,80 L420,70 M280,80 L140,82 M280,80 L180,72"/>
+<ellipse cx="300" cy="100" rx="14" ry="10" class="lnf"/>
+<text x="340" y="50" class="o">Hinged lid</text><text x="460" y="66" class="s">Trip lines</text>
+<text x="340" y="180" class="o">Silk-lined burrow</text><text x="340" y="198" class="s">cool and humid</text>
+<text x="60" y="120" class="s">Spider waits under the lid</text>
+</svg>`},
+{id:'life',title:'Lifespans compared',cap:'Typical adult lifespans (approximate). Many small araneomorph spiders live about one year; female mygalomorphs often live for many years, and one Gaius villosus reached 43.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Spider lifespans">
+<line class="ln" x1="200" y1="190" x2="570" y2="190"/>
+<rect x="200" y="40" width="10" height="26" class="blf"/><text x="190" y="58" class="s" text-anchor="end">Garden orb-weaver</text>
+<rect x="200" y="90" width="110" height="26" class="acf"/><text x="190" y="108" class="s" text-anchor="end">Typical mygalomorph female</text>
+<rect x="200" y="140" width="344" height="26" class="ocf"/><text x="190" y="158" class="s" text-anchor="end">Gaius villosus "No. 16"</text>
+<text x="220" y="58" class="s">~1 yr</text><text x="320" y="108" class="s">10–20+ yr</text><text x="552" y="158" class="o">43 yr</text>
+</svg>`}
+],
+terms:[
+['Trip lines','Silk threads or objects radiating from a burrow that transmit prey vibrations to the spider.'],
+['Ambush predation','Waiting in concealment and attacking prey that comes close.'],
+['Mygalomorphae','The group of spiders including trapdoor spiders, funnel-webs and tarantulas, with downward-pointing fangs and two pairs of book lungs.'],
+['Orthognath','Having fangs that move parallel to the body axis, striking downward.'],
+['Rastellum','A rake of stout spines on the chelicerae of many burrowing mygalomorphs.'],
+['Short-range endemics','Species with very small natural distributions, often under 10 000 km².']
+],
+quiz:[
+{q:'How do trapdoor spiders detect prey?',o:['Eyesight only','Vibrations through trip lines','Echolocation','Smell'],a:1,e:'They ambush from beneath the lid.'},
+{q:'How old was the oldest recorded spider?',o:['5 years','12 years','28 years','43 years'],a:3,e:'A female Gaius villosus (Mason et al. 2018).'},
+{q:'What is a rastellum?',o:['A web type','A rake of spines for digging','An eye','A silk gland'],a:1,e:'On the chelicerae of many burrowers.'},
+{q:'Why are many trapdoor spiders short-range endemics?',o:['They fly long distances','Young disperse only short distances','They migrate','They live in the sea'],a:1,e:'Low dispersal limits their ranges.'}
+],
+refs:[
+'Mason, L.D., Wardell-Johnson, G. &amp; Main, B.Y. (2018). The longest-lived spider: mygalomorphs dig deep, and persevere. <i>Pacific Conservation Biology</i> 24: 203–206.',
+'Main, B.Y. (1976). <i>Spiders</i>. Collins, Sydney.',
+'Foelix, R.F. (2011). <i>Biology of Spiders</i>, 3rd edn. Oxford University Press.'
+]
+});
+
+</script>
+<script>/* s43-antechinus.js */
+SPECIES.push({
+id:'antechinus',name:'Brown antechinus',sci:'Antechinus stuartii',group:'Marsupials',family:'Dasyuridae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A mouse-sized marsupial carnivore whose males all die after a single frenzied breeding season.',
+summary:'Antechinuses are small, insect-eating marsupials of forests in eastern Australia. They are famous for semelparity: in every population, all males breed in one short, synchronised mating period of about two weeks in winter, and then die within days. Females usually breed once or twice. The cause is a physiological "boom and bust" driven by stress hormones.',
+stats:[['Mass','~20–40 g'],['Mating period','~2 weeks, winter'],['Male lifespan','~11.5 months'],['Teats','6–10']],
+range:[[[152.4,-26.5],[153.2,-28.2],[152.7,-30.8],[152,-32.6],[151,-33.9],[150.3,-35.6],[149.9,-37.2],[149,-37.2],[149.4,-35.4],[150,-33.6],[150.8,-31],[151.5,-28.8],[151.8,-26.8]]],
+sections:[
+{h:'One season, then death',figs:['bust'],html:`
+<p>Animals that reproduce once and then die are <span class="key">semelparous</span>. This is common in plants and insects but extremely rare in mammals. In antechinuses, all males in a population become sexually mature at the same time. The timing is set by the rate of change in day length (<span class="key">photoperiod</span>), so breeding happens at the same time each year in a given area, just before insect numbers rise in spring.</p>
+<p>During the two-week mating period males stop sleeping much, search for females, and mate for up to 12 hours at a time with many females. They hardly feed and lose body mass rapidly.</p>`},
+{h:'A stress hormone overload',html:`
+<p>Naylor, Richardson and McAllan (2008) reviewed decades of work on this "boom and bust" physiology. As breeding begins, testosterone rises in males. This reduces the liver\'s production of <span class="key">corticosteroid-binding globulin</span> (CBG), the protein that normally binds cortisol in the blood. At the same time, the stress of mating competition sharply increases cortisol secretion. With less CBG to bind it, the level of <span class="key">free cortisol</span> soars.</p>
+<p>High free cortisol drives the breakdown of body protein to make glucose (<span class="key">gluconeogenesis</span>), providing energy for frantic mating activity, but it also suppresses the immune system and inflammation. Males develop stomach ulcers, anaemia, and heavy infections and parasite loads, and die soon after mating. Males that are castrated, or protected from the hormone surge in the laboratory, can survive to a second year.</p>
+<p>Males have also already stopped producing sperm before the breeding season (spermatogenesis ends weeks earlier), so each male has a fixed supply that he must use in one season.</p>`},
+{h:'Females and young',html:`
+<p>Females give birth about a month after mating. Antechinus females have no true pouch, only folds of skin around the teats, and the tiny young cling to the teats. Litter size is limited by the number of teats. Young become independent in summer, when insect food is plentiful. Because the males have all died, the young males of the next generation grow up without competition from adult males for food.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Torpor',html:`
+<p>Antechinuses, like many small dasyurids, use daily <span class="key">torpor</span> when food is short or nights are cold, lowering body temperature and metabolic rate to save energy. Females in particular use torpor outside the breeding season.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Photoperiod-timed breeding',text:'All males mature together, cued by change in day length.'},
+{type:'Behavioural',title:'Intense mating competition',text:'Males mate with many females in a short, synchronised season.'},
+{type:'Physiological',title:'Cortisol surge with low CBG',text:'High free cortisol mobilises energy for breeding.'},
+{type:'Physiological',title:'Early end of sperm production',text:'Males carry a fixed sperm supply into one breeding season.'},
+{type:'Structural',title:'Teats without a full pouch',text:'Young attach to teats protected by skin folds.'},
+{type:'Physiological',title:'Daily torpor',text:'Saves energy on cold or food-poor days.'}
+],
+diagrams:[
+{id:'bust',title:'The male "boom and bust"',cap:'Rising testosterone lowers corticosteroid-binding globulin (CBG), while stress increases cortisol. Free cortisol soars, mobilising energy but suppressing immunity, and all males die after mating. Based on Naylor et al. (2008).',
+svg:`<svg viewBox="0 0 600 280" role="img" aria-label="Antechinus stress cascade">
+<defs><marker id="ana" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="20" width="170" height="44" rx="10" class="blf"/><text x="105" y="47" class="b" text-anchor="middle">Testosterone up</text>
+<rect x="215" y="20" width="170" height="44" rx="10" class="lnf"/><text x="300" y="47" class="s" text-anchor="middle">CBG down</text>
+<rect x="410" y="20" width="170" height="44" rx="10" class="ocf"/><text x="495" y="47" class="o" text-anchor="middle">Stress: cortisol up</text>
+<rect x="190" y="110" width="220" height="44" rx="10" class="ocf"/><text x="300" y="137" class="o" text-anchor="middle">Free cortisol soars</text>
+<path class="ac" d="M190,42 L213,42" marker-end="url(#ana)"/><path class="ac" d="M300,66 L300,106" marker-end="url(#ana)"/><path class="ac" d="M480,66 L380,106" marker-end="url(#ana)"/>
+<rect x="30" y="200" width="220" height="44" rx="10" class="acf"/><text x="140" y="227" class="a" text-anchor="middle">Energy for mating</text>
+<rect x="350" y="200" width="220" height="44" rx="10" fill="rgba(255,107,122,.15)" stroke="#ff6b7a"/><text x="460" y="227" class="s" text-anchor="middle">Immune collapse, death</text>
+<path class="ac" d="M260,156 L170,196" marker-end="url(#ana)"/><path class="ac" d="M340,156 L430,196" marker-end="url(#ana)"/>
+</svg>`}
+],
+terms:[
+['Semelparous','Reproducing only once in a lifetime, then dying.'],
+['Photoperiod','The length of daylight in a day, used by many animals as a seasonal cue.'],
+['Corticosteroid-binding globulin','A blood protein that binds cortisol and keeps it inactive.'],
+['Free cortisol','Cortisol not bound to carrier proteins, which is biologically active.'],
+['Gluconeogenesis','Making glucose from non-carbohydrate sources such as amino acids.'],
+['Torpor','A controlled, temporary reduction in metabolic rate and body temperature that saves energy.']
+],
+quiz:[
+{q:'What does "semelparous" mean?',o:['Breeding every year','Breeding once and then dying','Never breeding','Breeding without mating'],a:1,e:'Very rare in mammals.'},
+{q:'Why does free cortisol rise so much in male antechinuses?',o:['More food','Cortisol rises while CBG falls','They hibernate','They lose testosterone'],a:1,e:'Naylor et al. (2008).'},
+{q:'What is a harmful effect of high free cortisol?',o:['Better immunity','Immune suppression and ulcers','Faster sperm production','Weight gain'],a:1,e:'Males die from infection and stress damage.'},
+{q:'What cue times the antechinus breeding season?',o:['Rainfall','Rate of change in day length','Temperature only','Moon phase'],a:1,e:'Photoperiod.'}
+],
+refs:[
+'Naylor, R., Richardson, S.J. &amp; McAllan, B.M. (2008). Boom and bust: a review of the physiology of the marsupial genus <i>Antechinus</i>. <i>Journal of Comparative Physiology B</i> 178: 545–562.',
+'Tyndale-Biscoe, H. (2005). <i>Life of Marsupials</i>. CSIRO Publishing.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. Reed New Holland.'
+]
+});
+
+</script>
+<script>/* s44-fairy-wren.js */
+SPECIES.push({
+id:'fairy-wren',name:'Superb fairy-wren',sci:'Malurus cyaneus',group:'Birds',family:'Maluridae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A tiny blue-and-black songbird whose mothers teach their unhatched chicks a secret password.',
+summary:'The superb fairy-wren is a small songbird of south-eastern Australia, common in gardens and scrub. Breeding males moult into brilliant blue and black plumage. Fairy-wrens live in cooperative groups with helpers, are famous for high rates of mating outside the social pair, and have a remarkable defence against cuckoos: chicks learn a vocal password while still in the egg.',
+stats:[['Length','~14 cm'],['Mass','~9–10 g'],['Clutch','3–4 eggs'],['Group','pair plus helpers']],
+range:[[[152.4,-26.5],[153.2,-28.2],[152.7,-30.8],[152,-32.6],[151,-33.9],[150.3,-35.6],[149.9,-37.5],[147.5,-37.9],[145,-38.4],[142,-38.2],[140.5,-38],[139.5,-36.3],[138.4,-35],[137.9,-33.8],[139.5,-33],[141,-31.5],[143,-29.5],[145,-27.5],[147,-26.5],[149.5,-26],[151.5,-26]],[[144.6,-40.7],[148.3,-40.8],[148.2,-43.2],[146,-43.6],[144.7,-41.5]]],
+sections:[
+{h:'A password learned in the egg',figs:['password'],html:`
+<p>Horsfield\'s bronze-cuckoo is a <span class="key">brood parasite</span>: it lays its egg in fairy-wren nests, and the cuckoo chick pushes out the host\'s eggs. Fairy-wrens have evolved a counter-defence based on learning. While incubating, the female sings a special <span class="key">incubation call</span> to her eggs, containing a unique note.</p>
+<p>Colombelli-Négrel and colleagues (2012) showed that embryos learn this note during the last days of incubation. After hatching, the chicks include the same element in their begging calls, a <span class="key">vocal password</span>. Nestlings whose calls matched the mother\'s note received more feeding. Cuckoo chicks, which hatch earlier and have less time to learn, match the password less well, and nests with poorly matching begging calls were more likely to be abandoned. This was the first demonstration of <span class="key">embryonic learning</span> of a vocal signal in birds.</p>`},
+{h:'Cooperative breeding',html:`
+<p>Fairy-wrens live in groups of a dominant pair plus <span class="key">helpers</span>, usually sons from previous broods that stay on their birth territory. Helpers feed nestlings and defend the territory, which lets the breeding female invest less in each brood and breed more often.</p>`},
+{h:'Mates outside the pair',figs:['epp'],html:`
+<p>Although pairs are socially monogamous, DNA testing reveals that most young are fathered by males from outside the group: <span class="key">extra-pair paternity</span>. Mulder and colleagues (1994) found that females usually choose extra-pair mates among the males that moult into blue breeding plumage earliest, often months before breeding, and that helpers in the group make it easier for females to exercise this choice. Males display to females on neighbouring territories, sometimes carrying yellow or pink flower petals.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Small body, cold nights',html:`
+<p>A 9-gram bird loses heat quickly. Fairy-wrens roost in dense shrubs and huddle together on cold nights, and their dark-and-blue breeding plumage is replaced by duller brown in non-breeding males, which also improves camouflage outside the breeding season.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Incubation call teaching',text:'Females call to eggs, teaching embryos a password note.'},
+{type:'Behavioural',title:'Password begging calls',text:'Chicks that match the password are fed more, exposing cuckoo chicks.'},
+{type:'Behavioural',title:'Cooperative breeding',text:'Helpers feed young and defend the territory.'},
+{type:'Structural',title:'Seasonal blue plumage',text:'Males moult into bright plumage for display.'},
+{type:'Behavioural',title:'Extra-pair mate choice',text:'Females choose early-moulting males outside their group.'},
+{type:'Behavioural',title:'Huddling roosts',text:'Reduce heat loss on cold nights.'}
+],
+diagrams:[
+{id:'password',title:'The vocal password',cap:'The mother\'s incubation call contains a unique note. Embryos learn it and use it in their begging calls after hatching. Matching chicks are fed more; poorly matching cuckoo chicks risk abandonment. Based on Colombelli-Négrel et al. (2012).',
+svg:`<svg viewBox="0 0 600 270" role="img" aria-label="Fairy-wren vocal password">
+<defs><marker id="fwa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="30" width="170" height="54" rx="12" class="blf"/><text x="105" y="54" class="b" text-anchor="middle">Mother\'s call</text><text x="105" y="72" class="s" text-anchor="middle">unique note "A"</text>
+<rect x="215" y="30" width="170" height="54" rx="12" class="lnf"/><text x="300" y="54" class="s" text-anchor="middle">Embryos learn</text><text x="300" y="72" class="s" text-anchor="middle">late incubation</text>
+<rect x="410" y="30" width="170" height="54" rx="12" class="acf"/><text x="495" y="54" class="a" text-anchor="middle">Chicks beg with "A"</text><text x="495" y="72" class="s" text-anchor="middle">fed more</text>
+<path class="ac" d="M192,57 L211,57" marker-end="url(#fwa)"/><path class="ac" d="M387,57 L406,57" marker-end="url(#fwa)"/>
+<rect x="160" y="160" width="280" height="54" rx="12" fill="rgba(255,107,122,.15)" stroke="#ff6b7a"/>
+<text x="300" y="184" class="s" text-anchor="middle">Cuckoo chick: hatches early,</text><text x="300" y="202" class="s" text-anchor="middle">poor password match, risk of abandonment</text>
+</svg>`},
+{id:'epp',title:'Social versus genetic family (schematic)',cap:'Socially, a group is a pair plus helpers. Genetically, many chicks are fathered by early-moulting males from other territories. After Mulder et al. (1994). Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Extra-pair paternity">
+<rect x="30" y="40" width="330" height="160" rx="16" fill="none" stroke="var(--ac)" stroke-dasharray="6 5"/>
+<text x="195" y="30" class="a" text-anchor="middle">Social group (territory)</text>
+<circle cx="90" cy="100" r="20" class="blf"/><text x="90" y="140" class="s" text-anchor="middle">Social male</text>
+<circle cx="190" cy="100" r="20" class="ocf"/><text x="190" y="140" class="s" text-anchor="middle">Female</text>
+<circle cx="290" cy="100" r="16" class="lnf"/><text x="290" y="140" class="s" text-anchor="middle">Helper</text>
+${[150,190,230].map(x=>`<circle cx="${x}" cy="176" r="9" class="acf"/>`).join('')}<text x="190" y="197" class="s" text-anchor="middle">chicks</text>
+<circle cx="500" cy="100" r="22" class="blf"/><text x="500" y="140" class="b" text-anchor="middle">Early-moulting</text><text x="500" y="158" class="b" text-anchor="middle">neighbour male</text>
+<path d="M478,110 Q360,170 242,176" class="ac" fill="none" stroke-dasharray="4 4"/>
+<text x="440" y="214" class="s" text-anchor="middle">fathers many chicks</text>
+</svg>`}
+],
+terms:[
+['Brood parasite','An animal that lays its eggs in another species\' nest so the hosts raise its young.'],
+['Incubation call','A call given by an incubating female to her eggs.'],
+['Vocal password','A learned call element that identifies offspring to their parents.'],
+['Embryonic learning','Learning that takes place before birth or hatching.'],
+['Helpers','Group members, usually offspring from earlier broods, that help raise young that are not their own.'],
+['Extra-pair paternity','Offspring fathered by a male other than the female\'s social partner.']
+],
+quiz:[
+{q:'What do fairy-wren embryos learn in the egg?',o:['To fly','A password note from the mother\'s incubation call','To recognise predators','Nothing'],a:1,e:'Colombelli-Négrel et al. (2012).'},
+{q:'Why are cuckoo chicks poor at the password?',o:['They are deaf','They hatch earlier and have less time to learn','They are fed more','They are bigger'],a:1,e:'Less exposure to the incubation call.'},
+{q:'Who usually fathers fairy-wren chicks?',o:['Always the social male','Often males from outside the group','Helpers','Cuckoos'],a:1,e:'High rates of extra-pair paternity (Mulder et al. 1994).'},
+{q:'What do helpers do?',o:['Lay eggs','Feed chicks and defend the territory','Attack the female','Migrate'],a:1,e:'Usually sons from earlier broods.'}
+],
+refs:[
+'Colombelli-Négrel, D., Hauber, M.E., Robertson, J., Sulloway, F.J., Hoi, H., Griggio, M. &amp; Kleindorfer, S. (2012). Embryonic learning of vocal passwords in superb fairy-wrens reveals intruder cuckoo nestlings. <i>Current Biology</i> 22: 2155–2160.',
+'Mulder, R.A., Dunn, P.O., Cockburn, A., Lazenby-Cohen, K.A. &amp; Howell, M.J. (1994). Helpers liberate female fairy-wrens from constraints on extra-pair mate choice. <i>Proceedings of the Royal Society B</i> 255: 223–229.',
+'Rowley, I. &amp; Russell, E. (1997). <i>Fairy-wrens and Grasswrens: Maluridae</i>. Oxford University Press.'
+]
+});
+
+</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
