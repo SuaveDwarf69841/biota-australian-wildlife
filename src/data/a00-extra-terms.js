@@ -47,5 +47,10 @@ window.EXTRA_TERMS=[
 ['Paradoxin','A presynaptic neurotoxin in inland taipan venom that damages motor nerve endings and stops acetylcholine release.',[]],
 ['Keystone','Describes a species with a much larger effect on its ecosystem than its numbers alone would suggest.',[]],
 ['Rainfall variability','How much rainfall changes from year to year; in much of Australia it is among the highest in the world.',['variability']],
-['Yolk-sac (choriovitelline) placenta','A placenta formed from the yolk sac, the main type in most marsupials.',[]]
+['Yolk-sac (choriovitelline) placenta','A placenta formed from the yolk sac, the main type in most marsupials.',[]],
+['Cooperative breeding','A breeding system in which individuals other than the parents (helpers) help raise the young.',['cooperative breeders','cooperative breeder']],
+['Asynchronous hatching','Hatching of eggs in a clutch on different days, because incubation starts before the last egg is laid; it creates a size hierarchy among chicks.',['asynchronously']],
+['Bipedal','Moving on two legs.',['bipedally']],
+['Antivenom','A treatment made of antibodies that bind and neutralise a specific venom.',[]],
+['Ram ventilator','A fish that breathes by swimming forward with its mouth open so water is forced over the gills.',['ram ventilators']]
 ];

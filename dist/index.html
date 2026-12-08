@@ -199,7 +199,12 @@ window.EXTRA_TERMS=[
 ['Paradoxin','A presynaptic neurotoxin in inland taipan venom that damages motor nerve endings and stops acetylcholine release.',[]],
 ['Keystone','Describes a species with a much larger effect on its ecosystem than its numbers alone would suggest.',[]],
 ['Rainfall variability','How much rainfall changes from year to year; in much of Australia it is among the highest in the world.',['variability']],
-['Yolk-sac (choriovitelline) placenta','A placenta formed from the yolk sac, the main type in most marsupials.',[]]
+['Yolk-sac (choriovitelline) placenta','A placenta formed from the yolk sac, the main type in most marsupials.',[]],
+['Cooperative breeding','A breeding system in which individuals other than the parents (helpers) help raise the young.',['cooperative breeders','cooperative breeder']],
+['Asynchronous hatching','Hatching of eggs in a clutch on different days, because incubation starts before the last egg is laid; it creates a size hierarchy among chicks.',['asynchronously']],
+['Bipedal','Moving on two legs.',['bipedally']],
+['Antivenom','A treatment made of antibodies that bind and neutralise a specific venom.',[]],
+['Ram ventilator','A fish that breathes by swimming forward with its mouth open so water is forced over the gills.',['ram ventilators']]
 ];
 
 </script>
@@ -2115,6 +2120,499 @@ refs:[
 'Davies, S.J.J.F. (2002). <i>Ratites and Tinamous</i>. Oxford University Press.',
 'Department of Climate Change, Energy, the Environment and Water. Species Profile and Threats Database: <i>Casuarius casuarius johnsonii</i>.',
 'Photos and records: <a href="https://bie.ala.org.au/search?q=Casuarius%20casuarius">Atlas of Living Australia</a>.'
+]
+});
+
+</script>
+<script>/* s21-dingo.js */
+SPECIES.push({
+id:'dingo',name:'Dingo',sci:'Canis dingo (also treated as Canis familiaris)',group:'Placental mammals',family:'Canidae',
+iucn:'Not separately assessed',epbc:'Not listed',
+tagline:'Australia\'s largest land predator: one breeding season a year, howls instead of barks, and a top-down regulator of ecosystems.',
+summary:'The dingo is Australia\'s largest terrestrial predator. It lives in almost every habitat on the mainland, from deserts to alpine forest, in family-based packs. Research on dingoes is central to understanding how top predators shape ecosystems, and how predator control affects wildlife and livestock.',
+stats:[['Adult mass','~12–20 kg'],['Breeding','once a year'],['Litter','~4–6 pups'],['Dingo Fence','~5,600 km']],
+range:[[[112,-10],[155,-10],[155,-39.2],[112,-39.2]]],
+sections:[
+{h:'Body and senses',html:`
+<p>Dingoes are lean, medium-sized canids with a broad head, erect ears and a bushy tail. Compared with domestic dogs of similar size, they have relatively larger canine and carnassial teeth and a flatter skull. They are flexible: they can rotate their wrists and turn their heads unusually far, which helps with climbing, using paws to manipulate objects, and moving through rocky terrain. Coat colour is usually ginger, with white feet and tail tip; black-and-tan and cream dingoes also occur.</p>
+<p>Like other canids, dingoes rely heavily on smell and hearing, and they can run for long distances at a steady trot, an efficient gait for searching large home ranges.</p>`},
+{h:'Diet and hunting',html:`
+<p>Dingoes are <span class="key">generalist predators</span>. Their diet varies with what is common locally: kangaroos and wallabies, rabbits, rodents, possums, wombats, birds, reptiles, insects and carrion. They hunt alone for small prey and cooperate in packs to bring down large kangaroos, often by chasing them into fences or water or by relay running. In some places they also kill livestock, especially sheep and calves, which drives most dingo control.</p>
+<p>In arid areas, dingoes need to drink, particularly in summer; their distribution there is linked to water points. They can get some water from prey.</p>`},
+{h:'Social life and reproduction',figs:['repro'],html:`
+<p>Dingoes live in packs, usually a dominant breeding pair with their offspring from previous years, defending a territory. Communication uses scent marking, body language and <b>howling</b>, which carries over long distances and helps pack members find each other and advertise territory. Dingoes rarely bark.</p>
+<p>A key difference from domestic dogs is reproduction. Female dingoes come into oestrus <b>once a year</b> (domestic dogs usually twice), and males show a seasonal rise in testosterone and testis size. Mating occurs in autumn and early winter, and pups are born after about 63 days, in winter. Often only the dominant female in a pack successfully raises a litter, and other pack members help feed pups. This <span class="key">seasonal monoestrus</span> means dingo populations recover more slowly from control than would dog populations.</p>`},
+{h:'A top predator in the ecosystem',figs:['cascade'],html:`
+<p>Dingoes are an <span class="key">apex predator</span>. Evidence summarised by Letnic, Ritchie &amp; Dickman (2012) suggests that dingoes can:</p>
+<ul><li>suppress populations of large herbivores (kangaroos), reducing grazing pressure;</li>
+<li>suppress introduced <span class="key">mesopredators</span> (red foxes and feral cats), both by killing them and by making them avoid areas where dingoes are active;</li>
+<li>therefore indirectly benefit small native mammals and ground-nesting birds that foxes and cats eat.</li></ul>
+<p>These chains of indirect effects are called <span class="key">trophic cascades</span>. The best-known natural experiment is the <b>Dingo Fence</b> (about 5,600 km), which excludes dingoes from sheep country in the south-east. Inside the fence, where dingoes are rare, kangaroo and fox numbers are generally higher, and vegetation and small-mammal communities differ from outside. The strength of these effects varies between places and is still debated, partly because lethal control alters dingo pack structure.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Management and conservation',html:`
+<p>Dingoes are protected in national parks in most states, but are managed as "wild dogs" on agricultural land, using baiting with 1080, trapping, shooting and fencing. <span class="key">Hybridisation</span> with domestic dogs is common in the south-east, and the genetic identity of dingoes there is a conservation concern; populations in central and northern Australia are mostly pure dingo. The dingoes of K'gari (Fraser Island) are a well-known isolated population where interactions with visitors are carefully managed.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Large carnassials and canines',text:'Strong cutting teeth for killing and processing large prey.'},
+{type:'Structural',title:'Flexible wrists and neck',text:'Rotating wrists and a highly mobile neck aid climbing and manipulating objects.'},
+{type:'Physiological',title:'Seasonal breeding',text:'One oestrus per year, timed so pups are born in winter and weaned into spring.'},
+{type:'Behavioural',title:'Cooperative hunting',text:'Packs can bring down large kangaroos.'},
+{type:'Behavioural',title:'Howling',text:'Long-distance communication across large territories.'},
+{type:'Behavioural',title:'Efficient trotting',text:'Covers large home ranges searching for prey and water.'}
+],
+diagrams:[
+{id:'repro',title:'The dingo breeding year',cap:'Schematic for southern Australia. A single annual breeding season: mating in autumn, pups born in winter after ~63 days, weaning and den emergence in spring. Domestic dogs can breed twice a year at any season.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Dingo breeding calendar">
+${['J','F','M','A','M','J','J','A','S','O','N','D'].map((m,i)=>`<text x="${45+i*46}" y="200" text-anchor="middle" class="s">${m}</text>`).join('')}
+<line class="ln" x1="22" y1="180" x2="580" y2="180"/>
+<rect x="160" y="110" width="140" height="40" rx="10" class="ocf"/><text x="172" y="135" class="o">Mating (Mar–May)</text>
+<rect x="290" y="60" width="160" height="40" rx="10" class="acf"/><text x="370" y="85" class="a" text-anchor="middle">Pups born (Jun–Aug)</text>
+<rect x="380" y="130" width="196" height="40" rx="10" class="blf"/><text x="478" y="155" class="b" text-anchor="middle">Weaning, den emergence</text>
+<text x="22" y="30" class="h">One oestrus per year</text><text x="22" y="50" class="s">(domestic dogs: usually two, any season)</text>
+</svg>`},
+{id:'cascade',title:'A dingo trophic cascade',cap:'Arrows show negative (suppressing) effects. By suppressing foxes, cats and kangaroos, dingoes can indirectly benefit small native mammals and vegetation. Strength varies with place and management. After Letnic et al. (2012).',
+svg:`<svg viewBox="0 0 600 300" role="img" aria-label="Dingo trophic cascade diagram"><defs><marker id="dga" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--oc)"/></marker></defs>
+<rect x="230" y="16" width="140" height="44" rx="12" class="ocf"/><text x="276" y="44" class="h">Dingo</text>
+<rect x="60" y="120" width="180" height="44" rx="12" class="lnf"/><text x="74" y="148" class="h">Foxes and cats</text>
+<rect x="360" y="120" width="180" height="44" rx="12" class="lnf"/><text x="404" y="148" class="h">Kangaroos</text>
+<rect x="40" y="230" width="220" height="44" rx="12" class="acf"/><text x="52" y="258" class="a">Small mammals, birds</text>
+<rect x="360" y="230" width="180" height="44" rx="12" class="acf"/><text x="392" y="258" class="a">Vegetation</text>
+<path class="oc" d="M270,60 L170,116" marker-end="url(#dga)"/><path class="oc" d="M330,60 L430,116" marker-end="url(#dga)"/>
+<path class="oc" d="M150,164 L150,226" marker-end="url(#dga)"/><path class="oc" d="M450,164 L450,226" marker-end="url(#dga)"/>
+<text x="160" y="200" class="o">− predation</text><text x="460" y="200" class="o">− grazing</text>
+<text x="300" y="96" class="o" text-anchor="middle">− suppression</text>
+</svg>`}
+],
+terms:[
+['Apex predator','A predator at the top of a food chain with few or no natural predators of its own.'],
+['Mesopredator','A mid-sized predator, such as a fox or cat, whose numbers can be controlled by a larger apex predator.'],
+['Trophic cascade','Indirect effects of a predator that pass down a food chain, for example predator → herbivore → plants.'],
+['Mesopredator release','An increase in mid-sized predators when an apex predator is removed.'],
+['Seasonal monoestrus','Having one oestrous period per year at a fixed season.'],
+['Generalist predator','A predator that eats a wide range of prey depending on availability.'],
+['Hybridisation','Interbreeding between genetically distinct populations or species.']
+],
+quiz:[
+{q:'How often do female dingoes come into oestrus?',o:['Twice a year','Once a year','Continuously','Every two years'],a:1,e:'Dingoes are seasonally monoestrous, unlike most domestic dogs.'},
+{q:'What is mesopredator release?',o:['Release of captive dingoes','An increase in foxes and cats when dingoes are removed','Dingoes leaving packs','Feral cats eating dingoes'],a:1,e:'Removing an apex predator can let mid-sized predators increase.'},
+{q:'Which large-scale "experiment" is used to study dingo effects?',o:['The Rabbit-proof Fence','The Dingo Fence','Kangaroo Island','The Nullarbor railway'],a:1,e:'The ~5,600 km fence separates areas with and without many dingoes.'},
+{q:'How do dingoes usually communicate over long distances?',o:['Barking','Howling','Drumming','Ultrasound'],a:1,e:'Dingoes howl and rarely bark.'}
+],
+refs:[
+'Letnic, M., Ritchie, E.G. &amp; Dickman, C.R. (2012). Top predators as biodiversity regulators: the dingo <i>Canis lupus dingo</i> as a case study. <i>Biological Reviews</i> 87: 390–413.',
+'Corbett, L.K. (1995). <i>The Dingo in Australia and Asia</i>. UNSW Press.',
+'Fleming, P., Corbett, L., Harden, R. &amp; Thomson, P. (2001). <i>Managing the Impacts of Dingoes and Other Wild Dogs</i>. Bureau of Rural Sciences, Canberra.',
+'Smith, B. (ed.) (2015). <i>The Dingo Debate: Origins, Behaviour and Conservation</i>. CSIRO Publishing.',
+'Photos and records: <a href="https://bie.ala.org.au/search?q=Canis%20dingo">Atlas of Living Australia</a>.'
+]
+});
+
+</script>
+<script>/* s22-kookaburra.js */
+SPECIES.push({
+id:'kookaburra',name:'Laughing kookaburra',sci:'Dacelo novaeguineae',group:'Birds',family:'Alcedinidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A giant land-dwelling kingfisher with family choruses, helpers at the nest and siblicidal chicks.',
+summary:'The world\'s largest kingfisher, native to eastern Australia and introduced to the south-west and Tasmania. Its laughing chorus is a territorial signal from cooperative family groups, and its breeding system is a textbook case of cooperative breeding and sibling conflict.',
+stats:[['Length','~40–47 cm'],['Mass','~300–450 g'],['Clutch','usually 3 eggs'],['Group size','2 to ~8 birds']],
+range:[[[142,-10.5],[146,-15],[150,-22],[153.6,-26],[153.4,-29],[150,-37.5],[146,-39],[140.8,-38],[138,-35],[137.5,-33],[141,-30],[143,-25],[141.5,-18]],[[114.8,-30],[117,-30.5],[118.5,-34],[115,-34.5]],[[143.5,-39.5],[149,-39.5],[149,-44],[143.5,-44]]],
+sections:[
+{h:'A kingfisher that rarely fishes',html:`
+<p>Kookaburras are kingfishers (Alcedinidae), but they live in open forest and woodland, far from water, and hunt on land. They are <span class="key">sit-and-wait predators</span>: they perch quietly, scan the ground with binocular vision, then drop onto prey such as insects, worms, crustaceans, frogs, lizards, snakes, small mammals and nestling birds. The large, heavy bill seizes prey; larger animals are beaten against a branch or dropped to kill and soften them before being swallowed whole. Indigestible parts are coughed up as pellets.</p>`},
+{h:'The laughing chorus',html:`
+<p>The famous "laugh" is a <span class="key">territorial chorus</span>. Members of a group call together, often at dawn and dusk, and neighbouring groups answer. Choruses advertise that a territory is occupied and how many birds defend it. Larger groups produce louder, longer choruses. Territories are defended year-round, and groups that hold good territories can keep them for many years.</p>`},
+{h:'Cooperative breeding',figs:['coop'],html:`
+<p>Kookaburras are <span class="key">cooperative breeders</span>. A dominant breeding pair is assisted by <span class="key">helpers</span>, usually their own offspring from previous seasons, which stay in the natal territory for one to several years. Helpers incubate eggs, brood and feed nestlings, and defend the territory.</p>
+<p>Why stay and help rather than breed? Suitable territories with nest hollows are limited, so young birds may have little chance of breeding independently (<b>ecological constraints</b>). By helping raise siblings, helpers gain <span class="key">indirect fitness</span> (they share genes with the chicks), and they gain experience and a chance to inherit the territory. Legge (2000) found that helpers increased the provisioning of chicks and reduced the work of breeders.</p>`},
+{h:'Siblicide',html:`
+<p>Eggs are laid a day or two apart and incubation starts with the first egg, so chicks hatch <span class="key">asynchronously</span>. The first-hatched chicks are larger. Newly hatched kookaburras have a sharp hook on the tip of the bill, and older chicks often attack younger siblings in the first days after hatching, sometimes killing them (<span class="key">siblicide</span>). Legge (2000) found that siblicide was most common when the brood contained chicks of the same sex, and it occurred even when food was plentiful, so it is not simply a response to starvation. The bill hook is lost as chicks grow.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Nesting and conservation',html:`
+<p>Kookaburras nest in tree hollows, which can take a century or more to form in eucalypts, or in arboreal termite mounds that they excavate. The species is common and listed as Least Concern. Outside its native range (south-west Western Australia, Tasmania), it is an introduced predator that may affect small native reptiles, frogs and nestlings.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Heavy bill',text:'Seizes and holds prey, which is beaten against branches before swallowing.'},
+{type:'Behavioural',title:'Sit-and-wait hunting',text:'Perching and pouncing uses little energy.'},
+{type:'Behavioural',title:'Group territorial chorus',text:'Advertises territory occupancy and group size.'},
+{type:'Behavioural',title:'Helpers at the nest',text:'Older offspring help raise siblings.'},
+{type:'Structural',title:'Hatchling bill hook',text:'A temporary hook used in early sibling attacks.'},
+{type:'Behavioural',title:'Hollow and termite-mound nesting',text:'Secure nest sites protect eggs and young.'}
+],
+diagrams:[
+{id:'coop',title:'A kookaburra family group',cap:'The dominant pair breeds; helpers (usually offspring from previous years) share incubation, feeding and defence. Helpers gain indirect fitness through related chicks and may later inherit the territory. After Legge (2000).',
+svg:`<svg viewBox="0 0 600 280" role="img" aria-label="Kookaburra cooperative group diagram"><defs><marker id="kka" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="190" y="16" width="220" height="50" rx="14" class="ocf"/><text x="214" y="46" class="h">Breeding pair</text>
+${[30,160,450].map((x,i)=>`<rect x="${x}" y="110" width="120" height="44" rx="12" class="lnf"/><text x="${x+60}" y="137" class="s" text-anchor="middle">Helper ${i+1}</text>`).join('')}
+<ellipse cx="300" cy="235" rx="120" ry="30" class="acf"/><text x="248" y="240" class="a">Chicks in hollow</text>
+${[[90,240],[220,265],[510,360]].map(([x,t])=>`<path class="ac" d="M${x},156 L${t},208" marker-end="url(#kka)"/>`).join('')}
+<path class="ac" d="M300,68 L300,200" marker-end="url(#kka)" stroke-dasharray="5 4"/>
+<text x="20" y="92" class="s">Helpers = offspring of earlier years</text>
+</svg>`}
+],
+terms:[
+['Sit-and-wait predator','A predator that waits at a vantage point and ambushes prey that comes close.'],
+['Territorial chorus','Coordinated calling by group members that advertises territory ownership.'],
+['Cooperative breeding','A system in which individuals other than the parents help raise young.'],
+['Helper','A non-breeding group member that assists in raising another pair\'s young.'],
+['Indirect fitness','Genetic success gained by helping relatives reproduce.'],
+['Hatching asynchrony','Eggs in a clutch hatching on different days, producing chicks of different sizes.',],
+['Siblicide','The killing of one sibling by another.']
+],
+quiz:[
+{q:'What is the main function of the kookaburra\'s laughing chorus?',o:['Hunting','Advertising territory ownership','Attracting prey','Navigation'],a:1,e:'Group choruses advertise occupancy and group size.'},
+{q:'Who are kookaburra helpers usually?',o:['Unrelated adults','Offspring from previous seasons','Other species','Juvenile males from other groups only'],a:1,e:'Helpers are usually the breeders\' own earlier offspring.'},
+{q:'What makes siblicide possible in kookaburra broods?',o:['Synchronous hatching','Asynchronous hatching and a sharp bill hook in hatchlings','Parents feeding only one chick','Cold nests'],a:1,e:'Older, larger chicks attack younger ones using a temporary bill hook.'},
+{q:'How do kookaburras deal with large prey such as snakes?',o:['Drown them','Beat them against a branch or drop them','Store them in caches','Share with other species'],a:1,e:'Bashing kills and softens prey before swallowing.'}
+],
+refs:[
+'Legge, S. (2000). Siblicide in the cooperatively breeding laughing kookaburra (<i>Dacelo novaeguineae</i>). <i>Behavioral Ecology and Sociobiology</i> 48: 293–302.',
+'Legge, S. (2000). The effect of helpers on reproductive success in the laughing kookaburra. <i>Journal of Animal Ecology</i> 69: 714–724.',
+'Legge, S. &amp; Cockburn, A. (2000). Social and mating system of cooperatively breeding laughing kookaburras (<i>Dacelo novaeguineae</i>). <i>Behavioral Ecology and Sociobiology</i> 47: 220–229.',
+'Higgins, P.J. (ed.) (1999). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, Vol. 4. Oxford University Press.',
+'Photos and records: <a href="https://bie.ala.org.au/search?q=Dacelo%20novaeguineae">Atlas of Living Australia</a>.'
+]
+});
+
+</script>
+<script>/* s23-frill-necked-lizard.js */
+SPECIES.push({
+id:'frill-necked-lizard',name:'Frill-necked lizard',sci:'Chlamydosaurus kingii',group:'Reptiles',family:'Agamidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A tree-dwelling dragon that flares a huge frill, runs on two legs and slows right down in the dry season.',
+summary:'A large agamid lizard of the tropical savanna woodlands of northern Australia. It spends most of its life on tree trunks, and its spectacular frill is a display structure used to deter predators and rivals. Its activity and metabolism swing dramatically between the wet and dry seasons.',
+stats:[['Total length','up to ~90 cm'],['Frill diameter','up to ~30 cm'],['Habitat','tropical savanna'],['Clutch','~6–25 eggs']],
+range:[[[121.5,-18.5],[124,-15],[129,-14.5],[130.5,-11.5],[137,-11.6],[136.5,-15],[140,-17.5],[141.6,-12.5],[142.5,-10.5],[145.5,-15],[146.5,-19],[148,-21],[145,-21],[140,-20.5],[135,-19],[130,-18.5],[125,-19]]],
+sections:[
+{h:'The frill',figs:['frill'],html:`
+<p>The frill is a large, pleated flap of skin around the neck, supported by long, rod-like <span class="key">hyoid cartilages</span>. When the lizard opens its mouth wide, muscles attached to the hyoid apparatus pull these rods forward and outward, and the frill snaps open like an umbrella. Opening the mouth and erecting the frill are mechanically linked.</p>
+<p>The frill is mainly a <span class="key">display structure</span>. Threatened lizards face the predator, gape to show a pink or yellow mouth, erect the frill, hiss and lash the tail, making themselves look far larger. Shine (1990) found that frills are used both in defence against predators and in displays between rival males, and that larger males have larger frills. If bluffing fails, the lizard turns and runs.</p>
+<p>The frill\'s pleats form during embryonic development by a physical process: as the frill tissue grows faster than its surroundings, it buckles into regular folds, an <span class="key">elastic instability</span>, rather than each fold being separately specified by genes (Montandon et al. 2019).</p>`},
+{h:'Running on two legs',html:`
+<p>When it flees, the frill-necked lizard lifts its forelimbs and runs <span class="key">bipedally</span> on its long hind legs, with the frill folded back and the tail held out as a counterbalance. It usually runs to a tree and climbs out of reach. Bipedal running at high speed in lizards results from the body pitching upward as acceleration increases, with the centre of mass shifted backward.</p>`},
+{h:'Wet season, dry season',figs:['season'],html:`
+<p>Northern Australia has a strongly seasonal tropical climate: a hot, wet summer with abundant insects, and a long dry season with scarce food and water. Frill-necked lizards are a classic example of <span class="key">seasonal metabolic depression</span> in a reptile. Christian, Griffiths and Bedford (1996) measured field metabolic rates and water turnover using doubly labelled water and found that in the dry season lizards move less, perch higher in trees, allow body temperature to stay lower, and have much lower field metabolic rates and water turnover than in the wet season. This conserves energy and water until the rains return.</p>
+<p>In the wet season, lizards are active, feed heavily on insects (especially termites, ants and cicadas) taken from the ground near their tree, and breed.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Reproduction and fire',html:`
+<p>Females lay eggs in shallow nests in sunny, open ground early in the wet season. Incubation temperature affects sex: both very low and very high temperatures produce mainly females (a form of temperature-dependent sex determination, as in saltwater crocodiles). Savanna fires are frequent in the dry season; lizards survive by climbing high in trees. After fire, open ground makes it easier for them to find prey but exposes them to predators such as birds of prey.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Erectile frill',text:'Hyoid rods spread a large skin frill linked to mouth opening, for threat and rival displays.'},
+{type:'Behavioural',title:'Bluff display',text:'Gaping, hissing and frill erection make the lizard appear larger.'},
+{type:'Structural',title:'Long hind limbs',text:'Allow fast bipedal running to the nearest tree.'},
+{type:'Physiological',title:'Dry-season metabolic depression',text:'Lower field metabolic rate and water turnover during food and water scarcity.'},
+{type:'Behavioural',title:'Arboreal sit-and-wait',text:'Perching on trunks and descending to catch insects.'},
+{type:'Structural',title:'Bark-like camouflage',text:'Mottled grey-brown colour blends with tree trunks.'}
+],
+diagrams:[
+{id:'frill',title:'How the frill opens',cap:'Long hyoid cartilages support the frill. Opening the mouth pulls the hyoid apparatus forward, and the rods swing outward, spreading the pleated skin. Schematic front view.',
+svg:`<svg viewBox="0 0 600 300" role="img" aria-label="Frill-necked lizard frill diagram">
+<g transform="translate(160,150)">${Array.from({length:13},(_,i)=>{const a=(-160+i*25)*Math.PI/180;return `<line x1="0" y1="0" x2="${Math.cos(a)*125}" y2="${Math.sin(a)*125}" stroke="var(--oc)" stroke-width="2"/>`}).join('')}
+<path d="${Array.from({length:13},(_,i)=>{const a=(-160+i*25)*Math.PI/180;const r=i%2?118:132;return `${i?'L':'M'}${(Math.cos(a)*r).toFixed(1)},${(Math.sin(a)*r).toFixed(1)}`}).join('')}" fill="rgba(255,162,74,.18)" stroke="var(--oc)"/>
+<ellipse cx="0" cy="0" rx="38" ry="46" class="lnf"/><ellipse cx="0" cy="18" rx="20" ry="14" fill="rgba(255,107,122,.5)" stroke="#ff6b7a"/></g>
+<text x="330" y="60" class="o">Hyoid cartilage rods</text><text x="330" y="78" class="s">swing outward</text>
+<text x="330" y="130" class="h">Pleated skin frill</text><text x="330" y="148" class="s">up to ~30 cm across</text>
+<text x="330" y="200" class="s">Gaping mouth pulls the</text><text x="330" y="218" class="s">hyoid apparatus forward</text>
+</svg>`},
+{id:'season',title:'Wet-season versus dry-season energy use (schematic)',cap:'Field metabolic rate and water turnover are much lower in the dry season, when lizards are less active and keep a lower body temperature. Based on doubly labelled water studies by Christian and colleagues.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Seasonal metabolism comparison">
+<line class="ln" x1="80" y1="210" x2="560" y2="210"/>
+<rect x="120" y="50" width="90" height="160" rx="8" class="acf"/><rect x="230" y="150" width="90" height="60" rx="8" class="blf"/>
+<rect x="360" y="70" width="90" height="140" rx="8" class="acf"/><rect x="470" y="160" width="90" height="50" rx="8" class="blf"/>
+<text x="140" y="235" class="a">Wet</text><text x="250" y="235" class="b">Dry</text><text x="380" y="235" class="a">Wet</text><text x="490" y="235" class="b">Dry</text>
+<text x="165" y="30" class="h" text-anchor="middle">Field metabolic rate</text><text x="460" y="30" class="h" text-anchor="middle">Water turnover</text>
+</svg>`}
+],
+terms:[
+['Hyoid cartilages','Rod-like elements of the hyoid apparatus (tongue and throat skeleton); in frill-necked lizards they support the frill.'],
+['Display structure','A body part used mainly for signalling to other animals, such as predators or rivals.'],
+['Bipedal locomotion','Moving on two legs.'],
+['Seasonal metabolic depression','A seasonal reduction in metabolic rate that conserves energy and water during unfavourable periods.'],
+['Elastic instability','Buckling of a growing tissue into folds because of mechanical stress rather than genetic patterning of each fold.'],
+['Doubly labelled water','A technique using water labelled with heavy isotopes of hydrogen and oxygen to measure field metabolic rate and water turnover.']
+],
+quiz:[
+{q:'What supports and spreads the frill?',o:['Ribs','Hyoid cartilage rods','Muscle only','Air pressure'],a:1,e:'Hyoid rods swing outward when the mouth opens.'},
+{q:'According to Shine (1990), the frill is used for:',o:['Thermoregulation only','Displays to predators and rival males','Gliding','Catching insects'],a:1,e:'Both antipredator and intraspecific displays.'},
+{q:'How do frill-necked lizards cope with the dry season?',o:['Migrate south','Reduce activity, body temperature and metabolic rate','Feed more','Aestivate underwater'],a:1,e:'Seasonal metabolic depression conserves energy and water.'},
+{q:'How does the frill\'s folded pattern form in the embryo?',o:['Each fold is coded by a separate gene','By mechanical buckling as the tissue grows','By muscle contraction','By scales splitting'],a:1,e:'An elastic instability during growth (Montandon et al. 2019).'}
+],
+refs:[
+'Shine, R. (1990). Function and evolution of the frill of the frillneck lizard, <i>Chlamydosaurus kingii</i> (Sauria: Agamidae). <i>Biological Journal of the Linnean Society</i> 40: 11–20.',
+'Montandon, S.A., Fofonjka, A. &amp; Milinkovitch, M.C. (2019). Elastic instability during branchial ectoderm development causes folding of the <i>Chlamydosaurus</i> erectile frill. <i>eLife</i> 8: e44455.',
+'Christian, K.A., Bedford, G.S. &amp; Griffiths, A.D. (1995). Frillneck lizard morphology: comparisons between sexes and sites. <i>Journal of Herpetology</i> 29: 576–583.',
+'Christian, K.A., Griffiths, A.D. &amp; Bedford, G.S. (1996). Physiological ecology of frillneck lizards in a seasonal tropical environment. <i>Oecologia</i> 106: 49–56.',
+'Cogger, H.G. (2014). <i>Reptiles and Amphibians of Australia</i>, 7th edn. CSIRO Publishing.',
+'Photos and records: <a href="https://bie.ala.org.au/search?q=Chlamydosaurus%20kingii">Atlas of Living Australia</a>.'
+]
+});
+
+</script>
+<script>/* s24-blue-ringed-octopus.js */
+SPECIES.push({
+id:'blue-ringed-octopus',name:'Southern blue-ringed octopus',sci:'Hapalochlaena maculosa',group:'Marine invertebrates',family:'Octopodidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A golf-ball-sized octopus carrying enough tetrodotoxin to kill an adult human, advertised by rings that flash electric blue.',
+summary:'Blue-ringed octopuses (genus Hapalochlaena) live in rock pools, reefs and seagrass around Australia. The southern blue-ringed octopus is found in temperate southern waters. They are small, shy, mostly nocturnal predators of crabs and shrimps whose saliva contains tetrodotoxin (TTX), a potent sodium channel blocker. When disturbed, they flash their iridescent blue rings as a warning.',
+stats:[['Mantle length','~4–5 cm'],['Arm span','up to ~20 cm'],['Venom','tetrodotoxin (TTX)'],['Antivenom','none exists']],
+range:[[[114.5,-28.5],[115.2,-33.5],[118,-35.3],[123,-34],[129,-31.7],[134,-32.6],[136,-35],[138.5,-35.8],[140.5,-38],[144,-38.6],[146.5,-39],[148.5,-37.8],[147.8,-37.5],[144,-37.6],[140,-37.3],[138,-34.5],[135,-33.8],[130,-31.5],[124,-33.5],[118.5,-34.6],[115.4,-32.8],[114.8,-29.5]],[[144.6,-40.7],[148.3,-40.8],[148.3,-43.3],[146,-43.6],[144.7,-41.5]]],
+sections:[
+{h:'Tetrodotoxin',figs:['ttx'],html:`
+<p>The venom of blue-ringed octopuses contains <span class="key">tetrodotoxin</span> (TTX), the same toxin found in pufferfish. It was identified in the salivary gland of <i>H. maculosa</i> by Sheumack and colleagues (1978). TTX binds to the outer pore of <span class="key">voltage-gated sodium channels</span> in nerve and muscle cell membranes and blocks the inflow of sodium ions. Without that inflow, an <span class="key">action potential</span> cannot fire, so nerve signals stop.</p>
+<p>In a human, a bite is often painless. Within minutes, numbness around the mouth is followed by progressive weakness and then paralysis of the breathing muscles. The victim may remain conscious. There is no <span class="key">antivenom</span>. Australian first aid guidelines recommend a pressure immobilisation bandage, then continuous rescue breathing or mechanical ventilation until the toxin is cleared from the body, usually within a day. People who receive ventilation in time generally recover fully.</p>
+<p>TTX is concentrated in the <span class="key">posterior salivary glands</span> but also occurs in the arms, mantle and eggs (Williams &amp; Caldwell 2009). The octopus delivers it by biting with its beak and releasing saliva into the wound. In nature the venom is used mainly to subdue crabs. Whether the octopus makes TTX itself or acquires it from symbiotic bacteria is still debated.</p>`},
+{h:'Why the octopus is not poisoned',html:`
+<p>An animal that carries a nerve toxin must avoid poisoning itself. In TTX-bearing animals, including blue-ringed octopuses, small amino-acid changes in the pore of the sodium channel stop TTX from binding, a form of <span class="key">target-site resistance</span>. The octopus\'s own nerves keep working while its prey\'s nerves are blocked.</p>`},
+{h:'Flashing blue rings',figs:['rings'],html:`
+<p>The blue rings are a textbook example of <span class="key">aposematism</span>: a conspicuous warning signal that advertises a defence. At rest the rings are dull and partly hidden. When threatened, the octopus darkens the skin around each ring with <span class="key">chromatophores</span> and the rings flash bright blue within a fraction of a second.</p>
+<p>Mäthger and colleagues (2012) showed how. Each ring contains stacked <span class="key">iridophores</span>, cells holding thin reflecting plates that work as a <span class="key">multilayer reflector</span> and return blue-green light by constructive interference. These reflectors are always "on". Muscles under the ring control what is visible: relaxed, the surrounding skin covers the ring; contracted, the skin is pulled back and the reflectors are exposed. A dark pigmented ring around each blue ring increases contrast.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Life history',html:`
+<p>Blue-ringed octopuses are short-lived, maturing and dying in about a year. The female lays a single batch of eggs and broods them, in <i>H. maculosa</i> holding them in her arms under the web rather than attaching them to rock. She does not feed during brooding and dies soon after the young hatch. The eggs already contain TTX, so the young are protected from the start. In the southern species, hatchlings are large and crawl away as miniature adults without a drifting planktonic stage, so populations stay local.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Tetrodotoxin venom',text:'Blocks sodium channels in prey nerves, causing rapid paralysis of crabs.'},
+{type:'Physiological',title:'Toxin-resistant sodium channels',text:'Changes in the channel pore stop TTX binding in the octopus\'s own nerves.'},
+{type:'Structural',title:'Iridophore multilayer reflectors',text:'Stacked reflecting plates produce the brilliant blue of the rings.'},
+{type:'Behavioural',title:'Warning flash',text:'Muscles expose the rings and chromatophores darken the surround when threatened.'},
+{type:'Behavioural',title:'Egg brooding',text:'The female carries her eggs in her arms and guards them until they hatch.'},
+{type:'Structural',title:'Beak and salivary papilla',text:'A parrot-like beak pierces prey shells and saliva is released into the wound.'}
+],
+diagrams:[
+{id:'ttx',title:'How tetrodotoxin blocks a nerve signal',cap:'Left: a voltage-gated sodium channel opens and sodium ions flow in, firing an action potential. Right: a TTX molecule plugs the outer pore, so sodium cannot enter and the nerve falls silent. Schematic.',
+svg:`<svg viewBox="0 0 600 300" role="img" aria-label="Tetrodotoxin blocking a sodium channel">
+<defs><marker id="bra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="30" y="130" width="540" height="40" class="dim"/>
+<text x="40" y="120" class="s">Outside cell</text><text x="40" y="196" class="s">Inside cell</text>
+<rect x="130" y="122" width="26" height="56" rx="8" class="blf"/><rect x="186" y="122" width="26" height="56" rx="8" class="blf"/>
+<circle cx="171" cy="80" r="7" class="acf"/><circle cx="148" cy="96" r="7" class="acf"/>
+<path class="ac" d="M171,96 L171,215" marker-end="url(#bra)"/>
+<text x="210" y="86" class="a">Na+ flows in</text><text x="120" y="244" class="h">Channel open</text><text x="120" y="262" class="s">nerve fires</text>
+<rect x="390" y="122" width="26" height="56" rx="8" class="blf"/><rect x="446" y="122" width="26" height="56" rx="8" class="blf"/>
+<path d="M418,112 L444,112 L444,138 L431,148 L418,138 Z" fill="rgba(255,107,122,.55)" stroke="#ff6b7a"/>
+<circle cx="408" cy="80" r="7" class="acf"/><circle cx="455" cy="70" r="7" class="acf"/>
+<text x="476" y="104" class="o">TTX plugs</text><text x="476" y="120" class="o">the pore</text>
+<text x="380" y="244" class="h">Channel blocked</text><text x="380" y="262" class="s">no action potential</text>
+</svg>`},
+{id:'rings',title:'How the rings flash',cap:'Each ring holds stacked iridophores whose thin reflecting plates return blue light by interference. At rest, skin folds partly cover the ring. When the octopus is alarmed, muscles pull the covering skin aside and chromatophores darken the surround, so the ring flashes. Based on Mäthger et al. (2012).',
+svg:`<svg viewBox="0 0 600 280" role="img" aria-label="Blue ring display mechanism">
+<text x="140" y="32" class="h" text-anchor="middle">At rest</text><text x="440" y="32" class="h" text-anchor="middle">Alarmed</text>
+<ellipse cx="140" cy="120" rx="70" ry="50" fill="rgba(255,162,74,.25)" stroke="var(--oc)"/>
+<ellipse cx="140" cy="120" rx="32" ry="22" fill="none" stroke="#7fb8ff" stroke-width="5" opacity=".35"/>
+<path d="M95,110 Q140,92 185,110 L185,130 Q140,148 95,130 Z" fill="rgba(255,162,74,.35)" stroke="var(--oc)"/>
+<ellipse cx="440" cy="120" rx="70" ry="50" fill="rgba(40,24,10,.9)" stroke="var(--oc)"/>
+<ellipse cx="440" cy="120" rx="32" ry="22" fill="none" stroke="#7fb8ff" stroke-width="9"/>
+<text x="40" y="200" class="s">Skin folds cover the ring;</text><text x="40" y="218" class="s">pale background</text>
+<text x="330" y="200" class="b">Muscles expose iridophores</text><text x="330" y="218" class="s">dark chromatophore surround</text>
+<text x="300" y="258" class="s" text-anchor="middle">Iridophore plates: stacked layers reflect blue by interference</text>
+</svg>`}
+],
+terms:[
+['Tetrodotoxin (TTX)','A small, heat-stable neurotoxin that blocks voltage-gated sodium channels; found in blue-ringed octopuses, pufferfish and some newts.'],
+['Voltage-gated sodium channel','A membrane protein that opens when a cell is depolarised, letting sodium ions in to generate an action potential.'],
+['Action potential','The brief, self-propagating electrical impulse that carries signals along nerve and muscle cells.'],
+['Posterior salivary glands','Paired glands in cephalopods that produce the venomous saliva.'],
+['Target-site resistance','Resistance to a toxin caused by a change in the molecule the toxin normally binds to.'],
+['Aposematism','Conspicuous colouring or signals that warn predators an animal is dangerous or distasteful.'],
+['Chromatophores','Pigment-containing organs in cephalopod skin, expanded and contracted by muscles to change colour quickly.'],
+['Iridophores','Cells containing stacks of thin reflecting platelets that produce structural (iridescent) colour.'],
+['Multilayer reflector','A stack of thin layers of alternating refractive index that strongly reflects particular wavelengths through constructive interference.']
+],
+quiz:[
+{q:'What does tetrodotoxin block?',o:['Potassium channels','Voltage-gated sodium channels','Acetylcholine receptors','Calcium pumps'],a:1,e:'TTX plugs the outer pore of voltage-gated sodium channels, so action potentials cannot fire.'},
+{q:'What is the correct first aid for a blue-ringed octopus bite?',o:['Antivenom','Pressure immobilisation and rescue breathing until help arrives','Hot water','Vinegar'],a:1,e:'There is no antivenom; breathing support keeps the victim alive until the toxin clears.'},
+{q:'How do the rings produce their blue colour?',o:['Blue pigment','Bioluminescence','Multilayer reflectors in iridophores','Bacteria'],a:2,e:'Structural colour from stacked reflecting plates (Mäthger et al. 2012).'},
+{q:'How are the rings "switched on"?',o:['Nerves light them up','Muscles uncover the reflectors and chromatophores darken the surround','Blood flow','The rings grow'],a:1,e:'The reflectors are always reflective; muscle action controls exposure.'},
+{q:'The blue rings are an example of:',o:['Camouflage','Aposematism','Mimicry of a plant','Thermoregulation'],a:1,e:'A warning signal advertising a dangerous defence.'}
+],
+refs:[
+'Sheumack, D.D., Howden, M.E.H., Spence, I. &amp; Quinn, R.J. (1978). Maculotoxin: a neurotoxin from the venom glands of the octopus <i>Hapalochlaena maculosa</i> identified as tetrodotoxin. <i>Science</i> 199: 188–189.',
+'Williams, B.L. &amp; Caldwell, R.L. (2009). Intra-organismal distribution of tetrodotoxin in two species of blue-ringed octopuses (<i>Hapalochlaena fasciata</i> and <i>H. lunulata</i>). <i>Toxicon</i> 54: 345–353.',
+'Mäthger, L.M., Bell, G.R.R., Kuzirian, A.M., Allen, J.J. &amp; Hanlon, R.T. (2012). How does the blue-ringed octopus (<i>Hapalochlaena lunulata</i>) flash its blue rings? <i>Journal of Experimental Biology</i> 215: 3752–3757.',
+'Hanlon, R.T. &amp; Messenger, J.B. (2018). <i>Cephalopod Behaviour</i>, 2nd edn. Cambridge University Press.'
+]
+});
+
+</script>
+<script>/* s25-great-white-shark.js */
+SPECIES.push({
+id:'great-white-shark',name:'White shark',sci:'Carcharodon carcharias',group:'Sharks',family:'Lamnidae',
+iucn:'Vulnerable',epbc:'Vulnerable',
+tagline:'A warm-bodied ocean predator that senses electric fields, swims thousands of kilometres and replaces its teeth for life.',
+summary:'The white shark (great white) is a large lamnid shark of temperate and subtropical coasts. In Australia it ranges from about North West Cape in Western Australia, around the south coast and Tasmania, to central Queensland. It keeps parts of its body warmer than the sea, which powers fast swimming and digestion in cold water. Australian tagging shows separate southern-western and eastern populations, with long seasonal migrations.',
+stats:[['Length','usually 4–5 m, max ~6 m'],['Body temperature','up to ~14 °C above water'],['Teeth','~300, in replacing rows'],['Gestation','thought to be ~12–18 months']],
+range:[[[113.3,-22],[114.3,-22.3],[113.8,-26],[114.8,-29],[115.3,-33],[115,-34.5],[118,-35.6],[123,-34.4],[129,-32],[134,-33],[136,-35.4],[138.5,-36],[140.5,-38.4],[144,-39],[146.5,-39.4],[148.6,-38],[150.2,-37],[150.8,-34],[152.6,-31.5],[153.8,-28],[153.4,-25],[151.5,-23],[150.6,-22.5],[150.2,-23.4],[152.4,-25.5],[153,-28.2],[152.3,-31.7],[150.3,-34.4],[149.6,-37.3],[147.6,-37.6],[144.5,-37.9],[140.2,-37.5],[138.4,-34.9],[135.8,-34.4],[132,-31.9],[128,-31.6],[123.3,-33.8],[118.2,-34.9],[115.6,-33.6],[115.6,-31],[114.6,-28],[113.6,-24.5]],[[144.5,-40.6],[148.4,-40.7],[148.4,-43.4],[146,-43.8],[144.6,-41.6]]],
+sections:[
+{h:'A warm-bodied shark',figs:['rete'],html:`
+<p>Most fish are the same temperature as the water around them, because heat made by their muscles is lost across the gills. White sharks are an exception. Like tunas and the other lamnid sharks, they show <span class="key">regional endothermy</span>: they keep the swimming muscles, the stomach, the brain and the eyes warmer than the surrounding sea.</p>
+<p>The key structure is the <span class="key">rete mirabile</span> ("wonderful net"), a dense bundle of small arteries and veins running side by side. Warm venous blood leaving the muscles passes right next to cold arterial blood arriving from the gills, and heat crosses from vein to artery. This <span class="key">countercurrent heat exchange</span> traps heat inside the body instead of losing it at the gills. Goldman (1997) measured stomach temperatures in free-swimming white sharks about 14 °C above the water.</p>
+<p>The <span class="key">red muscle</span> used for steady cruising lies deep near the backbone, not just under the skin as in most fish, which helps keep it warm. Warm muscle contracts and relaxes faster, giving more power, and warm stomachs digest large meals of seal and whale blubber more quickly. Warmth also lets the shark hunt in cold southern waters and dive into deep, cold layers.</p>`},
+{h:'Sensing prey',figs:['senses'],html:`
+<p>White sharks use a sequence of senses as they close on prey: smell and hearing at long range, the <span class="key">lateral line</span> (which detects water movement) and vision at middle range, and electroreception at the last moment. The <span class="key">ampullae of Lorenzini</span> are jelly-filled pores concentrated on the snout. They detect the weak electric fields produced by the muscles and nerves of living animals, as Kalmijn (1971) showed experimentally in sharks and rays. During the final strike, when the eyes are rolled back for protection, the ampullae guide the bite.</p>`},
+{h:'Teeth and jaws',html:`
+<p>White shark teeth are broad, triangular and <span class="key">serrated</span>, suited to sawing chunks from large prey such as seals. The upper jaw is only loosely attached to the skull, so it can be thrust forward when biting (<span class="key">jaw protrusion</span>). Teeth sit in rows on the jaw and are continuously replaced throughout life: as a functional tooth breaks or wears, the next tooth in the row moves forward like a conveyor belt.</p>`},
+{h:'Breathing, buoyancy and migration',html:`
+<p>White sharks are <span class="key">ram ventilators</span>: they must swim forward with the mouth slightly open to push water over the gills. Like other sharks they have no swim bladder. Instead, a huge oil-rich liver, up to about a quarter of body mass, provides lift, along with the upward thrust from the pectoral fins.</p>
+<p>Satellite and acoustic tagging in Australia (Bruce, Stevens &amp; Malcolm 2006) found that white sharks travel thousands of kilometres along the coast, often swimming near the surface between seal colonies, and making regular seasonal movements. Juveniles use coastal nursery areas such as Port Stephens in New South Wales and the Corner Inlet area of Victoria.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Reproduction',html:`
+<p>White sharks give birth to live young without a placenta (<span class="key">aplacental viviparity</span>). After the yolk is used up, the embryos feed in the uterus on a supply of unfertilised eggs released by the mother (<span class="key">oophagy</span>). Litters are small, about 2–10 pups, each born at about 1.2–1.5 m long. Females are thought to mature at around 4.5–5 m and to breed only every two to three years. This slow reproduction is why white shark populations recover slowly and why the species is protected in Australian waters.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Regional endothermy',text:'Muscles, stomach, brain and eyes are kept warmer than the sea.'},
+{type:'Structural',title:'Retia mirabilia',text:'Countercurrent heat exchangers in the blood supply trap metabolic heat.'},
+{type:'Structural',title:'Ampullae of Lorenzini',text:'Electroreceptors on the snout detect weak bioelectric fields of prey.'},
+{type:'Structural',title:'Serrated replaceable teeth',text:'Saw-edged teeth replaced throughout life on a conveyor-belt system.'},
+{type:'Structural',title:'Oil-rich liver',text:'Provides buoyancy in place of a swim bladder and stores energy.'},
+{type:'Behavioural',title:'Long-distance migration',text:'Seasonal movements of thousands of kilometres between feeding and nursery areas.'},
+{type:'Physiological',title:'Oophagous embryos',text:'Embryos eat unfertilised eggs in the uterus and are born large.'}
+],
+diagrams:[
+{id:'rete',title:'Countercurrent heat exchange in the rete mirabile',cap:'Cold arterial blood coming from the gills runs beside warm venous blood leaving the muscle. Heat moves across along the whole length, so blood reaching the muscle is already warmed and little heat escapes at the gills. Temperatures are illustrative.',
+svg:`<svg viewBox="0 0 600 280" role="img" aria-label="Countercurrent heat exchange diagram">
+<defs><marker id="gwa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#7fb8ff"/></marker><marker id="gwo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--oc)"/></marker></defs>
+<rect x="20" y="70" width="90" height="130" rx="12" class="blf"/><text x="65" y="140" class="b" text-anchor="middle">Gills</text>
+<rect x="490" y="70" width="90" height="130" rx="12" class="ocf"/><text x="535" y="140" class="o" text-anchor="middle">Muscle</text>
+<line x1="120" y1="110" x2="476" y2="110" stroke="#7fb8ff" stroke-width="4" marker-end="url(#gwa)"/>
+<line x1="476" y1="160" x2="124" y2="160" stroke="var(--oc)" stroke-width="4" marker-end="url(#gwo)"/>
+${[170,230,290,350,410].map(x=>`<line x1="${x}" y1="152" x2="${x}" y2="118" stroke="#ff6b7a" stroke-width="2" stroke-dasharray="3 3"/>`).join('')}
+<text x="300" y="60" class="h" text-anchor="middle">Rete mirabile</text>
+<text x="140" y="98" class="b">Artery 15 °C</text><text x="462" y="98" class="b" text-anchor="end">warms to 26 °C</text>
+<text x="462" y="186" class="o" text-anchor="end">Vein 27 °C</text><text x="140" y="186" class="o">cools to 16 °C</text>
+<text x="300" y="236" class="s" text-anchor="middle">Heat crosses from vein to artery along the whole bundle</text>
+</svg>`},
+{id:'senses',title:'Senses used at different distances',cap:'A simplified sequence of senses as a white shark approaches prey. Smell and hearing work at long range, the lateral line and vision at middle range, and the ampullae of Lorenzini only in the last metre or so. Distances are approximate.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Shark senses by distance">
+<line class="ln" x1="40" y1="160" x2="560" y2="160"/>
+<rect x="40" y="110" width="200" height="34" rx="8" class="blf"/><text x="140" y="132" class="b" text-anchor="middle">Smell, hearing</text>
+<rect x="250" y="110" width="170" height="34" rx="8" class="acf"/><text x="335" y="132" class="a" text-anchor="middle">Lateral line, vision</text>
+<rect x="430" y="110" width="130" height="34" rx="8" class="ocf"/><text x="495" y="132" class="o" text-anchor="middle">Electroreception</text>
+<text x="40" y="186" class="s">hundreds of metres</text><text x="300" y="186" class="s">tens of metres</text><text x="560" y="186" class="s" text-anchor="end">under 1 m</text>
+<text x="300" y="60" class="h" text-anchor="middle">Distance to prey decreases from left to right</text>
+<text x="300" y="220" class="s" text-anchor="middle">Ampullae guide the final bite when the eyes are rolled back</text>
+</svg>`}
+],
+terms:[
+['Regional endothermy','Keeping particular body regions warmer than the environment using heat from metabolism, while the rest of the body stays near water temperature.'],
+['Rete mirabile','A network of closely packed small arteries and veins that exchanges heat (or gases) between incoming and outgoing blood; plural retia mirabilia.'],
+['Countercurrent heat exchange','Heat transfer between two fluids flowing in opposite directions side by side, which retains heat very efficiently.'],
+['Red muscle','Slow-twitch, oxidative muscle rich in myoglobin and mitochondria, used for sustained swimming.'],
+['Lateral line','A sensory system of canals along the head and body that detects water movement and pressure changes.'],
+['Ampullae of Lorenzini','Jelly-filled electroreceptor organs in the skin of sharks and rays that detect weak electric fields.'],
+['Serrated','Having a saw-like edge.'],
+['Jaw protrusion','Forward movement of the upper jaw away from the skull during a bite.'],
+['Ram ventilation','Breathing by swimming forward with the mouth open so water is forced over the gills.'],
+['Aplacental viviparity','Giving birth to live young that are nourished in the uterus without a placenta.'],
+['Oophagy','Feeding by embryos on unfertilised eggs produced by the mother.']
+],
+quiz:[
+{q:'What structure allows white sharks to keep their muscles warm?',o:['Swim bladder','Rete mirabile','Lateral line','Spiracle'],a:1,e:'A countercurrent heat exchanger in the blood supply.'},
+{q:'In countercurrent exchange, heat moves from:',o:['Artery to vein','Warm venous blood to cold arterial blood','Gills to water','Skin to muscle'],a:1,e:'Heat is passed back into incoming blood instead of being lost at the gills.'},
+{q:'What do the ampullae of Lorenzini detect?',o:['Light','Sound','Weak electric fields','Smell'],a:2,e:'Bioelectric fields from prey muscles and nerves (Kalmijn 1971).'},
+{q:'How do white shark embryos feed after their yolk is used?',o:['Through a placenta','By eating unfertilised eggs','On uterine milk only','They do not feed'],a:1,e:'Oophagy, a form of aplacental viviparity.'},
+{q:'What gives a white shark buoyancy?',o:['A swim bladder','Gas in the gut','A large oil-rich liver','Hollow bones'],a:2,e:'Sharks lack a swim bladder; liver oil is less dense than seawater.'}
+],
+refs:[
+'Goldman, K.J. (1997). Regulation of body temperature in the white shark, <i>Carcharodon carcharias</i>. <i>Journal of Comparative Physiology B</i> 167: 423–429.',
+'Kalmijn, A.J. (1971). The electric sense of sharks and rays. <i>Journal of Experimental Biology</i> 55: 371–383.',
+'Bruce, B.D., Stevens, J.D. &amp; Malcolm, H. (2006). Movements and swimming behaviour of white sharks (<i>Carcharodon carcharias</i>) in Australian waters. <i>Marine Biology</i> 150: 161–172.',
+'Bernal, D., Dickson, K.A., Shadwick, R.E. &amp; Graham, J.B. (2001). Analysis of the evolutionary convergence for high performance swimming in lamnid sharks and tunas. <i>Comparative Biochemistry and Physiology A</i> 129: 695–726.',
+'Department of Climate Change, Energy, the Environment and Water. <i>Carcharodon carcharias</i> in the Species Profile and Threats Database (SPRAT).'
+]
+});
+
+</script>
+<script>/* s26-huntsman.js */
+SPECIES.push({
+id:'huntsman',name:'Huntsman spiders',sci:'Family Sparassidae (e.g. Isopeda, Holconia, Delena)',group:'Spiders',family:'Sparassidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'Fast, flat, crab-legged hunters that live under bark and, in one Australian species, share their homes as families.',
+summary:'Huntsman spiders are large, fast, flattened spiders that hunt without webs. Australia has well over a hundred described species, found from rainforest to desert. Their sideways-pointing legs and flat bodies let them squeeze under loose bark and into cracks. They are feared because of their size, but bites are uncommon and usually cause only short-lived local pain.',
+stats:[['Leg span','up to ~15 cm or more'],['Hunting','active, no web'],['Habitat','under bark, rock and in cracks'],['Venom risk','low for humans']],
+range:[[[113.5,-22.5],[114,-27],[115,-31.5],[115,-34.3],[118,-35],[123,-33.8],[129,-31.6],[134,-32.6],[138,-35.5],[140.5,-38],[144,-38.4],[146.5,-39],[150,-37.4],[151,-33.6],[153.5,-28.5],[153,-25],[150.5,-22],[147,-19],[145.4,-15],[143.5,-10.8],[141.6,-12.6],[141.3,-17],[139,-17.4],[136,-15],[136.8,-12],[132,-11.3],[129.5,-14.7],[126.5,-14],[122.5,-17],[120,-19.8],[117,-20.6]],[[144.6,-40.7],[148.3,-40.8],[148.2,-43.2],[146,-43.6],[144.7,-41.5]]],
+sections:[
+{h:'Built for tight spaces',figs:['legs'],html:`
+<p>Most spiders hold their legs so that the knees point upward. Huntsman spiders have <span class="key">laterigrade</span> legs: the legs are twisted so that they extend sideways and bend forward, like a crab\'s. Together with a strongly flattened body, this lets a huntsman press itself into gaps only a few millimetres deep, under the loose bark of eucalypts, beneath rocks or behind window frames. The common name "giant crab spider" comes from this posture.</p>
+<p>Each foot carries dense tufts of fine hairs called <span class="key">scopulae</span> and claw tufts. Every hair splits into thousands of tiny branched tips that make very close contact with a surface, so adhesion comes from <span class="key">van der Waals forces</span> summed over a huge number of contact points. This lets huntsmen run up smooth walls and across ceilings.</p>`},
+{h:'Hydraulic legs',figs:['hydraulic'],html:`
+<p>Spiders have flexor muscles that bend their legs, but no extensor muscles at two of the main leg joints. Instead, the legs are straightened by <span class="key">hydraulic pressure</span>. Muscles in the front part of the body (the prosoma) contract and raise the pressure of the <span class="key">haemolymph</span>, which is pushed into the legs and forces the joints to extend (Parry &amp; Brown 1959). This is why dead spiders curl up: with no pressure, the flexor muscles pull the legs in.</p>
+<p>Hydraulic extension allows the sudden, explosive sprints that huntsmen use to ambush insects and escape danger.</p>`},
+{h:'Hunting without a web',html:`
+<p>Huntsmen are <span class="key">sit-and-wait predators</span> that also actively search at night. They sense prey through vision and especially through <span class="key">trichobothria</span>, very fine hairs set in sockets on the legs that respond to the tiniest air movements made by a flying or walking insect. A huntsman rushes forward, seizes the prey with its front legs and injects venom with its fangs. Venom and digestive fluids liquefy the prey\'s tissues, which the spider then sucks up.</p>
+<p>Bites to humans are uncommon. A prospective study of confirmed huntsman bites in Australia found that most caused only brief local pain and swelling, with no serious effects (Isbister &amp; Hirst 2003).</p>`},
+{h:'The social huntsman',figs:['social'],html:`
+<p>Almost all spiders are solitary and cannibalistic, but the flat huntsman <i>Delena cancerides</i> is a remarkable exception. It lives in colonies of up to around 300 spiders under the bark of trees such as wattles and she-oaks. A colony is usually a single mother and several successive broods of her offspring (Rowell &amp; Avilés 1995). The spiders share a single bark retreat, tolerate each other, share prey and do not cannibalise their siblings.</p>
+<p>This is <span class="key">subsociality</span>, a family-based form of social life in which young stay with their mother for an extended time. Living together under one piece of bark may be favoured because suitable retreats are scarce, and a group can defend the shelter against intruders. Yip and Rayor (2011) found that young spiders feed more successfully when sharing large prey with siblings.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'Reproduction',html:`
+<p>Female huntsmen make a flat, papery egg sac that can hold up to around 200 eggs and guard it fiercely for several weeks, often without feeding. In many species the female then stays with the spiderlings for some time after they emerge. Like all spiders, huntsmen grow by <span class="key">moulting</span>, shedding their exoskeleton several times before reaching adult size.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Laterigrade legs',text:'Sideways-pointing, forward-bending legs suited to crevices and fast sideways movement.'},
+{type:'Structural',title:'Flattened body',text:'Allows the spider to shelter in very narrow gaps under bark and rock.'},
+{type:'Structural',title:'Adhesive scopulae',text:'Branched foot hairs grip smooth surfaces by van der Waals forces.'},
+{type:'Physiological',title:'Hydraulic leg extension',text:'Haemolymph pressure from the prosoma straightens the legs for rapid sprints.'},
+{type:'Structural',title:'Trichobothria',text:'Air-movement-sensitive hairs detect nearby prey.'},
+{type:'Behavioural',title:'Web-free ambush hunting',text:'Waiting and sprinting at prey rather than building a capture web.'},
+{type:'Behavioural',title:'Family living (Delena cancerides)',text:'Mother and offspring share a bark retreat and prey without cannibalism.'}
+],
+diagrams:[
+{id:'legs',title:'Leg posture: typical spider versus huntsman',cap:'Front views. In a typical spider the legs rise high above the body before bending down. In a huntsman the legs are twisted to extend sideways, and with the flat body this keeps the whole animal very low. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Leg posture comparison">
+<line class="grd" x1="20" y1="190" x2="280" y2="190"/><line class="grd" x1="320" y1="190" x2="580" y2="190"/>
+<ellipse cx="150" cy="150" rx="34" ry="22" class="lnf"/>
+<path class="ln" d="M120,148 L80,90 L40,190"/><path class="ln" d="M180,148 L220,90 L260,190"/>
+<ellipse cx="450" cy="178" rx="40" ry="10" class="ocf"/>
+<path class="oc" d="M412,178 L360,170 L330,190"/><path class="oc" d="M488,178 L540,170 L570,190"/>
+<text x="150" y="40" class="h" text-anchor="middle">Typical spider</text><text x="450" y="40" class="h" text-anchor="middle">Huntsman</text>
+<text x="150" y="226" class="s" text-anchor="middle">Tall leg arch</text><text x="450" y="226" class="o" text-anchor="middle">Laterigrade, flat profile</text>
+<text x="450" y="150" class="s" text-anchor="middle">fits gaps a few mm high</text>
+</svg>`},
+{id:'hydraulic',title:'How spider legs extend hydraulically',cap:'Muscles in the prosoma squeeze it, raising haemolymph pressure. Fluid is pushed into the leg and straightens the joints, which have flexor muscles but no extensors. Relaxing the pressure lets the flexors fold the leg back. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Hydraulic leg extension diagram">
+<defs><marker id="hua" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<ellipse cx="120" cy="130" rx="80" ry="55" class="acf"/>
+<text x="120" y="126" class="a" text-anchor="middle">Prosoma</text><text x="120" y="144" class="s" text-anchor="middle">muscles squeeze</text>
+<path class="ln" d="M200,130 L320,130 L450,110 L560,150" stroke-width="10" opacity=".35"/>
+<path class="ac" d="M210,130 L300,130" marker-end="url(#hua)"/><path class="ac" d="M330,128 L430,112" marker-end="url(#hua)"/>
+<circle cx="320" cy="130" r="9" class="ocf"/><circle cx="450" cy="110" r="9" class="ocf"/>
+<text x="320" y="170" class="o" text-anchor="middle">Joint</text><text x="450" y="90" class="o" text-anchor="middle">Joint</text>
+<text x="370" y="210" class="a" text-anchor="middle">Haemolymph pressure straightens the leg</text>
+<text x="370" y="232" class="s" text-anchor="middle">Flexor muscles bend it back</text>
+</svg>`},
+{id:'social',title:'A Delena cancerides colony under bark',cap:'A typical colony is one adult female with several cohorts of her young of different sizes, sharing one flat retreat under bark. Based on Rowell and Avilés (1995). Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Social huntsman colony">
+<rect x="40" y="60" width="520" height="22" rx="6" class="ocf"/><text x="300" y="50" class="o" text-anchor="middle">Loose bark</text>
+<rect x="40" y="150" width="520" height="22" rx="6" class="dim"/><text x="300" y="196" class="s" text-anchor="middle">Tree trunk</text>
+<ellipse cx="300" cy="116" rx="34" ry="14" class="acf"/><text x="300" y="121" class="a" text-anchor="middle">Mother</text>
+${[[110,112,16],[170,122,14],[430,114,16],[490,124,12],[220,108,10],[380,124,10],[520,106,8],[80,128,8]].map(([x,y,r])=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*0.45}" class="blf"/>`).join('')}
+<text x="300" y="228" class="b" text-anchor="middle">Offspring of several ages share prey without cannibalism</text>
+</svg>`}
+],
+terms:[
+['Laterigrade','Having legs that extend sideways from the body and bend forward, like a crab.'],
+['Scopulae','Dense tufts of fine, branched hairs on spider feet that provide adhesion to smooth surfaces.'],
+['Van der Waals forces','Weak attractions between molecules in very close contact; summed over many tiny contacts they can hold an animal to a surface.'],
+['Hydraulic pressure','Pressure in a fluid used to transmit force; in spiders it extends the legs.'],
+['Haemolymph','The circulating fluid of arthropods, equivalent to blood.'],
+['Sit-and-wait predator','A predator that stays still and ambushes prey that comes close rather than searching widely.'],
+['Trichobothria','Long, very fine hairs set in flexible sockets that detect air movement and vibration.'],
+['Subsociality','A social system in which parents and offspring live together for an extended period.'],
+['Moulting','Shedding the exoskeleton so the animal can grow; also called ecdysis.']
+],
+quiz:[
+{q:'What does "laterigrade" describe?',o:['Spinning webs sideways','Legs that extend sideways and bend forward','Moving only at night','A kind of venom'],a:1,e:'Crab-like legs that, with a flat body, fit narrow crevices.'},
+{q:'How do spiders straighten their legs at the main joints?',o:['Extensor muscles','Haemolymph pressure','Elastic ligaments only','Air sacs'],a:1,e:'Hydraulic pressure from the prosoma (Parry & Brown 1959).'},
+{q:'How do huntsmen climb smooth glass?',o:['Suction cups','Sticky silk','Scopulae using van der Waals forces','Claws only'],a:2,e:'Branched hairs make huge numbers of close contacts.'},
+{q:'What is unusual about Delena cancerides?',o:['It spins huge webs','It lives in family colonies under bark','It is highly dangerous','It lives underwater'],a:1,e:'A subsocial huntsman (Rowell & Avilés 1995).'},
+{q:'Why do dead spiders curl their legs in?',o:['Muscle cramps','There is no haemolymph pressure to extend them','Silk shrinks','The exoskeleton dries'],a:1,e:'Without pressure, flexor muscles fold the legs.'}
+],
+refs:[
+'Rowell, D.M. &amp; Avilés, L. (1995). Sociality in a bark-dwelling huntsman spider from Australia, <i>Delena cancerides</i> Walckenaer (Araneae: Sparassidae). <i>Insectes Sociaux</i> 42: 287–302.',
+'Yip, E.C. &amp; Rayor, L.S. (2011). Do social spiders cooperate in predator defense and foraging without a web? <i>Behavioral Ecology and Sociobiology</i> 65: 1935–1947.',
+'Parry, D.A. &amp; Brown, R.H.J. (1959). The hydraulic mechanism of the spider leg. <i>Journal of Experimental Biology</i> 36: 423–433.',
+'Isbister, G.K. &amp; Hirst, D. (2003). A prospective study of definite bites by spiders of the family Sparassidae (huntsmen spiders) with identification to species level. <i>Toxicon</i> 42(2) (August 2003). PubMed 12906887.',
+'Foelix, R.F. (2011). <i>Biology of Spiders</i>, 3rd edn. Oxford University Press.'
 ]
 });
 
