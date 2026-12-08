@@ -6282,6 +6282,378 @@ refs:[
 });
 
 </script>
+<script>/* s81-eastern-grey-kangaroo.js */
+SPECIES.push({
+id:'eastern-grey-kangaroo',name:'Eastern grey kangaroo',sci:'Macropus giganteus',group:'Marsupials',family:'Macropodidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A grazing kangaroo of eastern woodlands that stays safe by watching from the edge of the mob.',
+summary:'The eastern grey kangaroo is a large grazing kangaroo of the woodlands, grasslands and forest edges of eastern Australia and Tasmania. It lives in loose groups called mobs that shift in size and membership through the day. Feeding in open country exposes kangaroos to predators such as dingoes, so they balance eating with scanning for danger. Colagross and Cockburn (1993) showed that a kangaroo\'s vigilance depends on where it stands in the group and how far it is from cover.',
+stats:[['Male mass','up to ~65 kg'],['Female mass','~17–40 kg'],['Diet','grasses and forbs'],['Activity','dawn, dusk and night']],
+range:[[[142.5,-11],[143.8,-14],[145.5,-16.8],[146.5,-19],[149,-21],[150.8,-23],[153.3,-27],[153.6,-29],[152.6,-32.5],[151,-34.5],[150,-37],[147.5,-37.9],[145,-38.4],[141,-38],[140.8,-35],[143.5,-33],[144.5,-29],[144,-25],[143,-20],[142,-15]],[[144.6,-40.6],[148.3,-40.9],[148.3,-42.2],[147.2,-43.5],[145.2,-42.4]]],
+sections:[
+{h:'Watching while eating',figs:['vigil'],html:`
+<p>Every second spent looking up is a second not spent eating. This trade-off is measured as <span class="key">vigilance</span>, the proportion of time an animal spends scanning for danger. Colagross &amp; Cockburn (1993) found that females with young, kangaroos on the edge of a group and those far from cover were the most vigilant. Group size itself did not directly change vigilance; its effect came through the <span class="key">edge effect</span>, since animals on the outside of a mob are most exposed to attack.</p>`},
+{h:'Grazing teeth and gut',html:`
+<p>Grasses are tough and abrasive. Kangaroo molars move forward along the jaw through life and are shed at the front as they wear, a pattern called <span class="key">molar progression</span>, so fresh grinding surfaces keep coming into use. A large forestomach houses microbes that ferment grass, and kangaroos can regurgitate and re-chew food.</p>`},
+{h:'Efficient hopping',figs:['hop'],html:`
+<p>When hopping, the long Achilles tendons stretch on landing and recoil on take-off, storing and returning elastic energy like a spring. Above moderate speeds, hopping faster costs little extra energy, which makes it efficient for travelling between feeding areas.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Adjustable vigilance',text:'Scans more on the group edge and far from cover.'},
+{type:'Behavioural',title:'Mob living',text:'Groups share predator detection.'},
+{type:'Structural',title:'Molar progression',text:'New molars move forward as old ones wear.'},
+{type:'Physiological',title:'Forestomach fermentation',text:'Microbes digest grass.'},
+{type:'Structural',title:'Elastic tendons',text:'Store and return energy while hopping.'},
+{type:'Behavioural',title:'Crepuscular feeding',text:'Feeds mostly at dawn, dusk and night.'}
+],
+diagrams:[
+{id:'vigil',title:'Who watches most',cap:'Kangaroos on the edge of a mob and those far from cover were more vigilant than those in the centre or near cover. After Colagross &amp; Cockburn (1993). Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Vigilance in a kangaroo mob">
+<rect x="20" y="30" width="120" height="180" rx="12" class="acf"/><text x="80" y="125" class="a" text-anchor="middle">Cover</text>
+<ellipse cx="360" cy="120" rx="170" ry="80" class="lnf"/>
+${[[300,110],[340,130],[380,100],[360,150],[410,125]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="9" class="blf"/>`).join('')}
+${[[220,90],[250,180],[480,80],[500,160],[360,50]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="9" class="ocf"/>`).join('')}
+<text x="360" y="225" class="s" text-anchor="middle">Centre: less vigilant (blue). Edge: more vigilant (orange)</text>
+<text x="575" y="24" class="o" text-anchor="end">Far from cover</text>
+</svg>`},
+{id:'hop',title:'Spring in the step',cap:'On landing the Achilles tendon stretches and stores elastic energy; on take-off it recoils and returns much of that energy. Schematic.',
+svg:`<svg viewBox="0 0 600 260" role="img" aria-label="Elastic energy storage in hopping">
+<defs><marker id="egk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<path class="ln" d="M20,150 L580,150"/>
+<path class="ac" d="M60,150 Q160,30 260,150 Q360,30 460,150" stroke-dasharray="5 5"/>
+<rect x="210" y="165" width="100" height="44" rx="8" class="ocf"/><text x="260" y="192" class="o" text-anchor="middle">Store</text>
+<rect x="410" y="165" width="100" height="44" rx="8" class="acf"/><text x="460" y="192" class="a" text-anchor="middle">Return</text>
+<path class="ac" d="M312,187 L406,187" marker-end="url(#egk)"/>
+<text x="300" y="240" class="s" text-anchor="middle">Achilles tendon acts like a spring</text>
+</svg>`}
+],
+terms:[
+['Vigilance','The proportion of time an animal spends scanning for predators or threats.'],
+['Edge effect','In animal groups, the greater exposure to predators of individuals on the outside of the group.'],
+['Molar progression','Forward movement of molars along the jaw through life, with worn teeth shed at the front.']
+],
+quiz:[
+{q:'Which kangaroos were most vigilant?',o:['Those in the centre','Those on the edge and far from cover','Young males only','Sleeping kangaroos'],a:1,e:'Colagross & Cockburn (1993).'},
+{q:'Did group size directly affect vigilance?',o:['Yes, strongly','No, only through the edge effect','Only in males','Only at night'],a:1,e:'The effect was indirect.'},
+{q:'What is molar progression?',o:['Teeth growing longer','Molars moving forward as front ones are shed','Losing all teeth','Tooth enamel thickening'],a:1,e:'Keeps fresh grinding surfaces.'}
+],
+refs:[
+'Colagross, A.M.L. &amp; Cockburn, A. (1993). Vigilance and grouping in the eastern grey kangaroo, <i>Macropus giganteus</i>. <i>Australian Journal of Zoology</i> 41: 325–334.',
+'Dawson, T.J. (2012). <i>Kangaroos</i>, 2nd edn. CSIRO Publishing, Melbourne.'
+]
+});
+
+</script>
+<script>/* s82-pig-nosed-turtle.js */
+SPECIES.push({
+id:'pig-nosed-turtle',name:'Pig-nosed turtle',sci:'Carettochelys insculpta',group:'Reptiles',family:'Carettochelyidae',
+iucn:'Endangered',epbc:'Not listed',
+tagline:'A flippered river turtle whose fully developed babies wait inside their eggs until the wet season floods arrive.',
+summary:'The pig-nosed turtle lives in rivers of the Northern Territory\'s Top End and southern New Guinea. Unlike most freshwater turtles it has paddle-like front flippers similar to a sea turtle\'s, a leathery shell surface and a fleshy, snorkel-like snout. Females nest on sandbanks in the dry season. Doody and colleagues showed that hatchlings can stay inside their eggs for weeks after development is complete, emerging only when river levels begin to rise.',
+stats:[['Shell length','up to ~50–70 cm'],['Limbs','paddle-like flippers'],['Nesting','dry-season sandbanks'],['Diet','mostly plants, also invertebrates']],
+range:[[[130.2,-12.3],[133.8,-12.2],[134.5,-13.5],[132.5,-15],[130.3,-14.2]]],
+points:[[131.2,-13.8,'Daly River']],
+sections:[
+{h:'Waiting for the flood',figs:['aestivate'],html:`
+<p>Doody et al. (2001) found that hatchlings in the Daly River emerged on average about 17 days later than a developmental model predicted, and observed fully formed turtles waiting inside their eggs. Emergence coincided with the first river rises of the wet season. This <span class="key">embryonic aestivation</span> lets young turtles survive the end of the dry season inside the egg, then leave the nest when flooding makes travel to the river easy and food more plentiful.</p>
+<p>Hatchlings tended to emerge at night, apparently cued by a drop in daily temperature, which reduces exposure to heat and daytime predators.</p>`},
+{h:'Flippers and a snorkel',figs:['body'],html:`
+<p>The front limbs are long, paddle-shaped flippers with only two claws, used in a flying stroke like that of sea turtles. The nostrils sit at the tip of a fleshy snout, so the turtle can breathe while almost fully submerged, a form of <span class="key">snorkel breathing</span>. The shell has no hard scutes but is covered with leathery skin.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`},
+{h:'An omnivore of clear rivers',html:`
+<p>Pig-nosed turtles eat fruit and leaves falling into the water, aquatic plants, snails and insects. In Australia they depend on clear, flowing rivers with sandbanks for nesting, which makes them vulnerable to changes in river flow and to trampling of nests by feral animals.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Embryonic aestivation',text:'Hatchlings wait inside eggs until wet-season floods.'},
+{type:'Behavioural',title:'Night emergence',text:'Cued by a fall in temperature.'},
+{type:'Structural',title:'Paddle flippers',text:'Flying stroke for efficient swimming.'},
+{type:'Structural',title:'Snorkel snout',text:'Breathes with only the nose tip exposed.'},
+{type:'Structural',title:'Leathery shell',text:'Skin-covered shell without hard scutes.'},
+{type:'Behavioural',title:'Sandbank nesting',text:'Nests in open dry-season sandbanks.'}
+],
+diagrams:[
+{id:'aestivate',title:'Hatching delayed until the river rises',cap:'Development finishes in the dry season, but hatchlings stay in the egg until the first wet-season river rise, then emerge at night. After Doody et al. (2001). Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Delayed emergence and river level">
+<path class="ln" d="M60,190 L560,190"/>
+<path class="bl" d="M60,170 L330,172 Q400,170 450,110 L560,60" stroke-width="3"/>
+<text x="555" y="52" class="b" text-anchor="end">River level</text>
+<rect x="200" y="60" width="130" height="40" rx="8" class="ocf"/><text x="265" y="85" class="o" text-anchor="middle">Waiting in egg</text>
+<path class="ln" d="M200,190 L200,105 M330,190 L330,105" stroke-dasharray="3 3"/>
+<text x="200" y="210" class="s" text-anchor="middle">Development done</text>
+<text x="350" y="225" class="a" text-anchor="middle">Emerge as river rises</text>
+</svg>`},
+{id:'body',title:'Body plan of the pig-nosed turtle',cap:'Paddle-like front flippers, a fleshy snorkel snout and a leathery, scute-less shell. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Pig-nosed turtle body plan">
+<ellipse cx="300" cy="110" rx="140" ry="70" class="lnf"/>
+<path class="ocf" d="M180,80 Q110,20 70,40 Q120,70 170,100 Z"/><path class="ocf" d="M420,80 Q490,20 530,40 Q480,70 430,100 Z"/>
+<ellipse cx="300" cy="35" rx="25" ry="20" class="acf"/><ellipse cx="300" cy="14" rx="10" ry="6" class="ocf"/>
+<text x="345" y="18" class="o">Snorkel snout</text>
+<text x="95" y="80" class="o" text-anchor="middle">Flipper</text>
+<text x="300" y="115" class="s" text-anchor="middle">Leathery shell</text>
+</svg>`}
+],
+terms:[
+['Embryonic aestivation','A delay in hatching by fully developed embryos, which remain dormant in the egg until conditions improve.'],
+['Snorkel breathing','Breathing through nostrils raised above the water while the rest of the body stays submerged.']
+],
+quiz:[
+{q:'When do pig-nosed turtle hatchlings emerge?',o:['As soon as development ends','When wet-season river levels rise','In mid-dry season','After a year'],a:1,e:'Doody et al. (2001).'},
+{q:'What cue triggered night emergence?',o:['Moonlight','A drop in daily temperature','Rain sounds','Parent calls'],a:1,e:'Reliably times emergence to night.'},
+{q:'How do pig-nosed turtles swim?',o:['Webbed feet kicking','Paddle-like flippers','Tail undulation','Jet propulsion'],a:1,e:'Similar to sea turtles.'}
+],
+refs:[
+'Doody, J.S., Georges, A., Young, J.E., Pauza, M.D., Pepper, A.L., Alderman, R.L. &amp; Welsh, M.A. (2001). Embryonic aestivation and emergence behaviour in the pig-nosed turtle, <i>Carettochelys insculpta</i>. <i>Canadian Journal of Zoology</i> 79: 1062–1072.',
+'Cogger, H.G. (2014). <i>Reptiles and Amphibians of Australia</i>, 7th edn. CSIRO Publishing, Melbourne.'
+]
+});
+
+</script>
+<script>/* s83-boab.js */
+SPECIES.push({
+id:'boab',name:'Boab',sci:'Adansonia gregorii',group:'Plants',family:'Malvaceae',
+iucn:'Not assessed',epbc:'Not listed',
+tagline:'A bottle-shaped tree of the Kimberley that stores water in its trunk and drops its leaves in the dry.',
+summary:'The boab is Australia\'s only baobab, found in the Kimberley of Western Australia and nearby parts of the Northern Territory. Its swollen trunk, up to about 5 m across, stores water through the long dry season, when the tree is leafless. Large white flowers open at night and are visited by hawk-moths. Aboriginal people have used boabs for water, food, fibre and medicine, and some trees bear carvings.',
+stats:[['Height','usually ~9–12 m'],['Trunk diameter','up to ~5 m'],['Leaves','shed in the dry season'],['Flowers','white, open at night']],
+range:[[[121.8,-17.2],[124,-15.5],[126.5,-14],[128.5,-14.8],[130,-15.5],[129.8,-17.2],[127.5,-18.8],[124.5,-18.8],[122.5,-18.2]]],
+sections:[
+{h:'A trunk full of water',figs:['trunk'],html:`
+<p>The boab trunk is made largely of soft, spongy wood with a high water content. Water absorbed in the wet season is held in this tissue and used through the dry months, a strategy called <span class="key">stem water storage</span>. The trunk swells and shrinks slightly as water is taken up and used.</p>
+<p>The bark contains green tissue that can photosynthesise when the tree is leafless, providing a little energy without the water cost of leaves.</p>`},
+{h:'Leafless in the dry',figs:['year'],html:`
+<p>Boabs are <span class="key">drought deciduous</span>: they shed their leaves in the dry season, when water loss through leaves would be too costly, and grow new leaves and flowers with the wet season, roughly December to May. This timing matches the monsoonal climate of the Kimberley.</p>`},
+{h:'Night flowers',html:`
+<p>The large, fragrant white flowers open in the evening. Long-tongued hawk-moths visit them for nectar and carry pollen between trees. The hard-shelled fruits contain seeds embedded in a dry, edible pulp.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Swollen trunk',text:'Stores water for the dry season.'},
+{type:'Physiological',title:'Drought deciduousness',text:'Sheds leaves to save water.'},
+{type:'Physiological',title:'Bark photosynthesis',text:'Green bark tissue fixes carbon when leafless.'},
+{type:'Structural',title:'Large night flowers',text:'Attract hawk-moth pollinators.'},
+{type:'Structural',title:'Hard-shelled fruit',text:'Protects seeds in a dry environment.'},
+{type:'Physiological',title:'Wet-season growth',text:'Leaves and flowers appear with the monsoon.'}
+],
+diagrams:[
+{id:'trunk',title:'Water stored in the trunk',cap:'Spongy, water-rich wood in the swollen trunk stores water absorbed in the wet season for use in the dry. Schematic.',
+svg:`<svg viewBox="0 0 600 250" role="img" aria-label="Boab water storage">
+<path class="ln" d="M40,220 L560,220"/>
+<path class="ocf" d="M240,220 Q190,140 240,80 L360,80 Q410,140 360,220 Z"/>
+<path class="blf" d="M260,205 Q225,145 262,95 L338,95 Q375,145 340,205 Z"/>
+<path class="oc" d="M250,80 L200,30 M280,80 L270,25 M320,80 L330,25 M350,80 L400,30" stroke-width="4"/>
+<text x="300" y="155" class="b" text-anchor="middle">Water-rich wood</text>
+<path class="ln" d="M380,170 L450,170"/><text x="455" y="174" class="o">Green bark</text>
+<text x="300" y="240" class="s" text-anchor="middle">Leafless in the dry season</text>
+</svg>`},
+{id:'year',title:'The boab year',cap:'New leaves and flowers in the wet season (about December to May); leaf fall and reliance on stored water in the dry. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Boab seasonal cycle">
+<rect x="20" y="60" width="270" height="70" rx="12" class="acf"/><text x="155" y="90" class="a" text-anchor="middle">Wet season</text><text x="155" y="115" class="s" text-anchor="middle">Leaves, flowers, water uptake</text>
+<rect x="310" y="60" width="270" height="70" rx="12" class="ocf"/><text x="445" y="90" class="o" text-anchor="middle">Dry season</text><text x="445" y="115" class="s" text-anchor="middle">Leafless, uses stored water</text>
+<text x="300" y="170" class="s" text-anchor="middle">Monsoonal climate of the Kimberley</text>
+</svg>`}
+],
+terms:[
+['Stem water storage','Holding water in swollen stems or trunks for use in dry periods.'],
+['Drought deciduous','Shedding leaves during the dry season to reduce water loss.']
+],
+quiz:[
+{q:'Where does the boab store water?',o:['In its roots only','In its swollen trunk','In its fruit','It does not'],a:1,e:'Spongy, water-rich wood.'},
+{q:'When does the boab lose its leaves?',o:['Wet season','Dry season','Never','After fire only'],a:1,e:'Drought deciduous.'},
+{q:'Which animals pollinate boab flowers?',o:['Bees by day','Hawk-moths at night','Wind','Bats only'],a:1,e:'Flowers open at night.'}
+],
+refs:[
+'Baum, D.A. (1995). A systematic revision of <i>Adansonia</i> (Bombacaceae). <i>Annals of the Missouri Botanical Garden</i> 82: 440–471.',
+'O\'Connor, S., Balme, J. et al. (2022). Art in the bark: Indigenous carved boab trees (<i>Adansonia gregorii</i>) in north-west Australia. <i>Antiquity</i> 96: 1574–1591.'
+]
+});
+
+</script>
+<script>/* s84-grass-tree.js */
+SPECIES.push({
+id:'grass-tree',name:'Grass trees',sci:'Xanthorrhoea spp.',group:'Plants',family:'Asphodelaceae',
+iucn:'Mostly Least Concern',epbc:'Some species listed',
+tagline:'Slow-growing, fire-loving plants that flower after bushfire and record their own fire history in their trunks.',
+summary:'Grass trees are long-lived plants with a crown of thin, grass-like leaves on top of a trunk formed from packed old leaf bases. They grow across much of southern and eastern Australia. Trunks lengthen only about 1–2 cm a year, so tall plants can be centuries old. They are highly flammable yet rarely killed by fire, and many flower prolifically in the spring after a burn. Lamont, Wittkuhn and Korczynskyj (2004) reviewed their ecology and physiology.',
+stats:[['Trunk growth','~10–20 mm per year'],['Age of 3 m plant','~250 years'],['Flower spike','up to ~3 m'],['Fire response','resprouts and flowers']],
+range:[[[114.8,-29.5],[116.5,-30.5],[118.5,-34.3],[117,-35.1],[115,-34.3]],[[137.5,-35],[139,-34.5],[141,-35],[143.5,-35],[146,-33.5],[148.5,-31],[150.5,-27],[152,-24],[153.3,-27.5],[153.6,-29],[152.5,-32.5],[151,-34],[150,-37],[147.5,-38],[145,-38.8],[142,-38.4],[140,-38],[138.5,-35.8]],[[144.6,-40.6],[148.3,-40.9],[148.3,-42.2],[147.2,-43.5],[145.2,-42.4]]],
+sections:[
+{h:'Built to survive fire',figs:['fire'],html:`
+<p>Lamont et al. (2004) reported that burning dead leaves on a grass tree can exceed 1000 °C, yet the temperature 100 mm above the growing tip stays below 60 °C, and the roots are fully insulated. The tightly packed leaf bases and the skirt of dead leaves shield the <span class="key">apical meristem</span>, the growing point at the top of the trunk.</p>
+<p>After fire, leaf production can be up to six times faster than on unburnt plants, and <i>X. preissii</i> restores its pre-fire leaf mass in about 40 weeks.</p>`},
+{h:'Flowering after fire',figs:['flower'],html:`
+<p>Grass trees are most likely to flower in the first spring after a fire, a response known as <span class="key">fire-stimulated flowering</span>. The flower spike can grow up to 100 mm a day and reach about 3 m. Mass flowering after fire floods the landscape with nectar and seed and may help seedlings establish in the nutrient-rich, open ash bed.</p>`},
+{h:'A trunk that keeps records',html:`
+<p>Each year\'s leaf bases are added to the trunk. Fires blacken the leaf bases present at the time, leaving dark bands. Counting and dating these bands lets researchers reconstruct a plant\'s age and the local <span class="key">fire history</span> over centuries.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Insulating leaf bases',text:'Protect the growing tip and trunk from heat.'},
+{type:'Physiological',title:'Rapid post-fire leaf growth',text:'Up to six times faster after a burn.'},
+{type:'Physiological',title:'Fire-stimulated flowering',text:'Flowers mainly in the spring after fire.'},
+{type:'Structural',title:'Tall flower spike',text:'Grows up to 100 mm a day.'},
+{type:'Physiological',title:'Slow, long life',text:'Trunks grow 1–2 cm a year; plants live centuries.'},
+{type:'Structural',title:'Narrow, tough leaves',text:'Reduce water loss in dry summers.'}
+],
+diagrams:[
+{id:'fire',title:'Heat shielding of the growing tip',cap:'Burning leaves can exceed 1000 °C, but packed leaf bases keep the apical meristem below 60 °C. After Lamont et al. (2004). Schematic.',
+svg:`<svg viewBox="0 0 600 250" role="img" aria-label="Grass tree fire protection">
+<path class="ln" d="M40,225 L560,225"/>
+<rect x="270" y="110" width="60" height="115" class="ocf"/>
+${Array.from({length:9},(_,i)=>`<path class="oc" d="M270,${120+i*12} L330,${116+i*12}"/>`).join('')}
+${Array.from({length:14},(_,i)=>`<path class="ac" d="M300,105 L${170+i*20},${30+Math.abs(i-6.5)*8}"/>`).join('')}
+<circle cx="300" cy="105" r="8" fill="var(--ac)"/>
+<text x="470" y="40" class="o">&gt;1000 °C</text>
+<path class="ln" d="M310,105 L420,110"/><text x="425" y="114" class="a">Meristem &lt;60 °C</text>
+<text x="200" y="180" class="s" text-anchor="end">Packed leaf bases</text>
+<path class="ln" d="M205,176 L266,170"/>
+</svg>`},
+{id:'flower',title:'From fire to flower',cap:'A spring fire is followed by rapid leaf regrowth and mass flowering, with spikes up to about 3 m tall. After Lamont et al. (2004). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Fire then flowering">
+<defs><marker id="gtf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="70" width="160" height="56" rx="10" class="ocf"/><text x="100" y="103" class="o" text-anchor="middle">Fire</text>
+<rect x="220" y="70" width="160" height="56" rx="10" class="acf"/><text x="300" y="103" class="a" text-anchor="middle">Fast leaf regrowth</text>
+<rect x="420" y="70" width="160" height="56" rx="10" class="blf"/><text x="500" y="103" class="b" text-anchor="middle">Spring flowering</text>
+<path class="ac" d="M182,98 L216,98" marker-end="url(#gtf)"/><path class="ac" d="M382,98 L416,98" marker-end="url(#gtf)"/>
+</svg>`}
+],
+terms:[
+['Apical meristem','The growing tip of a shoot or root, where new cells are produced.'],
+['Fire-stimulated flowering','Flowering triggered by fire, often in the first season after a burn.'],
+['Fire history','The record of when and how often fires have burned an area.']
+],
+quiz:[
+{q:'How hot does the growing tip get during fire?',o:['Over 1000 °C','Below 60 °C','Exactly 100 °C','It burns'],a:1,e:'Lamont et al. (2004).'},
+{q:'When do grass trees usually flower?',o:['Every year equally','In the first spring after fire','Only in winter','Never'],a:1,e:'Fire-stimulated flowering.'},
+{q:'How fast does the trunk grow?',o:['~1 m a year','~10–20 mm a year','~1 mm a century','~50 cm a year'],a:1,e:'Tall plants are centuries old.'}
+],
+refs:[
+'Lamont, B.B., Wittkuhn, R. &amp; Korczynskyj, D. (2004). Ecology and ecophysiology of grasstrees. <i>Australian Journal of Botany</i> 52: 561–582.'
+]
+});
+
+</script>
+<script>/* s85-southern-right-whale.js */
+SPECIES.push({
+id:'southern-right-whale',name:'Southern right whale',sci:'Eubalaena australis',group:'Placental mammals',family:'Balaenidae',
+iucn:'Least Concern',epbc:'Endangered',
+tagline:'A huge baleen whale that skims plankton in the Southern Ocean and raises its calves in sheltered Australian bays.',
+summary:'Southern right whales feed in cold Southern Ocean waters in summer and migrate north to the southern Australian coast in winter to give birth and nurse calves. Adults reach about 18 m. They have no dorsal fin, a broadly arched mouth with very long baleen, and rough skin patches called callosities on the head. Hunted to near-extinction, the Australian population has been recovering, and Head of Bight in South Australia is its largest calving ground.',
+stats:[['Length','up to ~18 m'],['Calving interval','~3 years'],['Season in Australia','May–October'],['Main calving ground','Head of Bight, SA']],
+range:[],
+points:[[131.1,-31.5,'Head of Bight'],[142.5,-38.4,'Warrnambool'],[117.9,-35.05,'Albany']],
+sections:[
+{h:'Skimming the plankton',figs:['skim'],html:`
+<p>Right whales are skim feeders. They swim slowly with the mouth open, and water flows in at the front and out at the sides through hundreds of long <span class="key">baleen</span> plates hanging from the upper jaw. Fine fringes on the baleen trap copepods and krill. This continuous <span class="key">filter feeding</span> suits dense swarms of small plankton in the Southern Ocean.</p>
+<p>A thick layer of <span class="key">blubber</span> stores energy for the long fast during migration and calving, and insulates against cold water.</p>`},
+{h:'A nursery in shallow water',figs:['nursery'],html:`
+<p>Charlton et al. (2019) analysed 25 years of cliff-top surveys at Head of Bight. Whales were concentrated within the 10 m depth contour in an area about 15 km by 2 km, and 70% of sightings were mothers with calves. Abundance peaked from mid-July to the end of August. Shallow, sheltered water may protect calves from rough seas and predators such as killer whales. The authors estimated that the core area could hold about 68 mother–calf pairs, suggesting that as the population grows, whales will spread to other bays such as Fowlers Bay.</p>
+<p>Mothers do not feed while in Australian waters; they rely on blubber reserves to produce rich milk for their calves.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Long baleen plates',text:'Filter copepods and krill from water.'},
+{type:'Behavioural',title:'Skim feeding',text:'Slow swimming with mouth open through plankton.'},
+{type:'Structural',title:'Thick blubber',text:'Insulation and energy store for migration and fasting.'},
+{type:'Behavioural',title:'Seasonal migration',text:'Feeds in the Southern Ocean, calves near the coast.'},
+{type:'Behavioural',title:'Shallow-water calving',text:'Sheltered bays protect young calves.'},
+{type:'Physiological',title:'Fasting lactation',text:'Mothers nurse calves using stored fat.'}
+],
+diagrams:[
+{id:'skim',title:'How skim feeding works',cap:'Water enters the open mouth at the front and exits at the sides through baleen, which traps plankton. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Skim feeding">
+<defs><marker id="srw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac2)"/></marker></defs>
+<path class="lnf" d="M200,60 Q380,30 520,100 Q380,170 200,140 Z"/>
+<path class="ocf" d="M200,60 Q260,100 200,140 L180,140 Q230,100 180,60 Z"/>
+${Array.from({length:10},(_,i)=>`<path class="oc" d="M${230+i*12},${70+i*1} L${230+i*12},${130-i*1}"/>`).join('')}
+<path class="bl" d="M60,100 L176,100" marker-end="url(#srw)"/>
+<path class="bl" d="M300,62 L320,20" marker-end="url(#srw)"/><path class="bl" d="M300,138 L320,180" marker-end="url(#srw)"/>
+<text x="110" y="90" class="b" text-anchor="middle">Water in</text>
+<text x="330" y="18" class="b">Water out</text>
+<text x="270" y="200" class="o" text-anchor="middle">Baleen traps plankton</text>
+</svg>`},
+{id:'nursery',title:'Head of Bight nursery',cap:'Most whales stayed in a narrow strip inside the 10 m depth contour, about 15 km long and 2 km wide; 70% were mother–calf pairs. After Charlton et al. (2019). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Calving area strip">
+<rect x="20" y="30" width="560" height="50" class="ocf"/><text x="300" y="60" class="o" text-anchor="middle">Cliffs (Bunda Cliffs)</text>
+<rect x="20" y="80" width="560" height="50" class="acf"/><text x="300" y="110" class="a" text-anchor="middle">&lt;10 m depth: ~15 km × 2 km core area</text>
+<rect x="20" y="130" width="560" height="60" class="blf"/><text x="300" y="165" class="b" text-anchor="middle">Deeper water</text>
+</svg>`}
+],
+terms:[
+['Filter feeding','Feeding by straining small food particles or organisms from water.']
+],
+quiz:[
+{q:'How do southern right whales feed?',o:['Hunting seals','Skim filter feeding','Bottom digging','Lunge feeding on fish'],a:1,e:'Baleen traps copepods and krill.'},
+{q:'Where is Australia\'s largest right whale calving ground?',o:['Sydney Harbour','Head of Bight','Ningaloo','Hervey Bay'],a:1,e:'South Australia.'},
+{q:'What proportion of whales at Head of Bight were mother–calf pairs?',o:['10%','30%','70%','100%'],a:2,e:'Charlton et al. (2019).'}
+],
+refs:[
+'Charlton, C., Ward, R., McCauley, R.D., Brownell, R.L., Salgado Kent, C. &amp; Burnell, S. (2019). Southern right whale (<i>Eubalaena australis</i>), seasonal abundance and distribution at Head of Bight, South Australia. <i>Aquatic Conservation: Marine and Freshwater Ecosystems</i> 29: 576–588.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s86-mistletoebird.js */
+SPECIES.push({
+id:'mistletoebird',name:'Mistletoebird',sci:'Dicaeum hirundinaceum',group:'Birds',family:'Dicaeidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A tiny bird that eats mistletoe berries and plants the seeds on branches within minutes.',
+summary:'The mistletoebird is a small, fast-moving bird found across mainland Australia wherever mistletoes grow. Males are glossy blue-black with a red throat and undertail. It feeds mainly on mistletoe berries, which it swallows whole. Its simple, short gut passes the sticky seeds quickly, and the bird wipes them onto branches, where they can germinate. Reid (1989) studied how effectively different birds disperse mistletoe seeds.',
+stats:[['Length','~10–11 cm'],['Mass','~9 g'],['Seed passage time','often under ~12 minutes'],['Main food','mistletoe berries']],
+range:[[[114,-22],[118,-20],[123,-17],[129,-15],[135,-14.5],[141,-16.5],[145,-15],[147.5,-19],[150.5,-24],[152.5,-28.5],[151.5,-33],[149.5,-37],[146,-38.8],[141,-38.3],[138,-35],[134,-32.8],[128,-31.8],[124,-33.8],[117.5,-35.2],[115,-33.8],[114.5,-28]]],
+sections:[
+{h:'A gut built for speed',figs:['gut'],html:`
+<p>Most fruit-eating birds grind or hold food in a muscular gizzard. The mistletoebird\'s gizzard is reduced and is bypassed by berries, which pass along a short, simple gut. Seeds are typically passed within about 4–12 minutes, still intact and coated in sticky material. The bird digests sugars from the sticky layer, so it gains energy without wasting time on the seed itself.</p>
+<p>This rapid processing lets a 9 g bird eat many berries in a short time, supporting a diet heavily based on a single type of fruit.</p>`},
+{h:'Planting the next meal',figs:['cycle'],html:`
+<p>When defecating, the mistletoebird turns sideways along the perch and wipes the sticky seed onto the branch rather than letting it fall. The sticky coating, called <span class="key">viscin</span>, dries and glues the seed to the bark, where it germinates and its root-like haustorium penetrates the host branch. Reid (1989) compared mistletoebirds with honeyeaters as dispersers and examined how gut passage and perching behaviour affect where seeds end up.</p>
+<p>The bird and the plant form a <span class="key">mutualism</span>: the mistletoe gains targeted <span class="key">seed dispersal</span> and the bird gains a reliable food supply.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Reduced gizzard',text:'Berries bypass grinding.'},
+{type:'Physiological',title:'Rapid seed passage',text:'Seeds pass in minutes, still viable.'},
+{type:'Physiological',title:'Sugar extraction',text:'Digests the sticky berry coat.'},
+{type:'Behavioural',title:'Seed wiping',text:'Deposits seeds directly onto branches.'},
+{type:'Behavioural',title:'Tracking mistletoe fruiting',text:'Moves to where berries are ripe.'},
+{type:'Structural',title:'Small, agile body',text:'Feeds among fine outer branches.'}
+],
+diagrams:[
+{id:'gut',title:'A short, fast gut',cap:'Berries bypass the reduced gizzard and pass quickly through a short intestine; intact sticky seeds are passed within minutes. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Mistletoebird gut">
+<defs><marker id="mbg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="80" width="120" height="50" rx="10" class="ocf"/><text x="80" y="110" class="o" text-anchor="middle">Berry eaten</text>
+<ellipse cx="270" cy="60" rx="40" ry="22" class="lnf"/><text x="270" y="65" class="s" text-anchor="middle">Gizzard</text>
+<path class="ac" d="M142,105 L400,105" marker-end="url(#mbg)" stroke-width="3"/>
+<text x="270" y="130" class="a" text-anchor="middle">Bypass, short intestine</text>
+<rect x="405" y="80" width="175" height="50" rx="10" class="acf"/><text x="492" y="110" class="a" text-anchor="middle">Seed out, ~4–12 min</text>
+</svg>`},
+{id:'cycle',title:'From berry to new mistletoe',cap:'The bird eats a berry, passes the sticky seed within minutes and wipes it onto a branch, where it germinates and attaches to the host. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Mistletoe dispersal cycle">
+<defs><marker id="mbc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="var(--ac)"/></marker></defs>
+<rect x="10" y="70" width="135" height="56" rx="10" class="ocf"/><text x="77" y="103" class="o" text-anchor="middle">Eat berry</text>
+<rect x="160" y="70" width="135" height="56" rx="10" class="lnf"/><text x="227" y="103" class="s" text-anchor="middle">Fast gut passage</text>
+<rect x="310" y="70" width="135" height="56" rx="10" class="blf"/><text x="377" y="103" class="b" text-anchor="middle">Wipe on branch</text>
+<rect x="460" y="70" width="130" height="56" rx="10" class="acf"/><text x="525" y="103" class="a" text-anchor="middle">Germinate</text>
+<path class="ac" d="M147,98 L156,98" marker-end="url(#mbc)"/><path class="ac" d="M297,98 L306,98" marker-end="url(#mbc)"/><path class="ac" d="M447,98 L456,98" marker-end="url(#mbc)"/>
+</svg>`}
+],
+terms:[
+['Viscin','A sticky substance surrounding mistletoe seeds that glues them to host branches.']
+],
+quiz:[
+{q:'How quickly do mistletoe seeds pass through the bird?',o:['Hours','Minutes','Days','Weeks'],a:1,e:'Often within about 4–12 minutes.'},
+{q:'What does the bird do with the sticky seed?',o:['Drops it on the ground','Wipes it onto a branch','Stores it','Feeds it to chicks'],a:1,e:'Places it where it can grow.'},
+{q:'What glues the seed to the branch?',o:['Resin','Viscin','Saliva','Wax'],a:1,e:'A sticky coating.'}
+],
+refs:[
+'Reid, N. (1989). Dispersal of mistletoes by honeyeaters and flowerpeckers: components of seed dispersal quality. <i>Ecology</i> 70: 137–145.',
+'Barlow, B. (2007). Mistletoe dispersal by birds. Australian National Botanic Gardens, Canberra.'
+]
+});
+
+</script>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 <script>
 {
