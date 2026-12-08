@@ -4,9 +4,16 @@ on:
   push:
     tags: ['v*']
   workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release tag to create, e.g. v0.3.0'
+        required: true
 
 permissions:
   contents: write
+
+env:
+  VERSION: ${{ inputs.version || github.ref_name }}
 
 jobs:
   build:
@@ -36,24 +43,26 @@ jobs:
       - name: Build APK
         working-directory: android
         env:
-          VERSION_NAME: ${{ github.ref_name }}
+          VERSION_NAME: ${{ env.VERSION }}
           VERSION_CODE: ${{ github.run_number }}
         run: gradle --no-daemon assembleDebug
 
       - name: Collect release files
         run: |
           mkdir -p out
-          cp android/app/build/outputs/apk/debug/app-debug.apk out/Biota-${{ github.ref_name }}.apk
-          cp dist/index.html out/Biota-${{ github.ref_name }}-offline.html
+          cp android/app/build/outputs/apk/debug/app-debug.apk out/Biota-${{ env.VERSION }}.apk
+          cp dist/index.html out/Biota-${{ env.VERSION }}-offline.html
 
       - uses: actions/upload-artifact@v4
         with:
-          name: biota-${{ github.ref_name }}
+          name: biota-${{ env.VERSION }}
           path: out/*
 
       - name: Publish GitHub release
-        if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: ${{ env.VERSION }}
+          name: Biota ${{ env.VERSION }}
+          target_commitish: ${{ github.sha }}
           files: out/*
           body_path: RELEASE_NOTES.md
