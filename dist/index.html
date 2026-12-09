@@ -3528,6 +3528,316 @@ refs:[
 });
 
 </script>
+<script>/* s135-robber-crab.js */
+SPECIES.push({
+id:'robber-crab',name:'Robber crab',sci:'Birgus latro',group:'Crustaceans',family:'Coenobitidae',
+iucn:'Vulnerable',epbc:'Not listed',
+tagline:'The largest land-living arthropod, a giant crab that smells the air like an insect.',
+summary:'The robber crab, or coconut crab, is a huge land hermit crab found on Christmas Island and other tropical islands. Adults can weigh about 4 kg and span close to a metre leg to leg. Its young start life in the sea, but adults live entirely on land and will drown if kept underwater. Stensmyr et al. (2005) found that its sense of smell works much like an insect\'s, letting it pick up airborne scents such as the odour of rotting food.',
+stats:[['Mass','up to ~4 kg'],['Leg span','up to ~1 m'],['Breathing','Lung-like gill chamber'],['Lifespan','Several decades']],
+range:[],
+points:[[112.6,-13.2,'◄ Christmas Island, ~1,550 km NW of Exmouth']],
+sections:[
+{h:'Breathing air',figs:['lung'],html:`
+<p>Robber crabs breathe air with a <span class="key">branchiostegal lung</span>: the lining of the gill chamber is folded and packed with blood vessels, so oxygen can be taken straight from the air. Their gills are small and reduced. Greenaway (2003) described this as one of the most complete shifts to land breathing among crabs. The downside is that adults cannot survive long underwater.</p>`},
+{h:'An insect-like nose',figs:['smell'],html:`
+<p>Crabs that live in water detect dissolved chemicals. Smelling in air is harder. Stensmyr et al. (2005) recorded from robber crab <span class="key">antennules</span> and found they respond to airborne odours, including carbon dioxide and smells given off by rotting food. The antennules carry rows of fine sensory hairs (aesthetascs) and the crab flicks them, much as insects move their antennae. This helps it find fruit, carrion and coconuts from a distance.</p>`},
+{h:'From sea to shell to land',html:`
+<p>Females release eggs into the sea, where larvae drift for several weeks. Young crabs then come ashore and, like other hermit crabs, protect their soft abdomen inside an empty snail shell. As they grow, they harden their abdomen and give up the shell, living exposed on land. Growth is slow, and large adults may be decades old, so populations recover slowly from harvesting.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Branchiostegal lung',text:'Gill chamber lined for air breathing.'},
+{type:'Physiological',title:'Airborne smell',text:'Antennules detect odours in air.'},
+{type:'Behavioural',title:'Antennule flicking',text:'Samples the air like an insect.'},
+{type:'Structural',title:'Huge claws',text:'Strong enough to crack coconuts.'},
+{type:'Behavioural',title:'Shell use when young',text:'Juveniles shelter in snail shells.'},
+{type:'Behavioural',title:'Sea-going larvae',text:'Eggs are released into the ocean.'}
+],
+diagrams:[
+{id:'lung',title:'Gills versus a branchiostegal lung',cap:'In water crabs, gills do most of the breathing. In the robber crab, a folded, blood-rich lining of the gill chamber takes oxygen from air. After Greenaway (2003). Schematic.',
+svg:`<svg viewBox="0 0 600 190" role="img" aria-label="Gill chamber comparison">
+<rect x="30" y="30" width="250" height="130" rx="14" class="blf"/>
+<text x="155" y="60" class="b" text-anchor="middle">Water crab</text>
+<text x="155" y="95" class="s" text-anchor="middle">large gills</text>
+<text x="155" y="120" class="s" text-anchor="middle">oxygen from water</text>
+<rect x="320" y="30" width="250" height="130" rx="14" class="acf"/>
+<text x="445" y="60" class="a" text-anchor="middle">Robber crab</text>
+<text x="445" y="95" class="s" text-anchor="middle">small gills + folded lining</text>
+<text x="445" y="120" class="s" text-anchor="middle">oxygen from air</text>
+</svg>`},
+{id:'smell',title:'Smelling in air',cap:'Odours in the air reach sensory hairs on the flicking antennules, guiding the crab to food. After Stensmyr et al. (2005). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Airborne odour detection">
+<defs><marker id="rbc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="ocf"/><text x="100" y="80" class="o" text-anchor="middle">Rotting fruit</text><text x="100" y="102" class="s" text-anchor="middle">odour in air</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="blf"/><text x="300" y="80" class="b" text-anchor="middle">Antennules</text><text x="300" y="102" class="s" text-anchor="middle">flicking, sensory hairs</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Crab finds food</text><text x="500" y="102" class="s" text-anchor="middle">from a distance</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#rbc)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#rbc)"/>
+</svg>`}
+],
+terms:[
+['Branchiostegal lung','A gill chamber whose folded, blood-rich lining takes oxygen from air, used by land crabs.'],
+['Antennules','The first, smaller pair of antennae in crustaceans, used mainly for smell.']
+],
+quiz:[
+{q:'How do adult robber crabs breathe?',o:['Through large gills in water','With a branchiostegal lung in air','Through their skin','They hold their breath'],a:1,e:'Greenaway (2003).'},
+{q:'What did Stensmyr et al. (2005) find about the robber crab\'s smell?',o:['It cannot smell','It detects airborne odours, like an insect','It only smells underwater','It smells with its legs'],a:1,e:'Antennules respond to odours in air.'},
+{q:'Where do robber crab larvae develop?',o:['In the sea','In burrows','In coconuts','In freshwater pools'],a:0,e:'Adults release eggs into the ocean.'}
+],
+refs:[
+'Stensmyr, M.C., Erland, S., Hallberg, E., Wallén, R., Greenaway, P. &amp; Hansson, B.S. (2005). Insect-like olfactory adaptations in the terrestrial giant robber crab. <i>Current Biology</i> 15: 116–121.',
+'Greenaway, P. (2003). Terrestrial adaptations in the Anomura (Crustacea: Decapoda). <i>Memoirs of Museum Victoria</i> 60: 13–26.'
+]
+});
+
+</script>
+<script>/* s136-portia-spider.js */
+SPECIES.push({
+id:'portia-spider',name:'Portia jumping spider',sci:'Portia fimbriata',group:'Spiders',family:'Salticidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A tiny spider that hunts other spiders by faking signals in their webs and planning detours.',
+summary:'Portia fimbriata is a small jumping spider found in the rainforests of north Queensland and elsewhere in the tropics. It looks like a scrap of leaf litter, yet it is a specialist hunter of other spiders. Jackson and colleagues found that Portia invades webs and plucks the silk to imitate trapped insects or courting males, luring the resident spider within reach. It can also plan long detours to reach prey it cannot see on the way.',
+stats:[['Body length','about 5–10 mm'],['Diet','Mainly other spiders'],['Vision','Very sharp principal eyes'],['Habitat','Rainforest, Wet Tropics']],
+range:[],
+points:[[145.8,-16.9,'Wet Tropics, Qld']],
+sections:[
+{h:'Faking signals in a web',figs:['pluck'],html:`
+<p>Web-building spiders read vibrations in their silk to tell prey from danger. Portia exploits this with <span class="key">aggressive mimicry</span>: it plucks and taps the web to produce signals the resident spider treats as prey or a mate. Jackson and Wilcox (1998) described how Portia tries different signals and keeps using the ones that draw the spider closer, adjusting to each kind of victim.</p>`},
+{h:'Planning a detour',figs:['detour'],html:`
+<p>Portia often approaches prey by an indirect route, climbing away from the target and losing sight of it for a time before arriving from above. Jackson and Pollard (1996) reviewed experiments showing that Portia scans a scene with its <span class="key">principal eyes</span>, chooses a route, and follows it even when the prey is out of view. For an animal with a brain far smaller than a pinhead, this is remarkable route planning.</p>`},
+{h:'Hiding in plain sight',html:`
+<p>Portia's body is fringed with tufts of hair and coloured like dead leaves, and it moves slowly and jerkily when it walks. These traits make it hard to recognise as a spider. That helps it get close to dangerous prey, which may themselves be predators of jumping spiders.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Web plucking',text:'Fakes prey or mate signals.'},
+{type:'Behavioural',title:'Trial-and-error signals',text:'Keeps signals that work.'},
+{type:'Behavioural',title:'Detours',text:'Plans routes to unseen prey.'},
+{type:'Structural',title:'Principal eyes',text:'High-resolution vision.'},
+{type:'Structural',title:'Leaf-litter disguise',text:'Hairy, tufted, cryptic body.'},
+{type:'Behavioural',title:'Choppy walk',text:'Slow movement that hides its outline.'}
+],
+diagrams:[
+{id:'pluck',title:'Luring by aggressive mimicry',cap:'Portia plucks the web, the resident spider reads the signal as prey, and approaches. After Jackson &amp; Wilcox (1998). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Aggressive mimicry sequence">
+<defs><marker id="ptj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="ocf"/><text x="100" y="80" class="o" text-anchor="middle">Portia plucks</text><text x="100" y="102" class="s" text-anchor="middle">fake vibrations</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="blf"/><text x="300" y="80" class="b" text-anchor="middle">Web owner</text><text x="300" y="102" class="s" text-anchor="middle">reads "prey"</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Approaches</text><text x="500" y="102" class="s" text-anchor="middle">into striking range</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#ptj)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#ptj)"/>
+</svg>`},
+{id:'detour',title:'A detour route',cap:'Portia leaves the direct line, loses sight of the prey, and arrives from above. After Jackson &amp; Pollard (1996). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Detour route">
+<defs><marker id="ptk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<circle cx="80" cy="170" r="12" class="ocf"/><text x="80" y="205" class="o" text-anchor="middle">Portia</text>
+<circle cx="500" cy="150" r="12" class="blf"/><text x="500" y="185" class="b" text-anchor="middle">Prey</text>
+<path class="ln" d="M100,170 L480,152" stroke-dasharray="6 6"/><text x="290" y="185" class="s" text-anchor="middle">direct path blocked</text>
+<path class="ac" d="M85,155 Q120,40 300,40 Q470,40 498,132" fill="none" marker-end="url(#ptk)"/>
+<text x="300" y="30" class="a" text-anchor="middle">Prey out of sight on the way</text>
+</svg>`}
+],
+terms:[
+['Aggressive mimicry','When a predator imitates a signal its prey responds to, to lure the prey closer.']
+],
+quiz:[
+{q:'What does Portia mainly eat?',o:['Leaves','Other spiders','Nectar','Fish'],a:1,e:'It is a specialist spider hunter.'},
+{q:'How does Portia lure web-building spiders?',o:['With a sticky lure','By plucking the web to fake signals','By spinning its own web','By chemical scent only'],a:1,e:'Aggressive mimicry.'},
+{q:'What is unusual about Portia\'s detours?',o:['It never takes them','It keeps going even when prey is out of sight','It only walks in straight lines','It jumps randomly'],a:1,e:'Jackson &amp; Pollard (1996).'}
+],
+refs:[
+'Jackson, R.R. &amp; Wilcox, R.S. (1998). Spider-eating spiders. <i>American Scientist</i> 86: 350–357.',
+'Jackson, R.R. &amp; Pollard, S.D. (1996). Predatory behavior of jumping spiders. <i>Annual Review of Entomology</i> 41: 287–308.'
+]
+});
+
+</script>
+<script>/* s137-bearded-dragon.js */
+SPECIES.push({
+id:'bearded-dragon',name:'Central bearded dragon',sci:'Pogona vitticeps',group:'Reptiles',family:'Agamidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A spiky desert lizard whose eggs can switch sex in the heat and whose skin changes colour to warm up.',
+summary:'The central bearded dragon lives in the arid and semi-arid interior of eastern Australia. It puffs out a spiny throat "beard" when threatened and signals with head-bobs and arm-waves. Its sex is normally set by chromosomes, but Quinn et al. (2007) and Holleley et al. (2015) showed that hot incubation can override this, turning genetic males into fertile females. It also darkens or lightens its skin to help control its temperature (Smith et al. 2016).',
+stats:[['Length','up to ~50 cm'],['Sex chromosomes','ZZ male, ZW female'],['Sex reversal','At hot incubation'],['Diet','Insects and plants']],
+range:[],
+points:[[133.9,-23.7,'Central Australia'],[137.5,-29.0,'Northern SA'],[145.0,-31.5,'Western NSW']],
+sections:[
+{h:'Hot eggs, switched sex',figs:['sex'],html:`
+<p>In bearded dragons, females have ZW <span class="key">sex chromosomes</span> and males have ZZ. Quinn et al. (2007) found that when eggs are incubated hot, ZZ embryos develop as females, a process called <span class="key">sex reversal</span>. Holleley et al. (2015) then found sex-reversed females in wild populations and showed they were fertile and laid eggs. So in this lizard, both genes and nest temperature shape whether a hatchling becomes male or female.</p>`},
+{h:'Colour as a heater',figs:['colour'],html:`
+<p>Bearded dragons rely on the sun for body heat, a key part of <span class="key">thermoregulation</span> in reptiles. Smith et al. (2016) found that dragons darken their backs when cool, absorbing more sunlight, and lighten as they warm up. Different body regions changed in different ways: the back tracked temperature, while the throat and beard changed mainly during social signalling.</p>`},
+{h:'Beards and arm-waves',html:`
+<p>When threatened, a bearded dragon opens its mouth, flattens its body and puffs out the spiny skin under its chin, making it look bigger. Dominant males head-bob to assert themselves, while slow arm-waving is used as a submissive or appeasing signal. These displays let dragons settle disputes without always fighting.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Sex reversal',text:'Hot eggs make ZZ embryos female.'},
+{type:'Physiological',title:'Colour change',text:'Darkens to warm, lightens when hot.'},
+{type:'Behavioural',title:'Basking',text:'Uses the sun to heat up.'},
+{type:'Structural',title:'Spiny beard',text:'Puffs out to look bigger.'},
+{type:'Behavioural',title:'Head-bobs and arm-waves',text:'Signals dominance or submission.'},
+{type:'Behavioural',title:'Varied diet',text:'Eats insects and plants.'}
+],
+diagrams:[
+{id:'sex',title:'Genes and temperature',cap:'ZW embryos become females. ZZ embryos become males at normal temperatures but females when incubated hot. After Quinn et al. (2007) and Holleley et al. (2015). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Sex determination in bearded dragons">
+<defs><marker id="bdd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="30" y="20" width="140" height="50" rx="10" class="blf"/><text x="100" y="50" class="b" text-anchor="middle">ZW embryo</text>
+<rect x="30" y="140" width="140" height="50" rx="10" class="blf"/><text x="100" y="170" class="b" text-anchor="middle">ZZ embryo</text>
+<rect x="420" y="20" width="150" height="50" rx="10" class="acf"/><text x="495" y="50" class="a" text-anchor="middle">Female</text>
+<rect x="420" y="90" width="150" height="50" rx="10" class="acf"/><text x="495" y="120" class="a" text-anchor="middle">Female (reversed)</text>
+<rect x="420" y="160" width="150" height="50" rx="10" class="ocf"/><text x="495" y="190" class="o" text-anchor="middle">Male</text>
+<path class="ac" d="M172,45 L416,45" marker-end="url(#bdd)"/>
+<path class="ac" d="M172,160 L416,118" marker-end="url(#bdd)"/><text x="290" y="125" class="s" text-anchor="middle">hot incubation</text>
+<path class="ac" d="M172,170 L416,185" marker-end="url(#bdd)"/><text x="290" y="200" class="s" text-anchor="middle">cooler incubation</text>
+</svg>`},
+{id:'colour',title:'Colour change with temperature',cap:'The back is darker when cool, absorbing more sunlight, and paler when warm. After Smith et al. (2016). Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Colour change">
+<rect x="30" y="30" width="250" height="120" rx="14" class="ocf"/>
+<text x="155" y="65" class="o" text-anchor="middle">Cool morning</text>
+<text x="155" y="95" class="s" text-anchor="middle">dark back</text>
+<text x="155" y="120" class="s" text-anchor="middle">absorbs more heat</text>
+<rect x="320" y="30" width="250" height="120" rx="14" class="acf"/>
+<text x="445" y="65" class="a" text-anchor="middle">Warmed up</text>
+<text x="445" y="95" class="s" text-anchor="middle">pale back</text>
+<text x="445" y="120" class="s" text-anchor="middle">reflects more light</text>
+</svg>`}
+],
+terms:[
+['Sex chromosomes','Chromosomes that differ between the sexes and help set an animal\'s sex, such as ZZ/ZW in bearded dragons.'],
+['Sex reversal','Development as the sex opposite to that expected from an individual\'s sex chromosomes.']
+],
+quiz:[
+{q:'What happens to ZZ bearded dragon embryos incubated hot?',o:['They die','They develop as females','They become larger males','Nothing changes'],a:1,e:'Quinn et al. (2007).'},
+{q:'Why does a cool bearded dragon darken its back?',o:['To hide from birds','To absorb more sunlight','To attract mates only','To lose heat'],a:1,e:'Smith et al. (2016).'},
+{q:'What does slow arm-waving usually signal?',o:['Aggression','Submission or appeasement','Hunger','Egg laying'],a:1,e:'Head-bobs signal dominance.'}
+],
+refs:[
+'Quinn, A.E., Georges, A., Sarre, S.D., Guarino, F., Ezaz, T. &amp; Graves, J.A.M. (2007). Temperature sex reversal implies sex gene dosage in a reptile. <i>Science</i> 316: 411.',
+'Holleley, C.E., O\'Meally, D., Sarre, S.D., Graves, J.A.M., Ezaz, T., Matsubara, K., Azad, B., Zhang, X. &amp; Georges, A. (2015). Sex reversal triggers the rapid transition from genetic to temperature-dependent sex. <i>Nature</i> 523: 79–82.',
+'Smith, K.R., Cadena, V., Endler, J.A., Kearney, M.R., Porter, W.P. &amp; Stuart-Fox, D. (2016). Colour change on different body regions provides thermal and signalling advantages in bearded dragon lizards. <i>Proceedings of the Royal Society B</i> 283: 20160626.'
+]
+});
+
+</script>
+<script>/* s138-hammer-orchid.js */
+SPECIES.push({
+id:'hammer-orchid',name:'King-in-his-carriage hammer orchid',sci:'Drakaea glyptodon',group:'Plants',family:'Orchidaceae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'An orchid that fakes a female wasp, then swings the fooled male into its pollen.',
+summary:'Hammer orchids of south-western Australia have a hinged lip (labellum) shaped and scented like a flightless female thynnid wasp. Male wasps try to grab the "female" and fly off with her. The hinge swings the male upside down against the flower\'s column, where pollen sticks to his back. Peakall (1990) studied this sexual deception in Drakaea glyptodon and its wasp pollinator Zaspilothynnus trilobatus. The orchid offers no nectar reward at all.',
+stats:[['Height','about 15–30 cm'],['Leaf','Single ground-hugging leaf'],['Pollinator','Male thynnid wasp'],['Reward','None (deception)']],
+range:[],
+points:[[115.9,-32.0,'Perth region'],[117.9,-35.0,'Albany']],
+sections:[
+{h:'Fake females',figs:['hinge'],html:`
+<p>In thynnid wasps, wingless females climb a plant and release a scent to call males, which carry them off to mate. The hammer orchid copies this with <span class="key">sexual deception</span>. Its labellum looks like a female wasp sitting on a stem and releases a scent that males find attractive. Peakall (1990) showed that males of the pollinating wasp responded to the orchid much as they did to real females.</p>`},
+{h:'The hammer swing',html:`
+<p>The labellum sits on a flexible hinge. When a male grabs it and tries to fly off, his own pull swings him up and over onto the column. There he touches the sticky pollen masses, or <span class="key">pollinia</span>, which glue to his body. If he is fooled again by another flower, the pollinia are pressed onto its stigma, pollinating it.</p>`},
+{h:'Scent is the key',html:`
+<p>Sexually deceptive orchids depend on chemistry. Schiestl et al. (2003) identified the compound that a related Australian orchid, <i>Chiloglottis trapeziformis</i>, uses to copy its wasp pollinator\'s sex pheromone. Each deceptive orchid usually attracts just one or a few wasp species, so pollen moves mostly between flowers of the same orchid.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Wasp-shaped labellum',text:'Looks like a female wasp.'},
+{type:'Physiological',title:'Sex-pheromone mimic',text:'Scent attracts male wasps.'},
+{type:'Structural',title:'Hinged lip',text:'Swings the wasp onto the column.'},
+{type:'Structural',title:'Pollinia',text:'Pollen packaged in sticky masses.'},
+{type:'Physiological',title:'No nectar',text:'Pollination without a reward.'},
+{type:'Structural',title:'Single leaf',text:'Small, ground-hugging leaf.'}
+],
+diagrams:[
+{id:'hinge',title:'How the hammer works',cap:'A male wasp grabs the fake female, the hinge swings him onto the column, and pollinia stick to his back. After Peakall (1990). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Hammer orchid pollination">
+<path class="ln" d="M300,210 L300,40"/>
+<rect x="280" y="30" width="40" height="40" rx="8" class="acf"/>
+<text x="330" y="50" class="a">Column with pollinia</text>
+<path class="ln" d="M300,110 L380,110"/><circle cx="300" cy="110" r="6" class="blf"/>
+<text x="230" y="115" class="b" text-anchor="end">Hinge</text>
+<ellipse cx="410" cy="110" rx="34" ry="14" class="ocf"/>
+<text x="410" y="145" class="o" text-anchor="middle">Fake female (labellum)</text>
+<path class="ac" d="M440,90 Q420,40 330,50" fill="none" stroke-dasharray="6 5"/>
+<text x="470" y="75" class="s">Male pulls, swings up</text>
+</svg>`}
+],
+terms:[
+['Sexual deception','A pollination strategy in which a flower mimics a female insect to attract males.'],
+['Pollinia','Pollen grains packed together into masses that are carried as a unit, typical of orchids.']
+],
+quiz:[
+{q:'What does the hammer orchid offer its pollinator?',o:['Nectar','Pollen to eat','Nothing: it deceives the wasp','A place to lay eggs'],a:2,e:'Pollination by sexual deception.'},
+{q:'What swings the male wasp onto the column?',o:['Wind','A hinge in the labellum','The female wasp','Rain drops'],a:1,e:'Peakall (1990).'},
+{q:'What carries the orchid\'s pollen?',o:['Loose dust','Pollinia stuck to the wasp','Bird feathers','Water'],a:1,e:'Pollen travels in sticky masses.'}
+],
+refs:[
+'Peakall, R. (1990). Responses of male <i>Zaspilothynnus trilobatus</i> Turner wasps to females and the sexually deceptive orchid it pollinates. <i>Functional Ecology</i> 4: 159–167.',
+'Schiestl, F.P., Peakall, R., Mant, J.G., Ibarra, F., Schulz, C., Franke, S. &amp; Francke, W. (2003). The chemistry of sexual deception in an orchid–wasp pollination system. <i>Science</i> 302: 437–438.'
+]
+});
+
+</script>
+<script>/* s139-fitzroy-river-turtle.js */
+SPECIES.push({
+id:'fitzroy-river-turtle',name:'Fitzroy River turtle',sci:'Rheodytes leukops',group:'Reptiles',family:'Chelidae',
+iucn:'Vulnerable',epbc:'Vulnerable',
+tagline:'A river turtle that takes much of its oxygen through its cloaca, letting it stay underwater for hours.',
+summary:'The Fitzroy River turtle lives only in the Fitzroy River system of central Queensland. It is famous for breathing through its rear end: two sacs off the cloaca, the cloacal bursae, are lined with finger-like papillae rich in blood vessels. Water pumped in and out of these sacs lets the turtle absorb oxygen while submerged. Priest and Franklin (2002) and Gordos and Franklin (2002) showed that this aquatic breathing lets it make very long dives in well-oxygenated, flowing water.',
+stats:[['Shell length','up to ~25 cm'],['Breathing','Lungs and cloacal bursae'],['Habitat','Fast-flowing riffles'],['Range','Fitzroy River basin only']],
+range:[],
+points:[[150.5,-23.4,'Fitzroy River basin, Qld']],
+sections:[
+{h:'Breathing underwater',figs:['bursae'],html:`
+<p>Most turtles must surface to breathe air. The Fitzroy River turtle can also take oxygen from water using its <span class="key">cloacal bursae</span>. It pumps water in and out of these sacs, and oxygen passes across the thin, folded lining into the blood. Animals that use both air and water to breathe are called <span class="key">bimodal breathers</span>.</p>`},
+{h:'Long dives',figs:['dive'],html:`
+<p>Priest and Franklin (2002) found that how long the turtle stayed underwater depended on water temperature and oxygen: in warm, poorly oxygenated water it surfaced more often. In the wild, Gordos and Franklin (2002) tracked turtles and found they could stay submerged for long periods, far longer than the co-occurring Murray turtle. Staying down saves energy and reduces exposure to predators at the surface.</p>`},
+{h:'A river specialist under pressure',html:`
+<p>The turtle favours shallow riffles where fast-flowing water is rich in oxygen. Dams and weirs slow the flow and can reduce oxygen, while nests on sandbanks are often dug up by foxes, pigs and goannas. These pressures are why it is listed as Vulnerable under the EPBC Act.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Cloacal bursae',text:'Sacs lined with blood-rich papillae.'},
+{type:'Physiological',title:'Aquatic breathing',text:'Takes oxygen from water.'},
+{type:'Behavioural',title:'Long dives',text:'Stays submerged for long periods.'},
+{type:'Behavioural',title:'Riffle dwelling',text:'Lives in oxygen-rich flowing water.'},
+{type:'Behavioural',title:'Bursal pumping',text:'Pumps water in and out of the cloaca.'},
+{type:'Physiological',title:'Bimodal breathing',text:'Uses both lungs and bursae.'}
+],
+diagrams:[
+{id:'bursae',title:'Two ways to get oxygen',cap:'Air enters the lungs at the surface; underwater, water pumped through the cloacal bursae supplies oxygen. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Bimodal breathing">
+<defs><marker id="frt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<ellipse cx="300" cy="110" rx="140" ry="55" class="ocf"/>
+<text x="300" y="115" class="o" text-anchor="middle">Turtle</text>
+<rect x="30" y="20" width="130" height="50" rx="10" class="blf"/><text x="95" y="50" class="b" text-anchor="middle">Lungs: air</text>
+<rect x="440" y="140" width="140" height="50" rx="10" class="acf"/><text x="510" y="170" class="a" text-anchor="middle">Bursae: water</text>
+<path class="ac" d="M162,50 L210,80" marker-end="url(#frt)"/>
+<path class="ac" d="M438,160 L420,140" marker-end="url(#frt)"/>
+</svg>`},
+{id:'dive',title:'Dive time and conditions',cap:'Dives are longer in cool, well-oxygenated water and shorter in warm, low-oxygen water. After Priest &amp; Franklin (2002). Conceptual.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Dive duration and conditions">
+<rect x="30" y="30" width="250" height="120" rx="14" class="acf"/>
+<text x="155" y="65" class="a" text-anchor="middle">Cool, oxygen-rich</text>
+<text x="155" y="100" class="s" text-anchor="middle">long dives</text>
+<rect x="320" y="30" width="250" height="120" rx="14" class="ocf"/>
+<text x="445" y="65" class="o" text-anchor="middle">Warm, low oxygen</text>
+<text x="445" y="100" class="s" text-anchor="middle">more surfacing</text>
+</svg>`}
+],
+terms:[
+['Cloacal bursae','Paired sacs opening off the cloaca of some turtles, used for taking oxygen from water.'],
+['Bimodal breathers','Animals that take oxygen from both air and water.']
+],
+quiz:[
+{q:'Where does the Fitzroy River turtle take up oxygen underwater?',o:['Its gills','Its cloacal bursae','Its eyes','Its shell'],a:1,e:'Sacs off the cloaca.'},
+{q:'What shortens the turtle\'s dives?',o:['Cold, oxygen-rich water','Warm, low-oxygen water','Moonlight','Deep water only'],a:1,e:'Priest &amp; Franklin (2002).'},
+{q:'Which habitat does the turtle favour?',o:['Still dams','Fast-flowing riffles','The open ocean','Dry sandbanks'],a:1,e:'Flowing water carries more oxygen.'}
+],
+refs:[
+'Priest, T.E. &amp; Franklin, C.E. (2002). Effect of water temperature and oxygen levels on the diving behavior of two freshwater turtles: <i>Rheodytes leukops</i> and <i>Emydura macquarii</i>. <i>Journal of Herpetology</i> 36: 555–561.',
+'Gordos, M.A. &amp; Franklin, C.E. (2002). Diving behaviour of two Australian bimodally respiring turtles, <i>Rheodytes leukops</i> and <i>Emydura macquarii</i>, in a natural setting. <i>Journal of Zoology</i> 258: 335–342.'
+]
+});
+
+</script>
 <script>/* s14-eucalypts.js */
 SPECIES.push({
 id:'eucalypts',name:'Eucalypts',sci:'Eucalyptus, Corymbia and Angophora',group:'Plants',family:'Myrtaceae',
@@ -3627,6 +3937,61 @@ refs:[
 'Brooker, M.I.H. &amp; Kleinig, D.A. (2006). <i>Field Guide to Eucalypts</i>, Vol. 1, 3rd edn. Bloomings Books.',
 'James, S.A. &amp; Bell, D.T. (2000). Leaf orientation, light interception and stomatal conductance of <i>Eucalyptus globulus</i> ssp. <i>globulus</i> leaves. <i>Tree Physiology</i> 20: 815–823.',
 'Photos and records: <a href="https://bie.ala.org.au/search?q=Eucalyptus">Atlas of Living Australia</a>.'
+]
+});
+
+</script>
+<script>/* s140-long-nosed-potoroo.js */
+SPECIES.push({
+id:'long-nosed-potoroo',name:'Long-nosed potoroo',sci:'Potorous tridactylus',group:'Mammals',family:'Potoroidae',
+iucn:'Least Concern',epbc:'Vulnerable (mainland subspecies)',
+tagline:'A tiny hopping truffle hunter that plants fungi for the forest.',
+summary:'The long-nosed potoroo is a small, rabbit-sized relative of kangaroos found in dense, damp forest and heath of south-eastern Australia and Tasmania. It digs for underground fungi, or truffles, which make up much of its diet. Claridge and May (1994) reviewed how Australian mammals eat fungi and found potoroos to be among the most fungus-dependent. By spreading fungal spores in their droppings, potoroos help maintain the fungi that partner with eucalypt roots.',
+stats:[['Mass','about 0.7–1.6 kg'],['Diet','Truffles, roots, insects'],['Gait','Hops, or bounds on all fours'],['Shelter','Dense ground cover']],
+range:[],
+points:[[152.8,-28.3,'SE Queensland'],[150.3,-35.2,'NSW coast'],[143.7,-38.6,'Otways, Vic'],[146.5,-41.6,'Tasmania']],
+sections:[
+{h:'Digging for truffles',figs:['cycle'],html:`
+<p>Many forest fungi fruit underground as truffles, which release a strong smell when ripe. Potoroos sniff them out and dig with their front claws, leaving small conical diggings. This habit of eating fungi is called <span class="key">mycophagy</span>. Claridge and May (1994) found fungi made up a large share of the diet in potoroos and their relatives, especially in some seasons.</p>`},
+{h:'Gardeners of the forest',html:`
+<p>Truffle spores survive passage through the potoroo's gut and are deposited in droppings elsewhere in the forest. Many of these fungi are <span class="key">mycorrhizal</span>: they partner with tree roots, trading soil nutrients and water for the tree's sugars. Because truffles cannot release spores into the air, they depend on animals like potoroos to spread them.</p>`},
+{h:'Hiding in thick cover',html:`
+<p>Potoroos forage at night and shelter by day in dense undergrowth, where they are safer from foxes and cats. Frequent hot fires and clearing that remove ground cover expose them to predators, which is why the mainland subspecies is listed as Vulnerable.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Truffle digging',text:'Sniffs out and digs up fungi.'},
+{type:'Structural',title:'Digging claws',text:'Curved front claws.'},
+{type:'Structural',title:'Long snout',text:'Probes into the soil.'},
+{type:'Behavioural',title:'Spore spreading',text:'Disperses fungi in droppings.'},
+{type:'Behavioural',title:'Nocturnal',text:'Forages at night.'},
+{type:'Behavioural',title:'Dense cover',text:'Shelters in thick undergrowth.'}
+],
+diagrams:[
+{id:'cycle',title:'The truffle cycle',cap:'Potoroos eat truffles, spread spores in droppings, and the fungi partner with tree roots, which then fruit as new truffles. After Claridge &amp; May (1994). Schematic.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Truffle dispersal cycle">
+<defs><marker id="lnp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="220" y="10" width="160" height="50" rx="10" class="ocf"/><text x="300" y="40" class="o" text-anchor="middle">Potoroo eats truffle</text>
+<rect x="420" y="95" width="160" height="50" rx="10" class="blf"/><text x="500" y="125" class="b" text-anchor="middle">Spores in droppings</text>
+<rect x="220" y="180" width="160" height="50" rx="10" class="acf"/><text x="300" y="210" class="a" text-anchor="middle">Fungus joins roots</text>
+<rect x="20" y="95" width="160" height="50" rx="10" class="ocf"/><text x="100" y="125" class="o" text-anchor="middle">New truffles</text>
+<path class="ac" d="M382,40 L480,92" marker-end="url(#lnp)"/>
+<path class="ac" d="M480,148 L382,200" marker-end="url(#lnp)"/>
+<path class="ac" d="M218,205 L110,148" marker-end="url(#lnp)"/>
+<path class="ac" d="M110,92 L218,40" marker-end="url(#lnp)"/>
+</svg>`}
+],
+terms:[
+['Mycophagy','Eating fungi; in Australia, especially digging up and eating underground truffles.']
+],
+quiz:[
+{q:'What makes up much of the potoroo\'s diet?',o:['Grass','Underground fungi (truffles)','Fish','Nectar'],a:1,e:'Claridge &amp; May (1994).'},
+{q:'How do potoroos help forest trees?',o:['By pruning branches','By spreading mycorrhizal fungus spores','By eating pests only','By pollinating flowers'],a:1,e:'Spores pass through the gut.'},
+{q:'Why is dense ground cover important for potoroos?',o:['It holds water','It hides them from foxes and cats','It is their main food','It keeps truffles cool'],a:1,e:'Cover reduces predation.'}
+],
+refs:[
+'Claridge, A.W. &amp; May, T.W. (1994). Mycophagy among Australian mammals. <i>Australian Journal of Ecology</i> 19: 251–275.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
 ]
 });
 
