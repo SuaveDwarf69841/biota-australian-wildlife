@@ -1028,5 +1028,47 @@
   "artist": "Jason Pratt",
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "stingless-bee": {
+  "file": "Sugarbag_bee.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sugarbag_bee.jpg",
+  "artist": "James Niland",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "magnetic-termite": {
+  "file": "Flickr_-_brewbooks_-_Magnetic_Termite_mound_-_Litchfield_National_Park.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_brewbooks_-_Magnetic_Termite_mound_-_Litchfield_National_Park.jpg",
+  "artist": "brewbooks from near Seattle, USA",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "noisy-miner": {
+  "file": "Manorina_melanocephala_AF.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Manorina_melanocephala_AF.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "western-swamp-tortoise": {
+  "file": "Western_swamp_tortoise.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Western_swamp_tortoise.JPG",
+  "artist": "Bahudhara",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "burrowing-bettong": {
+  "file": "Burrowing_bettong.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Burrowing_bettong.jpg",
+  "artist": "Stephen Michael Barnett",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "grey-nurse-shark": {
+  "file": "Sand_tiger_shark_(Carcharias_taurus).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sand_tiger_shark_(Carcharias_taurus).jpg",
+  "artist": "Bryce Watts-Parker",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
  }
 }
