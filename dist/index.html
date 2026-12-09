@@ -2759,6 +2759,343 @@ refs:[
 });
 
 </script>
+<script>/* s123-pygmy-blue-tongue.js */
+SPECIES.push({
+id:'pygmy-blue-tongue',name:'Pygmy blue-tongue lizard',sci:'Tiliqua adelaidensis',group:'Reptiles',family:'Scincidae',
+iucn:'Endangered',epbc:'Endangered',
+tagline:'A tiny skink, thought extinct until 1992, that lives its whole life in old spider burrows.',
+summary:'The pygmy blue-tongue is the smallest blue-tongue lizard and lives only in native grasslands of the mid-north of South Australia. It was known from a handful of museum specimens and considered possibly extinct until one was found in the stomach of a road-killed brown snake in 1992. It lives in vertical burrows dug by wolf spiders and trapdoor spiders. Milne, Bull and Hutchinson (2003) filmed lizards at their burrows for 31 days and showed how almost everything they do happens at or near the burrow mouth.',
+stats:[['Length','~10 cm snout–tail'],['Home','Spider burrows'],['Rediscovered','1992'],['Diet','Insects, some flowers']],
+range:[[[138.3,-33.0],[139.3,-33.0],[139.3,-34.3],[138.3,-34.3]]],
+points:[[138.93,-33.68,'Burra']],
+sections:[
+{h:'A home made by spiders',figs:['burrow'],html:`
+<p>Pygmy blue-tongues cannot dig their own burrows. Instead they occupy narrow vertical holes made by spiders, about the width of the lizard's body. Milne et al. (2003) found that lizards spent most of the day either deep in the burrow or basking at the entrance with only the head and front of the body exposed. A burrow gives shelter from predators such as brown snakes and birds, and from heat, cold and grass fires.</p>`},
+{h:'Basking at the doorway',figs:['day'],html:`
+<p>Early in the season, when it was cooler, lizards basked more and more often emerged fully, which fits behavioural <span class="key">thermoregulation</span> by moving between sun and burrow. They fed by short dashes from the burrow to grab passing insects, and in early spring also ate flowers. Later in the season males left their burrows to visit females, and matings were seen at females' burrows.</p>`},
+{h:'Why burrows matter for conservation',html:`
+<p>Because each lizard depends on an existing spider burrow, populations are limited by the number of suitable burrows. Milne et al. (2003) concluded that conserving the species depends on keeping enough burrows available, and later work has tested artificial burrows made from wooden dowels to support populations in remaining grasslands.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Burrow use',text:'Lives in old spider burrows.'},
+{type:'Behavioural',title:'Doorway basking',text:'Warms up with a quick escape route.'},
+{type:'Behavioural',title:'Sit-and-wait feeding',text:'Dashes out to catch passing insects.'},
+{type:'Structural',title:'Small, slender body',text:'Fits narrow vertical burrows.'},
+{type:'Behavioural',title:'Seasonal roaming',text:'Males leave burrows to find mates.'},
+{type:'Physiological',title:'Live birth',text:'Gives birth to a few large young.'}
+],
+diagrams:[
+{id:'burrow',title:'Life in a spider burrow',cap:'The lizard rests deep in the burrow or basks at its mouth, ready to drop back inside. After Milne et al. (2003). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Lizard in burrow">
+<path class="ln" d="M20,60 L580,60"/><text x="30" y="50" class="s">Grassland surface</text>
+<rect x="280" y="60" width="40" height="150" class="ocf"/>
+<ellipse cx="300" cy="72" rx="16" ry="12" class="acf"/>
+<text x="340" y="80" class="a">Basking at entrance</text>
+<ellipse cx="300" cy="180" rx="14" ry="20" class="acf" opacity="0.5"/>
+<text x="340" y="185" class="s">Retreat deep inside</text>
+</svg>`},
+{id:'day',title:'How activity shifts through the season',cap:'Cooler early season: more basking and full emergence. Later: longer trips and mate searching. After Milne et al. (2003). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Seasonal activity">
+<defs><marker id="pbt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="30" y="40" width="220" height="70" rx="10" class="acf"/><text x="140" y="70" class="a" text-anchor="middle">Early spring</text><text x="140" y="92" class="s" text-anchor="middle">more basking, flowers eaten</text>
+<rect x="350" y="40" width="220" height="70" rx="10" class="ocf"/><text x="460" y="70" class="o" text-anchor="middle">Late spring–summer</text><text x="460" y="92" class="s" text-anchor="middle">males roam, mating</text>
+<path class="ac" d="M254,75 L346,75" marker-end="url(#pbt)"/>
+</svg>`}
+],
+terms:[
+['Thermoregulation','Keeping body temperature within a suitable range, by physiological or behavioural means.']
+],
+quiz:[
+{q:'Where do pygmy blue-tongues live?',o:['In trees','In old spider burrows','Under rocks only','In rivers'],a:1,e:'They cannot dig their own.'},
+{q:'How was the species rediscovered in 1992?',o:['Camera trap','In the stomach of a road-killed snake','Museum drawer','Pitfall trap'],a:1,e:'It had been thought possibly extinct.'},
+{q:'What limits populations?',o:['Water','Number of suitable burrows','Light','Salt'],a:1,e:'Milne et al. (2003).'}
+],
+refs:[
+'Milne, T., Bull, C.M. &amp; Hutchinson, M.N. (2003). Use of burrows by the endangered pygmy blue-tongue lizard, <i>Tiliqua adelaidensis</i> (Scincidae). <i>Wildlife Research</i> 30: 523–528.',
+'Wilson, S. &amp; Swan, G. (2017). <i>A Complete Guide to Reptiles of Australia</i>, 5th edn. Reed New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s124-greater-glider.js */
+SPECIES.push({
+id:'greater-glider',name:'Greater glider',sci:'Petauroides volans',group:'Marsupials',family:'Pseudocheiridae',
+iucn:'Vulnerable',epbc:'Endangered',
+tagline:'A cat-sized gliding possum that lives almost entirely on eucalypt leaves.',
+summary:'Greater gliders live in tall eucalypt forests of eastern Australia. They glide up to 100 m between trees on a membrane stretched from elbow to ankle, and feed almost only on eucalypt leaves and buds. Comport, Ward and Foley (1996) radio-tracked a dense tropical population in Queensland and found small home ranges of about 2.5 ha for males and 1.3 ha for females, with young leaves and flower buds of a single eucalypt species making up most of the diet.',
+stats:[['Mass','~0.9–1.7 kg'],['Glide','up to ~100 m'],['Home range','~1–3 ha'],['Diet','Eucalypt leaves and buds']],
+range:[[[145,-16],[146.5,-18.5],[148.5,-21],[151,-24],[153,-28],[152.5,-32],[150.5,-35.5],[148.5,-37.7],[145,-38],[145,-36.5],[148,-34],[149.5,-30],[149,-25],[147,-22],[145,-19]]],
+sections:[
+{h:'Gliding between trees',figs:['glide'],html:`
+<p>The greater glider's <span class="key">patagium</span> stretches from the elbow to the ankle, giving a triangular gliding shape rather than the square shape of sugar gliders. By climbing high and launching, a glider can cross up to about 100 m with little energy, which lets a leaf-eater with a low-energy diet travel between feeding trees without descending to the ground.</p>`},
+{h:'Living on eucalypt leaves',figs:['diet'],html:`
+<p>Eucalypt leaves are low in nutrients and full of defensive chemicals. Greater gliders are specialised <span class="key">folivores</span> with a large caecum where microbes ferment fibre, making them <span class="key">hindgut fermenters</span>. Comport et al. (1996) found the main food in their population was young leaves and flower buds of <i>Eucalyptus acmenoides</i>, more nutritious than mature leaves. Low-energy food also means a low-energy lifestyle with long periods of rest.</p>`},
+{h:'Hollows and fire',html:`
+<p>Gliders sleep by day in hollows of large old trees and each animal uses several dens. Their thick fur insulates well, but they are sensitive to heat and dehydration. Loss of hollow-bearing trees through logging, and large areas burnt in the 2019–20 fires, led to the species being uplisted to Endangered under national law in 2022.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Elbow-to-ankle patagium',text:'Gliding membrane for travel between trees.'},
+{type:'Structural',title:'Large caecum',text:'Microbial fermentation of leaves.'},
+{type:'Behavioural',title:'Selective feeding',text:'Chooses young leaves and buds.'},
+{type:'Physiological',title:'Low metabolic lifestyle',text:'Saves energy on a poor diet.'},
+{type:'Structural',title:'Thick fur',text:'Insulation in cold forests.'},
+{type:'Behavioural',title:'Hollow dens',text:'Sleeps in old tree hollows.'}
+],
+diagrams:[
+{id:'glide',title:'Two glider body plans',cap:'The greater glider\'s membrane runs from elbow to ankle; the sugar glider\'s runs from wrist to ankle. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Glider membrane shapes">
+<path class="acf" d="M150,40 L230,100 L150,170 L70,100 Z"/><text x="150" y="192" class="a" text-anchor="middle">Greater glider: elbow–ankle</text>
+<path class="ocf" d="M380,50 L520,50 L520,160 L380,160 Z"/><text x="450" y="192" class="o" text-anchor="middle">Sugar glider: wrist–ankle</text>
+</svg>`},
+{id:'diet',title:'Small home ranges in rich forest',cap:'Mean home ranges in a high-density tropical population. Data from Comport et al. (1996).',
+svg:`<svg viewBox="0 0 600 210" role="img" aria-label="Home range sizes">
+<path class="ln" d="M110,30 L110,170 L560,170"/>
+<rect x="180" y="40" width="110" height="130" class="acf"/><rect x="380" y="102" width="110" height="68" class="ocf"/>
+<text x="235" y="32" class="a" text-anchor="middle">2.5 ha</text><text x="435" y="94" class="o" text-anchor="middle">1.3 ha</text>
+<text x="235" y="192" class="s" text-anchor="middle">Males</text><text x="435" y="192" class="s" text-anchor="middle">Females</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'Where does the greater glider\'s membrane attach?',o:['Wrist to ankle','Elbow to ankle','Neck to tail','Fingers only'],a:1,e:'It gives a triangular shape.'},
+{q:'What was the main food in Comport et al. (1996)?',o:['Insects','Young leaves and buds of one eucalypt','Nectar','Seeds'],a:1,e:'Eucalyptus acmenoides.'},
+{q:'Why was it uplisted to Endangered?',o:['Disease only','Loss of hollow trees and fire','Hunting','Cane toads'],a:1,e:'Logging and the 2019–20 fires.'}
+],
+refs:[
+'Comport, S.S., Ward, S.J. &amp; Foley, W.J. (1996). Home ranges, time budgets and food-tree use in a high-density tropical population of greater gliders, <i>Petauroides volans minor</i> (Pseudocheiridae: Marsupialia). <i>Wildlife Research</i> 23: 401–419.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s125-southern-brown-bandicoot.js */
+SPECIES.push({
+id:'southern-brown-bandicoot',name:'Southern brown bandicoot',sci:'Isoodon obesulus',group:'Marsupials',family:'Peramelidae',
+iucn:'Least Concern',epbc:'Endangered (SE)',
+tagline:'A fast-breeding digger whose placenta is unlike any other marsupial\'s.',
+summary:'Southern brown bandicoots live in heath, woodland and forest edges in south-western and south-eastern Australia and Tasmania. They dig conical holes to find insects, worms, fungi and roots, turning over large amounts of soil. Bandicoots have the shortest pregnancy of any mammal, about 12 days, and unlike most marsupials they form a chorioallantoic placenta. Padykula and Taylor (1976) showed that in bandicoots the fetal layer of this placenta disappears late in pregnancy, bringing maternal and fetal blood very close together.',
+stats:[['Mass','~0.5–1.8 kg'],['Gestation','~12 days'],['Litter','~2–4'],['Diet','Insects, worms, fungi, roots']],
+range:[[[114.8,-31],[117,-32],[118,-34.8],[115,-34.5]],[[137,-35.8],[140,-37],[142,-38.3],[146,-38.8],[149.5,-37.3],[150.5,-35],[151.3,-33.5],[150.3,-34.2],[148,-36.5],[143,-37.3],[139.5,-36]],[[144.6,-40.7],[148.3,-40.8],[148.2,-43.2],[145.5,-43.4]]],
+sections:[
+{h:'A placenta like no other marsupial',figs:['placenta'],html:`
+<p>Most marsupials rely mainly on a yolk-sac <span class="key">choriovitelline placenta</span>. Bandicoots also form a <span class="key">chorioallantoic placenta</span>, the type typical of placental mammals. Padykula &amp; Taylor (1976) used electron microscopy to show that in bandicoots the fetal trophoblast layer is present early but disappears by late pregnancy, apparently fusing with maternal tissue. Near birth, maternal and fetal blood are separated only by a very thin barrier, which may allow rapid exchange during an extremely short pregnancy.</p>`},
+{h:'Breeding fast',figs:['repro'],html:`
+<p>Pregnancy lasts about 12 days, among the shortest of any mammal, and young are weaned at about 60 days. Females can carry a new litter soon after the previous one leaves the pouch, so several litters can be raised in a good season. This fast turnover helps populations recover after fire or drought, when food becomes plentiful.</p>`},
+{h:'Ecosystem engineers',html:`
+<p>Bandicoots dig many small conical pits each night while foraging. This mixes leaf litter into soil, improves water infiltration and helps spread fungal spores, making them important <span class="key">ecosystem engineers</span>. The pouch opens backwards, keeping soil out while digging.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Chorioallantoic placenta',text:'Close maternal–fetal exchange.'},
+{type:'Physiological',title:'12-day pregnancy',text:'Among the shortest of mammals.'},
+{type:'Physiological',title:'Rapid breeding',text:'Several litters per season.'},
+{type:'Structural',title:'Strong claws',text:'Dig foraging pits.'},
+{type:'Structural',title:'Backward pouch',text:'Keeps soil out.'},
+{type:'Behavioural',title:'Night digging',text:'Finds invertebrates and fungi.'}
+],
+diagrams:[
+{id:'placenta',title:'The barrier thins late in pregnancy',cap:'Early on a fetal trophoblast layer separates the blood supplies; by late pregnancy it is lost and the barrier is very thin. After Padykula &amp; Taylor (1976). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Placental barrier thinning">
+<rect x="40" y="40" width="200" height="40" class="ocf"/><rect x="40" y="80" width="200" height="22" class="acf"/><rect x="40" y="102" width="200" height="40" class="blf"/>
+<text x="140" y="65" class="o" text-anchor="middle">Maternal blood</text><text x="140" y="96" class="a" text-anchor="middle">Trophoblast</text><text x="140" y="127" class="b" text-anchor="middle">Fetal blood</text>
+<text x="140" y="172" class="s" text-anchor="middle">Early pregnancy</text>
+<rect x="360" y="40" width="200" height="50" class="ocf"/><rect x="360" y="90" width="200" height="4" class="acf"/><rect x="360" y="94" width="200" height="48" class="blf"/>
+<text x="460" y="70" class="o" text-anchor="middle">Maternal blood</text><text x="460" y="124" class="b" text-anchor="middle">Fetal blood</text>
+<text x="460" y="172" class="s" text-anchor="middle">Late pregnancy: thin barrier</text>
+</svg>`},
+{id:'repro',title:'A very short pregnancy',cap:'Bandicoot gestation is about 12 days, followed by about two months in the pouch. Approximate values.',
+svg:`<svg viewBox="0 0 600 160" role="img" aria-label="Reproductive timeline">
+<path class="ln" d="M40,100 L570,100"/>
+<rect x="40" y="70" width="60" height="30" class="ocf"/><rect x="100" y="70" width="300" height="30" class="acf"/>
+<text x="70" y="60" class="o" text-anchor="middle">~12 d</text><text x="250" y="60" class="a" text-anchor="middle">Pouch ~60 d</text>
+<text x="70" y="125" class="s" text-anchor="middle">Pregnancy</text><text x="250" y="125" class="s" text-anchor="middle">Lactation</text>
+</svg>`}
+],
+terms:[
+['Chorioallantoic placenta','A placenta formed by the chorion and allantois, typical of placental mammals and also found in bandicoots.'],
+['Ecosystem engineers','Species that change the physical environment in ways that affect many other species.']
+],
+quiz:[
+{q:'What is unusual about the bandicoot placenta?',o:['It is absent','It is chorioallantoic with a very thin barrier','It is made of shell','It forms outside the body'],a:1,e:'Padykula & Taylor (1976).'},
+{q:'How long is bandicoot pregnancy?',o:['~12 days','~3 months','~1 year','~5 days'],a:0,e:'One of the shortest of mammals.'},
+{q:'Why are bandicoots called ecosystem engineers?',o:['They build dams','Their digging turns over soil','They spread seeds by flight','They eat pests only'],a:1,e:'Foraging pits mix litter and soil.'}
+],
+refs:[
+'Padykula, H.A. &amp; Taylor, J.M. (1976). Ultrastructural evidence for loss of the trophoblastic layer in the chorioallantoic placenta of Australian bandicoots (Marsupialia: Peramelidae). <i>The Anatomical Record</i> 186: 357–385.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s126-corroboree-frog.js */
+SPECIES.push({
+id:'corroboree-frog',name:'Southern corroboree frog',sci:'Pseudophryne corroboree',group:'Amphibians',family:'Myobatrachidae',
+iucn:'Critically Endangered',epbc:'Critically Endangered',
+tagline:'A yellow-and-black alpine frog that makes its own poison and is being kept alive by captive breeding.',
+summary:'The southern corroboree frog lives only in sphagnum bogs of Kosciuszko National Park in the Snowy Mountains. Its bold yellow and black stripes warn predators that its skin is toxic. Smith et al. (2002) showed that frogs of its genus, Pseudophryne, make their own skin alkaloids called pseudophrynamines, the first evidence that any frog can synthesise rather than only collect such toxins. The species has been driven close to extinction in the wild by chytrid fungus.',
+stats:[['Length','~2.5–3 cm'],['Habitat','Alpine sphagnum bogs'],['Toxins','Self-made pseudophrynamines'],['Main threat','Chytrid fungus']],
+range:[[[148.2,-35.6],[148.7,-35.6],[148.7,-36.3],[148.2,-36.3]]],
+points:[[148.4,-35.95,'Kosciuszko NP']],
+sections:[
+{h:'Making its own poison',figs:['toxins'],html:`
+<p>Many poisonous frogs get their skin alkaloids from the ants and mites they eat. Smith et al. (2002) compared wild and captive-raised <i>Pseudophryne</i> frogs. Captive frogs fed toxin-free food lacked the diet-derived pumiliotoxins but still had pseudophrynamines, in even greater amounts. When fed pumiliotoxins, frogs stored them in their skin. This showed that the frogs make pseudophrynamines themselves while also collecting dietary toxins.</p>`},
+{h:'Warning colours',figs:['colour'],html:`
+<p>The bright yellow and black stripes are a classic example of <span class="key">aposematism</span>. A predator that tastes a toxic frog learns to associate the pattern with a bad experience and avoids similar frogs. When threatened, the frog may also arch its back to show its patterned belly.</p>`},
+{h:'Alpine breeding and decline',html:`
+<p>Males call from nests in moist sphagnum in summer, and eggs are laid on land. The embryos develop but wait inside the egg through autumn, hatching when snowmelt or rain floods the nest. Since the 1980s chytrid fungus, which disrupts the skin's water and salt balance, has caused severe declines. Zoos now run <span class="key">captive breeding</span> and release eggs into protected enclosures in the mountains.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Toxin synthesis',text:'Makes its own pseudophrynamines.'},
+{type:'Physiological',title:'Toxin sequestration',text:'Also stores dietary pumiliotoxins.'},
+{type:'Structural',title:'Warning stripes',text:'Yellow and black advertise toxicity.'},
+{type:'Behavioural',title:'Terrestrial nests',text:'Eggs laid in moist moss.'},
+{type:'Physiological',title:'Delayed hatching',text:'Embryos wait for flooding.'},
+{type:'Behavioural',title:'Defensive posture',text:'Arches to show belly pattern.'}
+],
+diagrams:[
+{id:'toxins',title:'Made or collected',cap:'Captive frogs without dietary toxins still had pseudophrynamines but lacked pumiliotoxins. After Smith et al. (2002). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Toxin sources in wild and captive frogs">
+<rect x="40" y="40" width="230" height="110" rx="10" class="ocf"/><text x="155" y="68" class="o" text-anchor="middle">Wild frogs</text><text x="155" y="96" class="s" text-anchor="middle">pumiliotoxins: high</text><text x="155" y="120" class="s" text-anchor="middle">pseudophrynamines: low</text>
+<rect x="330" y="40" width="230" height="110" rx="10" class="acf"/><text x="445" y="68" class="a" text-anchor="middle">Captive-raised</text><text x="445" y="96" class="s" text-anchor="middle">pumiliotoxins: none</text><text x="445" y="120" class="s" text-anchor="middle">pseudophrynamines: higher</text>
+<text x="300" y="185" class="s" text-anchor="middle">Pseudophrynamines are made by the frog itself</text>
+</svg>`},
+{id:'colour',title:'How warning colours work',cap:'Predators learn to link a bold pattern with a bad taste and avoid it afterwards. Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Aposematic learning">
+<defs><marker id="cbf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="60" rx="10" class="ocf"/><text x="100" y="85" class="o" text-anchor="middle">Bold pattern</text>
+<rect x="220" y="50" width="160" height="60" rx="10" class="blf"/><text x="300" y="85" class="b" text-anchor="middle">Bad taste</text>
+<rect x="420" y="50" width="160" height="60" rx="10" class="acf"/><text x="500" y="85" class="a" text-anchor="middle">Predator avoids</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#cbf)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#cbf)"/>
+</svg>`}
+],
+terms:[
+['Pseudophrynamines','Alkaloid toxins found in the skin of Pseudophryne frogs, made by the frogs themselves.']
+],
+quiz:[
+{q:'What did Smith et al. (2002) show?',o:['Frogs get all toxins from diet','Pseudophryne frogs make their own pseudophrynamines','Frogs are not toxic','Toxins come from bacteria only'],a:1,e:'The first evidence of toxin synthesis in frogs.'},
+{q:'What do the yellow and black stripes signal?',o:['Camouflage','Toxicity','Age','Sex'],a:1,e:'Aposematism.'},
+{q:'What has caused the frog\'s decline?',o:['Cane toads','Chytrid fungus','Fishing','Salinity'],a:1,e:'Captive breeding now supports the species.'}
+],
+refs:[
+'Smith, B.P., Tyler, M.J., Kaneko, T., Garraffo, H.M., Spande, T.F. &amp; Daly, J.W. (2002). Evidence for biosynthesis of pseudophrynamine alkaloids by an Australian myobatrachid frog (<i>Pseudophryne</i>) and for sequestration of dietary pumiliotoxins. <i>Journal of Natural Products</i> 65: 439–447.',
+'Anstis, M. (2013). <i>Tadpoles and Frogs of Australia</i>. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s127-giant-freshwater-crayfish.js */
+SPECIES.push({
+id:'giant-freshwater-crayfish',name:'Tasmanian giant freshwater crayfish',sci:'Astacopsis gouldi',group:'Crustaceans',family:'Parastacidae',
+iucn:'Endangered',epbc:'Vulnerable',
+tagline:'The world\'s largest freshwater invertebrate, a slow-growing giant of cool Tasmanian streams.',
+summary:'The Tasmanian giant freshwater crayfish lives in cool, clean rivers of northern Tasmania that drain to Bass Strait. Large individuals once reached several kilograms, making it the largest freshwater invertebrate in the world. It grows slowly and matures late. Like other Australian freshwater crayfish, it has direct development: Hamr (1992) described how eggs carried under the female\'s tail hatch into miniature juveniles that stay attached to the mother.',
+stats:[['Mass','up to several kg'],['Growth','Very slow'],['Maturity','Many years'],['Habitat','Cool, shaded streams']],
+range:[[[144.7,-40.8],[148.2,-40.9],[147.5,-41.6],[145,-41.6]]],
+sections:[
+{h:'Babies carried under the tail',figs:['brood'],html:`
+<p>Females carry their eggs attached to swimmerets under the tail for months. Hamr (1992) described embryonic and post-embryonic development in <i>Astacopsis</i> and found no free-swimming larval stage: hatchlings stay attached to the mother through their first moults before becoming independent. This <span class="key">direct development</span> keeps vulnerable young protected in fast-flowing streams, where drifting larvae could be swept away.</p>`},
+{h:'Growing slowly',figs:['growth'],html:`
+<p>Crayfish grow by <span class="key">moulting</span>, shedding the hard exoskeleton and expanding before the new one hardens. In cold Tasmanian streams growth is slow, so it takes many years to reach maturity and decades to reach large size. Slow growth and late maturity mean that removing large individuals by fishing has long-lasting effects, which is why taking them is banned.</p>`},
+{h:'Needing cool, shaded water',html:`
+<p>The crayfish shelters under logs and banks in streams shaded by forest. Clearing riverbank vegetation raises water temperature and adds sediment that clogs shelters. Juveniles depend on small headwater streams, so protecting whole catchments matters for the species.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Direct development',text:'No free-swimming larval stage.'},
+{type:'Behavioural',title:'Brood care',text:'Female carries eggs and young.'},
+{type:'Physiological',title:'Slow growth',text:'Long life in cold water.'},
+{type:'Structural',title:'Large claws',text:'Defence and feeding.'},
+{type:'Behavioural',title:'Shelter use',text:'Hides under logs and banks.'},
+{type:'Physiological',title:'Moulting',text:'Sheds exoskeleton to grow.'}
+],
+diagrams:[
+{id:'brood',title:'From egg to independent juvenile',cap:'Eggs and hatchlings stay attached under the female\'s tail; there is no drifting larva. After Hamr (1992). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Crayfish brood care">
+<defs><marker id="gfc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="60" rx="10" class="ocf"/><text x="100" y="85" class="o" text-anchor="middle">Eggs on swimmerets</text>
+<rect x="220" y="50" width="160" height="60" rx="10" class="acf"/><text x="300" y="85" class="a" text-anchor="middle">Attached hatchlings</text>
+<rect x="420" y="50" width="160" height="60" rx="10" class="blf"/><text x="500" y="85" class="b" text-anchor="middle">Independent young</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#gfc)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#gfc)"/>
+</svg>`},
+{id:'growth',title:'Growing in steps',cap:'Size increases only at each moult, then stays the same until the next. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Stepwise growth">
+<path class="ln" d="M60,20 L60,170 L570,170"/><text x="64" y="16" class="s">Body size</text><text x="560" y="192" class="s" text-anchor="end">Time (years)</text>
+<path class="ac" d="M60,160 L140,160 L140,140 L240,140 L240,118 L360,118 L360,98 L500,98 L500,80 L570,80" stroke-width="3" fill="none"/>
+<text x="300" y="70" class="a" text-anchor="middle">Each step is a moult</text>
+</svg>`}
+],
+terms:[
+['Direct development','Development in which young hatch as miniature adults without a free-living larval stage.']
+],
+quiz:[
+{q:'Does the giant crayfish have a free-swimming larva?',o:['Yes','No, young stay attached to the mother','Only in summer','Only in the sea'],a:1,e:'Hamr (1992).'},
+{q:'How do crayfish grow?',o:['Continuously','By moulting','By splitting','They do not grow'],a:1,e:'They shed the exoskeleton.'},
+{q:'Why is fishing for them banned?',o:['They are toxic','Slow growth and late maturity','They are too small','They live in the sea'],a:1,e:'Populations recover slowly.'}
+],
+refs:[
+'Hamr, P. (1992). Embryonic and postembryonic development in the Tasmanian freshwater crayfishes <i>Astacopsis gouldi</i>, <i>Astacopsis franklinii</i> and <i>Parastacoides tasmanicus tasmanicus</i> (Decapoda: Parastacidae). <i>Australian Journal of Marine and Freshwater Research</i> 43: 861–878.'
+]
+});
+
+</script>
+<script>/* s128-brolga.js */
+SPECIES.push({
+id:'brolga',name:'Brolga',sci:'Grus rubicunda',group:'Birds',family:'Gruidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A tall grey crane famous for its dancing, with salt glands that let it drink brackish water.',
+summary:'Brolgas are large grey cranes of wetlands across northern and eastern Australia. Pairs perform spectacular dances of bowing, leaping and calling. Brolgas often feed in brackish and saline wetlands, and Hughes and Blackman (1973) made the first report of salt-gland secretion in any crane, showing that brolgas can excrete excess salt through glands near the eyes.',
+stats:[['Height','~0.7–1.3 m'],['Wingspan','~1.7–2.4 m'],['Diet','Tubers, plants, insects'],['Salt gland Na+','~300 mEq/L']],
+range:[[[122.5,-17],[125,-14.5],[129,-14.5],[131,-12],[136,-12.5],[136,-16],[140,-17.5],[142,-11],[144,-14],[146,-18],[149,-21.5],[148.5,-25],[146,-25],[143,-22],[139,-20.5],[134,-19],[128,-18.5],[124,-19]],[[140.5,-36.5],[143.5,-36],[145,-37.5],[142,-38.3],[140.5,-37.8]]],
+sections:[
+{h:'Getting rid of salt',figs:['salt'],html:`
+<p>Drinking brackish water or eating salty plants loads the body with sodium. Many seabirds excrete it through <span class="key">salt glands</span> above the eyes. Hughes &amp; Blackman (1973) showed that brolgas also have working salt glands, producing a secretion with about 300 mEq/L of sodium, the first record for any crane. This lets brolgas use coastal saltmarsh and inland saline swamps, especially in the dry season.</p>`},
+{h:'Dancing pairs',figs:['dance'],html:`
+<p>Brolga dances include bowing, wing-spreading, leaping into the air and loud trumpeting calls. Pairs dance together and call in a coordinated duet, which helps form and maintain long-lasting pair bonds. Dancing is also seen outside the breeding season and in groups, where it may reduce tension or synchronise behaviour.</p>`},
+{h:'Digging for tubers',html:`
+<p>Brolgas use their long, strong bills to dig in mud for the tubers of sedges such as <i>Eleocharis</i>, and also eat insects, frogs and grain. In northern Australia large flocks gather on remaining wetlands in the dry season and spread out to breed when the wet season floods the plains.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Salt glands',text:'Excrete excess salt.'},
+{type:'Behavioural',title:'Pair dancing',text:'Builds and maintains pair bonds.'},
+{type:'Behavioural',title:'Unison calling',text:'Pairs call together.'},
+{type:'Structural',title:'Digging bill',text:'Extracts sedge tubers from mud.'},
+{type:'Structural',title:'Long legs',text:'Wading in shallow wetlands.'},
+{type:'Behavioural',title:'Seasonal flocking',text:'Gathers on dry-season refuges.'}
+],
+diagrams:[
+{id:'salt',title:'Salt in, salt out',cap:'Salt taken in with water and food is excreted through salt glands near the eyes. After Hughes &amp; Blackman (1973). Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Salt balance">
+<defs><marker id="brg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="60" width="160" height="60" rx="10" class="blf"/><text x="100" y="95" class="b" text-anchor="middle">Brackish water</text>
+<rect x="220" y="60" width="160" height="60" rx="10" class="ocf"/><text x="300" y="95" class="o" text-anchor="middle">Blood sodium rises</text>
+<rect x="420" y="60" width="160" height="60" rx="10" class="acf"/><text x="500" y="88" class="a" text-anchor="middle">Salt glands</text><text x="500" y="108" class="s" text-anchor="middle">~300 mEq/L Na+</text>
+<path class="ac" d="M182,90 L216,90" marker-end="url(#brg)"/><path class="ac" d="M382,90 L416,90" marker-end="url(#brg)"/>
+</svg>`},
+{id:'dance',title:'Elements of the dance',cap:'Typical components of brolga dancing. Schematic.',
+svg:`<svg viewBox="0 0 600 160" role="img" aria-label="Dance elements">
+<rect x="20" y="50" width="130" height="50" rx="10" class="acf"/><text x="85" y="80" class="a" text-anchor="middle">Bowing</text>
+<rect x="165" y="50" width="130" height="50" rx="10" class="acf"/><text x="230" y="80" class="a" text-anchor="middle">Wing spread</text>
+<rect x="310" y="50" width="130" height="50" rx="10" class="acf"/><text x="375" y="80" class="a" text-anchor="middle">Leaping</text>
+<rect x="455" y="50" width="125" height="50" rx="10" class="ocf"/><text x="517" y="80" class="o" text-anchor="middle">Duet calls</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'What did Hughes & Blackman (1973) find in brolgas?',o:['Venom','Working salt glands','Gills','Hibernation'],a:1,e:'First record in a crane.'},
+{q:'What is the main role of pair dancing?',o:['Hunting','Forming and keeping pair bonds','Cooling','Finding water'],a:1,e:'Pairs also call in duet.'},
+{q:'What do brolgas dig for?',o:['Worms only','Sedge tubers','Ant eggs','Shellfish only'],a:1,e:'With their strong bills.'}
+],
+refs:[
+'Hughes, M.R. &amp; Blackman, J.G. (1973). Cation content of salt gland secretion and tears in the brolga, <i>Grus rubicundus</i> (Perry) (Aves: Gruidae). <i>Australian Journal of Zoology</i> 21: 515–518.',
+'Marchant, S. &amp; Higgins, P.J. (eds) (1993). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, vol. 2. Oxford University Press, Melbourne.'
+]
+});
+
+</script>
 <script>/* s13-water-holding-frog.js */
 SPECIES.push({
 id:'water-holding-frog',name:'Water-holding frog',sci:'Ranoidea platycephala (formerly Cyclorana platycephala)',group:'Amphibians',family:'Pelodryadidae',
