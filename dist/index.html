@@ -4362,6 +4362,183 @@ refs:[
 });
 
 </script>
+<script>/* s147-stingless-bee.js */
+SPECIES.push({
+id:'stingless-bee',name:'Sugarbag bee',sci:'Tetragonula carbonaria',group:'Insects',family:'Apidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A tiny native bee with no sting that builds its brood in a perfect spiral staircase.',
+summary:'Sugarbag bees are small, black, stingless bees of eastern Australia. They live in permanent colonies of thousands of workers inside tree hollows, with a single queen. Instead of stinging, they defend the nest by swarming and biting. They build their brood comb as a spiral and store honey and pollen in pots made of cerumen, a mix of wax and plant resin. Heard (1999) reviewed how stingless bees like Tetragonula pollinate crops such as macadamias.',
+stats:[['Worker length','about 4 mm'],['Colony','Thousands of workers, one queen'],['Sting','None that works'],['Nest','Tree hollows']],
+range:[],
+points:[[152.9,-27.5,'SE Queensland'],[151.0,-33.5,'NSW coast']],
+sections:[
+{h:'A spiral nursery',figs:['nest'],html:`
+<p>Inside the nest, workers build horizontal layers of brood cells that grow outward in a spiral, like a winding staircase. Each cell holds one egg and a supply of food, and is sealed once the egg is laid. Around the brood, workers build clusters of large pots of <span class="key">cerumen</span> filled with honey and pollen. The whole nest is wrapped in protective layers of resin and wax.</p>`},
+{h:'Defending without a sting',html:`
+<p>Sugarbag bees are <span class="key">eusocial</span>: workers cooperate to raise the queen's young. Their stingers are too small to use. Instead, guard bees stand at the entrance, and attackers are mobbed and bitten. Sticky resin smeared around the entrance helps trap ants and other intruders.</p>`},
+{h:'Native crop pollinators',figs:['pollinate'],html:`
+<p>Because colonies are permanent and can live in wooden boxes, sugarbag bees can be moved into orchards. Heard (1999) reviewed evidence that stingless bees pollinate crops including macadamia. They forage close to home, so they mostly work flowers within a few hundred metres of the nest. Colonies are sensitive to cold, so they are most active in warm weather.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Spiral brood comb',text:'Brood cells built in a spiral.'},
+{type:'Structural',title:'Cerumen pots',text:'Wax and resin food stores.'},
+{type:'Behavioural',title:'Biting defence',text:'Mobs and bites intruders.'},
+{type:'Behavioural',title:'Resin traps',text:'Sticky resin at the entrance.'},
+{type:'Behavioural',title:'Eusocial colony',text:'Workers raise the queen\'s young.'},
+{type:'Behavioural',title:'Local foraging',text:'Works flowers near the nest.'}
+],
+diagrams:[
+{id:'nest',title:'Inside a sugarbag nest',cap:'Spiral brood comb in the centre, surrounded by cerumen pots of honey and pollen, all wrapped in resin layers. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Stingless bee nest">
+<rect x="150" y="20" width="300" height="180" rx="30" class="ocf"/>
+<path class="ac" d="M300,110 m-8,0 a8,8 0 1,1 16,0 a16,16 0 1,1 -32,0 a24,24 0 1,1 48,0 a32,32 0 1,1 -64,0" fill="none"/>
+<circle cx="200" cy="60" r="16" class="blf"/><circle cx="400" cy="60" r="16" class="blf"/><circle cx="200" cy="160" r="16" class="blf"/><circle cx="400" cy="160" r="16" class="blf"/>
+<text x="300" y="185" class="a" text-anchor="middle">Spiral brood comb</text>
+<text x="465" y="60" class="b">Honey and pollen pots</text>
+<text x="135" y="110" class="o" text-anchor="end">Resin wrap</text>
+</svg>`},
+{id:'pollinate',title:'From box to orchard',cap:'Boxed colonies placed in orchards forage nearby flowers and carry pollen between them. After Heard (1999). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Crop pollination">
+<defs><marker id="stb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="ocf"/><text x="100" y="80" class="o" text-anchor="middle">Hive box</text><text x="100" y="102" class="s" text-anchor="middle">moved to orchard</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="blf"/><text x="300" y="80" class="b" text-anchor="middle">Foragers</text><text x="300" y="102" class="s" text-anchor="middle">visit nearby flowers</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Pollination</text><text x="500" y="102" class="s" text-anchor="middle">e.g. macadamia</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#stb)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#stb)"/>
+</svg>`}
+],
+terms:[
+['Cerumen','A building material made by stingless bees from wax mixed with plant resin.']
+],
+quiz:[
+{q:'How do sugarbag bees defend their nest?',o:['With a painful sting','By biting and using sticky resin','By playing dead','They do not defend it'],a:1,e:'Their stingers do not work.'},
+{q:'What shape is their brood comb?',o:['Hexagonal vertical sheets','A spiral','A single ball','Random clumps'],a:1,e:'Like a spiral staircase.'},
+{q:'Which crop do stingless bees help pollinate?',o:['Wheat','Macadamia','Rice','Potatoes'],a:1,e:'Heard (1999).'}
+],
+refs:[
+'Heard, T.A. (1999). The role of stingless bees in crop pollination. <i>Annual Review of Entomology</i> 44: 183–206.'
+]
+});
+
+</script>
+<script>/* s148-magnetic-termite.js */
+SPECIES.push({
+id:'magnetic-termite',name:'Magnetic termite',sci:'Amitermes meridionalis',group:'Insects',family:'Termitidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'Termites that build tall, flat mounds lined up north to south like giant compass needles.',
+summary:'Near Darwin, fields of thin, tombstone-shaped termite mounds all point the same way, north to south. They are built by magnetic termites, which live on seasonally flooded plains where they cannot retreat deep underground. Grigg (1973) measured how the shape and direction of the mounds affect their temperature. The broad faces catch the gentle morning and late afternoon sun, while only the narrow edge faces the fierce midday sun, keeping the mound from overheating.',
+stats:[['Mound height','often 2–3 m or more'],['Mound shape','Thin wedge, aligned N–S'],['Habitat','Seasonally flooded plains'],['Diet','Grass and plant litter']],
+range:[],
+points:[[131.2,-13.3,'Darwin region, NT']],
+sections:[
+{h:'Built like a compass',figs:['sun'],html:`
+<p>Grigg (1973) found that the broad east and west faces of a mound warm quickly in the morning and again in the afternoon, while at midday the sun shines on the thin top edge. This evens out the mound's temperature through the day. Mounds facing other directions, or round mounds, would heat more at midday. The termites stay comfortable by moving to the warmer or cooler side of the mound as the day goes on.</p>`},
+{h:'Why not dig down?',figs:['flood'],html:`
+<p>Many termites escape heat by moving deep into the soil. Magnetic termites live on plains that flood in the wet season, so the ground below is waterlogged for months. Living above ground in the mound solves this, but the mound must then manage its own temperature. Its shape and direction are a building answer to that problem, a classic example of termites acting as <span class="key">ecosystem engineers</span> that change their environment.</p>`},
+{h:'Food stores',html:`
+<p>Magnetic termites eat grass and plant litter. They collect it in the dry season and store it inside the mound, so the colony has food during the wet season when foraging across flooded ground is difficult.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'North–south mounds',text:'Avoid midday overheating.'},
+{type:'Structural',title:'Thin wedge shape',text:'Broad faces warm morning and afternoon.'},
+{type:'Behavioural',title:'Moving within mound',text:'Workers shift to comfortable zones.'},
+{type:'Behavioural',title:'Living above ground',text:'Avoids waterlogged soil.'},
+{type:'Behavioural',title:'Food storage',text:'Stores grass for the wet season.'},
+{type:'Behavioural',title:'Colony building',text:'Workers build and repair mounds.'}
+],
+diagrams:[
+{id:'sun',title:'Sun on a magnetic mound',cap:'Morning and afternoon sun hit the broad faces; midday sun hits only the narrow edge. After Grigg (1973). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Sun angles on a magnetic termite mound">
+<path class="ocf" d="M280,200 L290,60 L310,40 L320,200 Z"/>
+<text x="300" y="215" class="o" text-anchor="middle">Mound (edge-on, N–S)</text>
+<circle cx="80" cy="120" r="18" class="acf"/><text x="80" y="160" class="a" text-anchor="middle">Morning</text>
+<circle cx="300" cy="18" r="14" class="acf"/><text x="340" y="22" class="a">Midday: thin edge only</text>
+<circle cx="520" cy="120" r="18" class="acf"/><text x="520" y="160" class="a" text-anchor="middle">Afternoon</text>
+<path class="ac" d="M100,122 L270,130"/><path class="ac" d="M500,122 L330,130"/>
+<text x="185" y="110" class="s" text-anchor="middle">broad face</text><text x="415" y="110" class="s" text-anchor="middle">broad face</text>
+</svg>`},
+{id:'flood',title:'Why build up, not down',cap:'In the wet season the soil floods, so the colony lives above ground in the mound. Conceptual.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Flooded plains and mound living">
+<rect x="30" y="30" width="250" height="120" rx="14" class="blf"/>
+<text x="155" y="65" class="b" text-anchor="middle">Wet season</text>
+<text x="155" y="100" class="s" text-anchor="middle">soil waterlogged</text>
+<rect x="320" y="30" width="250" height="120" rx="14" class="ocf"/>
+<text x="445" y="65" class="o" text-anchor="middle">Mound living</text>
+<text x="445" y="100" class="s" text-anchor="middle">colony stays above water</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'Which way do magnetic termite mounds point?',o:['East–west','North–south','Randomly','Towards water'],a:1,e:'Like compass needles.'},
+{q:'Why does the alignment help?',o:['It catches more midday sun','Only the thin edge faces the midday sun','It blocks wind','It attracts mates'],a:1,e:'Grigg (1973).'},
+{q:'Why can\'t these termites simply live deep underground?',o:['The soil is too hard','The plains flood in the wet season','It is too cold','Predators dig there'],a:1,e:'Waterlogged soil.'}
+],
+refs:[
+'Grigg, G.C. (1973). Some consequences of the shape and orientation of "magnetic" termite mounds. <i>Australian Journal of Zoology</i> 21: 231–237.'
+]
+});
+
+</script>
+<script>/* s149-noisy-miner.js */
+SPECIES.push({
+id:'noisy-miner',name:'Noisy miner',sci:'Manorina melanocephala',group:'Birds',family:'Meliphagidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A native honeyeater whose gangs drive almost every other small bird out of their patch.',
+summary:'The noisy miner is a loud, grey honeyeater of eastern Australia that lives in large, cooperative colonies. Colony members gang up to chase away other small birds, even those far bigger than themselves. Maron et al. (2013) combined results from many studies and found that where noisy miners are abundant, the number and variety of small woodland birds fall sharply. Because of this, aggressive exclusion of birds by noisy miners is listed as a key threatening process under national law.',
+stats:[['Length','about 26 cm'],['Social life','Large colonies'],['Habitat','Open woodland and edges'],['Diet','Nectar, insects, sap-sucker lerps']],
+range:[],
+points:[[152.0,-27.0,'SE Queensland'],[149.0,-33.0,'Central NSW'],[145.0,-37.5,'Victoria'],[147.3,-42.0,'Tasmania']],
+sections:[
+{h:'A gang that rules the trees',figs:['mob'],html:`
+<p>Noisy miners live in colonies that defend a shared territory. When another bird arrives, an alarm call brings many miners together to chase, peck and harass the intruder until it leaves. This group attack is called <span class="key">mobbing</span>. Maron et al. (2013) found that small insect-eating birds are especially affected, so whole patches of woodland can end up with few bird species apart from miners.</p>`},
+{h:'Edges and open woodland',figs:['edge'],html:`
+<p>Noisy miners thrive where woodland has been thinned or broken into small patches with long edges and little understorey. These conditions suit their open-country foraging and make it easy to see and attack intruders. Dense shrubs give small birds places to hide, so restoring understorey and larger patches can reduce miner dominance.</p>`},
+{h:'Helpers at the nest',html:`
+<p>Noisy miners use <span class="key">cooperative breeding</span>. Many adult males help feed nestlings that are not their own, so a single nest may be fed by many helpers. This large, cooperative workforce helps colonies grow quickly and hold territories against other birds.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Colony mobbing',text:'Groups drive out other birds.'},
+{type:'Behavioural',title:'Alarm calls',text:'Rally colony members fast.'},
+{type:'Behavioural',title:'Cooperative breeding',text:'Helpers feed nestlings.'},
+{type:'Behavioural',title:'Edge specialist',text:'Thrives in open, fragmented woodland.'},
+{type:'Behavioural',title:'Broad diet',text:'Nectar, insects and lerps.'},
+{type:'Behavioural',title:'Shared territory',text:'Colonies hold large areas.'}
+],
+diagrams:[
+{id:'mob',title:'How a mob forms',cap:'An intruder triggers alarm calls, colony members gather and attack until it leaves. Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Mobbing sequence">
+<defs><marker id="nmn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">Intruder</text><text x="100" y="102" class="s" text-anchor="middle">small bird arrives</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="ocf"/><text x="300" y="80" class="o" text-anchor="middle">Alarm calls</text><text x="300" y="102" class="s" text-anchor="middle">miners gather</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Mobbing</text><text x="500" y="102" class="s" text-anchor="middle">intruder leaves</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#nmn)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#nmn)"/>
+</svg>`},
+{id:'edge',title:'Where miners win',cap:'Small, open patches with long edges favour miners; large patches with dense understorey favour other small birds. After Maron et al. (2013). Conceptual.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Habitat and miner dominance">
+<rect x="30" y="30" width="250" height="120" rx="14" class="ocf"/>
+<text x="155" y="65" class="o" text-anchor="middle">Open, fragmented</text>
+<text x="155" y="100" class="s" text-anchor="middle">many miners, few small birds</text>
+<rect x="320" y="30" width="250" height="120" rx="14" class="acf"/>
+<text x="445" y="65" class="a" text-anchor="middle">Dense understorey</text>
+<text x="445" y="100" class="s" text-anchor="middle">fewer miners, more birds</text>
+</svg>`}
+],
+terms:[
+['Mobbing','When a group of animals jointly harasses a predator or competitor to drive it away.']
+],
+quiz:[
+{q:'What did Maron et al. (2013) find where noisy miners are common?',o:['More small birds','Far fewer small bird species','No change','More insects only'],a:1,e:'A meta-analysis of many studies.'},
+{q:'Which habitat favours noisy miners?',o:['Dense rainforest','Open, fragmented woodland edges','Open ocean','Alpine snowfields'],a:1,e:'Little understorey helps them.'},
+{q:'Who feeds noisy miner nestlings?',o:['Only the mother','Many helpers, mostly males','No one','Other species'],a:1,e:'Cooperative breeding.'}
+],
+refs:[
+'Maron, M., Grey, M.J., Catterall, C.P., Major, R.E., Oliver, D.L., Clarke, M.F., Loyn, R.H., Mac Nally, R., Davidson, I. &amp; Thomson, J.R. (2013). Avifaunal disarray due to a single despotic species. <i>Diversity and Distributions</i> 19: 1468–1479.'
+]
+});
+
+</script>
 <script>/* s15-funnel-web.js */
 SPECIES.push({
 id:'funnel-web',name:'Sydney funnel-web spider',sci:'Atrax robustus',group:'Spiders',family:'Atracidae',
@@ -4447,6 +4624,180 @@ refs:[
 'Chassagnon, I.R. et al. (2017). Potent neuroprotection after stroke afforded by a double-knot spider-venom peptide that inhibits acid-sensing ion channel 1a. <i>PNAS</i> 114: 3750–3755.',
 'Foelix, R.F. (2011). <i>Biology of Spiders</i>, 3rd edn. Oxford University Press.',
 'Photos and records: <a href="https://bie.ala.org.au/search?q=Atrax%20robustus">Atlas of Living Australia</a>.'
+]
+});
+
+</script>
+<script>/* s150-western-swamp-tortoise.js */
+SPECIES.push({
+id:'western-swamp-tortoise',name:'Western swamp tortoise',sci:'Pseudemydura umbrina',group:'Reptiles',family:'Chelidae',
+iucn:'Critically Endangered',epbc:'Critically Endangered',
+tagline:'Australia\'s rarest tortoise, which lives in winter swamps and sleeps underground all summer.',
+summary:'The western swamp tortoise is a small freshwater tortoise found only in a few seasonal swamps near Perth. It was once thought extinct, then rediscovered in 1953. Its swamps fill with winter rain and dry out in summer. Burbidge (1981) showed that tortoises feed and grow only while the swamps hold water, then spend the hot, dry months buried in soil or leaf litter. With so short a growing season, they grow slowly and breed late, making the species very vulnerable.',
+stats:[['Shell length','up to ~15 cm'],['Active season','Winter–spring'],['Summer','Aestivates underground'],['Range','A few swamps near Perth']],
+range:[],
+points:[[116.0,-31.7,'Swan Coastal Plain, near Perth']],
+sections:[
+{h:'Life by the water calendar',figs:['year'],html:`
+<p>Burbidge (1981) followed tortoises through the seasons. When winter rains fill the clay swamps, tortoises emerge, feed on small aquatic animals like insect larvae and tadpoles, and grow. As the swamps dry in late spring, they leave the water and shelter in holes, under leaf litter or in soil, entering <span class="key">aestivation</span> until the next rains. They may spend more than half of each year inactive.</p>`},
+{h:'Slow growth, slow breeding',figs:['slow'],html:`
+<p>Because feeding is limited to a few months, tortoises grow slowly and take many years to reach breeding size. Females lay only a few large eggs once a year in early summer. Long-lived adults are therefore very important to the population, and losing even a few can have a big effect.</p>`},
+{h:'Back from the brink',html:`
+<p>By the late 1980s fewer than about 50 tortoises remained in the wild. Captive breeding, fox control and fencing of the remaining swamps have helped numbers recover, and young tortoises have been released into protected sites. Drying winters with less rainfall now shorten the wet season, which is a growing concern for a species that depends on full swamps.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Summer aestivation',text:'Dormant while swamps are dry.'},
+{type:'Behavioural',title:'Seasonal feeding',text:'Feeds only when swamps fill.'},
+{type:'Behavioural',title:'Shelter seeking',text:'Burrows into soil and litter.'},
+{type:'Physiological',title:'Slow growth',text:'Grows only in the wet season.'},
+{type:'Physiological',title:'Long life',text:'Adults live for decades.'},
+{type:'Behavioural',title:'Few large eggs',text:'A small yearly clutch.'}
+],
+diagrams:[
+{id:'year',title:'A tortoise year',cap:'Active while winter swamps hold water; aestivating while they are dry. After Burbidge (1981). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Seasonal cycle">
+<rect x="30" y="60" width="250" height="60" rx="12" class="acf"/>
+<text x="155" y="88" class="a" text-anchor="middle">Winter–spring: active</text>
+<text x="155" y="108" class="s" text-anchor="middle">swamps full, feeding</text>
+<rect x="320" y="60" width="250" height="60" rx="12" class="ocf"/>
+<text x="445" y="88" class="o" text-anchor="middle">Summer–autumn: aestivation</text>
+<text x="445" y="108" class="s" text-anchor="middle">swamps dry, buried</text>
+<text x="300" y="40" class="s" text-anchor="middle">Driven by winter rain</text>
+</svg>`},
+{id:'slow',title:'Why recovery is slow',cap:'A short feeding season leads to slow growth, late maturity and few eggs. Conceptual.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Slow life history">
+<defs><marker id="wst" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">Short season</text><text x="100" y="102" class="s" text-anchor="middle">months of feeding</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="ocf"/><text x="300" y="80" class="o" text-anchor="middle">Slow growth</text><text x="300" y="102" class="s" text-anchor="middle">late maturity</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Few young</text><text x="500" y="102" class="s" text-anchor="middle">slow recovery</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#wst)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#wst)"/>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'When are western swamp tortoises active?',o:['Summer','Winter–spring, when swamps hold water','Only at night all year','Never'],a:1,e:'Burbidge (1981).'},
+{q:'What do they do when the swamps dry?',o:['Migrate to the sea','Aestivate underground or in litter','Climb trees','Lay eggs in water'],a:1,e:'They wait for the next rains.'},
+{q:'Why do populations recover slowly?',o:['They lay hundreds of eggs','Slow growth and few eggs','They live only one year','They have no predators'],a:1,e:'A short growing season.'}
+],
+refs:[
+'Burbidge, A.A. (1981). The ecology of the western swamp tortoise <i>Pseudemydura umbrina</i> (Testudines: Chelidae). <i>Australian Wildlife Research</i> 8: 203–223.'
+]
+});
+
+</script>
+<script>/* s151-burrowing-bettong.js */
+SPECIES.push({
+id:'burrowing-bettong',name:'Burrowing bettong (boodie)',sci:'Bettongia lesueur',group:'Marsupials',family:'Potoroidae',
+iucn:'Near Threatened',epbc:'Vulnerable',
+tagline:'The only member of the kangaroo family that lives in burrows, digging warrens like a rabbit.',
+summary:'The burrowing bettong, or boodie, is a small, stocky relative of kangaroos. It is the only one that regularly digs and lives in burrows, often in large shared warrens. Once found across much of arid and semi-arid Australia, it disappeared from the mainland after foxes and cats spread, surviving only on islands off Western Australia. Short and Turner (2000) reintroduced boodies to a fenced, fox-free peninsula at Shark Bay, showing how predator control can bring mammals back.',
+stats:[['Mass','about 1–1.5 kg'],['Shelter','Burrows and warrens'],['Diet','Roots, bulbs, fungi, seeds'],['Activity','Nocturnal']],
+range:[],
+points:[[115.4,-20.8,'Barrow Island'],[113.6,-26.0,'Shark Bay']],
+sections:[
+{h:'A kangaroo that digs',figs:['warren'],html:`
+<p>Boodies dig with their strong forepaws and live in burrows by day. Groups may share complex warrens with many entrances. Burrows shelter them from heat and from birds of prey. While foraging at night they dig for roots, bulbs, seeds and underground fungi, turning over large amounts of soil. This makes them <span class="key">ecosystem engineers</span>: their diggings help water and seeds enter the soil.</p>`},
+{h:'Lost from the mainland',figs:['reintro'],html:`
+<p>Boodies were common in the 1800s, but by the mid-1900s they had vanished from the mainland. Foxes and cats were major causes, along with rabbits competing for food and changes to fire. They survived on Barrow, Bernier and Dorre islands, which never had foxes. Short and Turner (2000) moved island boodies to Heirisson Prong at Shark Bay, behind a predator-proof fence, and the population grew, although animals that crossed outside the fence were vulnerable to cats.</p>`},
+{h:'Safe havens',html:`
+<p>Since then, boodies have been released into several fenced reserves and predator-free islands. These havens let a species that cannot cope with introduced predators keep its role in the ecosystem while longer-term control of foxes and cats is developed.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Burrow living',text:'Shelters in warrens by day.'},
+{type:'Structural',title:'Strong forepaws',text:'Digs burrows and food.'},
+{type:'Behavioural',title:'Nocturnal foraging',text:'Feeds at night.'},
+{type:'Behavioural',title:'Varied diet',text:'Roots, bulbs, fungi and seeds.'},
+{type:'Behavioural',title:'Shared warrens',text:'Groups live together.'},
+{type:'Physiological',title:'Water economy',text:'Gets water mainly from food.'}
+],
+diagrams:[
+{id:'warren',title:'A boodie warren',cap:'Several entrances lead to connected tunnels where groups rest by day. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Boodie warren">
+<path class="ln" d="M20,50 L580,50"/><text x="30" y="40" class="s">Ground surface</text>
+<path class="ac" d="M120,50 Q150,110 240,120 L360,120 Q450,115 480,50" fill="none" stroke-width="10" stroke-opacity="0.35"/>
+<path class="ac" d="M300,50 L300,118" fill="none" stroke-width="10" stroke-opacity="0.35"/>
+<ellipse cx="240" cy="140" rx="45" ry="18" class="ocf"/><text x="240" y="145" class="o" text-anchor="middle">Rest</text>
+<ellipse cx="380" cy="140" rx="45" ry="18" class="ocf"/><text x="380" y="145" class="o" text-anchor="middle">Rest</text>
+<text x="300" y="185" class="a" text-anchor="middle">Connected tunnels, several entrances</text>
+</svg>`},
+{id:'reintro',title:'From island to mainland',cap:'Island boodies were moved behind a predator-proof fence on the mainland. After Short &amp; Turner (2000). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Reintroduction">
+<defs><marker id="bbt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">Island source</text><text x="100" y="102" class="s" text-anchor="middle">fox-free</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="ocf"/><text x="300" y="80" class="o" text-anchor="middle">Fenced site</text><text x="300" y="102" class="s" text-anchor="middle">foxes removed</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Population grows</text><text x="500" y="102" class="s" text-anchor="middle">inside the fence</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#bbt)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#bbt)"/>
+</svg>`}
+],
+terms:[
+['Reintroduction','Returning a species to part of its former range where it had disappeared.']
+],
+quiz:[
+{q:'What makes the boodie unusual among kangaroos and their relatives?',o:['It climbs trees','It lives in burrows','It swims','It lays eggs'],a:1,e:'The only regular burrower.'},
+{q:'Where did boodies survive after vanishing from the mainland?',o:['Tasmania','Islands off Western Australia','New Guinea','Kangaroo Island'],a:1,e:'Barrow, Bernier and Dorre islands.'},
+{q:'What made the Shark Bay reintroduction work?',o:['Extra rain','A predator-proof fence','Feeding stations only','Moving them at night'],a:1,e:'Short &amp; Turner (2000).'}
+],
+refs:[
+'Short, J. &amp; Turner, B. (2000). Reintroduction of the burrowing bettong <i>Bettongia lesueur</i> (Marsupialia: Potoroidae) to mainland Australia. <i>Biological Conservation</i> 96: 185–196.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s152-grey-nurse-shark.js */
+SPECIES.push({
+id:'grey-nurse-shark',name:'Grey nurse shark',sci:'Carcharias taurus',group:'Sharks',family:'Odontaspididae',
+iucn:'Critically Endangered',epbc:'Critically Endangered (east coast)',
+tagline:'A toothy but gentle shark whose biggest unborn pup eats its brothers and sisters.',
+summary:'The grey nurse shark looks fierce, with rows of ragged, pointed teeth, but it is placid towards divers. It lives around rocky reefs and gutters along the east and west coasts of Australia. It is famous for its unusual pregnancy. Gilmore et al. (1983) found that in each of the mother\'s two uteri, the first embryo to develop eats its smaller siblings and then feeds on a stream of unfertilised eggs. Only two large pups are born, one from each side. The east coast population is Critically Endangered.',
+stats:[['Length','up to ~3.2 m'],['Pups','2 per litter'],['Pup size','about 1 m at birth'],['Habitat','Rocky reefs and gutters']],
+range:[],
+points:[[153.4,-27.5,'SE Queensland'],[152.5,-31.5,'NSW coast'],[115.0,-32.0,'SW Western Australia']],
+sections:[
+{h:'Cannibals in the womb',figs:['womb'],html:`
+<p>Gilmore et al. (1983) described the development of embryos in this species. Many eggs are fertilised, but in each uterus the largest embryo attacks and eats the others, a behaviour called <span class="key">embryophagy</span>. It then keeps growing by eating unfertilised eggs the mother continues to produce, which is <span class="key">oophagy</span>. By birth, each surviving pup is about a metre long, large enough to escape many predators.</p>`},
+{h:'Hovering with a gulp of air',html:`
+<p>Sharks have no swim bladder. Grey nurse sharks are known to gulp air at the surface and hold it in the stomach, helping them hover almost motionless near the bottom. This lets them rest in gutters and caves during the day while spending little energy, then hunt fish, squid and rays at night.</p>`},
+{h:'Why so vulnerable',figs:['pups'],html:`
+<p>With only two pups every two years or so, populations recover very slowly. On the east coast, past spearfishing, line fishing and shark nets reduced numbers sharply. Key aggregation sites are now protected, but hooks and fishing line still injure sharks. Their slow reproduction means even small extra losses matter.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Embryophagy',text:'The largest embryo eats siblings.'},
+{type:'Physiological',title:'Oophagy',text:'Embryos feed on unfertilised eggs.'},
+{type:'Structural',title:'Large pups',text:'About 1 m at birth.'},
+{type:'Behavioural',title:'Air gulping',text:'Holds air for buoyancy.'},
+{type:'Structural',title:'Ragged teeth',text:'Grip slippery fish and squid.'},
+{type:'Behavioural',title:'Night hunting',text:'Rests by day in gutters.'}
+],
+diagrams:[
+{id:'womb',title:'Inside one uterus',cap:'Many embryos start; the largest eats the rest and then feeds on unfertilised eggs. After Gilmore et al. (1983). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Embryophagy and oophagy">
+<defs><marker id="gns" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">Many embryos</text><text x="100" y="102" class="s" text-anchor="middle">early pregnancy</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="ocf"/><text x="300" y="80" class="o" text-anchor="middle">Embryophagy</text><text x="300" y="102" class="s" text-anchor="middle">largest eats siblings</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Oophagy</text><text x="500" y="102" class="s" text-anchor="middle">eats unfertilised eggs</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#gns)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#gns)"/>
+</svg>`},
+{id:'pups',title:'Two pups, slow recovery',cap:'One pup from each uterus, about every two years. Conceptual.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Litter size">
+<rect x="60" y="40" width="200" height="90" rx="14" class="acf"/><text x="160" y="80" class="a" text-anchor="middle">Left uterus</text><text x="160" y="105" class="s" text-anchor="middle">1 pup</text>
+<rect x="340" y="40" width="200" height="90" rx="14" class="acf"/><text x="440" y="80" class="a" text-anchor="middle">Right uterus</text><text x="440" y="105" class="s" text-anchor="middle">1 pup</text>
+<text x="300" y="160" class="o" text-anchor="middle">2 pups per litter</text>
+</svg>`}
+],
+terms:[
+['Embryophagy','When an embryo eats other embryos in the uterus.']
+],
+quiz:[
+{q:'How many pups does a grey nurse shark usually give birth to?',o:['About 50','Two','One hundred','Ten'],a:1,e:'One from each uterus.'},
+{q:'What does the largest embryo eat?',o:['Plankton','Its siblings and unfertilised eggs','Nothing','Its mother\'s tissue'],a:1,e:'Gilmore et al. (1983).'},
+{q:'Why do grey nurse sharks gulp air?',o:['To breathe','To help them hover near the bottom','To make sounds','To scare divers'],a:1,e:'Air in the stomach aids buoyancy.'}
+],
+refs:[
+'Gilmore, R.G., Dodrill, J.W. &amp; Linley, P.A. (1983). Reproduction and embryonic development of the sand tiger shark, <i>Odontaspis taurus</i> (Rafinesque). <i>Fishery Bulletin</i> 81: 201–225.'
 ]
 });
 
