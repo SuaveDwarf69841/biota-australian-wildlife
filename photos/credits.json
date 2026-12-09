@@ -859,5 +859,48 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "override": "Physalia utriculus"
+ },
+ "pygmy-blue-tongue": {
+  "file": "Tiliqua_adelaidensis_(Peters,_1863)_3069938647.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tiliqua_adelaidensis_(Peters,_1863)_3069938647.jpg",
+  "artist": "Atlas of Living Australia",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "greater-glider": {
+  "file": "GG_-_Sam_Horton4.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:GG_-_Sam_Horton4.jpg",
+  "artist": "Samrhorton",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "southern-brown-bandicoot": {
+  "file": "Southern_Brown_Bandicoot_(Isoodon_obesulus)_2,_Vic,_jjron,_09.01.2013.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Southern_Brown_Bandicoot_(Isoodon_obesulus)_2,_Vic,_jjron,_09.01.2013.jpg",
+  "artist": "John O'Neill (jjron) You can contact me about this image, its re-use, or to make a gratuity (donation) by leaving a mess",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "override": "Southern brown bandicoot"
+ },
+ "corroboree-frog": {
+  "file": "CorroboreeFrog.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CorroboreeFrog.jpg",
+  "artist": "No machine-readable author provided. Andrew c assumed (based on copyright claims).",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "giant-freshwater-crayfish": {
+  "file": "Astacopsis_gouldi.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Astacopsis_gouldi.jpg",
+  "artist": "Kiri Bee",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "brolga": {
+  "file": "Brolga-1-Healesville,-Vic,-3.1.2008_edit.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brolga-1-Healesville,-Vic,-3.1.2008_edit.jpg",
+  "artist": "jjron, edited by Fir0002",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
  }
 }
