@@ -944,5 +944,47 @@
   "artist": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 70-200mm f/2.8 L",
   "license": "GFDL 1.2",
   "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "robber-crab": {
+  "file": "Coconut_Crab_Birgus_latro.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Coconut_Crab_Birgus_latro.jpg",
+  "artist": "Drew Avery",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "portia-spider": {
+  "file": "Portia.fimbriata.female.-.tanikawa.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Portia.fimbriata.female.-.tanikawa.jpg",
+  "artist": "Akio Tanikawa",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "bearded-dragon": {
+  "file": "Bartagame_(fcm).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bartagame_(fcm).jpg",
+  "artist": "Photograph: Frank C. Müller, Baden-Baden",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "hammer-orchid": {
+  "file": "Orchid_hammer_(Western_Australia).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Orchid_hammer_(Western_Australia).jpg",
+  "artist": "Mark Cyster",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "fitzroy-river-turtle": {
+  "file": "Fitzroy_River_turtle,_Rheodytes_leukops.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Fitzroy_River_turtle,_Rheodytes_leukops.png",
+  "artist": "CraigL",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "long-nosed-potoroo": {
+  "file": "Long-nosed_potoroo.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Long-nosed_potoroo.jpg",
+  "artist": "Gunjan Pandey",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
