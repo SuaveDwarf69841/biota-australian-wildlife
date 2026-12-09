@@ -768,5 +768,47 @@
   "artist": "Peripitus",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "leadbeaters-possum": {
+  "file": "Leadbeater's_Possum_02_Pengo.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Leadbeater%27s_Possum_02_Pengo.jpg",
+  "artist": "Pengo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "fat-tailed-dunnart": {
+  "file": "Fat-tailed_Dunnart_imported_from_iNaturalist_photo_108307960_on_20_October_2024.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fat-tailed_Dunnart_imported_from_iNaturalist_photo_108307960_on_20_October_2024.jpg",
+  "artist": "(c) Connor Margetts, some rights reserved (CC BY)",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "honey-possum": {
+  "file": "Tarsipes_rostratus_325231884.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tarsipes_rostratus_325231884.jpg",
+  "artist": "Simon Colenutt",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "death-adder": {
+  "file": "Northern_Death_Adder_-_National_Aquarium,_Baltimore_-_April_5,_2011.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Northern_Death_Adder_-_National_Aquarium,_Baltimore_-_April_5,_2011.jpg",
+  "artist": "Captmondo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "spiny-leaf-insect": {
+  "file": "Australian_Walking_Stick.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Australian_Walking_Stick.jpg",
+  "artist": "Rosa Pineda",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "barramundi": {
+  "file": "Lates_calcarifer,_2014-09-19a.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lates_calcarifer,_2014-09-19a.jpg",
+  "artist": "Mitch Ames",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
