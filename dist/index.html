@@ -2359,6 +2359,172 @@ refs:[
 });
 
 </script>
+<script>/* s117-swamp-wallaby.js */
+SPECIES.push({
+id:'swamp-wallaby',name:'Swamp wallaby',sci:'Wallabia bicolor',group:'Marsupials',family:'Macropodidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'The wallaby that mates before giving birth, so females can be pregnant for their whole adult life.',
+summary:'Swamp wallabies live in dense forest, woodland and heath along eastern Australia. They are dark, stocky browsers that eat shrubs and ferns, including plants toxic to other mammals. Their reproduction is unique among mammals: Menzies, Hildebrandt and Renfree (2020) used ultrasound to show that females ovulate and mate one to two days before giving birth, starting a new embryo while still pregnant.',
+stats:[['Mass','~10–20 kg'],['Gestation','~30 days'],['Pouch life','~9 months'],['Diet','Shrubs, ferns, browse']],
+range:[[[142.5,-11],[144,-14],[145.5,-17],[148.5,-20.5],[151.5,-24],[153.5,-28],[153,-32.5],[150.5,-36],[148,-37.8],[144,-38.6],[141.5,-38],[142,-36.5],[145,-35],[148,-32],[149,-27],[147,-23],[144.5,-19],[142.5,-15]]],
+sections:[
+{h:'Pregnant before giving birth',figs:['overlap'],html:`
+<p>Most kangaroos and wallabies mate just after giving birth (a <span class="key">post-partum oestrus</span>). Menzies et al. (2020) scanned female swamp wallabies with high-resolution ultrasound and found that they ovulate and mate one to two days <i>before</i> birth. For a short time a female carries two embryos at once in her two separate uteri: a full-term young about to be born and a new early embryo.</p>`},
+{h:'Embryos on hold',figs:['cycle'],html:`
+<p>The new embryo stops developing and enters <span class="key">embryonic diapause</span> while the newborn suckles in the pouch. When that young leaves the pouch about nine months later, the paused embryo resumes development and is born about 30 days later. Females can therefore be continuously pregnant and lactating throughout their reproductive life, allowing the fastest possible replacement of young.</p>`},
+{h:'A browser of tough plants',html:`
+<p>Unlike grazing kangaroos, swamp wallabies browse shrubs, ferns and fungi in thick cover and can eat plants that are toxic to livestock, such as bracken. They move with the head held low and the tail held straight out behind, and are mostly active at dusk and night.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Pre-partum oestrus',text:'Mates 1–2 days before giving birth.'},
+{type:'Physiological',title:'Embryonic diapause',text:'Paused embryo waits for the pouch to empty.'},
+{type:'Structural',title:'Two uteri',text:'Allows two embryos at once.'},
+{type:'Physiological',title:'Continuous breeding',text:'Pregnant and lactating through adult life.'},
+{type:'Physiological',title:'Tolerant digestion',text:'Eats plants toxic to other herbivores.'},
+{type:'Behavioural',title:'Dense-cover browsing',text:'Feeds in thick vegetation at dusk.'}
+],
+diagrams:[
+{id:'overlap',title:'Two pregnancies overlap',cap:'Ovulation and mating occur 1–2 days before birth, so a new embryo begins before the previous young is born. After Menzies et al. (2020). Schematic.',
+svg:`<svg viewBox="0 0 600 190" role="img" aria-label="Overlapping pregnancies">
+<path class="ln" d="M30,150 L570,150"/><text x="560" y="172" class="s" text-anchor="end">Time</text>
+<rect x="40" y="60" width="330" height="34" class="ocf"/><text x="205" y="82" class="o" text-anchor="middle">Pregnancy 1 (~30 days)</text>
+<rect x="340" y="104" width="220" height="34" class="acf"/><text x="450" y="126" class="a" text-anchor="middle">New embryo</text>
+<path class="ln" d="M370,40 L370,150"/><text x="370" y="32" class="s" text-anchor="middle">Birth</text>
+<path class="ln" d="M340,140 L340,160"/><text x="300" y="174" class="b" text-anchor="middle">Mating</text>
+</svg>`},
+{id:'cycle',title:'A continuous breeding cycle',cap:'The new embryo pauses while the young is in the pouch, then resumes when the pouch is vacated. After Menzies et al. (2020). Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Breeding cycle">
+<defs><marker id="swb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="60" rx="10" class="ocf"/><text x="100" y="78" class="o" text-anchor="middle">Mate before birth</text><text x="100" y="98" class="s" text-anchor="middle">new embryo</text>
+<rect x="220" y="50" width="160" height="60" rx="10" class="blf"/><text x="300" y="78" class="b" text-anchor="middle">Diapause</text><text x="300" y="98" class="s" text-anchor="middle">~9 months</text>
+<rect x="420" y="50" width="160" height="60" rx="10" class="acf"/><text x="500" y="78" class="a" text-anchor="middle">Pouch empties</text><text x="500" y="98" class="s" text-anchor="middle">embryo resumes</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#swb)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#swb)"/>
+<path class="ac" d="M500,114 Q300,170 100,114" marker-end="url(#swb)"/>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'When do swamp wallabies mate?',o:['Just after birth','1–2 days before birth','Once a year in spring','Only after weaning'],a:1,e:'Menzies et al. (2020).'},
+{q:'What happens to the new embryo while a young is in the pouch?',o:['It is reabsorbed','It pauses in diapause','It grows to full term','It is born immediately'],a:1,e:'Development resumes later.'},
+{q:'How do swamp wallabies differ in diet from grazing kangaroos?',o:['They eat grass only','They browse shrubs and ferns','They eat insects','They eat seeds'],a:1,e:'They are browsers.'}
+],
+refs:[
+'Menzies, B.R., Hildebrandt, T.B. &amp; Renfree, M.B. (2020). Unique reproductive strategy in the swamp wallaby. <i>Proceedings of the National Academy of Sciences of the USA</i> 117: 5938–5942.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s118-lord-howe-woodhen.js */
+SPECIES.push({
+id:'lord-howe-woodhen',name:'Lord Howe woodhen',sci:'Hypotaenidia sylvestris',group:'Birds',family:'Rallidae',
+iucn:'Endangered',epbc:'Vulnerable',
+tagline:'A flightless island rail brought back from about ten breeding pairs.',
+summary:'The Lord Howe woodhen is a flightless rail found only on Lord Howe Island, about 600 km east of the New South Wales coast. Like many island birds, it evolved without mammal predators and became bold, ground-living and flightless. By the late 1970s only about ten breeding pairs survived on a remote mountaintop. Miller and Mullette (1985) describe how removing feral pigs and a captive-breeding program restored the population.',
+stats:[['Length','~32–42 cm'],['Flight','Flightless'],['Low point','~10 breeding pairs'],['Diet','Worms, insects, grubs in litter']],
+range:[],
+points:[[153.6,-31.55,'Lord Howe Is. (600 km E)']],
+sections:[
+{h:'Life without predators',figs:['island'],html:`
+<p>Lord Howe Island had no native land mammals. Woodhens therefore faced little threat on the ground, and their wings became short and weak while legs and bill suited probing leaf litter. This <span class="key">island release from predators</span> also made them tame and curious. When people arrived with pigs, cats, dogs and rats, a flightless, fearless bird with ground nests was highly vulnerable.</p>`},
+{h:'Brought back from the brink',figs:['recovery'],html:`
+<p>Miller &amp; Mullette (1985) report that by 1980 there were at most ten breeding pairs, and that adult deaths outnumbered young surviving to adulthood. Feral pigs, which dug up nests and competed for food, were removed from 1979 to 1981. In 1980 the three healthy pairs were taken into <span class="key">captive breeding</span>, producing 66 chicks, and dozens of captive-bred birds were released. Woodhens then spread back into areas where pigs had been removed.</p>`},
+{h:'Feeding in the litter',html:`
+<p>Woodhens search the forest floor by turning over leaves and probing soil with a long, slightly curved bill for earthworms, grubs and crustaceans. Pairs defend territories year round and both parents care for the chicks. Rodent eradication on the island in 2019 removed another threat to eggs and chicks.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Reduced wings',text:'Flightless on a predator-free island.'},
+{type:'Structural',title:'Probing bill',text:'Finds worms and grubs in litter.'},
+{type:'Structural',title:'Strong legs',text:'Walks and runs on the forest floor.'},
+{type:'Behavioural',title:'Litter foraging',text:'Turns leaves to find prey.'},
+{type:'Behavioural',title:'Year-round territories',text:'Pairs defend feeding areas.'},
+{type:'Behavioural',title:'Biparental care',text:'Both parents raise chicks.'}
+],
+diagrams:[
+{id:'island',title:'Island traits and new threats',cap:'Traits suited to a predator-free island became liabilities when introduced mammals arrived. Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Island traits and threats">
+<defs><marker id="lhw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="220" height="70" rx="10" class="acf"/><text x="130" y="80" class="a" text-anchor="middle">No mammal predators</text><text x="130" y="102" class="s" text-anchor="middle">flightless, tame, ground nests</text>
+<rect x="360" y="50" width="220" height="70" rx="10" class="ocf"/><text x="470" y="80" class="o" text-anchor="middle">Pigs, cats, rats arrive</text><text x="470" y="102" class="s" text-anchor="middle">nests and birds lost</text>
+<path class="ac" d="M244,85 L356,85" marker-end="url(#lhw)"/>
+</svg>`},
+{id:'recovery',title:'Steps in the recovery',cap:'Pig removal, captive breeding and release turned the decline around. After Miller &amp; Mullette (1985). Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Recovery steps">
+<path class="ln" d="M60,150 L570,150"/>
+<rect x="80" y="125" width="80" height="25" class="ocf"/><rect x="230" y="115" width="80" height="35" class="blf"/><rect x="380" y="80" width="80" height="70" class="acf"/>
+<text x="120" y="115" class="o" text-anchor="middle">~10 pairs</text><text x="270" y="105" class="b" text-anchor="middle">Pigs removed</text><text x="420" y="70" class="a" text-anchor="middle">Captive-bred release</text>
+<text x="120" y="172" class="s" text-anchor="middle">1980</text><text x="270" y="172" class="s" text-anchor="middle">1979–81</text><text x="420" y="172" class="s" text-anchor="middle">early 1980s</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'Why did woodhens become flightless?',o:['Strong winds','No mammal predators on the island','Too heavy to fly','Captivity'],a:1,e:'Island release from predators.'},
+{q:'How many breeding pairs were left around 1980?',o:['About 10','About 100','About 1000','None'],a:0,e:'Miller & Mullette (1985).'},
+{q:'Which introduced animal was removed first?',o:['Cane toads','Feral pigs','Foxes','Rabbits'],a:1,e:'Pigs dug up nests.'}
+],
+refs:[
+'Miller, B. &amp; Mullette, K.J. (1985). Rehabilitation of an endangered Australian bird: the Lord Howe Island woodhen <i>Tricholimnas sylvestris</i> (Sclater). <i>Biological Conservation</i> 34: 55–95.',
+'Marchant, S. &amp; Higgins, P.J. (eds) (1993). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, vol. 2. Oxford University Press, Melbourne.'
+]
+});
+
+</script>
+<script>/* s119-crucifix-toad.js */
+SPECIES.push({
+id:'crucifix-toad',name:'Crucifix toad',sci:'Notaden bennettii',group:'Amphibians',family:'Limnodynastidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A round, yellow burrowing frog that oozes a powerful natural glue to gum up attacking ants.',
+summary:'The crucifix toad, also called the holy cross frog, is a round, yellow-green frog with a cross-shaped pattern of dark spots. It lives in the black-soil plains of inland New South Wales and Queensland, spending dry periods buried underground and emerging after heavy rain. When disturbed it releases a sticky skin secretion. Graham et al. (2005) found this secretion is a protein-based glue that sets quickly into a tough, elastic solid that sticks even in wet conditions.',
+stats:[['Length','~4–6 cm'],['Active','After heavy rain'],['Diet','Ants and termites'],['Glue water content','~85–90%']],
+range:[[[143,-24],[148,-24],[150,-28],[149,-32],[145,-33],[142,-29]]],
+sections:[
+{h:'A defensive glue',figs:['glue'],html:`
+<p>When handled or attacked, the crucifix toad releases a sticky secretion from its skin. Graham et al. (2005) found the glue is made mainly of large proteins and contains about 85–90% water. Moist glue had a tensile strength of up to 78 kPa, and dried glue a shear strength of about 1.7 MPa, while staying flexible. Because it sets fast and sticks to wet surfaces, it can glue up the mouthparts and legs of biting insects such as ants.</p>`},
+{h:'Waiting underground',figs:['burrow'],html:`
+<p>Black-soil plains flood after summer storms and then dry hard for months. Crucifix toads burrow into the soil and remain inactive in <span class="key">aestivation</span> during dry periods, reducing water loss and energy use. Heavy rain triggers mass emergence, loud calling and rapid breeding in temporary pools, where tadpoles must develop before the water disappears.</p>`},
+{h:'Eating ants and termites',html:`
+<p>The toad feeds mainly on ants and termites, which emerge in large numbers after rain. Its round body and short legs suit digging rather than leaping. Bright yellow colour may warn predators that the frog is unpleasant, an example of <span class="key">aposematism</span>.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Protein glue',text:'Sticky secretion traps attackers.'},
+{type:'Behavioural',title:'Burrowing',text:'Buries itself in dry soil.'},
+{type:'Physiological',title:'Aestivation',text:'Dormant during dry periods.'},
+{type:'Behavioural',title:'Rain-triggered breeding',text:'Breeds fast in temporary pools.'},
+{type:'Structural',title:'Round body, short legs',text:'Suited to digging.'},
+{type:'Structural',title:'Warning colour',text:'Yellow skin may deter predators.'}
+],
+diagrams:[
+{id:'glue',title:'Glue properties',cap:'Measured properties of the frog glue. Data from Graham et al. (2005).',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Glue properties">
+<rect x="20" y="40" width="170" height="80" rx="10" class="acf"/><text x="105" y="74" class="a" text-anchor="middle">85–90%</text><text x="105" y="98" class="s" text-anchor="middle">water in moist glue</text>
+<rect x="215" y="40" width="170" height="80" rx="10" class="ocf"/><text x="300" y="74" class="o" text-anchor="middle">up to 78 kPa</text><text x="300" y="98" class="s" text-anchor="middle">moist tensile strength</text>
+<rect x="410" y="40" width="170" height="80" rx="10" class="blf"/><text x="495" y="74" class="b" text-anchor="middle">~1.7 MPa</text><text x="495" y="98" class="s" text-anchor="middle">dry shear strength</text>
+</svg>`},
+{id:'burrow',title:'Dry season and wet season',cap:'Toads stay buried in dry soil and emerge to breed after heavy rain. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Burrowing and emergence">
+<path class="ln" d="M20,80 L580,80"/>
+<rect x="20" y="80" width="270" height="100" class="ocf"/><ellipse cx="155" cy="140" rx="24" ry="16" class="acf"/>
+<text x="155" y="60" class="o" text-anchor="middle">Dry: buried, dormant</text>
+<rect x="310" y="60" width="270" height="20" class="blf"/><ellipse cx="445" cy="64" rx="24" ry="14" class="acf"/>
+<text x="445" y="40" class="b" text-anchor="middle">After rain: pools, breeding</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'What is the toad\'s skin secretion mainly made of?',o:['Fat','Proteins','Sugar','Venom peptides only'],a:1,e:'Graham et al. (2005).'},
+{q:'What does the toad do during dry periods?',o:['Migrates','Burrows and aestivates','Climbs trees','Lives in rivers'],a:1,e:'It waits underground.'},
+{q:'What triggers breeding?',o:['Cold weather','Heavy rain','Full moon','Fire'],a:1,e:'Temporary pools form.'}
+],
+refs:[
+'Graham, L.D., Glattauer, V., Huson, M.G., Maxwell, J.M., Knott, R.B., White, J.W., Vaughan, P.R., Peng, Y., Tyler, M.J., Werkmeister, J.A. &amp; Ramshaw, J.A.M. (2005). Characterization of a protein-based adhesive elastomer secreted by the Australian frog <i>Notaden bennetti</i>. <i>Biomacromolecules</i> 6: 3300–3312.',
+'Anstis, M. (2013). <i>Tadpoles and Frogs of Australia</i>. New Holland, Sydney.'
+]
+});
+
+</script>
 <script>/* s12-quokka.js */
 SPECIES.push({
 id:'quokka',name:'Quokka',sci:'Setonix brachyurus',group:'Marsupials',family:'Macropodidae',
@@ -2423,6 +2589,172 @@ refs:[
 'Dawson, T.J. (2012). <i>Kangaroos</i>, 2nd edn. CSIRO Publishing.',
 'de Tores, P.J. (2008). Quokka. In: Van Dyck, S. &amp; Strahan, R. (eds) <i>The Mammals of Australia</i>, 3rd edn. New Holland.',
 'Photos and records: <a href="https://bie.ala.org.au/search?q=Setonix%20brachyurus">Atlas of Living Australia</a>.'
+]
+});
+
+</script>
+<script>/* s120-kangaroo-paw.js */
+SPECIES.push({
+id:'kangaroo-paw',name:'Red and green kangaroo paw',sci:'Anigozanthos manglesii',group:'Plants',family:'Haemodoraceae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'Western Australia\'s floral emblem, a furry tubular flower shaped to dust honeyeaters with pollen.',
+summary:'Kangaroo paws grow in the sandy heaths and woodlands of south-western Australia. Their tubular flowers are covered in branched, velvety hairs and are pollinated by nectar-feeding birds such as wattlebirds, which pick up pollen on their foreheads while feeding. Hopper and Burbidge (1978) watched red wattlebirds in a mixed population of two kangaroo paw species and found that the birds mostly moved between flowers of the same species, limiting cross-pollination.',
+stats:[['Flower stem height','~0.3–1 m'],['Pollinators','Honeyeaters, wattlebirds'],['Flowering','Late winter to spring'],['Status','WA floral emblem']],
+range:[[[114.8,-29],[116.5,-30],[117.5,-32],[116.5,-34.5],[115,-34.2],[115.2,-31]]],
+sections:[
+{h:'A flower for birds',figs:['pollen'],html:`
+<p>Each flower is a curved tube with the stamens and style held at the opening. When a honeyeater pushes its bill into the tube for nectar, pollen is pressed onto the bird's head and later rubbed onto the stigma of the next flower. Red and green colours, lack of scent and plentiful nectar fit pollination by birds rather than insects. The stout, horizontal flower stems provide perches for visiting birds.</p>`},
+{h:'Keeping species apart',figs:['moves'],html:`
+<p>Hopper &amp; Burbidge (1978) studied red wattlebirds feeding in a hybrid population of <i>A. manglesii</i> and <i>A. humilis</i>. Birds stayed with one species about 97% of the time, and only 1.2% of 925 movements went between species. Flowering time, plant height and flower structure all encouraged birds to visit the nearest flower of the same species, which limits <span class="key">hybridisation</span> to places where the two species grow together.</p>`},
+{h:'Living in poor sands',html:`
+<p>Kangaroo paws grow from short underground stems (rhizomes) that store food and resprout after fire, then flower strongly in the following seasons. The woolly hairs covering flowers and stems may reduce water loss and protect against intense sunlight in the dry Mediterranean-type climate.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Tubular flowers',text:'Place pollen on birds\' heads.'},
+{type:'Structural',title:'Perching stems',text:'Strong stems for visiting birds.'},
+{type:'Physiological',title:'Rich nectar',text:'Rewards bird pollinators.'},
+{type:'Structural',title:'Velvety hairs',text:'May reduce water loss.'},
+{type:'Structural',title:'Rhizomes',text:'Store food and resprout after fire.'},
+{type:'Physiological',title:'Timed flowering',text:'Different flowering times reduce hybrids.'}
+],
+diagrams:[
+{id:'pollen',title:'Pollen on a bird\'s forehead',cap:'A honeyeater probing the flower tube touches the anthers with its head, then carries pollen to the next flower. Schematic.',
+svg:`<svg viewBox="0 0 600 190" role="img" aria-label="Bird pollination of kangaroo paw">
+<path class="acf" d="M300,160 Q300,90 360,60 L380,72 Q330,100 322,160 Z"/>
+<circle cx="378" cy="58" r="6" class="ocf"/>
+<ellipse cx="470" cy="60" rx="40" ry="22" class="blf"/><path class="ln" d="M432,58 L386,62"/>
+<text x="470" y="105" class="b" text-anchor="middle">Honeyeater</text><text x="250" y="60" class="o" text-anchor="middle">Anthers</text>
+<text x="300" y="182" class="a" text-anchor="middle">Flower tube with nectar</text>
+</svg>`},
+{id:'moves',title:'Where wattlebirds went next',cap:'Only 1.2% of 925 observed moves were between species. Data from Hopper &amp; Burbidge (1978).',
+svg:`<svg viewBox="0 0 600 210" role="img" aria-label="Wattlebird movements">
+<path class="ln" d="M110,30 L110,170 L560,170"/>
+<rect x="180" y="40" width="120" height="130" class="acf"/><rect x="380" y="167" width="120" height="3" class="ocf"/>
+<text x="240" y="32" class="a" text-anchor="middle">98.8%</text><text x="440" y="158" class="o" text-anchor="middle">1.2%</text>
+<text x="240" y="192" class="s" text-anchor="middle">Same species</text><text x="440" y="192" class="s" text-anchor="middle">Other species</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'Which animals pollinate kangaroo paws?',o:['Bees only','Nectar-feeding birds','Bats','Wind'],a:1,e:'Pollen lands on birds\' heads.'},
+{q:'What share of wattlebird moves were between species?',o:['~1%','~25%','~50%','~90%'],a:0,e:'Hopper & Burbidge (1978).'},
+{q:'How do kangaroo paws recover after fire?',o:['Only from seed','Resprouting from rhizomes','They cannot','By runners on the surface'],a:1,e:'Underground stems survive.'}
+],
+refs:[
+'Hopper, S.D. &amp; Burbidge, A.H. (1978). Assortative pollination by red wattlebirds in a hybrid population of <i>Anigozanthos</i> Labill. (Haemodoraceae). <i>Australian Journal of Botany</i> 26: 335–350.',
+'Hopper, S.D. (1993). <i>Kangaroo Paws and Catspaws: A Natural History and Field Guide</i>. Department of Conservation and Land Management, Perth.'
+]
+});
+
+</script>
+<script>/* s121-freshwater-crocodile.js */
+SPECIES.push({
+id:'freshwater-crocodile',name:'Freshwater crocodile',sci:'Crocodylus johnstoni',group:'Reptiles',family:'Crocodylidae',
+iucn:'Least Concern',epbc:'Listed marine species',
+tagline:'A slender-snouted croc of northern rivers that can gallop on land.',
+summary:'The freshwater crocodile lives in rivers, billabongs and gorges across northern Australia. It is smaller than the saltwater crocodile and has a narrow snout lined with sharp teeth, suited to catching fish, frogs and insects with a sideways snap. Webb and Gans (1982) showed that freshwater crocodiles commonly gallop on land, a bounding gait in which both hind legs push off together.',
+stats:[['Male length','~2–3 m'],['Snout','Long and narrow'],['Diet','Fish, frogs, insects'],['Land gait','Walk or gallop']],
+range:[[[122.5,-17],[125,-15],[129,-14.8],[131,-12.5],[136,-12.5],[136,-16],[139.5,-17.5],[141.5,-15],[142.5,-17],[141,-19.5],[137,-19.5],[133,-17.5],[128,-18],[124,-19]]],
+sections:[
+{h:'Galloping on land',figs:['gallop'],html:`
+<p>Webb &amp; Gans (1982) filmed freshwater crocodiles released after capture and found they commonly broke into a gallop, bounding with the hind legs pushing off together and the front legs landing first. Galloping lets a crocodile move quickly overland and over rocks and logs, which suits a species that crosses between pools in rocky gorges during the dry season. Smaller crocodiles galloped more often than large ones.</p>`},
+{h:'A snout for fish',figs:['snout'],html:`
+<p>The long, narrow snout has little water resistance, so it can be swept sideways quickly to snap at fish. Interlocking needle-like teeth grip slippery prey. In contrast, the broad snout of the saltwater crocodile resists the stresses of seizing and twisting large prey. Freshwater crocodiles often wait in shallow water, facing upstream, and snap at fish carried by the current.</p>`},
+{h:'Surviving the dry',html:`
+<p>When rivers shrink to isolated pools in the dry season, crocodiles may move overland or shelter in burrows and under banks. Like other crocodiles they show <span class="key">temperature-dependent sex determination</span>, with nest temperature in sandbanks deciding hatchling sex.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Galloping',text:'Fast bounding gait on land.'},
+{type:'Structural',title:'Narrow snout',text:'Fast sideways snaps at fish.'},
+{type:'Structural',title:'Needle-like teeth',text:'Grip slippery prey.'},
+{type:'Behavioural',title:'Current ambush',text:'Waits for fish in flowing water.'},
+{type:'Behavioural',title:'Dry-season shelter',text:'Uses burrows and moves between pools.'},
+{type:'Physiological',title:'Temperature-set sex',text:'Nest temperature decides sex.'}
+],
+diagrams:[
+{id:'gallop',title:'Walking versus galloping',cap:'In a gallop the hind legs push off together and the body bounds forward. After Webb &amp; Gans (1982). Schematic.',
+svg:`<svg viewBox="0 0 600 190" role="img" aria-label="Crocodile gaits">
+<path class="ln" d="M20,150 L580,150"/>
+<path class="ocf" d="M40,120 L240,115 L260,125 L240,135 L40,130 Z"/><path class="ln" d="M80,130 L75,150 M120,130 L125,150 M180,132 L175,150 M220,132 L225,150"/>
+<text x="150" y="176" class="o" text-anchor="middle">High walk</text>
+<path class="acf" d="M340,100 L520,70 L545,78 L525,90 L345,112 Z"/><path class="ln" d="M370,110 L352,148 M380,110 L364,148 M490,82 L520,112"/>
+<text x="450" y="176" class="a" text-anchor="middle">Gallop: hind legs together</text>
+</svg>`},
+{id:'snout',title:'Snout shape and diet',cap:'A narrow snout moves quickly through water for fish; a broad snout resists forces from large prey. Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Snout comparison">
+<path class="acf" d="M40,70 L260,80 L260,90 L40,100 Z"/><text x="150" y="130" class="a" text-anchor="middle">Freshwater: narrow, fish</text>
+<path class="ocf" d="M330,55 L540,70 L540,100 L330,115 Z"/><text x="435" y="145" class="o" text-anchor="middle">Saltwater: broad, large prey</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'What gait did Webb & Gans (1982) describe?',o:['Swimming only','Galloping on land','Climbing','Gliding'],a:1,e:'Hind legs push off together.'},
+{q:'Why is the snout narrow?',o:['To dig','Fast sideways snaps at fish','To breathe','To attract mates'],a:1,e:'Low water resistance.'},
+{q:'What decides hatchling sex?',o:['Chromosomes','Nest temperature','Diet','Day length'],a:1,e:'Temperature-dependent sex determination.'}
+],
+refs:[
+'Webb, G.J.W. &amp; Gans, C. (1982). Galloping in <i>Crocodylus johnstoni</i>: a reflection of terrestrial activity? <i>Records of the Australian Museum</i> 34: 607–618.',
+'Webb, G. &amp; Manolis, C. (1989). <i>Crocodiles of Australia</i>. Reed Books, Sydney.'
+]
+});
+
+</script>
+<script>/* s122-bluebottle.js */
+SPECIES.push({
+id:'bluebottle',name:'Bluebottle',sci:'Physalia sp.',group:'Marine invertebrates',family:'Physaliidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'Not one animal but a floating colony, sailing on the wind and trailing stinging tentacles.',
+summary:'Bluebottles drift at the ocean surface and often wash up on Australian beaches in summer, stinging many swimmers. A bluebottle is a siphonophore: a colony of specialised individuals, called zooids, that act together as one organism. A gas-filled float with a crest acts as a sail. Lee, Schaeffer and Groeskamp (2021) modelled how the wind drives bluebottles and how mirror-image sails make some drift left and others right of the wind.',
+stats:[['Float length','~2–10 cm'],['Tentacles','Up to several metres'],['Movement','Wind-driven drift'],['Body plan','Colony of zooids']],
+range:[],
+points:[[115.6,-32.0,'Perth coast'],[153.5,-28.0,'Gold Coast'],[151.3,-33.9,'Sydney']],
+sections:[
+{h:'A colony that acts as one',figs:['colony'],html:`
+<p>A bluebottle is a <span class="key">siphonophore</span>, built from many <span class="key">zooids</span> that each do one job. One forms the gas-filled float, others are long tentacles armed with stinging cells that catch fish and shrimp, others digest the food, and others reproduce. Because the zooids cannot survive alone, the colony behaves as a single animal.</p>`},
+{h:'Left- and right-handed sails',figs:['sail'],html:`
+<p>The float's crest works as a sail, and the long tentacles act like a sea anchor, so the bluebottle sails at an angle to the wind rather than straight downwind. Floats come in mirror-image forms. Lee et al. (2021) note that left-handed bluebottles sail to the right of the wind and right-handed ones to the left, so a given wind pushes at most half of a population toward the shore. This may spread risk so that whole populations are not stranded together.</p>`},
+{h:'Stinging tentacles',html:`
+<p>The fishing tentacles are packed with cells containing a <span class="key">nematocyst</span>, which fires a tiny harpoon and injects venom on contact, paralysing small fish. The tentacles contract to lift prey to the feeding zooids. Detached tentacles on the beach can still sting.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Gas-filled float',text:'Keeps the colony at the surface.'},
+{type:'Structural',title:'Crested sail',text:'Catches the wind.'},
+{type:'Structural',title:'Mirror-image forms',text:'Left- and right-handed sails split drift.'},
+{type:'Structural',title:'Stinging tentacles',text:'Nematocysts paralyse prey.'},
+{type:'Physiological',title:'Division of labour',text:'Zooids specialise for feeding, catching, breeding.'},
+{type:'Behavioural',title:'Tentacle contraction',text:'Lifts prey to feeding zooids.'}
+],
+diagrams:[
+{id:'colony',title:'Jobs within the colony',cap:'Different zooids form the float, catch prey, digest and reproduce. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Bluebottle colony parts">
+<ellipse cx="300" cy="50" rx="110" ry="28" class="blf"/><text x="300" y="56" class="b" text-anchor="middle">Float and sail</text>
+<path class="ac" d="M230,78 L220,200 M260,78 L262,190 M300,78 L305,205 M340,78 L350,195" stroke-width="2"/>
+<rect x="390" y="90" width="150" height="36" rx="8" class="ocf"/><text x="465" y="113" class="o" text-anchor="middle">Feeding zooids</text>
+<rect x="390" y="140" width="150" height="36" rx="8" class="ocf"/><text x="465" y="163" class="o" text-anchor="middle">Reproductive zooids</text>
+<text x="200" y="215" class="a" text-anchor="end">Stinging tentacles</text>
+</svg>`},
+{id:'sail',title:'Mirror-image sailors',cap:'Left-handed floats drift to the right of the wind and right-handed floats to the left, so only part of a population is blown ashore. After Lee et al. (2021). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Sail handedness and drift">
+<defs><marker id="blw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac2)"/></marker><marker id="blx" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<path d="M300,190 L300,60" stroke="var(--ac2)" stroke-width="3" fill="none" marker-end="url(#blw)"/><text x="300" y="208" class="b" text-anchor="middle">Wind</text>
+<path class="ac" d="M300,170 L180,60" marker-end="url(#blx)"/><path class="ac" d="M300,170 L420,60" marker-end="url(#blx)"/>
+<text x="170" y="45" class="a" text-anchor="middle">Right-handed</text><text x="430" y="45" class="a" text-anchor="middle">Left-handed</text>
+</svg>`}
+],
+terms:[
+['Siphonophore','A colonial cnidarian made of many specialised zooids that function together as one organism.'],
+['Zooids','The individual units of a colonial animal, each usually specialised for one task.']
+],
+quiz:[
+{q:'What is a bluebottle?',o:['A single jellyfish','A colony of specialised zooids','A fish','A plant'],a:1,e:'It is a siphonophore.'},
+{q:'Why do bluebottles not all wash ashore together?',o:['They swim against the wind','Mirror-image sails drift left or right of the wind','They sink at night','They migrate'],a:1,e:'Lee et al. (2021).'},
+{q:'What do nematocysts do?',o:['Store gas','Inject venom','Digest food','Make eggs'],a:1,e:'They fire a tiny harpoon.'}
+],
+refs:[
+'Lee, D., Schaeffer, A. &amp; Groeskamp, S. (2021). Drifting dynamics of the bluebottle (<i>Physalia physalis</i>). <i>Ocean Science</i> 17: 1341–1351.'
 ]
 });
 
