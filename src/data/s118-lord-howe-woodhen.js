@@ -36,7 +36,7 @@ svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Recovery steps">
 <path class="ln" d="M60,150 L570,150"/>
 <rect x="80" y="125" width="80" height="25" class="ocf"/><rect x="230" y="115" width="80" height="35" class="blf"/><rect x="380" y="80" width="80" height="70" class="acf"/>
 <text x="120" y="115" class="o" text-anchor="middle">~10 pairs</text><text x="270" y="105" class="b" text-anchor="middle">Pigs removed</text><text x="420" y="70" class="a" text-anchor="middle">Captive-bred release</text>
-<text x="120" y="172" class="s" text-anchor="middle">1980</text><text x="270" y="172" class="s" text-anchor="middle">1979–81</text><text x="420" y="172" class="s" text-anchor="middle">early 1980s</text>
+<text x="120" y="172" class="s" text-anchor="middle">late 1970s</text><text x="270" y="172" class="s" text-anchor="middle">1979–81</text><text x="420" y="172" class="s" text-anchor="middle">early 1980s</text>
 </svg>`}
 ],
 terms:[],
