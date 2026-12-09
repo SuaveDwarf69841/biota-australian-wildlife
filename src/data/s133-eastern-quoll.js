@@ -1,5 +1,5 @@
 SPECIES.push({
-id:'eastern-quoll',name:'Eastern quoll',sci:'Dasyurus viverrinus',group:'Mammals',family:'Dasyuridae',
+id:'eastern-quoll',name:'Eastern quoll',sci:'Dasyurus viverrinus',group:'Marsupials',family:'Dasyuridae',
 iucn:'Endangered',epbc:'Endangered',
 tagline:'A spotted, cat-sized marsupial predator that now survives in the wild mainly in Tasmania.',
 summary:'The eastern quoll is a nocturnal marsupial carnivore with white spots on its body but not on its tail. It comes in two colour forms, fawn and black. Once widespread in south-eastern mainland Australia, it disappeared from the mainland in the twentieth century and now survives mainly in Tasmania, where foxes never became established. Tasmanian numbers then fell sharply in the early 2000s. Fancourt et al. (2015) linked that decline to a run of unfavourable weather. Reintroduced populations now live in fenced reserves on the mainland.',

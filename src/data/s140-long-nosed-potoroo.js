@@ -1,5 +1,5 @@
 SPECIES.push({
-id:'long-nosed-potoroo',name:'Long-nosed potoroo',sci:'Potorous tridactylus',group:'Mammals',family:'Potoroidae',
+id:'long-nosed-potoroo',name:'Long-nosed potoroo',sci:'Potorous tridactylus',group:'Marsupials',family:'Potoroidae',
 iucn:'Least Concern',epbc:'Vulnerable (mainland subspecies)',
 tagline:'A tiny hopping truffle hunter that plants fungi for the forest.',
 summary:'The long-nosed potoroo is a small, rabbit-sized relative of kangaroos found in dense, damp forest and heath of south-eastern Australia and Tasmania. It digs for underground fungi, or truffles, which make up much of its diet. Claridge and May (1994) reviewed how Australian mammals eat fungi and found potoroos to be among the most fungus-dependent. By spreading fungal spores in their droppings, potoroos help maintain the fungi that partner with eucalypt roots.',

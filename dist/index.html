@@ -3405,7 +3405,7 @@ refs:[
 </script>
 <script>/* s133-eastern-quoll.js */
 SPECIES.push({
-id:'eastern-quoll',name:'Eastern quoll',sci:'Dasyurus viverrinus',group:'Mammals',family:'Dasyuridae',
+id:'eastern-quoll',name:'Eastern quoll',sci:'Dasyurus viverrinus',group:'Marsupials',family:'Dasyuridae',
 iucn:'Endangered',epbc:'Endangered',
 tagline:'A spotted, cat-sized marsupial predator that now survives in the wild mainly in Tasmania.',
 summary:'The eastern quoll is a nocturnal marsupial carnivore with white spots on its body but not on its tail. It comes in two colour forms, fawn and black. Once widespread in south-eastern mainland Australia, it disappeared from the mainland in the twentieth century and now survives mainly in Tasmania, where foxes never became established. Tasmanian numbers then fell sharply in the early 2000s. Fancourt et al. (2015) linked that decline to a run of unfavourable weather. Reintroduced populations now live in fenced reserves on the mainland.',
@@ -3943,7 +3943,7 @@ refs:[
 </script>
 <script>/* s140-long-nosed-potoroo.js */
 SPECIES.push({
-id:'long-nosed-potoroo',name:'Long-nosed potoroo',sci:'Potorous tridactylus',group:'Mammals',family:'Potoroidae',
+id:'long-nosed-potoroo',name:'Long-nosed potoroo',sci:'Potorous tridactylus',group:'Marsupials',family:'Potoroidae',
 iucn:'Least Concern',epbc:'Vulnerable (mainland subspecies)',
 tagline:'A tiny hopping truffle hunter that plants fungi for the forest.',
 summary:'The long-nosed potoroo is a small, rabbit-sized relative of kangaroos found in dense, damp forest and heath of south-eastern Australia and Tasmania. It digs for underground fungi, or truffles, which make up much of its diet. Claridge and May (1994) reviewed how Australian mammals eat fungi and found potoroos to be among the most fungus-dependent. By spreading fungal spores in their droppings, potoroos help maintain the fungi that partner with eucalypt roots.',
@@ -3991,6 +3991,372 @@ quiz:[
 ],
 refs:[
 'Claridge, A.W. &amp; May, T.W. (1994). Mycophagy among Australian mammals. <i>Australian Journal of Ecology</i> 19: 251–275.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s141-magnificent-spider.js */
+SPECIES.push({
+id:'magnificent-spider',name:'Magnificent spider',sci:'Ordgarius magnificus',group:'Spiders',family:'Araneidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A bolas spider that fishes for moths with a single sticky blob on a line, using fake moth perfume as bait.',
+summary:'The magnificent spider is an Australian bolas spider. Instead of spinning a web, the female hangs from a silk line at night and dangles a thread with a sticky droplet at its end, the bolas. Bolas spiders release chemicals that imitate the sex pheromone of female moths. Male moths fly in searching for a mate, and the spider swings the bolas to snag them. This chemical trick was first shown in an American bolas spider by Eberhard (1977) and is reviewed by Yeargan (1994).',
+stats:[['Female body','about 1.5 cm'],['Hunting','Night, with a bolas'],['Prey','Male moths'],['Egg sacs','Spindle-shaped, hung in foliage']],
+range:[],
+points:[[152.9,-27.5,'SE Queensland'],[151.0,-33.4,'NSW coast']],
+sections:[
+{h:'Fishing with a bolas',figs:['bolas'],html:`
+<p>At dusk the female builds a simple horizontal line between twigs and hangs below it. She then draws out a short thread with a large, very sticky droplet at the end. When a moth comes close, she swings or whirls the bolas toward it. The glue holds the moth's scales, and the spider reels it in. A single line and blob replace an entire orb web.</p>`},
+{h:'Perfume as bait',figs:['lure'],html:`
+<p>Bolas spiders practise <span class="key">aggressive chemical mimicry</span>. Eberhard (1977) showed that an American bolas spider caught only male moths of particular species, which were drawn in by a scent copying their females' sex <span class="key">pheromone</span>. Yeargan (1994) reviewed later work showing that bolas spiders can target different moth species at different times of night. Australian bolas spiders such as <i>Ordgarius</i> hunt in the same way.</p>`},
+{h:'Hidden by day',html:`
+<p>By day the spider sits still among leaves, its knobbly, pale abdomen helping it pass as a bud or a bird dropping. Females make several large, spindle-shaped egg sacs that hang among foliage like small seed pods.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Bolas hunting',text:'Swings a sticky blob on a line.'},
+{type:'Physiological',title:'Pheromone mimicry',text:'Scent copies female moths.'},
+{type:'Structural',title:'Super-sticky glue',text:'Holds through moth scales.'},
+{type:'Behavioural',title:'No web',text:'Saves silk and energy.'},
+{type:'Structural',title:'Knobbly abdomen',text:'Camouflage among leaves.'},
+{type:'Behavioural',title:'Night hunting',text:'Active when moths fly.'}
+],
+diagrams:[
+{id:'bolas',title:'A bolas line',cap:'The spider hangs below a horizontal line and swings a single sticky droplet at approaching moths. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Bolas spider hunting">
+<path class="ln" d="M60,30 L540,30"/><text x="70" y="22" class="s">Support line</text>
+<path class="ln" d="M300,30 L300,80"/><ellipse cx="300" cy="92" rx="16" ry="12" class="ocf"/>
+<path class="ac" d="M300,104 Q330,150 360,180" fill="none"/><circle cx="364" cy="184" r="9" class="acf"/>
+<text x="210" y="96" class="o" text-anchor="end">Spider</text>
+<text x="384" y="190" class="a">Sticky droplet (bolas)</text>
+<text x="470" y="110" class="b" text-anchor="middle">Male moth</text>
+<ellipse cx="470" cy="130" rx="16" ry="7" class="blf"/>
+</svg>`},
+{id:'lure',title:'A chemical lure',cap:'The spider releases a scent that imitates a female moth\'s sex pheromone, drawing males into range. After Eberhard (1977) and Yeargan (1994). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Pheromone mimicry">
+<defs><marker id="bol" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="ocf"/><text x="100" y="80" class="o" text-anchor="middle">Spider scent</text><text x="100" y="102" class="s" text-anchor="middle">copies female moth</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="blf"/><text x="300" y="80" class="b" text-anchor="middle">Male moth</text><text x="300" y="102" class="s" text-anchor="middle">flies upwind</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Bolas strike</text><text x="500" y="102" class="s" text-anchor="middle">moth caught</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#bol)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#bol)"/>
+</svg>`}
+],
+terms:[
+['Aggressive chemical mimicry','When a predator releases a chemical copying a signal its prey responds to, luring the prey in.'],
+['Pheromone','A chemical signal released by an animal that changes the behaviour of others of its species.']
+],
+quiz:[
+{q:'What does a bolas spider use instead of a web?',o:['A net held in its legs','A single sticky droplet on a line','A trapdoor','Nothing: it chases prey'],a:1,e:'The droplet is the bolas.'},
+{q:'Why do male moths approach bolas spiders?',o:['They are attracted to light','The spider smells like a female moth','They want to eat the spider','By accident only'],a:1,e:'Eberhard (1977).'},
+{q:'When do magnificent spiders hunt?',o:['Midday','At night','Only in winter','Underwater'],a:1,e:'When moths are flying.'}
+],
+refs:[
+'Eberhard, W.G. (1977). Aggressive chemical mimicry by a bolas spider. <i>Science</i> 198: 1173–1175.',
+'Yeargan, K.V. (1994). Biology of bolas spiders. <i>Annual Review of Entomology</i> 39: 81–99.'
+]
+});
+
+</script>
+<script>/* s142-peacock-mantis-shrimp.js */
+SPECIES.push({
+id:'peacock-mantis-shrimp',name:'Peacock mantis shrimp',sci:'Odontodactylus scyllarus',group:'Crustaceans',family:'Odontodactylidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A rainbow reef crustacean that punches so fast the water boils, and sees colours we can only imagine.',
+summary:'The peacock mantis shrimp lives in burrows on tropical reefs, including the Great Barrier Reef and north-western Australia. It smashes snails and crabs with club-like limbs. Patek et al. (2004) filmed the strike at high speed and found it is driven by a spring-and-latch system, reaching speeds of over 20 m/s. The strike is so fast that it creates collapsing vapour bubbles, a second shock that hits the prey. Its eyes are among the most complex known, with many types of colour receptors and the ability to detect polarised light (Marshall 1988).',
+stats:[['Length','up to ~18 cm'],['Strike speed','up to ~23 m/s'],['Colour receptors','12 or more types'],['Home','Reef burrows']],
+range:[],
+points:[[147.0,-18.0,'Great Barrier Reef'],[121.5,-16.5,'Kimberley coast']],
+sections:[
+{h:'A spring-loaded punch',figs:['strike'],html:`
+<p>Muscles alone cannot move a limb this fast. Patek et al. (2004) showed that the mantis shrimp first contracts its muscles slowly to compress a saddle-shaped spring in the limb, while a latch holds it in place. When the latch releases, stored energy whips the club forward in a few thousandths of a second. This kind of <span class="key">power amplification</span> lets a small animal deliver a blow strong enough to crack shells.</p>`},
+{h:'Water that boils',figs:['strike'],html:`
+<p>The club moves so fast that pressure in the water behind it drops, forming vapour bubbles. When these bubbles collapse they release a burst of energy, a process called <span class="key">cavitation</span>. Patek et al. (2004) found the prey is hit twice: once by the club and again by the collapsing bubbles. The club itself is built from layered, mineralised material that resists cracking.</p>`},
+{h:'Super-powered eyes',figs:['eyes'],html:`
+<p>Each eye sits on a mobile stalk and is split into three regions, so a single eye can judge depth. Marshall (1988) described a middle band of specialised rows of <span class="key">ommatidia</span> carrying many classes of colour receptors, plus receptors for ultraviolet and polarised light. Humans have three colour receptor types; the mantis shrimp has twelve or more. These eyes help it spot prey, rivals and signals on colourful patches of other mantis shrimps.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Saddle spring and latch',text:'Stores energy for the strike.'},
+{type:'Physiological',title:'Cavitation strike',text:'Bubbles hit the prey a second time.'},
+{type:'Structural',title:'Hardened club',text:'Layered, crack-resistant.'},
+{type:'Structural',title:'Complex eyes',text:'Many colour receptor types.'},
+{type:'Physiological',title:'Polarisation vision',text:'Detects polarised light.'},
+{type:'Behavioural',title:'Burrow living',text:'Ambushes and retreats.'}
+],
+diagrams:[
+{id:'strike',title:'Spring, latch, release',cap:'Slow muscle contraction loads a spring held by a latch. Release fires the club, and collapsing cavitation bubbles add a second impact. After Patek et al. (2004). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Mantis shrimp strike mechanism">
+<defs><marker id="msp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">Load spring</text><text x="100" y="102" class="s" text-anchor="middle">latch holds</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="ocf"/><text x="300" y="80" class="o" text-anchor="middle">Latch releases</text><text x="300" y="102" class="s" text-anchor="middle">club at ~23 m/s</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Double hit</text><text x="500" y="102" class="s" text-anchor="middle">club + bubbles</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#msp)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#msp)"/>
+</svg>`},
+{id:'eyes',title:'Colour receptors compared',cap:'Humans have three types of colour receptor; mantis shrimps have twelve or more, plus polarisation detectors. After Marshall (1988). Simplified.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Colour receptor comparison">
+<path class="ln" d="M150,150 L560,150"/>
+<rect x="160" y="50" width="70" height="30" rx="6" class="blf"/><text x="130" y="70" class="s" text-anchor="end">Human: 3</text>
+<rect x="160" y="100" width="380" height="30" rx="6" class="acf"/><text x="130" y="120" class="s" text-anchor="end">Mantis: 12+</text>
+<text x="350" y="40" class="a" text-anchor="middle">Colour receptor types</text>
+</svg>`}
+],
+terms:[
+['Power amplification','Storing energy slowly in a spring and releasing it quickly to produce a faster movement than muscles alone allow.'],
+['Cavitation','The formation and violent collapse of vapour bubbles in a liquid where pressure drops very low.']
+],
+quiz:[
+{q:'What powers the mantis shrimp\'s strike?',o:['Fast muscles only','A spring held by a latch','Water pressure','Gravity'],a:1,e:'Patek et al. (2004).'},
+{q:'What is the second impact of a strike?',o:['The other claw','Collapsing cavitation bubbles','A tail flick','A bite'],a:1,e:'The water effectively boils.'},
+{q:'How many colour receptor types do peacock mantis shrimps have?',o:['3','12 or more','1','None'],a:1,e:'Marshall (1988).'}
+],
+refs:[
+'Patek, S.N., Korff, W.L. &amp; Caldwell, R.L. (2004). Deadly strike mechanism of a mantis shrimp. <i>Nature</i> 428: 819–820.',
+'Marshall, N.J. (1988). A unique colour and polarization vision system in mantis shrimps. <i>Nature</i> 333: 557–560.'
+]
+});
+
+</script>
+<script>/* s143-irukandji-jellyfish.js */
+SPECIES.push({
+id:'irukandji-jellyfish',name:'Irukandji jellyfish',sci:'Carukia barnesi',group:'Marine invertebrates',family:'Carukiidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A box jellyfish smaller than a fingernail whose sting can trigger a life-threatening syndrome.',
+summary:'Carukia barnesi is a tiny, almost transparent box jellyfish of tropical Queensland waters. Its bell is only about 1–2.5 cm across, with four long, thin tentacles. In 1964 Dr Jack Barnes caught one and deliberately let it sting himself, his son and a lifeguard, proving it caused Irukandji syndrome: delayed, severe pain, sweating, vomiting and dangerous rises in blood pressure (Barnes 1964). The species name honours him. Fenner and Hadok (2002) reported deaths linked to the syndrome.',
+stats:[['Bell width','about 1–2.5 cm'],['Tentacles','4, up to about 1 m'],['Sting effect','Delayed by about 20–30 min'],['Season','Mostly the wet season']],
+range:[],
+points:[[145.8,-16.9,'Far North Queensland'],[146.8,-19.3,'Townsville']],
+sections:[
+{h:'Small but dangerous',figs:['body'],html:`
+<p>Like all cnidarians, Irukandji jellyfish sting with <span class="key">nematocyst</span> capsules, each holding a coiled, venom-filled thread that fires on contact. Unlike many jellyfish, Carukia carries clusters of stinging cells on its bell as well as its tentacles. Because the jellyfish is so small and clear, swimmers rarely see it, and the sting itself may feel mild at first.</p>`},
+{h:'A delayed syndrome',figs:['timeline'],html:`
+<p>Barnes (1964) described how, about 20–30 minutes after a sting, victims develop Irukandji syndrome: severe back and muscle pain, sweating, anxiety, vomiting and a racing heart with high blood pressure. In rare cases this leads to heart failure or bleeding in the brain. Fenner and Hadok (2002) described two fatal cases. Prompt medical care, and stinger suits and nets in the wet season, reduce the risk.</p>`},
+{h:'Hunting fish',html:`
+<p>Carukia feeds on small fish. Its tentacles bear bands of stinging cells that may look like tiny prey to fish, drawing them in. A strong venom lets such a small, fragile animal quickly stop prey that could otherwise tear free.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Nematocysts on bell',text:'Stinging cells on bell and tentacles.'},
+{type:'Physiological',title:'Potent venom',text:'Quickly stops fish prey.'},
+{type:'Structural',title:'Transparent body',text:'Nearly invisible in water.'},
+{type:'Structural',title:'Long tentacles',text:'Fish-catching threads.'},
+{type:'Behavioural',title:'Seasonal swarms',text:'Most common in the wet season.'},
+{type:'Structural',title:'Box-shaped bell',text:'A strong swimmer for its size.'}
+],
+diagrams:[
+{id:'body',title:'A tiny box jellyfish',cap:'A bell about 1–2.5 cm wide with four long tentacles, stinging cells on both. Schematic, not to scale.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Irukandji jellyfish body plan">
+<path class="blf" d="M260,30 L340,30 L350,90 L250,90 Z"/>
+<text x="370" y="60" class="b">Bell ~1–2.5 cm, stinging cells</text>
+<path class="ac" d="M255,90 Q245,150 260,210" fill="none"/>
+<path class="ac" d="M285,90 Q275,150 290,210" fill="none"/>
+<path class="ac" d="M315,90 Q305,150 320,210" fill="none"/>
+<path class="ac" d="M345,90 Q335,150 350,210" fill="none"/>
+<text x="370" y="160" class="a">4 tentacles, up to ~1 m</text>
+</svg>`},
+{id:'timeline',title:'How Irukandji syndrome unfolds',cap:'A mild sting is followed about 20–30 minutes later by severe whole-body symptoms. After Barnes (1964). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Irukandji syndrome timeline">
+<defs><marker id="irk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">Sting</text><text x="100" y="102" class="s" text-anchor="middle">often mild</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="ocf"/><text x="300" y="80" class="o" text-anchor="middle">20–30 min</text><text x="300" y="102" class="s" text-anchor="middle">delay</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Syndrome</text><text x="500" y="102" class="s" text-anchor="middle">pain, high BP</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#irk)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#irk)"/>
+</svg>`}
+],
+terms:[
+['Irukandji syndrome','A delayed reaction to some box jellyfish stings, with severe pain, sweating, vomiting and high blood pressure.']
+],
+quiz:[
+{q:'About how wide is the bell of Carukia barnesi?',o:['1–2.5 cm','30 cm','1 m','5 mm'],a:0,e:'Smaller than a fingernail.'},
+{q:'How did Barnes (1964) prove the cause of Irukandji syndrome?',o:['By computer modelling','By letting the jellyfish sting himself and others','By studying fossils','By surveying fishers'],a:1,e:'A famous self-experiment.'},
+{q:'When do Irukandji symptoms usually start?',o:['Instantly','About 20–30 minutes after the sting','A week later','Only at night'],a:1,e:'The delay is typical.'}
+],
+refs:[
+'Barnes, J.H. (1964). Cause and effect of Irukandji stingings. <i>Medical Journal of Australia</i> 1: 897–904.',
+'Fenner, P.J. &amp; Hadok, J.C. (2002). Fatal envenomation by jellyfish causing Irukandji syndrome. <i>Medical Journal of Australia</i> 177: 362–363.'
+]
+});
+
+</script>
+<script>/* s144-burtons-legless-lizard.js */
+SPECIES.push({
+id:'burtons-legless-lizard',name:'Burton\'s legless lizard',sci:'Lialis burtonis',group:'Reptiles',family:'Pygopodidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A snake-like lizard with a pointed snout that swallows other lizards almost as big as itself.',
+summary:'Burton\'s legless lizard is found across almost all of mainland Australia. It looks like a snake but is a legless lizard, related to geckos. It has a long, wedge-shaped snout, tiny flaps where hind legs would be, and ear openings that snakes lack. It specialises in eating skinks. Patchell and Shine (1986) showed that its flexible, hinged skull lets it grip hard-bodied skinks and swallow surprisingly large prey.',
+stats:[['Length','up to ~60 cm'],['Diet','Mostly skinks'],['Limbs','Tiny hind-limb flaps'],['Range','Most of mainland Australia']],
+range:[],
+points:[[120.0,-26.0,'WA interior'],[133.9,-23.7,'Central Australia'],[131.0,-13.0,'Top End'],[147.0,-27.0,'Inland Qld'],[145.5,-34.5,'Riverina, NSW']],
+sections:[
+{h:'Not a snake',figs:['vs'],html:`
+<p>Legless lizards are easy to mistake for snakes. Key differences: Burton's legless lizard has external ear openings, a broad, fleshy tongue, small flap-like remnants of hind limbs near the vent, and a tail that can break off and regrow. Snakes have none of these. Pygopodids are closely related to geckos, and like geckos they can make squeaking sounds.</p>`},
+{h:'A skull built for skinks',figs:['skull'],html:`
+<p>Skinks have smooth, hard scales and are slippery to hold. Patchell and Shine (1986) found that Lialis grabs a skink around the chest with a fast strike and holds it until it stops struggling. Its skull has hinge points in the snout and jaws, a form of <span class="key">cranial kinesis</span>, so the jaws can bend around the prey and close tightly. This lets it swallow skinks that are wide relative to its own head.</p>`},
+{h:'Sit and wait',html:`
+<p>Lialis is an <span class="key">ambush predation</span> specialist. It lies still among grass and leaf litter, often active at dawn and dusk, and strikes when a skink moves within reach. Its colour varies widely between individuals, from plain grey or brown to striped forms, helping it blend into many habitats across the continent.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Hinged skull',text:'Grips and swallows large skinks.'},
+{type:'Structural',title:'Wedge snout',text:'Long, pointed head.'},
+{type:'Behavioural',title:'Ambush hunting',text:'Waits for prey to come close.'},
+{type:'Behavioural',title:'Strike and hold',text:'Holds skinks until still.'},
+{type:'Structural',title:'Variable colour',text:'Blends into many habitats.'},
+{type:'Structural',title:'Breakable tail',text:'Can drop and regrow its tail.'}
+],
+diagrams:[
+{id:'vs',title:'Legless lizard or snake?',cap:'Features that separate a pygopodid lizard from a snake. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Legless lizard versus snake">
+<rect x="30" y="20" width="250" height="160" rx="14" class="acf"/>
+<text x="155" y="50" class="a" text-anchor="middle">Legless lizard</text>
+<text x="155" y="80" class="s" text-anchor="middle">ear openings</text>
+<text x="155" y="104" class="s" text-anchor="middle">broad, fleshy tongue</text>
+<text x="155" y="128" class="s" text-anchor="middle">hind-limb flaps</text>
+<text x="155" y="152" class="s" text-anchor="middle">tail can drop</text>
+<rect x="320" y="20" width="250" height="160" rx="14" class="ocf"/>
+<text x="445" y="50" class="o" text-anchor="middle">Snake</text>
+<text x="445" y="80" class="s" text-anchor="middle">no ear openings</text>
+<text x="445" y="104" class="s" text-anchor="middle">forked tongue</text>
+<text x="445" y="128" class="s" text-anchor="middle">no limb flaps</text>
+<text x="445" y="152" class="s" text-anchor="middle">tail does not drop</text>
+</svg>`},
+{id:'skull',title:'Hinges in the skull',cap:'Hinge points in the snout and jaws let the head bend around a skink and grip it firmly. After Patchell &amp; Shine (1986). Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Kinetic skull">
+<path class="ocf" d="M80,90 L300,60 L520,85 L300,110 Z"/>
+<circle cx="300" cy="60" r="7" class="blf"/><circle cx="410" cy="72" r="7" class="blf"/>
+<text x="300" y="40" class="b" text-anchor="middle">Snout hinge</text>
+<text x="410" y="140" class="b" text-anchor="middle">Jaw joint</text>
+<path class="ln" d="M410,80 L410,125"/>
+<text x="100" y="140" class="a">Head bends around prey</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'Which feature shows Lialis is a lizard, not a snake?',o:['No eyes','External ear openings','Fangs','A rattle'],a:1,e:'Snakes lack ear openings.'},
+{q:'What does Burton\'s legless lizard mainly eat?',o:['Seeds','Skinks','Fish','Nectar'],a:1,e:'A skink specialist.'},
+{q:'How does its skull help it feed?',o:['It is rigid and heavy','Hinges let it bend around prey','It has no jaws','It crushes shells'],a:1,e:'Patchell &amp; Shine (1986).'}
+],
+refs:[
+'Patchell, F.C. &amp; Shine, R. (1986). Feeding mechanisms in pygopodid lizards: how can <i>Lialis</i> swallow such large prey? <i>Journal of Herpetology</i> 20: 59–64.',
+'Wilson, S. &amp; Swan, G. (2017). <i>A Complete Guide to Reptiles of Australia</i>, 5th edn. Reed New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s145-zebra-finch.js */
+SPECIES.push({
+id:'zebra-finch',name:'Zebra finch',sci:'Taeniopygia castanotis',group:'Birds',family:'Estrildidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A tiny desert finch that breeds the moment rain falls and learns its song from dad.',
+summary:'The zebra finch is a small seed-eating bird found across most of inland Australia. It is one of the best-studied birds in the world. Zann (1996) brought together decades of field and laboratory work showing how it copes with the arid zone: it eats dry grass seeds, survives on little water, and can start breeding soon after rain whenever food is available. Young males learn their song by copying an adult male, usually their father, during a short window early in life.',
+stats:[['Mass','about 12 g'],['Diet','Grass seeds'],['Breeding','Opportunistic, after rain'],['Pair bond','Usually lifelong']],
+range:[],
+points:[[120.0,-24.0,'WA inland'],[133.9,-23.7,'Central Australia'],[140.0,-30.0,'Inland SA'],[146.0,-24.0,'Inland Qld']],
+sections:[
+{h:'Life on dry seeds',figs:['water'],html:`
+<p>Zebra finches eat mostly fallen grass seeds, which contain very little water. Zann (1996) summarised studies showing they lose little water through their droppings and breath, and can survive long periods of water shortage. They usually stay within flying distance of water and drink often, and like some pigeons they can drink by sucking water up rather than tipping their heads back to swallow.</p>`},
+{h:'Breeding when it rains',figs:['breed'],html:`
+<p>In the arid zone, the timing of rain is unpredictable. Zebra finches practise <span class="key">opportunistic breeding</span>: pairs stay together and in breeding condition through much of the year, and start nesting soon after rain triggers a flush of grass seed. Zann (1996) noted that young can breed at a very early age, often within a few months of hatching, so populations can grow quickly in good seasons.</p>`},
+{h:'Learning to sing',html:`
+<p>Only male zebra finches sing. A young male listens to an adult tutor, usually his father, and memorises the song during a sensitive period in his first weeks. He then practises, gradually matching his own song to the memory. Once he reaches adulthood his song becomes fixed. This makes zebra finches a key model for how learning shapes the brain.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Water saving',text:'Low water loss on dry seeds.'},
+{type:'Behavioural',title:'Suction drinking',text:'Sucks water up quickly.'},
+{type:'Behavioural',title:'Opportunistic breeding',text:'Nests soon after rain.'},
+{type:'Physiological',title:'Early maturity',text:'Can breed within months.'},
+{type:'Behavioural',title:'Song learning',text:'Males copy an adult tutor.'},
+{type:'Behavioural',title:'Lifelong pairs',text:'Ready to breed together quickly.'}
+],
+diagrams:[
+{id:'water',title:'A small water budget',cap:'Water comes from drinking, seeds and metabolism; losses are kept low. After Zann (1996). Schematic.',
+svg:`<svg viewBox="0 0 600 190" role="img" aria-label="Zebra finch water budget">
+<defs><marker id="zbf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="20" width="150" height="40" rx="10" class="acf"/><text x="95" y="45" class="a" text-anchor="middle">Drinking</text>
+<rect x="20" y="75" width="150" height="40" rx="10" class="acf"/><text x="95" y="100" class="a" text-anchor="middle">Seeds</text>
+<rect x="20" y="130" width="150" height="40" rx="10" class="acf"/><text x="95" y="155" class="a" text-anchor="middle">Metabolic water</text>
+<rect x="240" y="70" width="120" height="50" rx="12" class="ocf"/><text x="300" y="100" class="o" text-anchor="middle">Finch</text>
+<path class="ac" d="M172,40 L236,85" marker-end="url(#zbf)"/><path class="ac" d="M172,95 L236,95" marker-end="url(#zbf)"/><path class="ac" d="M172,150 L236,105" marker-end="url(#zbf)"/>
+<text x="390" y="85" class="s">Dry droppings</text>
+<text x="390" y="110" class="s">Low losses in breath</text>
+</svg>`},
+{id:'breed',title:'Rain to fledglings',cap:'Rain brings green grass and seed, and ready pairs begin nesting quickly. After Zann (1996). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Opportunistic breeding sequence">
+<defs><marker id="zbg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">Rain</text><text x="100" y="102" class="s" text-anchor="middle">unpredictable</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="acf"/><text x="300" y="80" class="a" text-anchor="middle">Seed flush</text><text x="300" y="102" class="s" text-anchor="middle">grasses set seed</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="ocf"/><text x="500" y="80" class="o" text-anchor="middle">Nesting</text><text x="500" y="102" class="s" text-anchor="middle">pairs already ready</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#zbg)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#zbg)"/>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'What triggers zebra finch breeding in the arid zone?',o:['Day length only','Rain and a flush of seed','Snow','The full moon'],a:1,e:'Opportunistic breeding.'},
+{q:'Who usually teaches a young male his song?',o:['His mother','An adult male tutor, usually his father','No one: it is innate','Other species'],a:1,e:'Song is learned early.'},
+{q:'What do zebra finches mainly eat?',o:['Insects','Grass seeds','Nectar','Fruit'],a:1,e:'Zann (1996).'}
+],
+refs:[
+'Zann, R.A. (1996). <i>The Zebra Finch: A Synthesis of Field and Laboratory Studies</i>. Oxford University Press, Oxford.'
+]
+});
+
+</script>
+<script>/* s146-southern-hairy-nosed-wombat.js */
+SPECIES.push({
+id:'southern-hairy-nosed-wombat',name:'Southern hairy-nosed wombat',sci:'Lasiorhinus latifrons',group:'Marsupials',family:'Vombatidae',
+iucn:'Near Threatened',epbc:'Not listed',
+tagline:'A semi-arid wombat that lives in huge shared warrens, staying cool underground through scorching days.',
+summary:'The southern hairy-nosed wombat lives in semi-arid country of South Australia and the far south-east of Western Australia. It has silky fur, a broad, hairy nose and pointed ears. It digs large, interconnected warrens shared by several wombats. Shimmin, Skinner and Baudinette (2002) mapped warrens and measured conditions inside, finding them far cooler, more humid and more stable than the outside air. This lets wombats rest through hot days and save water and energy.',
+stats:[['Mass','about 20–32 kg'],['Diet','Native grasses'],['Activity','Mostly nocturnal'],['Shelter','Shared warrens']],
+range:[],
+points:[[129.5,-31.5,'Nullarbor'],[135.8,-33.0,'Eyre Peninsula'],[139.8,-34.5,'Murraylands, SA']],
+sections:[
+{h:'Life underground',figs:['warren'],html:`
+<p>Warrens are networks of tunnels with several entrances, sometimes forming large complexes. Shimmin et al. (2002) found that temperatures deep in the burrows stayed moderate and stable even when air temperatures outside swung widely, and humidity remained high. Resting in this <span class="key">microclimate</span> by day reduces the water and energy a wombat must spend to keep cool.</p>`},
+{h:'Built to dig',figs:['dig'],html:`
+<p>Wombats are powerful <span class="key">fossorial</span> mammals. They dig with strong forelimbs and broad claws, pushing soil backwards with all four feet. Like other wombats, females have a backward-facing pouch, so soil is not thrown into it while digging. Their front teeth grow continuously, like a rodent's, wearing down as they crop tough grass.</p>`},
+{h:'Saving energy and water',html:`
+<p>Hairy-nosed wombats have a low metabolic rate and a slow digestive system that extracts a lot from poor-quality grasses. During droughts they reduce activity and stay underground longer. These traits suit a semi-arid environment where food and water can be scarce for months.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Warren living',text:'Shelters in shared burrow systems.'},
+{type:'Structural',title:'Digging limbs',text:'Strong forelimbs and broad claws.'},
+{type:'Structural',title:'Backward pouch',text:'Keeps soil out while digging.'},
+{type:'Structural',title:'Ever-growing teeth',text:'Cope with tough grass.'},
+{type:'Physiological',title:'Low metabolism',text:'Saves energy and water.'},
+{type:'Behavioural',title:'Nocturnal',text:'Feeds in the cool of night.'}
+],
+diagrams:[
+{id:'warren',title:'Inside versus outside',cap:'Deep in the warren, temperature is buffered and humidity stays high, compared with the surface. After Shimmin et al. (2002). Conceptual.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Warren microclimate">
+<path class="ln" d="M20,60 L580,60"/><text x="30" y="50" class="s">Surface: hot days, cold nights, dry</text>
+<path class="ac" d="M120,60 Q160,110 260,120 L420,120 Q480,125 520,60" fill="none" stroke-width="10" stroke-opacity="0.35"/>
+<ellipse cx="340" cy="130" rx="60" ry="22" class="blf"/>
+<text x="340" y="135" class="b" text-anchor="middle">Chamber</text>
+<text x="340" y="180" class="a" text-anchor="middle">Stable temperature, humid</text>
+</svg>`},
+{id:'dig',title:'Digging and the backward pouch',cap:'Soil is pushed backwards while the rear-opening pouch stays closed to debris. Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Wombat digging">
+<defs><marker id="hnw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<ellipse cx="300" cy="90" rx="120" ry="45" class="ocf"/>
+<text x="300" y="95" class="o" text-anchor="middle">Wombat</text>
+<text x="450" y="70" class="s">Digs here</text>
+<path class="ac" d="M178,90 L80,90" marker-end="url(#hnw)"/><text x="80" y="125" class="a">Soil out</text>
+<text x="300" y="160" class="b" text-anchor="middle">Pouch opens backwards</text>
+</svg>`}
+],
+terms:[
+['Microclimate','The local climate of a small area, such as inside a burrow, which can differ greatly from the surrounding air.']
+],
+quiz:[
+{q:'Why do southern hairy-nosed wombats rest in warrens by day?',o:['To find food','The warren is cooler, more humid and stable','To avoid rain','To hibernate all year'],a:1,e:'Shimmin et al. (2002).'},
+{q:'Why does a wombat pouch open backwards?',o:['To help it swim','To keep soil out while digging','For warmth','It does not have a pouch'],a:1,e:'A digging adaptation.'},
+{q:'What do these wombats mainly eat?',o:['Insects','Native grasses','Fish','Fruit'],a:1,e:'Tough grasses, cropped by ever-growing teeth.'}
+],
+refs:[
+'Shimmin, G.A., Skinner, J. &amp; Baudinette, R.V. (2002). The warren architecture and environment of the southern hairy-nosed wombat (<i>Lasiorhinus latifrons</i>). <i>Journal of Zoology</i> 258: 469–477.',
 'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
 ]
 });
