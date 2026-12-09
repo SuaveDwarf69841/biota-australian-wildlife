@@ -23,7 +23,7 @@
  "thorny-devil": {
   "file": "Thornydevil.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Thornydevil.jpg",
-  "artist": "B\u00e4ras (talk \u00b7 contribs)",
+  "artist": "Bäras (talk · contribs)",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
  },
@@ -122,7 +122,7 @@
  "peacock-spider": {
   "file": "MalePeacockSpider.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:MalePeacockSpider.jpg",
-  "artist": "J\u00fcrgen Otto",
+  "artist": "Jürgen Otto",
   "license": "CC BY-SA 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
  },
@@ -263,7 +263,7 @@
  "banksia": {
   "file": "Banksia_in_the_Blue_Mountains.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Banksia_in_the_Blue_Mountains.jpg",
-  "artist": "Bj\u00f8rn Christian T\u00f8rrissen",
+  "artist": "Bjørn Christian Tørrissen",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
@@ -390,7 +390,7 @@
  "marsupial-mole": {
   "file": "Notoryctes_typhlops.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Notoryctes_typhlops.jpg",
-  "artist": "Drawing: Rosa Catherine Fiveash (1854-1938) Lithograph: Harcourt Barrett (1838\u20131904), for the South Australian Governmen",
+  "artist": "Drawing: Rosa Catherine Fiveash (1854-1938) Lithograph: Harcourt Barrett (1838–1904), for the South Australian Governmen",
   "license": "Public domain",
   "licenseUrl": ""
  },
@@ -488,7 +488,7 @@
  "humpback": {
   "file": "Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
-  "artist": "Juan Cruzado Cort\u00e9s",
+  "artist": "Juan Cruzado Cortés",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
  },
@@ -537,7 +537,7 @@
  "gippsland-earthworm": {
   "file": "Megascolides_australis_by_Bartholomew.png",
   "source": "https://commons.wikimedia.org/wiki/File:Megascolides_australis_by_Bartholomew.png",
-  "artist": "Arthur Bartholomew (1833\u20141903)",
+  "artist": "Arthur Bartholomew (1833—1903)",
   "license": "Public domain",
   "licenseUrl": ""
  },
@@ -579,7 +579,7 @@
  "southern-right-whale": {
   "file": "Southern_right_whale6.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Southern_right_whale6.jpg",
-  "artist": "Micha\u00ebl CATANZARITI",
+  "artist": "Michaël CATANZARITI",
   "license": "Public domain",
   "licenseUrl": ""
  },
@@ -816,5 +816,48 @@
   "artist": "Mitch Ames",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "swamp-wallaby": {
+  "file": "Wallabia_bicolor_Jenolan_Caves.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wallabia_bicolor_Jenolan_Caves.jpg",
+  "artist": "Toby Hudson",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "lord-howe-woodhen": {
+  "file": "Lord_Howe_Woodhen_3.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lord_Howe_Woodhen_3.jpg",
+  "artist": "Toby Hudson",
+  "license": "CC BY-SA 3.0 au",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en"
+ },
+ "crucifix-toad": {
+  "file": "Crucifix_Frog.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Crucifix_Frog.jpg",
+  "artist": "JJ Harrison",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "kangaroo-paw": {
+  "file": "Anigozanthos_manglesii_gnangarra-1007.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Anigozanthos_manglesii_gnangarra-1007.jpg",
+  "artist": "Gnangarra",
+  "license": "CC BY 2.5 au",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5/au/deed.en"
+ },
+ "freshwater-crocodile": {
+  "file": "Freshwater_crocodile.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Freshwater_crocodile.jpg",
+  "artist": "Mark Marathon",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "bluebottle": {
+  "file": "Physalia-utriculus.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Physalia-utriculus.jpg",
+  "artist": "NaNuu Michael Fried",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "override": "Physalia utriculus"
  }
 }
