@@ -902,5 +902,47 @@
   "artist": "jjron, edited by Fir0002",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "mulgara": {
+  "file": "ChaetocercusCristicaudaSmit.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:ChaetocercusCristicaudaSmit.jpg",
+  "artist": "Joseph Smit",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "carnabys-cockatoo": {
+  "file": "Carnaby's_Black_Cockatoo_1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Carnaby%27s_Black_Cockatoo_1.jpg",
+  "artist": "Photo by: Paulweberphoto - paulweberphoto.com",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "soldier-crab": {
+  "file": "Aus_soldier_Crab_(lightened).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aus_soldier_Crab_(lightened).jpg",
+  "artist": "User:LiquidGhoul edited by User:Brian0918",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "yellow-spotted-monitor": {
+  "file": "Varanus_panoptes_panoptes,_Middleton_QLD_4735,_Australia_imported_from_iNaturalist_photo_87988921.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Varanus_panoptes_panoptes,_Middleton_QLD_4735,_Australia_imported_from_iNaturalist_photo_87988921.jpg",
+  "artist": "(c) dhfischer, some rights reserved (CC BY)",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "eastern-quoll": {
+  "file": "Eastern_quoll_(Dasyurus_viverrinus)_fawn_morph_Esk_Valley.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Eastern_quoll_(Dasyurus_viverrinus)_fawn_morph_Esk_Valley.jpg",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "sturts-desert-pea": {
+  "file": "Sturts_desert_pea.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sturts_desert_pea.jpg",
+  "artist": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 70-200mm f/2.8 L",
+  "license": "GFDL 1.2",
+  "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
  }
 }
