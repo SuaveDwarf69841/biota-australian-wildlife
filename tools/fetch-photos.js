@@ -1,6 +1,6 @@
 // Fetch one openly licensed photo per species from Wikimedia Commons.
 // Runs on GitHub Actions (needs internet). Writes photos/<id>.jpg and photos/credits.json.
-// Optional photos/overrides.json: {"species-id":"File:Exact name.jpg"} to pick a specific file.
+// Optional photos/overrides.json: {"species-id":"File:Exact name.jpg"} or {"species-id":"Wikipedia article title"}.
 // API lookups are batched (50 titles per request) to stay well under Wikimedia rate limits.
 const fs=require('fs'),path=require('path'),vm=require('vm'),{execSync}=require('child_process');
 const UA='BiotaStudyApp/1.1 (educational offline field guide)';
@@ -46,14 +46,16 @@ async function infos(files){
     const byTitle={};Object.values(d.query.pages||{}).forEach(p=>{byTitle[p.title]=p});
     for(const f of c){const p=byTitle[map[f]];const ii=p&&p.imageinfo&&p.imageinfo[0];if(!ii)continue;
       const m=ii.extmetadata||{};const lic=strip(m.LicenseShortName?.value);
-      if(!FREE.test(lic)||!/jpeg|png/.test(ii.mime))continue;
+      if(/true/i.test(m.NonFree?.value||'')||!/jpeg|png/.test(ii.mime))continue; // Commons hosts only freely licensed files
       res[f]={file:f.replace(/^File:/,''),thumb:ii.thumburl,source:ii.descriptionurl,artist:strip(m.Artist?.value).slice(0,120)||'Unknown',license:lic,licenseUrl:m.LicenseUrl?.value||''}}
     await sleep(2000)}
   return res}
 (async()=>{
   const todo=ctx.SPECIES.filter(s=>force||over[s.id]||!credits[s.id]||!fs.existsSync(path.join(out,s.id+'.jpg')));
   console.log('species needing photos:',todo.length);
-  const cands={};todo.forEach(s=>cands[s.id]=over[s.id]?[over[s.id]]:[]);
+  const cands={};todo.forEach(s=>cands[s.id]=[]);
+  const ovT=await pageImages(Object.values(over).filter(v=>!/^File:/.test(v)));
+  todo.forEach(s=>{const v=over[s.id];if(!v)return;const f=/^File:/.test(v)?v:ovT[v];if(f)cands[s.id].push(f)});
   const bySci=await pageImages(todo.map(s=>s.sci).filter(Boolean));
   const byName=await pageImages(todo.map(s=>s.name.replace(/\s*\(.*\)/,'')));
   todo.forEach(s=>{for(const f of [bySci[s.sci],byName[s.name.replace(/\s*\(.*\)/,'')]])if(f&&!cands[s.id].includes(f))cands[s.id].push(f)});
@@ -64,7 +66,7 @@ async function infos(files){
     if(!c){miss.push(s.id);continue}
     const buf=await get(c.thumb,false);if(!buf){console.log('img fail',s.id);miss.push(s.id);continue}
     const dest=path.join(out,s.id+'.jpg'),tmp=dest+'.src';fs.writeFileSync(tmp,buf);
-    try{execSync(`convert "${tmp}" -auto-orient -strip -resize 560x420^ -gravity center -extent 560x420 -quality 70 "${dest}"`)}catch(e){fs.copyFileSync(tmp,dest)}
+    try{execSync(`convert "${tmp}" -auto-orient -strip -resize 480x360^ -gravity center -extent 480x360 -quality 62 "${dest}"`)}catch(e){fs.copyFileSync(tmp,dest)}
     fs.unlinkSync(tmp);delete c.thumb;credits[s.id]={...c};n++;console.log('ok',s.id,c.file,c.license);
     fs.writeFileSync(cfile,JSON.stringify(credits,null,1));await sleep(1200)}
   fs.writeFileSync(cfile,JSON.stringify(credits,null,1));
