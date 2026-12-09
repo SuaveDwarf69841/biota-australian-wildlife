@@ -3096,6 +3096,65 @@ refs:[
 });
 
 </script>
+<script>/* s129-mulgara.js */
+SPECIES.push({
+id:'mulgara',name:'Mulgaras',sci:'Dasycercus spp.',group:'Marsupials',family:'Dasyuridae',
+iucn:'Varies by species',epbc:'Varies by species',
+tagline:'Fierce little desert carnivores that never need to drink.',
+summary:'Mulgaras are rat-sized carnivorous marsupials of the sandy deserts of central Australia, with a thick, crested tail that stores fat. They hunt insects, spiders, lizards and small mammals at night and shelter by day in burrows in sand dunes. Schmidt-Nielsen and Newsome (1962) kept mulgaras in the laboratory on a diet of mice or lean meat with no drinking water, and found that they maintained or even gained weight, getting all their water from their food.',
+stats:[['Mass','~60–170 g'],['Drinking','Not needed'],['Diet','Insects, spiders, lizards, mice'],['Fat store','Tail']],
+range:[[[124,-20.5],[129,-20],[134,-21.5],[138.5,-24],[140.5,-26.5],[139,-29],[134,-28],[129,-27],[125,-25.5],[123,-23]]],
+sections:[
+{h:'No need to drink',figs:['water'],html:`
+<p>Schmidt-Nielsen &amp; Newsome (1962) showed that mulgaras fed on whole mice or lean meat needed no drinking water in the lab, unless stressed by heat. Prey bodies are about two-thirds water, and breaking down food also releases <span class="key">metabolic water</span>. By sheltering in cool, humid burrows by day, mulgaras also keep water loss from breathing low.</p>`},
+{h:'Concentrating urea',figs:['urea'],html:`
+<p>A meat diet is rich in protein, which produces large amounts of urea that must be excreted in urine. Schmidt-Nielsen &amp; Newsome (1962) found that mulgaras produce urine highly concentrated in urea, so this waste can be removed in a small volume of water. This is the key kidney adaptation that allows a carnivore to live in deserts without drinking.</p>`},
+{h:'Tail fat and torpor',html:`
+<p>Like the fat-tailed dunnart, mulgaras store fat in the base of the tail when prey is plentiful. In cold weather or food shortage they can use <span class="key">torpor</span> to save energy. Females breed in winter and carry up to six young, which stay in a shallow pouch before being left in the burrow.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Water from food',text:'Needs no drinking water.'},
+{type:'Physiological',title:'Concentrated urine',text:'Excretes urea in little water.'},
+{type:'Behavioural',title:'Burrow shelter',text:'Cool, humid daytime refuge.'},
+{type:'Structural',title:'Fat-storing tail',text:'Energy reserve.'},
+{type:'Physiological',title:'Torpor',text:'Saves energy in cold or lean times.'},
+{type:'Behavioural',title:'Night hunting',text:'Avoids daytime heat.'}
+],
+diagrams:[
+{id:'water',title:'A water budget without drinking',cap:'Water comes from prey and metabolism; losses are kept low. After Schmidt-Nielsen &amp; Newsome (1962). Schematic.',
+svg:`<svg viewBox="0 0 600 190" role="img" aria-label="Mulgara water budget">
+<defs><marker id="mlg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="30" width="170" height="46" rx="8" class="acf"/><text x="105" y="58" class="a" text-anchor="middle">Water in prey</text>
+<rect x="20" y="114" width="170" height="46" rx="8" class="acf"/><text x="105" y="142" class="a" text-anchor="middle">Metabolic water</text>
+<rect x="240" y="70" width="130" height="50" rx="10" class="ocf"/><text x="305" y="100" class="o" text-anchor="middle">Mulgara</text>
+<path class="ac" d="M192,55 L236,85" marker-end="url(#mlg)"/><path class="ac" d="M192,135 L236,105" marker-end="url(#mlg)"/>
+<text x="400" y="80" class="s">Small urine volume</text><text x="400" y="118" class="s">Humid burrow by day</text>
+</svg>`},
+{id:'urea',title:'From meat to urea',cap:'Protein in prey produces urea, which the kidney concentrates into a small volume of urine. After Schmidt-Nielsen &amp; Newsome (1962). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Urea excretion">
+<defs><marker id="mlh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="60" rx="10" class="ocf"/><text x="100" y="85" class="o" text-anchor="middle">Protein-rich prey</text>
+<rect x="220" y="50" width="160" height="60" rx="10" class="blf"/><text x="300" y="85" class="b" text-anchor="middle">Urea</text>
+<rect x="420" y="50" width="160" height="60" rx="10" class="acf"/><text x="500" y="78" class="a" text-anchor="middle">Kidney</text><text x="500" y="98" class="s" text-anchor="middle">concentrated urine</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#mlh)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#mlh)"/>
+</svg>`}
+],
+terms:[
+['Urea','The main nitrogen-containing waste of mammals, produced when proteins are broken down and excreted in urine.']
+],
+quiz:[
+{q:'Did mulgaras need drinking water on a meat diet?',o:['Yes, daily','No','Only in winter','Only when breeding'],a:1,e:'Schmidt-Nielsen & Newsome (1962).'},
+{q:'What waste does a meat diet produce in large amounts?',o:['Glucose','Urea','Fat','Salt only'],a:1,e:'It must be concentrated in urine.'},
+{q:'Where do mulgaras store fat?',o:['Pouch','Tail','Cheeks','Feet'],a:1,e:'The tail thickens when fed well.'}
+],
+refs:[
+'Schmidt-Nielsen, K. &amp; Newsome, A.E. (1962). Water balance in the mulgara (<i>Dasycercus cristicauda</i>), a carnivorous desert marsupial. <i>Australian Journal of Biological Sciences</i> 15: 683–689.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
 <script>/* s13-water-holding-frog.js */
 SPECIES.push({
 id:'water-holding-frog',name:'Water-holding frog',sci:'Ranoidea platycephala (formerly Cyclorana platycephala)',group:'Amphibians',family:'Pelodryadidae',
@@ -3163,6 +3222,308 @@ refs:[
 'Tyler, M.J. &amp; Knight, F. (2020). <i>Field Guide to the Frogs of Australia</i>, revised edn. CSIRO Publishing.',
 'Anstis, M. (2017). <i>Tadpoles and Frogs of Australia</i>, 2nd edn. New Holland.',
 'Photos and records: <a href="https://bie.ala.org.au/search?q=Cyclorana%20platycephala">Atlas of Living Australia</a>.'
+]
+});
+
+</script>
+<script>/* s130-carnabys-cockatoo.js */
+SPECIES.push({
+id:'carnabys-cockatoo',name:'Carnaby\'s black cockatoo',sci:'Zanda latirostris',group:'Birds',family:'Cacatuidae',
+iucn:'Endangered',epbc:'Endangered',
+tagline:'A big white-tailed black cockatoo with a short, powerful bill for cracking banksia and hakea seeds.',
+summary:'Carnaby\'s black cockatoo lives only in south-western Australia. It nests in large hollows of old eucalypts in the wheatbelt and moves to the coast after breeding. Its short, heavy bill cracks the woody fruits of banksias, hakeas and other Proteaceae. Saunders (1980) followed flocks from two breeding areas and found that birds depended on native vegetation for food, and that where the land had been heavily cleared the food supply was inadequate.',
+stats:[['Length','~53–58 cm'],['Bill','Short and broad'],['Diet','Proteaceae seeds, marri, pine'],['Nest','Hollows in old eucalypts']],
+range:[[[114.8,-27.5],[117,-29],[119.5,-31.5],[120,-33.5],[118,-34.8],[115.5,-34.5],[115,-31.5]]],
+sections:[
+{h:'A bill for woody fruits',figs:['bill'],html:`
+<p>Banksias and hakeas lock their seeds inside hard, woody fruits. The short, broad bill of Carnaby's cockatoo, with a sharp hooked tip and a powerful jaw, lets it bite through these fruits and extract the seeds. This makes it a specialised <span class="key">granivore</span>. A closely related cockatoo with a longer bill feeds more on marri fruits, showing how bill shape matches diet.</p>`},
+{h:'Following the food',figs:['move'],html:`
+<p>Saunders (1980) studied birds from two breeding areas. At Coomallo Creek, with plenty of native bush, birds stayed within about 50 km after breeding. At Manmanning, where most bush had been cleared, the birds migrated to the coast, where they fed on Proteaceae, marri and seeds in pine plantations. Feeding on pines shows behavioural flexibility, but loss of pine plantations and coastal bush now reduces food near Perth.</p>`},
+{h:'Hollows and slow breeding',html:`
+<p>Females lay one or two eggs but usually raise only one chick per year, a <span class="key">slow life history</span>. Breeding depends on large hollows in old wheatbelt eucalypts, which take well over a century to form. Clearing of feeding habitat and nest trees has caused major declines.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Short, powerful bill',text:'Cracks woody seed pods.'},
+{type:'Behavioural',title:'Seasonal movement',text:'Moves to the coast after breeding.'},
+{type:'Behavioural',title:'Flexible diet',text:'Uses pine seeds when native food is short.'},
+{type:'Behavioural',title:'Flocking',text:'Large flocks find food together.'},
+{type:'Behavioural',title:'Hollow nesting',text:'Needs large old tree hollows.'},
+{type:'Physiological',title:'Slow breeding',text:'Usually one chick per year.'}
+],
+diagrams:[
+{id:'bill',title:'Bill shape and food',cap:'A short, broad bill bites through woody Proteaceae fruits; a longer bill suits marri fruits. Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Bill shape comparison">
+<path class="acf" d="M120,50 Q200,50 200,100 Q190,140 150,120 Q140,100 120,100 Z"/><text x="160" y="165" class="a" text-anchor="middle">Short broad bill: banksia, hakea</text>
+<path class="ocf" d="M380,50 Q500,50 510,110 Q495,140 455,115 Q430,100 380,100 Z"/><text x="445" y="165" class="o" text-anchor="middle">Longer bill: marri</text>
+</svg>`},
+{id:'move',title:'Movements depend on remaining bush',cap:'Birds from a well-vegetated area stayed nearby; birds from a cleared area migrated to the coast. After Saunders (1980). Schematic.',
+svg:`<svg viewBox="0 0 600 190" role="img" aria-label="Movement patterns">
+<defs><marker id="cbc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="30" width="200" height="54" rx="10" class="acf"/><text x="120" y="54" class="a" text-anchor="middle">Coomallo Creek</text><text x="120" y="74" class="s" text-anchor="middle">bush intact</text>
+<text x="330" y="62" class="s" text-anchor="middle">stayed within ~50 km</text>
+<rect x="20" y="110" width="200" height="54" rx="10" class="ocf"/><text x="120" y="134" class="o" text-anchor="middle">Manmanning</text><text x="120" y="154" class="s" text-anchor="middle">heavily cleared</text>
+<rect x="400" y="110" width="180" height="54" rx="10" class="blf"/><text x="490" y="142" class="b" text-anchor="middle">Coast</text>
+<path class="ac" d="M224,137 L396,137" marker-end="url(#cbc)"/>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'What foods do Carnaby\'s cockatoos rely on?',o:['Insects','Seeds of Proteaceae such as banksias','Fish','Nectar only'],a:1,e:'Saunders (1980).'},
+{q:'Where did birds from cleared Manmanning go after breeding?',o:['Nowhere','The coast','The desert','Overseas'],a:1,e:'They migrated in search of food.'},
+{q:'How many chicks are usually raised per year?',o:['One','Five','Ten','None'],a:0,e:'A slow life history.'}
+],
+refs:[
+'Saunders, D.A. (1980). Food and movements of the short-billed form of the white-tailed black cockatoo. <i>Australian Wildlife Research</i> 7: 257–269.',
+'Higgins, P.J. (ed.) (1999). <i>Handbook of Australian, New Zealand and Antarctic Birds</i>, vol. 4. Oxford University Press, Melbourne.'
+]
+});
+
+</script>
+<script>/* s131-soldier-crab.js */
+SPECIES.push({
+id:'soldier-crab',name:'Light-blue soldier crab',sci:'Mictyris longicarpus',group:'Crustaceans',family:'Mictyridae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A blue crab that walks forwards in huge armies at low tide and corkscrews into the sand.',
+summary:'Soldier crabs live on sheltered sandy and muddy beaches of eastern and northern Australia. At low tide thousands emerge and march across the flats in dense "armies". Unlike most crabs they walk forwards. When threatened or as the tide returns, they disappear by screwing themselves into the sand. Cameron (1966) described their emergence, feeding and burrowing behaviour in detail.',
+stats:[['Body width','up to ~2.5 cm'],['Movement','Walks forwards'],['Active','Low tide'],['Diet','Detritus and microbes in sand']],
+range:[],
+points:[[153.1,-27.3,'Moreton Bay'],[151.2,-33.0,'NSW coast'],[146.8,-19.2,'Townsville']],
+sections:[
+{h:'Corkscrewing into the sand',figs:['dig'],html:`
+<p>Soldier crabs burrow with a rotating motion: the legs on one side dig while the legs on the other side push backwards, so the crab spins down into the sand like a corkscrew. Cameron (1966) described how they can vanish in seconds. Underground they seal themselves in a pocket of air and wait out the high tide, emerging again a few hours before the next low tide.</p>`},
+{h:'Eating the beach',figs:['feed'],html:`
+<p>Soldier crabs are <span class="key">deposit feeders</span>. They scoop sand into their mouthparts, sort out diatoms, bacteria, nematodes and organic detritus, and drop the cleaned sand as small round pellets. Large populations rework huge amounts of sand each tide, so their pellets cover the flats after an army passes.</p>`},
+{h:'Armies and walking forwards',html:`
+<p>Most crabs walk sideways, but soldier crabs have legs arranged to walk forwards, helping them march quickly across open sand. Large groups of mostly males move together at low tide; grouping may reduce the risk to any one crab from birds. On emerging they also perform an unusual grooming routine, falling onto their backs to shake off sand.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Corkscrew burrowing',text:'Spins down into sand.'},
+{type:'Structural',title:'Forward walking',text:'Legs suited to walking forwards.'},
+{type:'Behavioural',title:'Tidal timing',text:'Emerges only around low tide.'},
+{type:'Behavioural',title:'Deposit feeding',text:'Sorts food from sand.'},
+{type:'Behavioural',title:'Armies',text:'Moves in large groups.'},
+{type:'Behavioural',title:'Air pocket',text:'Waits out high tide underground.'}
+],
+diagrams:[
+{id:'dig',title:'Spinning into the sand',cap:'Legs on one side dig while the other side pushes back, rotating the crab downwards. After Cameron (1966). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Corkscrew burrowing">
+<path class="ln" d="M20,60 L580,60"/><text x="30" y="50" class="s">Sand surface</text>
+<path class="ac" d="M300,60 Q340,80 300,100 Q260,120 300,140 Q340,160 300,180" stroke-width="3" fill="none"/>
+<ellipse cx="300" cy="74" rx="22" ry="12" class="blf"/>
+<text x="360" y="130" class="a">Rotating descent</text>
+</svg>`},
+{id:'feed',title:'Sorting food from sand',cap:'Sand is scooped to the mouthparts, food is sorted out, and cleaned sand is dropped as pellets. Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Deposit feeding">
+<defs><marker id="sdc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="60" rx="10" class="ocf"/><text x="100" y="85" class="o" text-anchor="middle">Sand scooped</text>
+<rect x="220" y="50" width="160" height="60" rx="10" class="acf"/><text x="300" y="78" class="a" text-anchor="middle">Mouthparts sort</text><text x="300" y="98" class="s" text-anchor="middle">diatoms, detritus</text>
+<rect x="420" y="50" width="160" height="60" rx="10" class="blf"/><text x="500" y="85" class="b" text-anchor="middle">Sand pellets</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#sdc)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#sdc)"/>
+</svg>`}
+],
+terms:[
+['Deposit feeders','Animals that feed on organic particles and microbes mixed in sediment.']
+],
+quiz:[
+{q:'How do soldier crabs burrow?',o:['Straight down with claws','Corkscrewing by rotating','They do not burrow','By jumping'],a:1,e:'Cameron (1966).'},
+{q:'Which direction do soldier crabs walk?',o:['Sideways','Forwards','Backwards only','They cannot walk'],a:1,e:'Unusual among crabs.'},
+{q:'What are the small sand balls on the beach?',o:['Eggs','Feeding pellets of cleaned sand','Droppings of birds','Shells'],a:1,e:'They are deposit feeders.'}
+],
+refs:[
+'Cameron, A.M. (1966). Some aspects of the behaviour of the soldier crab, <i>Mictyris longicarpus</i>. <i>Pacific Science</i> 20: 224–234.',
+'Poore, G.C.B. (2004). <i>Marine Decapod Crustacea of Southern Australia: A Guide to Identification</i>. CSIRO Publishing, Melbourne.'
+]
+});
+
+</script>
+<script>/* s132-yellow-spotted-monitor.js */
+SPECIES.push({
+id:'yellow-spotted-monitor',name:'Yellow-spotted monitor',sci:'Varanus panoptes',group:'Reptiles',family:'Varanidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A big northern goanna that digs the deepest nest of any vertebrate, spiralling down into the earth.',
+summary:'The yellow-spotted monitor, or floodplain goanna, is one of Australia\'s largest lizards, reaching about 1.4 m long. It ranges across the tropical north, hunting on floodplains and in woodland. Doody et al. (2015) found that females dig helical (corkscrew-shaped) nest burrows averaging 2.3 m deep, the deepest nests known for any vertebrate. The species has also suffered heavy local declines where invasive cane toads arrived, because goannas die after eating them (Doody et al. 2009).',
+stats:[['Length','up to ~1.4 m'],['Nest depth','1.0–3.6 m (mean 2.3 m)'],['Incubation','about 8 months'],['Diet','Generalist predator and scavenger']],
+range:[],
+points:[[118.6,-21.5,'Pilbara'],[128.7,-15.8,'Kimberley'],[130.8,-12.5,'Top End'],[142.5,-14.0,'Cape York']],
+sections:[
+{h:'The deepest nest',figs:['nest'],html:`
+<p>Doody et al. (2015) excavated 52 nest burrows and found they averaged 2.3 m deep, ranging from 1.0 to 3.6 m. No other vertebrate is known to lay its eggs so deep. Most burrows were not straight shafts: they spiralled downwards as a helix, the first helical burrow recorded for a reptile. Females dug the burrows during the dry season, and many nests were packed together in shared nesting areas, forming warrens.</p>`},
+{h:'Why dig so deep?',figs:['temp'],html:`
+<p>Eggs stay underground for about 8 months of incubation, through the hottest and driest part of the year. Near the surface, soil temperature swings widely each day and the soil dries out. Deep down, temperatures are buffered and the soil stays moist. Doody et al. (2015) argued that deep nesting gives eggs the moist, thermally stable conditions they need to survive such a long incubation. The helical shape may help keep the burrow stable or help the female move soil as she digs.</p>`},
+{h:'Cane toads and a large predator',html:`
+<p>Yellow-spotted monitors eat almost anything they can overpower, including frogs. When cane toads spread into the Top End, goannas that ate them were poisoned by the toads\' toxins. Doody et al. (2009) recorded large population declines of floodplain goannas after toads arrived. Because the goanna is a top predator and scavenger, its decline can have knock-on effects for the prey and nests it would otherwise eat.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Deep nesting',text:'Eggs laid 1–3.6 m underground.'},
+{type:'Behavioural',title:'Helical burrows',text:'Spiralling nest tunnels.'},
+{type:'Physiological',title:'Long incubation',text:'About 8 months in the ground.'},
+{type:'Behavioural',title:'Communal nesting',text:'Nests clustered into warrens.'},
+{type:'Structural',title:'Strong claws',text:'Digs into hard soil.'},
+{type:'Behavioural',title:'Generalist diet',text:'Eats prey and carrion.'}
+],
+diagrams:[
+{id:'nest',title:'A helical nest burrow',cap:'Nest burrows spiral downwards to the egg chamber, averaging 2.3 m deep. After Doody et al. (2015). Schematic, not to scale.',
+svg:`<svg viewBox="0 0 600 240" role="img" aria-label="Helical nest burrow">
+<defs><marker id="ysm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<path class="ln" d="M20,40 L580,40"/><text x="30" y="30" class="s">Ground surface</text>
+<path class="ac" d="M260,40 Q330,60 260,85 Q190,110 260,135 Q330,160 260,185" stroke-width="4" fill="none"/>
+<ellipse cx="260" cy="205" rx="34" ry="16" class="ocf"/><text x="260" y="210" class="o" text-anchor="middle">Eggs</text>
+<path class="ln" d="M120,40 L120,205" marker-end="url(#ysm)"/>
+<text x="110" y="125" class="a" text-anchor="end">mean 2.3 m</text>
+<text x="360" y="110" class="b">Helical tunnel</text>
+<text x="330" y="215" class="s">Egg chamber, up to 3.6 m deep</text>
+</svg>`},
+{id:'temp',title:'Shallow versus deep soil',cap:'Daily temperature swings and drying shrink with depth, so deep eggs sit in stable, moist soil. Conceptual, after the argument in Doody et al. (2015).',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Soil conditions by depth">
+<rect x="30" y="30" width="250" height="140" rx="12" class="ocf"/>
+<text x="155" y="60" class="o" text-anchor="middle">Near the surface</text>
+<text x="155" y="95" class="s" text-anchor="middle">large daily swings</text>
+<text x="155" y="120" class="s" text-anchor="middle">dries out in dry season</text>
+<rect x="320" y="30" width="250" height="140" rx="12" class="blf"/>
+<text x="445" y="60" class="b" text-anchor="middle">Deep nest (~2 m)</text>
+<text x="445" y="95" class="s" text-anchor="middle">temperature buffered</text>
+<text x="445" y="120" class="s" text-anchor="middle">soil stays moist</text>
+</svg>`}
+],
+terms:[
+['Helical burrow','A burrow that spirals downwards like a corkscrew rather than running straight.']
+],
+quiz:[
+{q:'About how deep is the average yellow-spotted monitor nest?',o:['20 cm','2.3 m','10 m','50 cm'],a:1,e:'Doody et al. (2015): mean 2.3 m.'},
+{q:'What shape were most nest burrows?',o:['Straight vertical shafts','Helical, spiralling down','Horizontal tunnels','Open mounds'],a:1,e:'The first helical burrow known in a reptile.'},
+{q:'What has caused local declines of this goanna?',o:['Foxes eating eggs','Poisoning from eating cane toads','Cold winters','Overfishing'],a:1,e:'Doody et al. (2009).'}
+],
+refs:[
+'Doody, J.S., James, H., Colyvas, K., McHenry, C.R. &amp; Clulow, S. (2015). Deep nesting in a lizard, déjà vu devil\'s corkscrews: first helical reptile burrow and deepest vertebrate nest. <i>Biological Journal of the Linnean Society</i> 116: 13–26.',
+'Doody, J.S., Green, B., Rhind, D., Castellano, C.M., Sims, R. &amp; Robinson, T. (2009). Population-level declines in Australian predators caused by an invasive species. <i>Animal Conservation</i> 12: 46–53.'
+]
+});
+
+</script>
+<script>/* s133-eastern-quoll.js */
+SPECIES.push({
+id:'eastern-quoll',name:'Eastern quoll',sci:'Dasyurus viverrinus',group:'Mammals',family:'Dasyuridae',
+iucn:'Endangered',epbc:'Endangered',
+tagline:'A spotted, cat-sized marsupial predator that now survives in the wild mainly in Tasmania.',
+summary:'The eastern quoll is a nocturnal marsupial carnivore with white spots on its body but not on its tail. It comes in two colour forms, fawn and black. Once widespread in south-eastern mainland Australia, it disappeared from the mainland in the twentieth century and now survives mainly in Tasmania, where foxes never became established. Tasmanian numbers then fell sharply in the early 2000s. Fancourt et al. (2015) linked that decline to a run of unfavourable weather. Reintroduced populations now live in fenced reserves on the mainland.',
+stats:[['Body mass','about 0.7–2 kg'],['Activity','Nocturnal'],['Diet','Insects, small mammals, carrion'],['Colour forms','Fawn and black']],
+range:[],
+points:[[147.0,-42.0,'Tasmania'],[149.2,-35.2,'Mulligans Flat (ACT)']],
+sections:[
+{h:'A small night hunter',html:`
+<p>Eastern quolls forage at night, mostly on the ground, eating insects and other invertebrates, small mammals, birds and carrion. They shelter by day in dens, burrows or hollow logs. Their spotted coat appears in a fawn form and a black form, a striking case of <span class="key">colour polymorphism</span> within one population. Unlike the larger spotted-tailed quoll, the eastern quoll has no spots on its tail.</p>`},
+{h:'A sudden decline in Tasmania',figs:['decline'],html:`
+<p>Fancourt et al. (2015) analysed long-term spotlight counts across Tasmania. They detected a clear changepoint in 2003, when mean sightings fell from about 56 to 31 per survey. In 2001–2003, winter minimum temperatures were warmer than usual and the wettest quarter of the year was wetter. The authors suggested that this weather reduced breeding success or survival. Numbers did not recover after 2005 even when weather returned to normal, which suggests that other pressures kept the population low.</p>`},
+{h:'Why foxes matter',figs:['foxes'],html:`
+<p>Red foxes and cats are thought to have contributed to the mainland loss of the eastern quoll. Tasmania lacked established foxes, which helped the species survive there. Ecologists also discuss <span class="key">mesopredator release</span>: when a larger predator declines, smaller predators such as cats can become more common and put more pressure on native mammals. Fenced reintroductions on the mainland aim to give quolls predator-free space to breed.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Nocturnal foraging',text:'Hunts at night on the ground.'},
+{type:'Behavioural',title:'Den use',text:'Shelters in burrows and logs by day.'},
+{type:'Structural',title:'Spotted coat',text:'Fawn and black colour forms.'},
+{type:'Behavioural',title:'Generalist diet',text:'Insects, small vertebrates and carrion.'},
+{type:'Structural',title:'Carnivore teeth',text:'Sharp teeth for flesh and insects.'},
+{type:'Physiological',title:'Seasonal breeding',text:'Young born once a year in winter.'}
+],
+diagrams:[
+{id:'decline',title:'A changepoint in sightings',cap:'Mean spotlight sightings dropped from about 56 to 31 after a changepoint in 2003. After Fancourt et al. (2015). Simplified.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Eastern quoll decline">
+<path class="ln" d="M60,30 L60,180 L570,180"/>
+<text x="50" y="40" class="s" text-anchor="end">60</text><text x="50" y="180" class="s" text-anchor="end">0</text>
+<path class="ac" d="M60,49 L320,49" stroke-width="4"/>
+<path class="ac" d="M320,107 L560,107" stroke-width="4"/>
+<path class="ln" d="M320,30 L320,180" stroke-dasharray="5 5"/>
+<text x="190" y="40" class="a" text-anchor="middle">about 56</text>
+<text x="440" y="98" class="a" text-anchor="middle">about 31</text>
+<text x="320" y="202" class="o" text-anchor="middle">2003 changepoint</text>
+<text x="180" y="150" class="s" text-anchor="middle">Weather 2001–03: warmer winters, wetter</text>
+</svg>`},
+{id:'foxes',title:'Where eastern quolls persisted',cap:'Quolls were lost from mainland areas with foxes and persisted in fox-free Tasmania. Conceptual.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Fox presence and quoll survival">
+<defs><marker id="eqa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="30" y="40" width="240" height="100" rx="12" class="ocf"/>
+<text x="150" y="80" class="o" text-anchor="middle">Mainland: foxes</text><text x="150" y="108" class="s" text-anchor="middle">quolls lost</text>
+<rect x="330" y="40" width="240" height="100" rx="12" class="acf"/>
+<text x="450" y="80" class="a" text-anchor="middle">Tasmania: no foxes</text><text x="450" y="108" class="s" text-anchor="middle">quolls persisted</text>
+<path class="ac" d="M272,90 L326,90" marker-end="url(#eqa)"/>
+</svg>`}
+],
+terms:[
+['Changepoint','A point in a time series where the average level shifts abruptly.']
+],
+quiz:[
+{q:'Where do wild eastern quolls mainly survive?',o:['Western Australia','Tasmania','Cape York','Kangaroo Island'],a:1,e:'They were lost from the mainland.'},
+{q:'When did Fancourt et al. (2015) detect a changepoint?',o:['1963','2003','1990','2015'],a:1,e:'Sightings fell from about 56 to 31.'},
+{q:'Which feature separates the eastern quoll from the spotted-tailed quoll?',o:['No spots on the tail','It has no spots','It is larger','It lays eggs'],a:0,e:'Spots on body only.'}
+],
+refs:[
+'Fancourt, B.A., Bateman, B.L., VanDerWal, J., Nicol, S.C., Hawkins, C.E., Jones, M.E. &amp; Johnson, C.N. (2015). Testing the role of climate change in species decline: is the eastern quoll a victim of a change in the weather? <i>PLoS ONE</i> 10: e0129420.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s134-sturts-desert-pea.js */
+SPECIES.push({
+id:'sturts-desert-pea',name:'Sturt\'s desert pea',sci:'Swainsona formosa',group:'Plants',family:'Fabaceae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'Blood-red desert flowers with a glossy black boss, built to be pollinated by birds.',
+summary:'Sturt\'s desert pea is a sprawling legume of arid inland Australia and the floral emblem of South Australia. After rain it spreads grey, hairy stems across red sand and raises clusters of large red flowers, usually with a shiny black centre called a boss. The flowers are adapted for bird pollination. Jusaitis (1994) showed that pollen will not germinate until a waxy cuticle on the stigma is broken, a step normally done by visiting birds.',
+stats:[['Habit','Prostrate annual or short-lived perennial'],['Flower','Red, often with black boss'],['Pollinators','Nectar-feeding birds'],['Flower life','7 stages over about 17 days']],
+range:[],
+points:[[118.5,-22.0,'Pilbara'],[133.9,-23.7,'Central Australia'],[138.6,-31.5,'Flinders Ranges'],[141.5,-31.9,'Broken Hill']],
+sections:[
+{h:'Flowers built for birds',figs:['flower'],html:`
+<p>Bird-pollinated flowers tend to be red, large, sturdy and rich in nectar, with little scent. Sturt's desert pea fits this pattern. Honeyeaters and other birds probe for nectar and brush against the flower's reproductive parts, carrying pollen between plants. Insects, which see red poorly, are less attracted.</p>`},
+{h:'A lock on the stigma',figs:['cuticle'],html:`
+<p>Jusaitis (1994) studied flower development and found seven floral stages over about 17 days. The stigma is covered by a cuticle that must be ruptured before pollen can germinate. In the wild, birds do this as they feed. Although the plant is self-compatible, this <span class="key">stigmatic cuticle</span> stops a flower from pollinating itself before a visitor arrives, favouring cross-pollination.</p>`},
+{h:'Waiting for rain',html:`
+<p>Seeds have hard coats that resist water, a form of <span class="key">physical dormancy</span>. Seeds can stay viable in the soil until rain and abrasion or heat crack the coat. Seedlings then grow fast, spreading stems across the ground and flowering while soil moisture lasts. Grey hairs on the leaves reduce water loss and reflect sunlight.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Red flowers',text:'Large, sturdy, bird-attracting.'},
+{type:'Physiological',title:'Stigmatic cuticle',text:'Pollen germinates only after rupture.'},
+{type:'Structural',title:'Hard seed coat',text:'Seeds wait in soil for rain.'},
+{type:'Structural',title:'Hairy grey leaves',text:'Reduce water loss.'},
+{type:'Physiological',title:'Rapid growth',text:'Flowers while moisture lasts.'},
+{type:'Structural',title:'Prostrate stems',text:'Spread low across sand.'}
+],
+diagrams:[
+{id:'flower',title:'A bird-pollinated flower',cap:'Large red petals and a glossy boss advertise nectar to birds. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Sturt's desert pea flower">
+<path class="ocf" d="M300,40 Q370,60 360,120 Q330,110 300,110 Q270,110 240,120 Q230,60 300,40 Z"/>
+<circle cx="300" cy="125" r="18" class="blf"/>
+<path class="ocf" d="M285,140 Q270,200 300,205 Q330,200 315,140 Z"/>
+<text x="390" y="70" class="o">Red standard petal</text>
+<text x="330" y="128" class="b">Black boss</text>
+<text x="330" y="190" class="o">Keel holds stigma</text>
+<text x="40" y="120" class="a">Birds probe for nectar</text>
+</svg>`},
+{id:'cuticle',title:'Breaking the stigma seal',cap:'A cuticle on the stigma blocks pollen until a bird ruptures it. After Jusaitis (1994). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Stigmatic cuticle sequence">
+<defs><marker id="sdp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">Cuticle intact</text><text x="100" y="102" class="s" text-anchor="middle">pollen blocked</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="ocf"/><text x="300" y="80" class="o" text-anchor="middle">Bird visits</text><text x="300" y="102" class="s" text-anchor="middle">cuticle ruptured</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Pollen grows</text><text x="500" y="102" class="s" text-anchor="middle">fertilisation</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#sdp)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#sdp)"/>
+</svg>`}
+],
+terms:[
+['Stigmatic cuticle','A waxy layer over the stigma that must be broken before pollen can germinate.'],
+['Physical dormancy','Seed dormancy caused by a hard, water-proof seed coat that must be cracked before germination.']
+],
+quiz:[
+{q:'What must happen before pollen can germinate on the stigma?',o:['The flower must close','The stigmatic cuticle must be ruptured','Frost must occur','Leaves must drop'],a:1,e:'Jusaitis (1994).'},
+{q:'Which animals mainly pollinate Sturt\'s desert pea?',o:['Bats','Nectar-feeding birds','Moths','Ants'],a:1,e:'Red, sturdy, nectar-rich flowers.'},
+{q:'How do the seeds survive dry years?',o:['They germinate immediately','Hard seed coats keep them dormant','They float to the coast','They are eaten and regrown'],a:1,e:'Physical dormancy.'}
+],
+refs:[
+'Jusaitis, M. (1994). Floral development and breeding system of <i>Swainsona formosa</i> (Leguminosae). <i>HortScience</i> 29: 117–119.',
 ]
 });
 
