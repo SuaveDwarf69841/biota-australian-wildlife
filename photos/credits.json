@@ -986,5 +986,47 @@
   "artist": "Gunjan Pandey",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "magnificent-spider": {
+  "file": "Ordgarius_magnificus_-_tjeales_-_187960943.jpeg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ordgarius_magnificus_-_tjeales_-_187960943.jpeg",
+  "artist": "tjeales",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "peacock-mantis-shrimp": {
+  "file": "Odontodactylus_scyllarus_Réunion.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_R%C3%A9union.jpg",
+  "artist": "Cédric Péneau",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "irukandji-jellyfish": {
+  "file": "Cubozoas.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Cubozoas.JPG",
+  "artist": "Forgerz",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "burtons-legless-lizard": {
+  "file": "Lialis_burtonis_wild_shot.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lialis_burtonis_wild_shot.jpg",
+  "artist": "Matt Clancy Wildlife Photography",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "zebra-finch": {
+  "file": "Taeniopygia_guttata_-_Bushell's_Lagoon.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Taeniopygia_guttata_-_Bushell%27s_Lagoon.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "southern-hairy-nosed-wombat": {
+  "file": "Southern_Hairy-nosed_Wombat.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Southern_Hairy-nosed_Wombat.jpg",
+  "artist": "Jason Pratt",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
  }
 }
