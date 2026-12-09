@@ -1,0 +1,373 @@
+{
+ "koala": {
+  "file": "Koala_climbing_tree.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg",
+  "artist": "Diliff",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "platypus": {
+  "file": "Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tasmanian-devil": {
+  "file": "Sarcophilus_harrisii_taranna.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sarcophilus_harrisii_taranna.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "thorny-devil": {
+  "file": "Thornydevil.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Thornydevil.jpg",
+  "artist": "Bäras (talk · contribs)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "saltwater-crocodile": {
+  "file": "SaltwaterCrocodile('Maximo').jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:SaltwaterCrocodile(%27Maximo%27).jpg",
+  "artist": "Obtained from Molly Ebersold of the St. Augustine Alligator Farm",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "numbat": {
+  "file": "Numbat,_Dryandra_Woodland,_Western_Australia.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Numbat,_Dryandra_Woodland,_Western_Australia.jpg",
+  "artist": "JJ Harrison",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "net-casting-spider": {
+  "file": "Deinopis_subrufa_female.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Deinopis_subrufa_female.jpg",
+  "artist": "Aussiegall",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "flatback-turtle": {
+  "file": "Natator_depressus00.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Natator_depressus00.jpg",
+  "artist": "Lyndie Malan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "albany-pitcher-plant": {
+  "file": "Cephalotus_follicularis_0001.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Cephalotus_follicularis_0001.JPG",
+  "artist": "H. Zell",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "spinifex-hopping-mouse": {
+  "file": "Spinifex_hopping_mouse_001.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Spinifex_hopping_mouse_001.jpg",
+  "artist": "Sardaka",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "perentie": {
+  "file": "Perentie_(Varanus_giganteus)_(10244734736).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Perentie_(Varanus_giganteus)_(10244734736).jpg",
+  "artist": "Bernard DUPONT from FRANCE",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "spotted-handfish": {
+  "file": "CSIRO_ScienceImage_10_The_Endangered_Spotted_Handfish.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10_The_Endangered_Spotted_Handfish.jpg",
+  "artist": "Barry Bruce, CSIRO",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "greater-bilby": {
+  "file": "Bilby_at_Sydney_Wildlife_World.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bilby_at_Sydney_Wildlife_World.jpg",
+  "artist": "Dcoetzee",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "quokka": {
+  "file": "Setonix_brachyurus_on_Rottnest_Island_1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Setonix_brachyurus_on_Rottnest_Island_1.jpg",
+  "artist": "Christophe95",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "water-holding-frog": {
+  "file": "Cyclorana_platycephala.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cyclorana_platycephala.jpg",
+  "artist": "en:User:Tnarg 12345",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "eucalypts": {
+  "file": "Angophora_hispida_Dwarf_Apple_Gum_IMG_4562_(5770965009).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Angophora_hispida_Dwarf_Apple_Gum_IMG_4562_(5770965009).jpg",
+  "artist": "Margaret Donald from Sydney, Australia",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "redback": {
+  "file": "Latrodectus_hasselti_close.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Latrodectus_hasselti_close.jpg",
+  "artist": "Toby Hudson",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "peacock-spider": {
+  "file": "MalePeacockSpider.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MalePeacockSpider.jpg",
+  "artist": "Jürgen Otto",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "inland-taipan": {
+  "file": "Fierce_Snake-Oxyuranus_microlepidotus.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Fierce_Snake-Oxyuranus_microlepidotus.jpg",
+  "artist": "Photo by XLerate",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "cassowary": {
+  "file": "Southern_Cassowary_7071.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg",
+  "artist": "Summerdrought",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kookaburra": {
+  "file": "Laughing_Kookaburra_1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Laughing_Kookaburra_1.jpg",
+  "artist": "Photo by: Paulweberphoto - paulweberphoto.com",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "frill-necked-lizard": {
+  "file": "Frill-necked_Lizard_(Chlamydosaurus_kingii)_(8692622586).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Frill-necked_Lizard_(Chlamydosaurus_kingii)_(8692622586).jpg",
+  "artist": "Matt from Melbourne, Australia",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "blue-ringed-octopus": {
+  "file": "Hapalochlaena_maculosa_side.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hapalochlaena_maculosa_side.jpg",
+  "artist": "Julian Finn",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "flying-fox": {
+  "file": "Grey_headed_flying_fox_-_Mating_behaviour_-_AndrewMercer_-_DSC11277_-_crop.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Grey_headed_flying_fox_-_Mating_behaviour_-_AndrewMercer_-_DSC11277_-_crop.jpg",
+  "artist": "Andrew Mercer (www.baldwhiteguy.co.nz)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "dugong": {
+  "file": "Dugong.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Dugong.JPG",
+  "artist": "Gejuni",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+ },
+ "golden-orb-weaver": {
+  "file": "Nephila_pilipes,_Bangunjiwo,_Bantul_2015-09-19_04.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nephila_pilipes,_Bangunjiwo,_Bantul_2015-09-19_04.jpg",
+  "artist": "Crisco 1492",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "lace-monitor": {
+  "file": "Lace_monitor_(Varanus_varius),_photographed_in_the_Kindra_State_Forest.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lace_monitor_(Varanus_varius),_photographed_in_the_Kindra_State_Forest.jpg",
+  "artist": "Bidgee",
+  "license": "CC BY-SA 3.0 au",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en"
+ },
+ "leafy-seadragon": {
+  "file": "Leafy_Seadragon_on_Kangaroo_Island.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Leafy_Seadragon_on_Kangaroo_Island.jpg",
+  "artist": "James Rosindell",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "wedge-tailed-eagle": {
+  "file": "Aquila_audax_-_Captain's_Flat.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aquila_audax_-_Captain%27s_Flat.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "cockatoo": {
+  "file": "Cacatua_galerita_Tas_2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_Tas_2.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "sea-lion": {
+  "file": "Australian_sea_lion_02.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Australian_sea_lion_02.JPG",
+  "artist": "Peterdownunder",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "green-tree-frog": {
+  "file": "Australia_green_tree_frog_(Litoria_caerulea)_crop.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Australia_green_tree_frog_(Litoria_caerulea)_crop.jpg",
+  "artist": "LiquidGhoul",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "antechinus": {
+  "file": "Brown_Antechinus.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Brown_Antechinus.jpg",
+  "artist": "Glen Fergus",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "fairy-wren": {
+  "file": "Malurus_cyaneus_cyanochlamys_.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Malurus_cyaneus_cyanochlamys_.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "pelican": {
+  "file": "Pelecanus_conspicillatus_-_Doughboy_Head.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Pelecanus_conspicillatus_-_Doughboy_Head.jpg",
+  "artist": "JJ Harrison (https://tiny.jjharrison.com.au/t/j7XQOlEZP52BDn8g)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "shearwater": {
+  "file": "Short-tailed_shearwater_in_flight_(fe25e458-83e9-4b4a-892d-af2f29e2ed02).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Short-tailed_shearwater_in_flight_(fe25e458-83e9-4b4a-892d-af2f29e2ed02).jpg",
+  "artist": "NPS",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "eastern-brown-snake": {
+  "file": "Eastern_Brown_Snake_-_Kempsey_NSW.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Eastern_Brown_Snake_-_Kempsey_NSW.jpg",
+  "artist": "Poyt448 Peter Woodard",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "banksia": {
+  "file": "Banksia_in_the_Blue_Mountains.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Banksia_in_the_Blue_Mountains.jpg",
+  "artist": "Bjørn Christian Tørrissen",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "bogong-moth": {
+  "file": "Agrotis_infusa.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Agrotis_infusa.jpg",
+  "artist": "Donald Hobern from Canberra, Australia",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "pygmy-possum": {
+  "file": "Mountain-pygmy-possum.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mountain-pygmy-possum.jpg",
+  "artist": "Wikipedia User",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "whale-shark": {
+  "file": "Similan_Dive_Center_-_great_whale_shark.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg",
+  "artist": "Abe Khao Lak",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "mangroves": {
+  "file": "Sonneratia_alba_-_Manado_(2).JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Sonneratia_alba_-_Manado_(2).JPG",
+  "artist": "Ariefrahman",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "galah": {
+  "file": "Galah_(Eolophus_roseicapilla_albiceps)_male_Adelaide.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Galah_(Eolophus_roseicapilla_albiceps)_male_Adelaide.jpg",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tiger-snake": {
+  "file": "Notechis_scutatus_260523890.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Notechis_scutatus_260523890.jpg",
+  "artist": "Max Tibby",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "gouldian-finch": {
+  "file": "Male_adult_Gouldian_Finch.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Male_adult_Gouldian_Finch.jpg",
+  "artist": "Martybugs (talk)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "brush-turkey": {
+  "file": "Australian_Brushturkey_2_-_Newington.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Australian_Brushturkey_2_-_Newington.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "little-penguin": {
+  "file": "Eudyptula_minor_Bruny_1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Eudyptula_minor_Bruny_1.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "tree-kangaroo": {
+  "file": "Lumholtz's_tree_kangaroo-03.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Lumholtz%27s_tree_kangaroo-03.JPG",
+  "artist": "DiverDave",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "giant-cuttlefish": {
+  "file": "Sepia_apama_2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sepia_apama_2.jpg",
+  "artist": "Yvonne",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "green-turtle": {
+  "file": "Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "northern-quoll": {
+  "file": "Dasyurus_hallucatus_-Queensland-8.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dasyurus_hallucatus_-Queensland-8.jpg",
+  "artist": "Wildlife Explorer",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "wollemi-pine": {
+  "file": "Wakehurst_Place_woodland_Wollemi_pine.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wakehurst_Place_woodland_Wollemi_pine.jpg",
+  "artist": "AndyScott",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "port-jackson-shark": {
+  "file": "Heterodontus_portusjacksoni_wilsons_promontory.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Heterodontus_portusjacksoni_wilsons_promontory.jpg",
+  "artist": "Mark Norman / Museum Victoria",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ }
+}
