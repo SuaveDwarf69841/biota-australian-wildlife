@@ -369,5 +369,313 @@
   "artist": "Mark Norman / Museum Victoria",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "common-wombat": {
+  "file": "Vombatus_ursinus_-Maria_Island_National_Park.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Vombatus_ursinus_-Maria_Island_National_Park.jpg",
+  "artist": "JJ Harrison (jjharrison89@facebook.com)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "emu": {
+  "file": "Emu_1_-_Tidbinbilla.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "marsupial-mole": {
+  "file": "Notoryctes_typhlops.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Notoryctes_typhlops.jpg",
+  "artist": "Drawing: Rosa Catherine Fiveash (1854-1938) Lithograph: Harcourt Barrett (1838–1904), for the South Australian Governmen",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "black-swan": {
+  "file": "Black_swan_(Cygnus_atratus)_Scottsdale.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_swan_(Cygnus_atratus)_Scottsdale.jpg",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "malleefowl": {
+  "file": "Malleefowl_0A2A4564.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Malleefowl_0A2A4564.jpg",
+  "artist": "JJ Harrison",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "ulysses-butterfly": {
+  "file": "CSIRO_ScienceImage_3831_Ulysses_Butterfly.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3831_Ulysses_Butterfly.jpg",
+  "artist": "Willem van Aken, CSIRO",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "funnel-web": {
+  "file": "Atrax_Robustus.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Atrax_Robustus.jpg",
+  "artist": "Sputniktilt",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "box-jellyfish": {
+  "file": "Avispa_marina_cropped.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Avispa_marina_cropped.png",
+  "artist": "Avispa marina.jpg: Guido Gautsch, Toyota, Japan derivative work: Mithril (talk)",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "dingo": {
+  "file": "Dingo_(Canis_lupus_dingo)_Kakadu_2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dingo_(Canis_lupus_dingo)_Kakadu_2.jpg",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "great-white-shark": {
+  "file": "White_shark.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:White_shark.jpg",
+  "artist": "Pterantula (Terry Goss) at en.wikipedia",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+ },
+ "sugar-glider": {
+  "file": "Petaurus_breviceps-Cayley.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Petaurus_breviceps-Cayley.jpg",
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "red-crab": {
+  "file": "Christmas_Island_(5774532171).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Christmas_Island_(5774532171).jpg",
+  "artist": "DIAC images",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "tawny-frogmouth": {
+  "file": "Tawny_Frogmouth_-_Sydney_Olympic_Park.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tawny_Frogmouth_-_Sydney_Olympic_Park.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "magpie": {
+  "file": "Cracticus_tibicen_hypoleuca_male_domain.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cracticus_tibicen_hypoleuca_male_domain.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "honeypot-ant": {
+  "file": "Camponotus_inflatus_casent0172172_profile_1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Camponotus_inflatus_casent0172172_profile_1.jpg",
+  "artist": "April Nobile",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "lungfish": {
+  "file": "Neoceratodus_forsteri,_2014-09-19.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Neoceratodus_forsteri,_2014-09-19.JPG",
+  "artist": "Mitch Ames",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "humpback": {
+  "file": "Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+  "artist": "Juan Cruzado Cortés",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "lord-howe-stick-insect": {
+  "file": "Lord_Howe_Island_stick_insect_Dryococelus_australis_10June2011_PalmNursery.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Lord_Howe_Island_stick_insect_Dryococelus_australis_10June2011_PalmNursery.jpg",
+  "artist": "Granitethighs",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "shingleback": {
+  "file": "Tiliqua_rugosa_-_dhfischer_-_87498141.jpeg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tiliqua_rugosa_-_dhfischer_-_87498141.jpeg",
+  "artist": "dhfischer",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "satin-bowerbird": {
+  "file": "Satin_Bowerbird_at_Bower_6533.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Satin_Bowerbird_at_Bower_6533.jpg",
+  "artist": "JJ Harrison",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "olive-sea-snake": {
+  "file": "Aipysurus_laevis.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aipysurus_laevis.jpg",
+  "artist": "Richard Ling",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "rainbow-lorikeet": {
+  "file": "Rainbow_lorikeet_(Trichoglossus_moluccanus_moluccanus)_Sydney.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rainbow_lorikeet_(Trichoglossus_moluccanus_moluccanus)_Sydney.jpg",
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "ghost-bat": {
+  "file": "(1)Ghost_Bat_078.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:(1)Ghost_Bat_078.jpg",
+  "artist": "Sardaka",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "gippsland-earthworm": {
+  "file": "Megascolides_australis_by_Bartholomew.png",
+  "source": "https://commons.wikimedia.org/wiki/File:Megascolides_australis_by_Bartholomew.png",
+  "artist": "Arthur Bartholomew (1833—1903)",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "sawfish": {
+  "file": "2009_Pristis_microdon1.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:2009_Pristis_microdon1.JPG",
+  "artist": "J. Patrick Fischer",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "water-dragon": {
+  "file": "Eastern_Water_Dragon_Full.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Eastern_Water_Dragon_Full.JPG",
+  "artist": "Quartl",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "eastern-grey-kangaroo": {
+  "file": "Macropus_giganteus_-_Brunkerville.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Macropus_giganteus_-_Brunkerville.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "pig-nosed-turtle": {
+  "file": "Carettochelys_insculpta_01.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Carettochelys_insculpta_01.JPG",
+  "artist": "Bjoertvedt",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "boab": {
+  "file": "Derby_boab,_Western_Australia.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Derby_boab,_Western_Australia.jpg",
+  "artist": "Nachoman-au",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "southern-right-whale": {
+  "file": "Southern_right_whale6.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Southern_right_whale6.jpg",
+  "artist": "Michaël CATANZARITI",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "mistletoebird": {
+  "file": "Mistletoebird_-_Round_Hill_Nature_Reserve.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mistletoebird_-_Round_Hill_Nature_Reserve.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "shark-bay-seagrass": {
+  "file": "Posidonia_australis_Spencers_Gulf.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Posidonia_australis_Spencers_Gulf.jpg",
+  "artist": "D.E. Symon",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "weedy-seadragon": {
+  "file": "Phyllopteryx_taeniolatus1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Phyllopteryx_taeniolatus1.jpg",
+  "artist": "Richard Ling &lt;wikipedia@rling.com&gt; --&gt;Rling",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "rakali": {
+  "file": "Rakali_(Hydromys_chrysogaster)_Koondrook,_Vic.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rakali_(Hydromys_chrysogaster)_Koondrook,_Vic.jpg",
+  "artist": "patrickkavanagh",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "waratah": {
+  "file": "Telopea_speciosissima_Ingar_Falls_crop.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Telopea_speciosissima_Ingar_Falls_crop.jpg",
+  "artist": "Casliber",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "australian-bustard": {
+  "file": "Australian_Bustard_2_-_Mt_Carbine.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Australian_Bustard_2_-_Mt_Carbine.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "giant-kelp": {
+  "file": "Giantkelp2_300.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Giantkelp2_300.jpg",
+  "artist": "Unknown",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "crown-of-thorns": {
+  "file": "Acanthaster_planci_460468243_(closeup).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Acanthaster_planci_460468243_(closeup).jpg",
+  "artist": "John Hepburn",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "mountain-ash": {
+  "file": "MountainAshWithCars.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MountainAshWithCars.jpg",
+  "artist": "Bob Beale",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "australian-fur-seal": {
+  "file": "Arctocephalus_pusillus_-_SE_Tasmania.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Arctocephalus_pusillus_-_SE_Tasmania.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "regent-honeyeater": {
+  "file": "Regent_honeyeater.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Regent_honeyeater.jpg",
+  "artist": "Jss367",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "saltbush": {
+  "file": "Atriplex_nummularia.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Atriplex_nummularia.JPG",
+  "artist": "Cgoodwin",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "pink-cockatoo": {
+  "file": "Major_Mitchell's_Cockatoo_1_-_Mt_Grenfell.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Major_Mitchell%27s_Cockatoo_1_-_Mt_Grenfell.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "blue-groper": {
+  "file": "Eastern_Blue_Groper,_Manly,_New_South_Wales,_Australia_imported_from_iNaturalist_photo_62196538_(cropped).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Eastern_Blue_Groper,_Manly,_New_South_Wales,_Australia_imported_from_iNaturalist_photo_62196538_(cropped).jpg",
+  "artist": "(c) Andrew Harvey, some rights reserved (CC BY)",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
  }
 }
