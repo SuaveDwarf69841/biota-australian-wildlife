@@ -9,6 +9,20 @@ android {
         versionCode Integer.parseInt(System.getenv('VERSION_CODE') ?: '1')
         versionName System.getenv('VERSION_NAME') ?: 'dev'
     }
-    buildTypes { release { minifyEnabled false } }
+    def ks = rootProject.file('biota.keystore')
+    signingConfigs {
+        if (ks.exists()) {
+            biota {
+                storeFile ks
+                storePassword System.getenv('BIOTA_KEY_PASSWORD')
+                keyAlias 'biota'
+                keyPassword System.getenv('BIOTA_KEY_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        debug { if (ks.exists()) signingConfig signingConfigs.biota }
+        release { minifyEnabled false }
+    }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
