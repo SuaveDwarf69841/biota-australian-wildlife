@@ -2015,6 +2015,350 @@ refs:[
 });
 
 </script>
+<script>/* s111-leadbeaters-possum.js */
+SPECIES.push({
+id:'leadbeaters-possum',name:'Leadbeater\'s possum',sci:'Gymnobelideus leadbeateri',group:'Marsupials',family:'Petauridae',
+iucn:'Critically Endangered',epbc:'Critically Endangered',
+tagline:'A tiny, fast possum of Victoria\'s mountain ash forests that lives in family groups inside old tree hollows.',
+summary:'Leadbeater\'s possum is a small, very active possum found mainly in the mountain ash forests of Victoria\'s Central Highlands, and is Victoria\'s faunal emblem. It nests in hollows of large old trees and feeds on plant exudates and insects. Lindenmayer and Meggs (1996) radio-tracked possums at Cambarville and found that most animals used two or more den trees, often more than 50 m apart. Loss of old hollow-bearing trees through fire and logging is the main threat.',
+stats:[['Mass','~100–165 g'],['Group size','Family colonies'],['Diet','Gum, sap, manna, insects'],['Den','Hollows in old trees']],
+range:[[[145.3,-37.3],[146.6,-37.3],[146.6,-38.0],[145.3,-38.0]]],
+points:[[145.9,-37.55,'Cambarville']],
+sections:[
+{h:'Life in tree hollows',figs:['dens'],html:`
+<p>Leadbeater's possums sleep by day in nests of shredded bark inside hollows of large old mountain ash trees, which take well over a century to form. Lindenmayer &amp; Meggs (1996) followed 14 radio-collared possums and found they used 11 different hollow-bearing trees on a 10 ha site, with most animals switching between two or more trees. Switching dens may reduce parasites or predation risk, which means each colony needs several suitable old trees nearby.</p>`},
+{h:'Fast feeding at night',figs:['diet'],html:`
+<p>The diet is a mix of <span class="key">plant exudates</span>, such as wattle gum, eucalypt sap and manna, and arthropods found under bark. Exudates give quick sugar energy, while insects provide protein. The possum moves rapidly along branches and leaps between trees, covering its territory quickly each night.</p>`},
+{h:'Family colonies',html:`
+<p>Colonies usually include one breeding pair and their young, and defend a territory around their nest trees. Living together helps keep the nest warm on cold mountain nights. Because colonies depend on old trees and a dense understorey of wattles, fire and logging that remove old trees and simplify the forest can leave possums without dens or food.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Den switching',text:'Uses several hollow trees in turn.'},
+{type:'Behavioural',title:'Communal nesting',text:'Family groups share a warm nest.'},
+{type:'Physiological',title:'Exudate diet',text:'Gum and sap supply quick energy.'},
+{type:'Behavioural',title:'Insect foraging',text:'Protein from bark-dwelling arthropods.'},
+{type:'Structural',title:'Light, agile body',text:'Fast movement and leaps between trees.'},
+{type:'Behavioural',title:'Territory defence',text:'Colonies defend nest trees and food.'}
+],
+diagrams:[
+{id:'dens',title:'One colony, several den trees',cap:'Radio-tracked possums used several hollow-bearing trees, often more than 50 m apart. After Lindenmayer &amp; Meggs (1996). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Den tree use">
+<defs><marker id="lbp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="80" y="40" width="26" height="130" class="ocf"/><rect x="290" y="30" width="26" height="140" class="ocf"/><rect x="490" y="50" width="26" height="120" class="ocf"/>
+<circle cx="93" cy="70" r="7" class="acf"/><circle cx="303" cy="60" r="7" class="acf"/><circle cx="503" cy="80" r="7" class="acf"/>
+<path class="ac" d="M110,80 Q200,20 286,64" marker-end="url(#lbp)"/><path class="ac" d="M320,64 Q400,20 486,82" marker-end="url(#lbp)"/>
+<text x="200" y="110" class="s" text-anchor="middle">&gt;50 m</text><text x="400" y="110" class="s" text-anchor="middle">&gt;50 m</text>
+<text x="300" y="192" class="o" text-anchor="middle">Old hollow-bearing mountain ash</text>
+</svg>`},
+{id:'diet',title:'Energy and protein from different foods',cap:'Exudates supply sugars for energy; arthropods supply protein. Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Diet sources">
+<defs><marker id="lbq" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="20" width="190" height="50" rx="10" class="acf"/><text x="115" y="50" class="a" text-anchor="middle">Gum, sap, manna</text>
+<rect x="20" y="100" width="190" height="50" rx="10" class="ocf"/><text x="115" y="130" class="o" text-anchor="middle">Arthropods</text>
+<rect x="390" y="60" width="190" height="50" rx="10" class="blf"/><text x="485" y="90" class="b" text-anchor="middle">Possum</text>
+<path class="ac" d="M212,45 L386,78" marker-end="url(#lbq)"/><path class="ac" d="M212,125 L386,92" marker-end="url(#lbq)"/>
+<text x="300" y="40" class="s" text-anchor="middle">Energy</text><text x="300" y="140" class="s" text-anchor="middle">Protein</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'How many den trees did 14 possums use in Lindenmayer & Meggs (1996)?',o:['1','11','50','100'],a:1,e:'Most animals used two or more.'},
+{q:'What supplies quick energy in the diet?',o:['Leaves','Plant exudates such as gum and sap','Seeds','Fungi'],a:1,e:'Insects supply protein.'},
+{q:'What is the main threat?',o:['Cane toads','Loss of old hollow-bearing trees','Drought only','Road traffic'],a:1,e:'Fire and logging remove old trees.'}
+],
+refs:[
+'Lindenmayer, D.B. &amp; Meggs, R.A. (1996). Use of den trees by Leadbeater\'s possum (<i>Gymnobelideus leadbeateri</i>). <i>Australian Journal of Zoology</i> 44: 625–638.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s112-fat-tailed-dunnart.js */
+SPECIES.push({
+id:'fat-tailed-dunnart',name:'Fat-tailed dunnart',sci:'Sminthopsis crassicaudata',group:'Marsupials',family:'Dasyuridae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A mouse-sized marsupial hunter that stores fat in its tail and drops its body temperature to survive cold nights.',
+summary:'The fat-tailed dunnart is a tiny carnivorous marsupial of open grasslands, saltbush and farmland across southern and central Australia. It eats insects and spiders, stores fat in a carrot-shaped tail, and often enters torpor. Geiser and Baudinette (1987) found that this species enters torpor more readily in winter, when torpid body temperature and oxygen use fall lower than in summer.',
+stats:[['Mass','~10–20 g'],['Diet','Insects, spiders'],['Fat store','Swollen tail'],['Energy saving','Daily torpor']],
+range:[[[115,-27],[121,-28],[128,-26],[135,-24],[142,-23],[147,-27],[148,-33],[145,-37],[140,-37.5],[136,-34],[131,-31.5],[124,-32.5],[118,-33.5],[115,-31]]],
+sections:[
+{h:'Switching off to save energy',figs:['torpor'],html:`
+<p>A 15 g animal loses heat fast and burns energy quickly. Fat-tailed dunnarts use <span class="key">daily torpor</span>, letting body temperature and metabolism fall for a few hours, usually in the early morning. Geiser &amp; Baudinette (1987) found that this species entered torpor more readily, for longer and at lower body temperatures than a larger dasyurid, and that torpor was deeper in winter than in summer.</p>`},
+{h:'A fuel tank in the tail',figs:['tail'],html:`
+<p>When food is plentiful, dunnarts store fat in the base of the tail, which becomes thick and carrot-shaped. When insects are scarce, the tail slims as the fat is used. Tail thickness therefore gives a quick visual measure of body condition, and together with torpor helps the animal survive cold or lean periods.</p>`},
+{h:'A tiny predator',html:`
+<p>Dunnarts are fierce nocturnal hunters of beetles, crickets, spiders and other invertebrates, sometimes tackling prey nearly their own size. They shelter by day in soil cracks, under logs or in grass tussocks, and their large ears and eyes help them find prey at night.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Daily torpor',text:'Lowers metabolism for hours to save energy.'},
+{type:'Physiological',title:'Seasonal torpor depth',text:'Deeper torpor in winter.'},
+{type:'Structural',title:'Fat-storing tail',text:'Energy reserve for lean times.'},
+{type:'Behavioural',title:'Night hunting',text:'Catches insects and spiders.'},
+{type:'Behavioural',title:'Crack shelters',text:'Uses soil cracks and logs by day.'},
+{type:'Structural',title:'Large ears and eyes',text:'Detect prey at night.'}
+],
+diagrams:[
+{id:'torpor',title:'A night with a torpor bout',cap:'Body temperature drops during a torpor bout in the early morning, then rises again with active rewarming. After Geiser &amp; Baudinette (1987). Schematic.',
+svg:`<svg viewBox="0 0 600 210" role="img" aria-label="Torpor body temperature">
+<path class="ln" d="M70,20 L70,170 L570,170"/><text x="74" y="16" class="s">Body temperature</text><text x="560" y="192" class="s" text-anchor="end">Time</text>
+<path class="ac" d="M70,50 L220,50 Q260,50 290,130 L380,135 Q410,135 430,50 L570,50" stroke-width="3" fill="none"/>
+<text x="335" y="158" class="o" text-anchor="middle">Torpor</text><text x="140" y="40" class="a" text-anchor="middle">Active</text>
+</svg>`},
+{id:'tail',title:'Tail as a fat gauge',cap:'A thick tail shows good fat reserves; a thin tail shows reserves have been used. Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Tail fat stores">
+<ellipse cx="110" cy="80" rx="60" ry="30" class="ocf"/><path class="acf" d="M168,70 Q230,62 270,80 Q230,98 168,90 Z"/>
+<text x="160" y="140" class="a" text-anchor="middle">Well fed: thick tail</text>
+<ellipse cx="390" cy="80" rx="60" ry="30" class="ocf"/><path class="acf" d="M448,76 Q510,76 560,80 Q510,84 448,84 Z"/>
+<text x="460" y="140" class="a" text-anchor="middle">Lean: thin tail</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'When is torpor deepest in this species?',o:['Summer','Winter','Never','Only when breeding'],a:1,e:'Geiser & Baudinette (1987).'},
+{q:'Where does the dunnart store fat?',o:['Pouch','Tail','Ears','Liver only'],a:1,e:'The tail thickens when fed well.'},
+{q:'What do fat-tailed dunnarts eat?',o:['Seeds','Insects and spiders','Leaves','Nectar'],a:1,e:'They are small carnivores.'}
+],
+refs:[
+'Geiser, F. &amp; Baudinette, R.V. (1987). Seasonality of torpor and thermoregulation in three dasyurid marsupials. <i>Journal of Comparative Physiology B</i> 157: 335–344.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s113-honey-possum.js */
+SPECIES.push({
+id:'honey-possum',name:'Honey possum (noolbenger)',sci:'Tarsipes rostratus',group:'Marsupials',family:'Tarsipedidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A 10-gram marsupial that lives entirely on nectar and pollen, gathered with a brush-tipped tongue.',
+summary:'The honey possum lives in the heathlands of south-western Australia and is one of very few mammals that feed only on nectar and pollen. Richardson, Wooller and Collins (1986) described its feeding apparatus: a long tongue with brush-like tips, combs in the roof of the mouth that scrape off pollen, and a stomach pouch that may store nectar. It is an important pollinator of banksias and other flowering plants.',
+stats:[['Mass','~7–12 g'],['Diet','Nectar and pollen only'],['Gut transit of pollen','~6 h'],['Key plants','Banksias, other heath flowers']],
+range:[[[114.8,-28.5],[116.5,-30],[118.5,-33.5],[122,-33.8],[119,-35],[115,-34.5],[115,-31]]],
+sections:[
+{h:'A tongue like a brush',figs:['tongue'],html:`
+<p>The long, pointed snout holds a tongue that can extend far into a flower. Richardson et al. (1986) found long bristle-like projections at the tip and shorter ones along the upper surface that soak up nectar and trap pollen grains. A stiff keel supports the tongue, and comb-like ridges on the roof of the mouth scrape pollen off as the tongue is drawn back. The teeth are reduced to small pegs, because nectar and pollen need no chewing.</p>`},
+{h:'Getting protein from pollen',figs:['gut'],html:`
+<p>Nectar supplies sugar but almost no protein, so honey possums rely on pollen. Pollen passed through the gut in about six hours, and the proportion of emptied grains rose the longer they stayed, suggesting contents are extracted through pores in the tough pollen wall. A large stomach pouch may store nectar when flowers are abundant. As <span class="key">nectarivores</span>, they must visit many flowers every night.</p>`},
+{h:'Flowers all year',html:`
+<p>Because they cannot switch to other food, honey possums need heathland where something is flowering in every month. They use <span class="key">torpor</span> when food is short or nights are cold. While feeding they carry pollen between flowers, making them important <span class="key">pollinators</span> of banksias and other plants.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Brush-tipped tongue',text:'Collects nectar and pollen.'},
+{type:'Structural',title:'Palatal combs',text:'Scrape pollen from the tongue.'},
+{type:'Structural',title:'Reduced teeth',text:'No chewing needed.'},
+{type:'Physiological',title:'Pollen digestion',text:'Extracts protein from pollen grains.'},
+{type:'Structural',title:'Stomach pouch',text:'May store nectar.'},
+{type:'Physiological',title:'Torpor',text:'Saves energy when food is short.'}
+],
+diagrams:[
+{id:'tongue',title:'Collecting pollen and nectar',cap:'Brush-like tongue tips pick up nectar and pollen; combs on the palate scrape pollen off. After Richardson et al. (1986). Schematic.',
+svg:`<svg viewBox="0 0 600 190" role="img" aria-label="Honey possum tongue">
+<path class="ocf" d="M40,60 L300,80 L300,120 L40,140 Z"/>
+<path class="acf" d="M300,92 L520,98 L520,104 L300,110 Z"/>
+<path class="ln" d="M500,98 L520,88 M505,98 L528,92 M510,104 L530,112 M500,104 L520,116"/>
+<path class="ln" d="M150,78 L150,90 M170,79 L170,91 M190,80 L190,92 M210,81 L210,93"/>
+<text x="180" y="50" class="o" text-anchor="middle">Palatal combs</text>
+<text x="420" y="80" class="a" text-anchor="middle">Long tongue</text>
+<text x="520" y="150" class="s" text-anchor="end">Brush-like tip</text>
+</svg>`},
+{id:'gut',title:'Nectar for energy, pollen for protein',cap:'Nectar provides sugars; pollen, which passes through the gut in about six hours, provides protein. After Richardson et al. (1986). Schematic.',
+svg:`<svg viewBox="0 0 600 160" role="img" aria-label="Nectar and pollen roles">
+<rect x="40" y="40" width="220" height="70" rx="10" class="acf"/><text x="150" y="72" class="a" text-anchor="middle">Nectar</text><text x="150" y="94" class="s" text-anchor="middle">sugar = energy</text>
+<rect x="340" y="40" width="220" height="70" rx="10" class="ocf"/><text x="450" y="72" class="o" text-anchor="middle">Pollen</text><text x="450" y="94" class="s" text-anchor="middle">protein, ~6 h in gut</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'What does the honey possum eat?',o:['Insects','Only nectar and pollen','Leaves','Seeds'],a:1,e:'Richardson et al. (1986).'},
+{q:'What do the palatal combs do?',o:['Grind seeds','Scrape pollen off the tongue','Filter water','Hold prey'],a:1,e:'They sit in the roof of the mouth.'},
+{q:'Why is pollen important?',o:['Main source of protein','Source of water','Defence','No reason'],a:0,e:'Nectar lacks protein.'}
+],
+refs:[
+'Richardson, K.C., Wooller, R.D. &amp; Collins, B.G. (1986). Adaptations to a diet of nectar and pollen in the marsupial <i>Tarsipes rostratus</i> (Marsupialia: Tarsipedidae). <i>Journal of Zoology</i> 208: 285–297.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s114-death-adder.js */
+SPECIES.push({
+id:'death-adder',name:'Northern death adder',sci:'Acanthophis praelongus',group:'Reptiles',family:'Elapidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A stout venomous ambusher that wriggles a worm-like tail tip to lure lizards within striking range.',
+summary:'Death adders are short, thick-bodied elapid snakes that lie buried in leaf litter and wait for prey. They wriggle the pale tip of the tail like a small worm or insect larva. Hagman, Phillips and Shine (2008) filmed captive northern death adders and showed that lure movement was essential to attract lizards, that small lures worked better than large ones, and that adders lured more vigorously for lizards than for frogs.',
+stats:[['Length','~40–70 cm'],['Strike','Among the fastest of snakes'],['Prey','Lizards, frogs, small mammals'],['Hunting mode','Ambush with lure']],
+range:[[[122.5,-17],[125,-14.5],[129,-14.5],[131,-12],[136,-12],[136,-16],[140,-17.5],[142,-11],[143.5,-13.5],[145.5,-16],[146,-19],[143,-20],[139,-19.5],[134,-18],[128,-17.5],[124,-18.5]]],
+sections:[
+{h:'A worm on the tail',figs:['lure'],html:`
+<p>The death adder hides with its tail tip close to its head and twitches it in small movements. This is <span class="key">caudal luring</span>. Hagman et al. (2008) found that lizards approached moving lures but ignored still ones, and that smaller lures attracted lizards better than large ones. Adders lured more strongly when lizards were present than when frogs were, and lizards were more likely to approach, so luring is mainly a tool for catching lizards.</p>`},
+{h:'Built for ambush',figs:['strike'],html:`
+<p>As a sit-and-wait predator, the death adder can stay still in leaf litter for days. Its banded, mottled colour blends with litter, and its short, heavy body stores energy for a very fast strike. This <span class="key">ambush predation</span> uses little energy, which suits a snake that may eat only occasionally.</p>`},
+{h:'Venom and threats',html:`
+<p>Death adders have long front fangs and potent neurotoxic venom that quickly immobilises prey. Because they eat frogs, northern death adders have declined in places where cane toads arrived, as toads are toxic when eaten.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Caudal luring',text:'Wriggles tail tip to attract prey.'},
+{type:'Structural',title:'Pale tail tip',text:'Resembles a worm or larva.'},
+{type:'Behavioural',title:'Ambush hunting',text:'Waits hidden in leaf litter.'},
+{type:'Structural',title:'Camouflage bands',text:'Blends with litter.'},
+{type:'Structural',title:'Stout body',text:'Powers a fast strike.'},
+{type:'Physiological',title:'Neurotoxic venom',text:'Rapidly immobilises prey.'}
+],
+diagrams:[
+{id:'lure',title:'What makes a good lure',cap:'Lizards approached moving lures, preferred smaller lures, and adders lured more for lizards than for frogs. After Hagman et al. (2008). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Lure effectiveness">
+<rect x="20" y="40" width="170" height="60" rx="10" class="acf"/><text x="105" y="76" class="a" text-anchor="middle">Moving lure</text>
+<rect x="215" y="40" width="170" height="60" rx="10" class="acf"/><text x="300" y="76" class="a" text-anchor="middle">Small lure</text>
+<rect x="410" y="40" width="170" height="60" rx="10" class="acf"/><text x="495" y="76" class="a" text-anchor="middle">Lizard prey</text>
+<text x="105" y="130" class="s" text-anchor="middle">still lure ignored</text><text x="300" y="130" class="s" text-anchor="middle">beats large lure</text><text x="495" y="130" class="s" text-anchor="middle">more luring than frogs</text>
+</svg>`},
+{id:'strike',title:'Lying in wait',cap:'Head and lure tail are held close together so prey drawn to the lure is within striking range. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Ambush posture">
+<path class="ln" d="M20,170 L580,170"/>
+<path class="ocf" d="M200,150 Q160,100 230,90 Q330,80 360,120 Q380,150 300,155 Q240,160 250,130"/>
+<circle cx="372" cy="128" r="10" class="ocf"/>
+<path class="ac" d="M250,130 Q262,112 270,124 Q278,136 286,120" stroke-width="3"/>
+<text x="290" y="60" class="a" text-anchor="middle">Wriggling tail tip</text>
+<text x="420" y="132" class="o">Head</text>
+</svg>`}
+],
+terms:[
+['Caudal luring','Moving the tail tip to imitate a small animal, drawing prey close enough to strike.']
+],
+quiz:[
+{q:'What is caudal luring?',o:['Shedding the tail','Wriggling the tail tip to attract prey','Rattling','Using the tail to climb'],a:1,e:'Hagman et al. (2008).'},
+{q:'Which lures attracted lizards best?',o:['Large still lures','Small moving lures','Bright red lures','No lure'],a:1,e:'Movement was essential.'},
+{q:'Which prey is luring mainly for?',o:['Frogs','Lizards','Birds','Fish'],a:1,e:'Lizards approached more often.'}
+],
+refs:[
+'Hagman, M., Phillips, B.L. &amp; Shine, R. (2008). Tails of enticement: caudal luring by an ambush-foraging snake (<i>Acanthophis praelongus</i>, Elapidae). <i>Functional Ecology</i> 22: 1134–1139.',
+'Wilson, S. &amp; Swan, G. (2017). <i>A Complete Guide to Reptiles of Australia</i>, 5th edn. Reed New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s115-spiny-leaf-insect.js */
+SPECIES.push({
+id:'spiny-leaf-insect',name:'Spiny leaf insect',sci:'Extatosoma tiaratum',group:'Insects',family:'Phasmatidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A stick insect whose babies look like ants and whose eggs look like seeds that ants carry home.',
+summary:'The spiny leaf insect lives in eucalypt forests of eastern Queensland and New South Wales. Adult females are large, spiny and leaf-like, and sway like foliage in the wind. Females flick their eggs to the ground, and each egg carries a knob called a capitulum. Hughes and Westoby (1992) showed that capitula, like the fatty appendages on some seeds, lead ants to carry eggs into their nests, where the eggs suffer less parasitism.',
+stats:[['Female length','up to ~20 cm'],['Eggs','Seed-like, with capitulum'],['Hatchlings','Ant-like'],['Reproduction','Sexual or parthenogenetic']],
+range:[[[145,-16],[146.5,-18],[148.5,-20.5],[151,-23.5],[153.3,-27],[153.4,-29.5],[152.5,-32.5],[151,-33.8],[150,-32],[150.5,-28],[149,-24],[146.5,-21],[144.8,-18]]],
+sections:[
+{h:'Eggs dressed as seeds',figs:['eggs'],html:`
+<p>Many plants attach a fatty appendage, an <span class="key">elaiosome</span>, to their seeds so that ants carry them home, eat the appendage and leave the seed underground. Hughes &amp; Westoby (1992) found that the knob-like <span class="key">capitulum</span> on many stick insect eggs does the same job. Ants carried eggs to their nests, buried eggs were less often attacked by parasitic wasps, and nymphs could emerge from 6 cm under the soil. Capitula occur only in species that drop eggs onto the litter.</p>`},
+{h:'Ant-like babies',figs:['nymph'],html:`
+<p>Newly hatched nymphs are small, black and orange and run quickly with their abdomen curled, closely resembling <i>Leptomyrmex</i> ants. This mimicry may help them leave the ant nest unharmed and avoid predators that avoid ants. After moulting, nymphs change colour and become slow-moving leaf mimics that climb into the canopy.</p>`},
+{h:'Hiding in plain sight',html:`
+<p>Older insects rely on camouflage: leaf-shaped flanges, spines and a gentle swaying movement mimic foliage in the breeze. When disturbed, females raise the abdomen like a scorpion. Females can also reproduce by <span class="key">parthenogenesis</span> when no male is present, producing only female offspring.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Egg capitulum',text:'Lures ants to carry eggs underground.'},
+{type:'Behavioural',title:'Ant-like nymphs',text:'Mimic ants after hatching.'},
+{type:'Structural',title:'Leaf-like body',text:'Camouflage among foliage.'},
+{type:'Behavioural',title:'Swaying',text:'Moves like leaves in the wind.'},
+{type:'Behavioural',title:'Scorpion threat display',text:'Raises abdomen when disturbed.'},
+{type:'Physiological',title:'Parthenogenesis',text:'Females can reproduce without males.'}
+],
+diagrams:[
+{id:'eggs',title:'From forest floor to ant nest',cap:'Ants carry capitulum-bearing eggs underground, where they are safer from parasitic wasps. After Hughes &amp; Westoby (1992). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Ant dispersal of eggs">
+<defs><marker id="sli" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<path class="ln" d="M20,80 L580,80"/><text x="30" y="70" class="s">Leaf litter</text>
+<ellipse cx="120" cy="66" rx="16" ry="11" class="ocf"/><circle cx="136" cy="58" r="5" class="acf"/>
+<rect x="380" y="120" width="160" height="56" rx="12" class="blf"/><text x="460" y="153" class="b" text-anchor="middle">Ant nest</text>
+<path class="ac" d="M150,70 Q260,90 376,140" marker-end="url(#sli)"/>
+<text x="250" y="130" class="a" text-anchor="middle">Ants carry eggs</text>
+<text x="150" y="40" class="o" text-anchor="middle">Egg with capitulum</text>
+</svg>`},
+{id:'nymph',title:'Changing disguise as it grows',cap:'Hatchlings mimic ants; older nymphs and adults mimic leaves. Schematic.',
+svg:`<svg viewBox="0 0 600 160" role="img" aria-label="Life stage disguises">
+<defs><marker id="slj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="30" y="40" width="200" height="60" rx="10" class="ocf"/><text x="130" y="76" class="o" text-anchor="middle">Hatchling: ant mimic</text>
+<rect x="370" y="40" width="200" height="60" rx="10" class="acf"/><text x="470" y="76" class="a" text-anchor="middle">Adult: leaf mimic</text>
+<path class="ac" d="M234,70 L366,70" marker-end="url(#slj)"/><text x="300" y="125" class="s" text-anchor="middle">Moults</text>
+</svg>`}
+],
+terms:[
+['Elaiosome','A fatty appendage on a seed that attracts ants, which carry the seed to their nest.'],
+['Capitulum','A knob-like cap on some stick insect eggs that attracts ants, much like an elaiosome on a seed.']
+],
+quiz:[
+{q:'What does the egg capitulum do?',o:['Stores water','Attracts ants to carry the egg','Repels birds','Helps it float'],a:1,e:'Hughes & Westoby (1992).'},
+{q:'Why are buried eggs better off?',o:['Warmer','Less wasp parasitism','More light','More food'],a:1,e:'Ants bury them in nests.'},
+{q:'What do hatchlings resemble?',o:['Leaves','Ants','Twigs','Spiders'],a:1,e:'Later stages mimic leaves.'}
+],
+refs:[
+'Hughes, L. &amp; Westoby, M. (1992). Capitula on stick insect eggs and elaiosomes on seeds: convergent adaptations for burial by ants. <i>Functional Ecology</i> 6: 642–648.',
+'Brock, P.D. &amp; Hasenpusch, J.W. (2009). <i>The Complete Field Guide to Stick and Leaf Insects of Australia</i>. CSIRO Publishing, Melbourne.'
+]
+});
+
+</script>
+<script>/* s116-barramundi.js */
+SPECIES.push({
+id:'barramundi',name:'Barramundi',sci:'Lates calcarifer',group:'Fish',family:'Latidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A big predatory fish of northern rivers that starts life as a male and later becomes female.',
+summary:'Barramundi live in rivers, estuaries and coastal waters across northern Australia. They migrate between fresh and salt water, spawning in estuaries and growing up in rivers and swamps. Most barramundi mature first as males and later change into females. Davis (1982) found that in the Northern Territory males first mature at about 60 cm, and most fish change sex at about 90 cm.',
+stats:[['Maximum length','~1.5 m+'],['First maturity (male)','~55–60 cm'],['Sex change','~85–90 cm'],['Habitat','Rivers, estuaries, coast']],
+range:[],
+points:[[130.8,-12.5,'Darwin'],[140.8,-17.5,'Gulf of Carpentaria'],[150.5,-23.4,'Rockhampton']],
+sections:[
+{h:'Male first, female later',figs:['sex'],html:`
+<p>Barramundi show <span class="key">protandry</span>, a kind of <span class="key">sequential hermaphroditism</span> in which fish mature as males and later become females. Davis (1982) examined fish from the Northern Territory and the Gulf of Carpentaria. Males first matured at around 55–60 cm and most fish changed sex at around 85–90 cm, usually after spawning as males. Since larger females produce many more eggs, it pays for the biggest fish to be female.</p>`},
+{h:'Between salt and fresh water',figs:['migrate'],html:`
+<p>Adults spawn in estuaries and coastal waters around the start of the wet season. Young fish move into floodplain swamps and rivers, where food is abundant, then return downstream as they mature. Moving between fresh and salt water requires the gills and kidneys to switch from absorbing salts to excreting them, an example of <span class="key">osmoregulation</span>.</p>`},
+{h:'An ambush predator',html:`
+<p>Barramundi hide near snags and banks and engulf passing fish and crustaceans by rapidly opening a large mouth, sucking prey in. Their eyes reflect light because of a reflective layer behind the retina, helping them hunt in murky water and at night.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Protandry',text:'Males first, females later.'},
+{type:'Physiological',title:'Salt balance switching',text:'Moves between fresh and salt water.'},
+{type:'Behavioural',title:'Estuary spawning',text:'Spawns near the wet season.'},
+{type:'Behavioural',title:'Floodplain nurseries',text:'Young grow in swamps and rivers.'},
+{type:'Structural',title:'Large mouth',text:'Sucks in prey rapidly.'},
+{type:'Structural',title:'Reflective eyes',text:'Help vision in murky water.'}
+],
+diagrams:[
+{id:'sex',title:'Size at maturity and sex change',cap:'Northern Territory fish first mature as males at ~60 cm and most change to females at ~90 cm. Data from Davis (1982).',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Barramundi sex change sizes">
+<path class="ln" d="M40,110 L570,110"/>
+<path class="ln" d="M40,104 L40,116 M215,104 L215,116 M390,104 L390,116 M565,104 L565,116"/>
+<text x="40" y="134" class="s" text-anchor="start">0</text><text x="215" y="134" class="s" text-anchor="middle">60 cm</text><text x="390" y="134" class="s" text-anchor="middle">90 cm</text><text x="565" y="134" class="s" text-anchor="end">120 cm</text>
+<rect x="40" y="70" width="175" height="30" class="blf"/><rect x="215" y="70" width="175" height="30" class="acf"/><rect x="390" y="70" width="175" height="30" class="ocf"/>
+<text x="127" y="60" class="b" text-anchor="middle">Juvenile</text><text x="302" y="60" class="a" text-anchor="middle">Male</text><text x="477" y="60" class="o" text-anchor="middle">Female</text>
+</svg>`},
+{id:'migrate',title:'A life between salt and fresh water',cap:'Spawning in estuaries, growth in fresh water, then a return downstream to breed. Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Barramundi migration">
+<defs><marker id="brm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="200" height="70" rx="10" class="blf"/><text x="120" y="82" class="b" text-anchor="middle">Estuary</text><text x="120" y="104" class="s" text-anchor="middle">spawning</text>
+<rect x="380" y="50" width="200" height="70" rx="10" class="acf"/><text x="480" y="82" class="a" text-anchor="middle">Rivers and swamps</text><text x="480" y="104" class="s" text-anchor="middle">growth</text>
+<path class="ac" d="M224,70 L376,70" marker-end="url(#brm)"/><path class="ac" d="M376,100 L224,100" marker-end="url(#brm)"/>
+<text x="300" y="58" class="s" text-anchor="middle">Young move upstream</text><text x="300" y="130" class="s" text-anchor="middle">Adults return</text>
+</svg>`}
+],
+terms:[
+['Protandry','Sex change in which an individual first matures as a male and may later become a female.']
+],
+quiz:[
+{q:'What sex are most young adult barramundi?',o:['Female','Male','Both at once','Neither'],a:1,e:'They are protandrous.'},
+{q:'At what size do most change sex in the NT?',o:['~30 cm','~90 cm','~150 cm','Never'],a:1,e:'Davis (1982).'},
+{q:'Where do barramundi spawn?',o:['Upper rivers','Estuaries and coast','Lakes only','Open ocean far offshore'],a:1,e:'Young move upstream.'}
+],
+refs:[
+'Davis, T.L.O. (1982). Maturity and sexuality in barramundi, <i>Lates calcarifer</i> (Bloch), in the Northern Territory and south-eastern Gulf of Carpentaria. <i>Australian Journal of Marine and Freshwater Research</i> 33: 529–545.',
+'Allen, G.R., Midgley, S.H. &amp; Allen, M. (2002). <i>Field Guide to the Freshwater Fishes of Australia</i>. Western Australian Museum, Perth.'
+]
+});
+
+</script>
 <script>/* s12-quokka.js */
 SPECIES.push({
 id:'quokka',name:'Quokka',sci:'Setonix brachyurus',group:'Marsupials',family:'Macropodidae',
