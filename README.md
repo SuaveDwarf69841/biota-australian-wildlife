@@ -1,6 +1,6 @@
 # Biota: Australian wildlife
 
-A university-level study app on present-day Australian wildlife biology, focused on adaptation:
+A fun-fact app about the surprising ways Australian wildlife survives, with the real science behind it:
 anatomy, physiology, ecology, reproduction and conservation, with original labelled diagrams,
 range maps, key terms, self-test quizzes and cited sources.
 

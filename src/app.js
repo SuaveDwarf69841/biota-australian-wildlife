@@ -31,8 +31,8 @@ function home(){
   const quizzes=Object.keys(st.best).length;
   app.innerHTML=`<div class="view">
   <header class="top"><a class="logo" href="#home">${logo()}Biota</a><span class="sp"></span><span class="pill ac">${total} species</span></header>
-  <section class="hero"><div><h1>Australian wildlife, at university depth</h1>
-  <p>Structured lessons on how today's Australian animals work: anatomy, physiology, ecology, reproduction and conservation, with adaptation at the centre. Every lesson has labelled diagrams, key terms, a self-test and sources.</p>
+  <section class="hero"><div><h1>Meet Australia's wildest survivors</h1>
+  <p>Spiders that throw nets, birds that incubate eggs in compost mounds, goannas that dig 3 m nests. Discover the clever tricks Australian animals and plants use to survive, with diagrams, photos, quick quizzes and the real science behind every fact.</p>
   <div class="stats"><div class="stat"><b>${read}/${total}</b><span>lessons studied</span></div><div class="stat"><b>${quizzes}</b><span>quizzes attempted</span></div><div class="stat"><b>${CO.length}</b><span>foundation concepts</span></div></div>
   <div class="row2"><a class="btn solid" href="#concepts">Start with the foundations</a><a class="btn" href="#review">Mixed review</a></div></div>
   <div class="fig card" style="padding:10px">${heroMap()}</div></section>
