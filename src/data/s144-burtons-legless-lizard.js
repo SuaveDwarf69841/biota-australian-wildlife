@@ -24,7 +24,7 @@ adaptations:[
 {type:'Structural',title:'Breakable tail',text:'Can drop and regrow its tail.'}
 ],
 diagrams:[
-{id:'vs',title:'Legless lizard or snake?',cap:'Features that separate a pygopodid lizard from a snake. Schematic.',
+{id:'vs',title:'Legless lizard versus snake',cap:'Features that separate a pygopodid lizard from a snake. Schematic.',
 svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Legless lizard versus snake">
 <rect x="30" y="20" width="250" height="160" rx="14" class="acf"/>
 <text x="155" y="50" class="a" text-anchor="middle">Legless lizard</text>

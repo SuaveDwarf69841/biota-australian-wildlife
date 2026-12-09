@@ -9,7 +9,7 @@ points:[[147.0,-18.0,'Great Barrier Reef'],[121.5,-16.5,'Kimberley coast']],
 sections:[
 {h:'A spring-loaded punch',figs:['strike'],html:`
 <p>Muscles alone cannot move a limb this fast. Patek et al. (2004) showed that the mantis shrimp first contracts its muscles slowly to compress a saddle-shaped spring in the limb, while a latch holds it in place. When the latch releases, stored energy whips the club forward in a few thousandths of a second. This kind of <span class="key">power amplification</span> lets a small animal deliver a blow strong enough to crack shells.</p>`},
-{h:'Water that boils',figs:['strike'],html:`
+{h:'Water that boils',html:`
 <p>The club moves so fast that pressure in the water behind it drops, forming vapour bubbles. When these bubbles collapse they release a burst of energy, a process called <span class="key">cavitation</span>. Patek et al. (2004) found the prey is hit twice: once by the club and again by the collapsing bubbles. The club itself is built from layered, mineralised material that resists cracking.</p>`},
 {h:'Super-powered eyes',figs:['eyes'],html:`
 <p>Each eye sits on a mobile stalk and is split into three regions, so a single eye can judge depth. Marshall (1988) described a middle band of specialised rows of <span class="key">ommatidia</span> carrying many classes of colour receptors, plus receptors for ultraviolet and polarised light. Humans have three colour receptor types; the mantis shrimp has twelve or more. These eyes help it spot prey, rivals and signals on colourful patches of other mantis shrimps.</p>`},

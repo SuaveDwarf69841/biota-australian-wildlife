@@ -5,7 +5,7 @@ tagline:'A tiny desert finch that breeds the moment rain falls and learns its so
 summary:'The zebra finch is a small seed-eating bird found across most of inland Australia. It is one of the best-studied birds in the world. Zann (1996) brought together decades of field and laboratory work showing how it copes with the arid zone: it eats dry grass seeds, survives on little water, and can start breeding soon after rain whenever food is available. Young males learn their song by copying an adult male, usually their father, during a short window early in life.',
 stats:[['Mass','about 12 g'],['Diet','Grass seeds'],['Breeding','Opportunistic, after rain'],['Pair bond','Usually lifelong']],
 range:[],
-points:[[120.0,-24.0,'WA inland'],[133.9,-23.7,'Central Australia'],[140.0,-30.0,'Inland SA'],[146.0,-24.0,'Inland Qld']],
+points:[[120.0,-24.0,'WA inland'],[133.9,-23.7,'Central Australia'],[140.0,-30.0,'Inland SA'],[146.0,-27.5,'Inland Qld']],
 sections:[
 {h:'Life on dry seeds',figs:['water'],html:`
 <p>Zebra finches eat mostly fallen grass seeds, which contain very little water. Zann (1996) summarised studies showing they lose little water through their droppings and breath, and can survive long periods of water shortage. They usually stay within flying distance of water and drink often, and like some pigeons they can drink by sucking water up rather than tipping their heads back to swallow.</p>`},

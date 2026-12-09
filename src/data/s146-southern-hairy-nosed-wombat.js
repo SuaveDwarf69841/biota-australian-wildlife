@@ -5,7 +5,7 @@ tagline:'A semi-arid wombat that lives in huge shared warrens, staying cool unde
 summary:'The southern hairy-nosed wombat lives in semi-arid country of South Australia and the far south-east of Western Australia. It has silky fur, a broad, hairy nose and pointed ears. It digs large, interconnected warrens shared by several wombats. Shimmin, Skinner and Baudinette (2002) mapped warrens and measured conditions inside, finding them far cooler, more humid and more stable than the outside air. This lets wombats rest through hot days and save water and energy.',
 stats:[['Mass','about 20–32 kg'],['Diet','Native grasses'],['Activity','Mostly nocturnal'],['Shelter','Shared warrens']],
 range:[],
-points:[[129.5,-31.5,'Nullarbor'],[135.8,-33.0,'Eyre Peninsula'],[139.8,-34.5,'Murraylands, SA']],
+points:[[127.5,-31.2,'Nullarbor'],[135.5,-32.0,'Eyre Peninsula'],[140.0,-35.3,'Murraylands, SA']],
 sections:[
 {h:'Life underground',figs:['warren'],html:`
 <p>Warrens are networks of tunnels with several entrances, sometimes forming large complexes. Shimmin et al. (2002) found that temperatures deep in the burrows stayed moderate and stable even when air temperatures outside swung widely, and humidity remained high. Resting in this <span class="key">microclimate</span> by day reduces the water and energy a wombat must spend to keep cool.</p>`},
