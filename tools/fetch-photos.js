@@ -51,7 +51,7 @@ async function infos(files){
     await sleep(2000)}
   return res}
 (async()=>{
-  const todo=ctx.SPECIES.filter(s=>force||over[s.id]||!credits[s.id]||!fs.existsSync(path.join(out,s.id+'.jpg')));
+  const todo=ctx.SPECIES.filter(s=>force||(over[s.id]&&credits[s.id]?.override!==over[s.id])||!credits[s.id]||!fs.existsSync(path.join(out,s.id+'.jpg')));
   console.log('species needing photos:',todo.length);
   const cands={};todo.forEach(s=>cands[s.id]=[]);
   const ovT=await pageImages(Object.values(over).filter(v=>!/^File:/.test(v)));
@@ -67,7 +67,7 @@ async function infos(files){
     const buf=await get(c.thumb,false);if(!buf){console.log('img fail',s.id);miss.push(s.id);continue}
     const dest=path.join(out,s.id+'.jpg'),tmp=dest+'.src';fs.writeFileSync(tmp,buf);
     try{execSync(`convert "${tmp}" -auto-orient -strip -resize 480x360^ -gravity center -extent 480x360 -quality 62 "${dest}"`)}catch(e){fs.copyFileSync(tmp,dest)}
-    fs.unlinkSync(tmp);delete c.thumb;credits[s.id]={...c};n++;console.log('ok',s.id,c.file,c.license);
+    fs.unlinkSync(tmp);delete c.thumb;credits[s.id]={...c};if(over[s.id])credits[s.id].override=over[s.id];n++;console.log('ok',s.id,c.file,c.license);
     fs.writeFileSync(cfile,JSON.stringify(credits,null,1));await sleep(1200)}
   fs.writeFileSync(cfile,JSON.stringify(credits,null,1));
   console.log('fetched',n,'missing',miss.length,miss.join(' '));

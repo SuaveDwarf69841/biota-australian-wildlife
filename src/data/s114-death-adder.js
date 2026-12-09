@@ -35,8 +35,8 @@ svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Ambush posture">
 <path class="ln" d="M20,170 L580,170"/>
 <path class="ocf" d="M200,150 Q160,100 230,90 Q330,80 360,120 Q380,150 300,155 Q240,160 250,130"/>
 <circle cx="372" cy="128" r="10" class="ocf"/>
-<path class="ac" d="M250,130 Q262,112 270,124 Q278,136 286,120" stroke-width="3"/>
-<text x="290" y="60" class="a" text-anchor="middle">Wriggling tail tip</text>
+<path class="ac" d="M196,148 Q186,128 176,144 Q166,160 156,140" stroke-width="3"/>
+<text x="176" y="110" class="a" text-anchor="middle">Wriggling tail tip</text>
 <text x="420" y="132" class="o">Head</text>
 </svg>`}
 ],
