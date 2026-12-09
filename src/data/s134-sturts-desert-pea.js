@@ -5,7 +5,7 @@ tagline:'Blood-red desert flowers with a glossy black boss, built to be pollinat
 summary:'Sturt\'s desert pea is a sprawling legume of arid inland Australia and the floral emblem of South Australia. After rain it spreads grey, hairy stems across red sand and raises clusters of large red flowers, usually with a shiny black centre called a boss. The flowers are adapted for bird pollination. Jusaitis (1994) showed that pollen will not germinate until a waxy cuticle on the stigma is broken, a step normally done by visiting birds.',
 stats:[['Habit','Prostrate annual or short-lived perennial'],['Flower','Red, often with black boss'],['Pollinators','Nectar-feeding birds'],['Flower life','7 stages over about 17 days']],
 range:[],
-points:[[118.5,-22.0,'Pilbara'],[133.9,-23.7,'Central Australia'],[138.6,-31.5,'Flinders Ranges'],[141.5,-31.9,'Broken Hill']],
+points:[[118.5,-22.0,'Pilbara'],[133.9,-23.7,'Central Australia'],[138.6,-31.5,'Flinders Ranges']],
 sections:[
 {h:'Flowers built for birds',figs:['flower'],html:`
 <p>Bird-pollinated flowers tend to be red, large, sturdy and rich in nectar, with little scent. Sturt's desert pea fits this pattern. Honeyeaters and other birds probe for nectar and brush against the flower's reproductive parts, carrying pollen between plants. Insects, which see red poorly, are less attracted.</p>`},
@@ -30,7 +30,7 @@ svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Sturt's desert pea flower
 <circle cx="300" cy="125" r="18" class="blf"/>
 <path class="ocf" d="M285,140 Q270,200 300,205 Q330,200 315,140 Z"/>
 <text x="390" y="70" class="o">Red standard petal</text>
-<text x="330" y="128" class="b">Black boss</text>
+<text x="345" y="130" class="b">Black boss</text>
 <text x="330" y="190" class="o">Keel holds stigma</text>
 <text x="40" y="120" class="a">Birds probe for nectar</text>
 </svg>`},

@@ -5,7 +5,7 @@ tagline:'A big northern goanna that digs the deepest nest of any vertebrate, spi
 summary:'The yellow-spotted monitor, or floodplain goanna, is one of Australia\'s largest lizards, reaching about 1.4 m long. It ranges across the tropical north, hunting on floodplains and in woodland. Doody et al. (2015) found that females dig helical (corkscrew-shaped) nest burrows averaging 2.3 m deep, the deepest nests known for any vertebrate. The species has also suffered heavy local declines where invasive cane toads arrived, because goannas die after eating them (Doody et al. 2009).',
 stats:[['Length','up to ~1.4 m'],['Nest depth','1.0–3.6 m (mean 2.3 m)'],['Incubation','about 8 months'],['Diet','Generalist predator and scavenger']],
 range:[],
-points:[[118.6,-21.5,'Pilbara'],[128.7,-15.8,'Kimberley'],[130.8,-12.5,'Top End'],[142.5,-14.0,'Cape York']],
+points:[[118.6,-21.5,'Pilbara'],[126.5,-17.5,'Kimberley'],[132.0,-14.5,'Top End'],[144.5,-18.5,'North Queensland']],
 sections:[
 {h:'The deepest nest',figs:['nest'],html:`
 <p>Doody et al. (2015) excavated 52 nest burrows and found they averaged 2.3 m deep, ranging from 1.0 to 3.6 m. No other vertebrate is known to lay its eggs so deep. Most burrows were not straight shafts: they spiralled downwards as a helix, the first helical burrow recorded for a reptile. Females dug the burrows during the dry season, and many nests were packed together in shared nesting areas, forming warrens.</p>`},

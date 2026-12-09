@@ -34,7 +34,7 @@ svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Eastern quoll decline">
 <text x="190" y="40" class="a" text-anchor="middle">about 56</text>
 <text x="440" y="98" class="a" text-anchor="middle">about 31</text>
 <text x="320" y="202" class="o" text-anchor="middle">2003 changepoint</text>
-<text x="180" y="150" class="s" text-anchor="middle">Weather 2001–03: warmer winters, wetter</text>
+<text x="72" y="150" class="s">Weather 2001–03: warmer winters, wetter</text>
 </svg>`},
 {id:'foxes',title:'Where eastern quolls persisted',cap:'Quolls were lost from mainland areas with foxes and persisted in fox-free Tasmania. Conceptual.',
 svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Fox presence and quoll survival">
