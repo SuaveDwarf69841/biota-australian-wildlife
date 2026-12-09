@@ -105,11 +105,11 @@
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
  },
  "eucalypts": {
-  "file": "Angophora_hispida_Dwarf_Apple_Gum_IMG_4562_(5770965009).jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Angophora_hispida_Dwarf_Apple_Gum_IMG_4562_(5770965009).jpg",
-  "artist": "Margaret Donald from Sydney, Australia",
-  "license": "CC BY-SA 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  "file": "MountainAshWithCars.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MountainAshWithCars.jpg",
+  "artist": "Bob Beale",
+  "license": "Public domain",
+  "licenseUrl": ""
  },
  "redback": {
   "file": "Latrodectus_hasselti_close.jpg",
@@ -175,11 +175,11 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
  },
  "golden-orb-weaver": {
-  "file": "Nephila_pilipes,_Bangunjiwo,_Bantul_2015-09-19_04.jpg",
-  "source": "https://commons.wikimedia.org/wiki/File:Nephila_pilipes,_Bangunjiwo,_Bantul_2015-09-19_04.jpg",
-  "artist": "Crisco 1492",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  "file": "Female_Nephila_Edulis_SeanMcClean_2007.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Female_Nephila_Edulis_SeanMcClean_2007.jpg",
+  "artist": "SeanMack",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
  },
  "lace-monitor": {
   "file": "Lace_monitor_(Varanus_varius),_photographed_in_the_Kindra_State_Forest.jpg",
@@ -287,11 +287,11 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "mangroves": {
-  "file": "Sonneratia_alba_-_Manado_(2).JPG",
-  "source": "https://commons.wikimedia.org/wiki/File:Sonneratia_alba_-_Manado_(2).JPG",
-  "artist": "Ariefrahman",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  "file": "Mature_mangrove_tree_(Avicennia_marina)_at_edge_of_Lake_Be_Malae.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mature_mangrove_tree_(Avicennia_marina)_at_edge_of_Lake_Be_Malae.jpg",
+  "artist": "Colin Trainor",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
  "galah": {
   "file": "Galah_(Eolophus_roseicapilla_albiceps)_male_Adelaide.jpg",
@@ -677,5 +677,96 @@
   "artist": "(c) Andrew Harvey, some rights reserved (CC BY)",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "red-kangaroo": {
+  "file": "Red_kangaroo_-_melbourne_zoo.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_kangaroo_-_melbourne_zoo.jpg",
+  "artist": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Canon 70-200mm f/2.8 L",
+  "license": "GFDL 1.2",
+  "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "echidna": {
+  "file": "Wild_shortbeak_echidna.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Wild_shortbeak_echidna.jpg",
+  "artist": "User:Fir0002",
+  "license": "GFDL 1.2",
+  "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "river-red-gum": {
+  "file": "700_yr_red_river_gum02.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:700_yr_red_river_gum02.jpg",
+  "artist": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Tamron 28-75mm f/2.8",
+  "license": "GFDL 1.2",
+  "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "huntsman": {
+  "file": "Sparassidae_Palystes_castaneus_mature_female_9923s.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sparassidae_Palystes_castaneus_mature_female_9923s.jpg",
+  "artist": "JonRichfield",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "lyrebird": {
+  "file": "Superb_lyrbird_in_scrub.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Superb_lyrbird_in_scrub.jpg",
+  "artist": "Fir0002",
+  "license": "GFDL 1.2",
+  "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "bull-ant": {
+  "file": "Bullant_apr07.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bullant_apr07.jpg",
+  "artist": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Sigma 150mm f/2.8",
+  "license": "GFDL 1.2",
+  "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "cane-toad": {
+  "file": "Canetoadmale.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Canetoadmale.jpg",
+  "artist": "Benjamint444",
+  "license": "GFDL 1.2",
+  "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "trapdoor-spider": {
+  "file": "Mouse_spider.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mouse_spider.jpg",
+  "artist": "Fir0002",
+  "license": "GFDL 1.2",
+  "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "spinifex": {
+  "file": "Triodia_hummock_grassland.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Triodia_hummock_grassland.jpg",
+  "artist": "Hesperian",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "reef-corals": {
+  "file": "Acropora_pulchra.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Acropora_pulchra.jpg",
+  "artist": "Albert Kok at Dutch Wikipedia (Original text: Albert Kok)",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "mulga": {
+  "file": "Acacia_aneura_habit.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Acacia_aneura_habit.jpg",
+  "artist": "Mark Marathon",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "murray-cod": {
+  "file": "Murray_cod02_melb_aquarium.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Murray_cod02_melb_aquarium.jpg",
+  "artist": "fir0002 flagstaffotos [at] gmail.com Canon 20D + Tamron 28-75mm f/2.8",
+  "license": "GFDL 1.2",
+  "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "grass-tree": {
+  "file": "Xanthorrhoea_semiplana_-_Anstey_Hill.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Xanthorrhoea_semiplana_-_Anstey_Hill.JPG",
+  "artist": "Peripitus",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
  }
 }
