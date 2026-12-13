@@ -1196,5 +1196,47 @@
   "artist": "Benjamint444",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "wolf-spider": {
+  "file": "CSIRO_ScienceImage_2349_A_Female_Godeffroys_Wolf_Spider_with_Egg_Sac.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2349_A_Female_Godeffroys_Wolf_Spider_with_Egg_Sac.jpg",
+  "artist": "division, CSIRO",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "stonefish": {
+  "file": "Synanceia_horrida_Lembeh2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Synanceia_horrida_Lembeh2.jpg",
+  "artist": "Dan Schofield",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "spiny-tailed-gecko": {
+  "file": "Strophurus_williamsi.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Strophurus_williamsi.jpg",
+  "artist": "BSanders99",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "budgerigar": {
+  "file": "Budgerigar-male-strzelecki-qld.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Budgerigar-male-strzelecki-qld.jpg",
+  "artist": "Benjamint444",
+  "license": "GFDL 1.2",
+  "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "spotted-wobbegong": {
+  "file": "Orectolobus_maculatus_cod_ground.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Orectolobus_maculatus_cod_ground.jpg",
+  "artist": "Rick Stuart-Smith / Reef Life Survey",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "yellow-footed-rock-wallaby": {
+  "file": "Petrogale_xanthopus_(54906231846).jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Petrogale_xanthopus_(54906231846).jpg",
+  "artist": "Christian Ursilva from København, Danmark",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
