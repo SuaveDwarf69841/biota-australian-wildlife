@@ -4802,6 +4802,362 @@ refs:[
 });
 
 </script>
+<script>/* s153-st-andrews-cross-spider.js */
+SPECIES.push({
+id:'st-andrews-cross-spider',name:'St Andrew\'s cross spider',sci:'Argiope keyserlingi',group:'Spiders',family:'Araneidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'An orb-weaver that sits in a bright silk X, a decoration that glows to insect eyes.',
+summary:'The St Andrew\'s cross spider is a striped orb-weaving spider common in gardens and bushland of eastern Australia. The female rests head-down at the centre of her web, legs held in pairs along four zig-zag bands of white silk that form an X. These bands are called web decorations or stabilimenta. They reflect ultraviolet light strongly (Craig and Bernard 1990), and Herberstein (2000) found that webs with decorations caught more prey than webs without.',
+stats:[['Female body','about 1.5 cm'],['Male','Much smaller'],['Web','Orb with X-shaped decoration'],['Diet','Flying insects']],
+range:[],
+points:[[152.9,-27.5,'SE Queensland'],[151.2,-33.8,'Sydney region'],[145.0,-37.8,'Victoria']],
+sections:[
+{h:'A silk X',figs:['web'],html:`
+<p>Each decoration band is a dense zig-zag of white silk. A web may have one, two, three or four arms of the cross, and some have none. The spider sits at the centre with her legs paired up along the arms, so her body and the decoration blend into a single X shape. Silk decorations of this kind are called <span class="key">stabilimenta</span>.</p>`},
+{h:'Glowing to insects',figs:['uv'],html:`
+<p>Many flying insects are drawn to ultraviolet light, which flowers and open sky reflect. Craig and Bernard (1990) showed that decorations of <i>Argiope</i> reflect ultraviolet light strongly, and suggested this lures insects toward the web. Herberstein (2000) tested this in the field with <i>Argiope keyserlingi</i> and found that decorated webs caught more prey. The decoration may also warn birds not to fly through the web.</p>`},
+{h:'Small males',html:`
+<p>Males are tiny compared with females. They approach a female's web carefully and pluck the silk to signal before mating. Because females are large and predatory, males risk being eaten, and many mate only once or twice in their short lives.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Web decorations',text:'Zig-zag silk bands in an X.'},
+{type:'Structural',title:'UV-reflecting silk',text:'Attracts flying insects.'},
+{type:'Behavioural',title:'Leg pairing',text:'Legs held along the decoration.'},
+{type:'Behavioural',title:'Orb web',text:'Sticky spiral catches flyers.'},
+{type:'Behavioural',title:'Courtship plucking',text:'Males signal on the web.'},
+{type:'Structural',title:'Striped body',text:'Bright bands on the abdomen.'}
+],
+diagrams:[
+{id:'web',title:'Spider in a decorated web',cap:'The spider rests at the hub with legs paired along four zig-zag silk bands. Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="St Andrew's cross web">
+<circle cx="300" cy="110" r="95" class="ln" fill="none"/><circle cx="300" cy="110" r="60" class="ln" fill="none"/>
+<path class="ac" d="M240,50 L255,65 L250,70 L265,85 L260,90 L280,100" fill="none"/>
+<path class="ac" d="M360,50 L345,65 L350,70 L335,85 L340,90 L320,100" fill="none"/>
+<path class="ac" d="M240,170 L255,155 L250,150 L265,135 L260,130 L280,120" fill="none"/>
+<path class="ac" d="M360,170 L345,155 L350,150 L335,135 L340,130 L320,120" fill="none"/>
+<ellipse cx="300" cy="110" rx="10" ry="16" class="ocf"/>
+<text x="420" y="60" class="a">Decoration band</text>
+<text x="420" y="115" class="o">Spider at hub</text>
+<text x="420" y="170" class="s">Orb web</text>
+</svg>`},
+{id:'uv',title:'Why decorate?',cap:'Decorations reflect ultraviolet light that attracts insects, and decorated webs caught more prey. After Craig &amp; Bernard (1990) and Herberstein (2000). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Web decorations attract prey">
+<defs><marker id="sax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">UV-bright silk</text><text x="100" y="102" class="s" text-anchor="middle">decoration</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="ocf"/><text x="300" y="80" class="o" text-anchor="middle">Insects drawn in</text><text x="300" y="102" class="s" text-anchor="middle">like to a flower</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">More prey</text><text x="500" y="102" class="s" text-anchor="middle">caught</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#sax)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#sax)"/>
+</svg>`}
+],
+terms:[
+['Stabilimenta','Conspicuous silk decorations that some orb-weaving spiders add to their webs.']
+],
+quiz:[
+{q:'What shape do the St Andrew\'s cross spider\'s decorations usually make?',o:['A circle','An X','A spiral only','A square'],a:1,e:'Up to four zig-zag arms.'},
+{q:'What kind of light do the decorations reflect strongly?',o:['Infrared','Ultraviolet','Red only','None'],a:1,e:'Craig &amp; Bernard (1990).'},
+{q:'What did Herberstein (2000) find about decorated webs?',o:['They caught less prey','They caught more prey','They were never built','They broke more easily'],a:1,e:'A field test.'}
+],
+refs:[
+'Herberstein, M.E. (2000). Foraging behaviour in orb-web spiders (Araneidae): do web decorations increase prey capture success in <i>Argiope keyserlingi</i> Karsch, 1878? <i>Australian Journal of Zoology</i> 48: 217–223.',
+'Craig, C.L. &amp; Bernard, G.D. (1990). Insect attraction to ultraviolet-reflecting spider webs and web decorations. <i>Ecology</i> 71: 616–623.'
+]
+});
+
+</script>
+<script>/* s154-sponging-dolphin.js */
+SPECIES.push({
+id:'sponging-dolphin',name:'Shark Bay bottlenose dolphin',sci:'Tursiops aduncus',group:'Placental mammals',family:'Delphinidae',
+iucn:'Near Threatened',epbc:'Not listed',
+tagline:'Dolphins that wear sea sponges on their snouts to hunt, a trick mothers teach their daughters.',
+summary:'Indo-Pacific bottlenose dolphins in Shark Bay, Western Australia, include a small group that uses tools. These dolphins tear off a cone-shaped marine sponge and wear it over their beak while probing the sandy seafloor of deep channels. Mann et al. (2008) found the sponge protects the beak while the dolphin flushes out fish that hide in the sand. Krützen et al. (2005) used genetics to show that sponging runs in families and is learned mainly from mothers, a case of culture in animals.',
+stats:[['Length','up to ~2.6 m'],['Tool','Marine sponge'],['Spongers','Mostly females'],['Habitat','Deep channels in Shark Bay']],
+range:[],
+points:[[113.6,-25.8,'Shark Bay, WA']],
+sections:[
+{h:'Hunting with a sponge',figs:['sponge'],html:`
+<p>A sponging dolphin breaks off a sponge, carries it on its beak and uses it while probing the seafloor. Mann et al. (2008) found that the fish targeted, such as barred sandperch, lack swim bladders and hide on the bottom, so they are hard to find with <span class="key">echolocation</span>. The sponge lets the dolphin disturb rough sand and rubble without scraping its beak. When a fish bolts, the dolphin drops the sponge, catches the fish, then picks the sponge back up.</p>`},
+{h:'Learned from mum',figs:['family'],html:`
+<p>Krützen et al. (2005) compared the genetics of spongers and non-spongers. Spongers were closely related through their mothers, yet the behaviour could not be explained by a single gene. They concluded that calves learn sponging by watching their mothers, an example of <span class="key">cultural transmission</span>. Most spongers are female; daughters are especially likely to pick up the habit.</p>`},
+{h:'A special niche',html:`
+<p>Sponging lets a few dolphins use prey and habitat that others rarely exploit. Spongers spend much of their foraging time in the deep channels where sponges grow. Because the skill takes time to learn, calves stay with their mothers for several years, learning where and how to hunt.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Tool use',text:'Wears a sponge on its beak.'},
+{type:'Behavioural',title:'Cultural learning',text:'Calves learn from mothers.'},
+{type:'Physiological',title:'Echolocation',text:'Finds prey with sound.'},
+{type:'Behavioural',title:'Bottom foraging',text:'Probes channels for hidden fish.'},
+{type:'Behavioural',title:'Long calf care',text:'Years of learning with mum.'},
+{type:'Structural',title:'Streamlined body',text:'Fast, agile swimmer.'}
+],
+diagrams:[
+{id:'sponge',title:'Sponging on the seafloor',cap:'A sponge on the beak protects it while the dolphin probes rough seafloor for hidden fish. After Mann et al. (2008). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Dolphin sponging">
+<path class="ln" d="M20,170 L580,170"/><text x="30" y="190" class="s">Channel floor</text>
+<ellipse cx="300" cy="100" rx="130" ry="30" class="blf"/>
+<path class="ocf" d="M150,95 L180,85 L185,115 L150,110 Z"/>
+<text x="300" y="105" class="b" text-anchor="middle">Dolphin</text>
+<text x="140" y="70" class="o" text-anchor="middle">Sponge on beak</text>
+<ellipse cx="120" cy="165" rx="16" ry="5" class="acf"/>
+<text x="120" y="150" class="a" text-anchor="middle">Hidden fish</text>
+</svg>`},
+{id:'family',title:'Passing on a skill',cap:'Sponging is learned mainly from mothers, especially by daughters. After Krützen et al. (2005). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Cultural transmission">
+<defs><marker id="sbd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="acf"/><text x="100" y="80" class="a" text-anchor="middle">Mother</text><text x="100" y="102" class="s" text-anchor="middle">sponger</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="blf"/><text x="300" y="80" class="b" text-anchor="middle">Calf watches</text><text x="300" y="102" class="s" text-anchor="middle">for years</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Daughter</text><text x="500" y="102" class="s" text-anchor="middle">becomes a sponger</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#sbd)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#sbd)"/>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'What do sponging dolphins wear on their beaks?',o:['Seaweed','A marine sponge','A shell','Nothing'],a:1,e:'A tool for bottom foraging.'},
+{q:'How is sponging passed on?',o:['By a single gene','Learned mainly from mothers','From other species','It is never passed on'],a:1,e:'Krützen et al. (2005).'},
+{q:'Why are the target fish hard to find with echolocation?',o:['They are too fast','They lack swim bladders and hide on the bottom','They are transparent','They make noise'],a:1,e:'Mann et al. (2008).'}
+],
+refs:[
+'Krützen, M., Mann, J., Heithaus, M.R., Connor, R.C., Bejder, L. &amp; Sherwin, W.B. (2005). Cultural transmission of tool use in bottlenose dolphins. <i>Proceedings of the National Academy of Sciences USA</i> 102: 8939–8943.',
+'Mann, J., Sargeant, B.L., Watson-Capps, J.J., Gibson, Q.A., Heithaus, M.R., Connor, R.C. &amp; Patterson, E. (2008). Why do dolphins carry sponges? <i>PLoS ONE</i> 3: e3868.'
+]
+});
+
+</script>
+<script>/* s155-black-kite.js */
+SPECIES.push({
+id:'black-kite',name:'Black kite (firehawk)',sci:'Milvus migrans',group:'Birds',family:'Accipitridae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A bird of prey that gathers at bushfires, and is reported to carry burning sticks to start new ones.',
+summary:'Black kites are common raptors across much of Australia, especially the north. They flock to bushfires to catch insects, lizards and small mammals fleeing the flames. Bonta et al. (2017) brought together Aboriginal knowledge and eyewitness accounts showing that black kites, whistling kites and brown falcons in northern Australia sometimes pick up burning sticks and drop them in unburnt grass, spreading fire to flush out more prey. These birds are known in English as firehawks.',
+stats:[['Length','about 50–55 cm'],['Tail','Long, slightly forked'],['Diet','Insects, small animals, carrion'],['Fire link','Gathers at fire fronts']],
+range:[],
+points:[[126.5,-17.5,'Kimberley'],[132.0,-14.5,'Top End'],[142.5,-17.5,'Gulf and Cape York']],
+sections:[
+{h:'Following the flames',figs:['front'],html:`
+<p>Fire fronts drive many small animals into the open. Black kites gather in large numbers above fires, swooping on insects in the smoke and catching lizards, frogs and rodents fleeing the flames. They also search freshly burnt ground for animals killed or exposed by the fire. This habit of using fire as a hunting aid is shared with other raptors in northern Australia.</p>`},
+{h:'Spreading the fire',figs:['carry'],html:`
+<p>Bonta et al. (2017) compiled reports from Aboriginal rangers, landholders and researchers describing kites and falcons picking up smouldering sticks in their beaks or talons and dropping them in unburnt patches, sometimes starting new spot fires. This knowledge is long held in Aboriginal tradition. The authors argued that fire managers should take these "firehawks" into account when planning firebreaks.</p>`},
+{h:'Flexible scavengers',html:`
+<p>Black kites are adaptable. Away from fires they patrol roads, rubbish tips and stockyards for scraps and carrion, often in noisy flocks. Their long, forked tail lets them twist and steer sharply at low speed, which suits snatching prey and scraps in mid-air.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Fire foraging',text:'Hunts animals fleeing flames.'},
+{type:'Behavioural',title:'Fire spreading',text:'Reported carrying burning sticks.'},
+{type:'Structural',title:'Forked tail',text:'Sharp, slow-speed steering.'},
+{type:'Behavioural',title:'Flocking',text:'Gathers in large groups.'},
+{type:'Behavioural',title:'Scavenging',text:'Uses carrion and scraps.'},
+{type:'Structural',title:'Hooked beak and talons',text:'Grip and tear prey.'}
+],
+diagrams:[
+{id:'front',title:'Hunting at a fire front',cap:'Animals flee ahead of the flames and kites hunt them from above. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Kites at a fire front">
+<path class="ln" d="M20,170 L580,170"/>
+<path class="ocf" d="M60,170 L80,120 L100,150 L120,100 L140,150 L160,115 L180,170 Z"/>
+<text x="120" y="190" class="o" text-anchor="middle">Fire front</text>
+<ellipse cx="300" cy="162" rx="12" ry="6" class="blf"/><ellipse cx="350" cy="164" rx="10" ry="5" class="blf"/>
+<text x="330" y="140" class="b" text-anchor="middle">Fleeing animals</text>
+<path class="ac" d="M260,50 l20,10 l20,-10" fill="none"/><path class="ac" d="M330,40 l20,10 l20,-10" fill="none"/>
+<text x="420" y="55" class="a">Kites circling</text>
+</svg>`},
+{id:'carry',title:'Moving fire',cap:'Reported sequence: a kite picks up a burning stick, drops it in unburnt grass, and hunts animals flushed by the new fire. After Bonta et al. (2017). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Fire spreading by kites">
+<defs><marker id="fhk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="ocf"/><text x="100" y="80" class="o" text-anchor="middle">Picks up stick</text><text x="100" y="102" class="s" text-anchor="middle">still burning</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="blf"/><text x="300" y="80" class="b" text-anchor="middle">Drops it</text><text x="300" y="102" class="s" text-anchor="middle">in unburnt grass</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">New fire</text><text x="500" y="102" class="s" text-anchor="middle">more prey flushed</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#fhk)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#fhk)"/>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'Why do black kites gather at bushfires?',o:['To keep warm','To catch animals fleeing the flames','To nest','To drink'],a:1,e:'Fire flushes out prey.'},
+{q:'What did Bonta et al. (2017) report about firehawks?',o:['They put out fires','They carry burning sticks to spread fire','They avoid fire','They build nests from ash'],a:1,e:'Drawn from Aboriginal knowledge and eyewitnesses.'},
+{q:'What does the black kite\'s forked tail help with?',o:['Swimming','Steering sharply at low speed','Digging','Display only'],a:1,e:'Useful for snatching prey.'}
+],
+refs:[
+'Bonta, M., Gosford, R., Eussen, D., Ferguson, N., Loveless, E. &amp; Witwer, M. (2017). Intentional fire-spreading by "firehawk" raptors in northern Australia. <i>Journal of Ethnobiology</i> 37: 700–718.'
+]
+});
+
+</script>
+<script>/* s156-great-desert-skink.js */
+SPECIES.push({
+id:'great-desert-skink',name:'Great desert skink (tjakura)',sci:'Liopholis kintorei',group:'Reptiles',family:'Scincidae',
+iucn:'Vulnerable',epbc:'Vulnerable',
+tagline:'A desert lizard whose families dig and share a home for years, complete with a toilet.',
+summary:'The great desert skink, known as tjakura to Anangu, lives in sandy spinifex country of central Australia. Families live together in large burrow systems with many entrances. McAlpin, Duckett and Stow (2011) used genetics and burrow surveys to show that family members, including young from different years, cooperate to dig and maintain these burrows, which may be used for several years. Family members also use shared latrine sites near the entrances.',
+stats:[['Length','up to ~44 cm'],['Burrow','Several metres across, many entrances'],['Group','Family of parents and young'],['Habitat','Sandy spinifex plains']],
+range:[],
+points:[[131.0,-25.3,'Uluru region'],[129.5,-20.5,'Tanami Desert'],[124.0,-23.0,'Great Sandy Desert']],
+sections:[
+{h:'A family home',figs:['burrow'],html:`
+<p>Great desert skink burrows are large tunnel systems, often several metres across, with many entrances. McAlpin et al. (2011) found that each system usually held a breeding pair and young from one or more litters. Genetic tests showed the residents were family members, and juveniles helped dig and extend the tunnels. Shared building effort means a burrow can last for years, giving shelter from heat, cold and predators.</p>`},
+{h:'Shared toilets',figs:['latrine'],html:`
+<p>Families deposit their droppings at communal latrines near burrow entrances. These piles make occupied burrows easy for researchers and Aboriginal trackers to find, and may also signal ownership to other skinks. Using a fixed latrine keeps the inside of the burrow clean.</p>`},
+{h:'Desert living',html:`
+<p>Tjakura are active mainly at dusk and into the night in summer, and shelter underground during the hottest part of the day. They eat insects such as termites and beetles, as well as some plant material. Changed fire patterns and predation by foxes and cats threaten populations, and Aboriginal ranger groups now monitor burrows and manage fire to protect them.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Family groups',text:'Parents and young live together.'},
+{type:'Behavioural',title:'Cooperative digging',text:'Family members build tunnels.'},
+{type:'Behavioural',title:'Long-term burrows',text:'Used for several years.'},
+{type:'Behavioural',title:'Communal latrines',text:'Shared toilet sites at entrances.'},
+{type:'Behavioural',title:'Crepuscular activity',text:'Active at dusk in hot weather.'},
+{type:'Structural',title:'Digging limbs',text:'Strong legs for sandy soil.'}
+],
+diagrams:[
+{id:'burrow',title:'A tjakura burrow system',cap:'Many entrances connect to shared tunnels used by a family. After McAlpin et al. (2011). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Great desert skink burrow">
+<defs><marker id="gds" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<path class="ln" d="M20,50 L580,50"/><text x="30" y="40" class="s">Sand surface</text>
+<path class="ac" d="M100,50 Q130,120 200,130 L400,130 Q470,120 500,50" fill="none" stroke-width="10" stroke-opacity="0.35"/>
+<path class="ac" d="M230,50 L240,128 M370,50 L360,128" fill="none" stroke-width="10" stroke-opacity="0.35"/>
+<circle cx="140" cy="38" r="8" class="ocf"/><text x="140" y="25" class="o" text-anchor="middle">Latrine</text>
+<text x="300" y="165" class="a" text-anchor="middle">Shared tunnels, many entrances</text>
+<text x="300" y="185" class="s" text-anchor="middle">Parents + young of several litters</text>
+</svg>`},
+{id:'latrine',title:'Why a shared toilet?',cap:'Latrines at entrances keep the burrow clean and mark an occupied home. Conceptual.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Latrine functions">
+<rect x="30" y="30" width="250" height="120" rx="14" class="acf"/>
+<text x="155" y="65" class="a" text-anchor="middle">Hygiene</text>
+<text x="155" y="100" class="s" text-anchor="middle">burrow stays clean</text>
+<rect x="320" y="30" width="250" height="120" rx="14" class="ocf"/>
+<text x="445" y="65" class="o" text-anchor="middle">Signal</text>
+<text x="445" y="100" class="s" text-anchor="middle">marks an occupied home</text>
+</svg>`}
+],
+terms:[
+['Latrine','A site an animal or group uses repeatedly for droppings, often also acting as a scent signal.']
+],
+quiz:[
+{q:'Who digs a great desert skink burrow?',o:['A single adult','Family members together','Other species','Nobody: they use cracks'],a:1,e:'McAlpin et al. (2011).'},
+{q:'Where do tjakura put their droppings?',o:['Anywhere','At shared latrines near entrances','Deep inside the burrow','In water'],a:1,e:'Shared toilets.'},
+{q:'How long can a burrow system be used?',o:['One night','Several years','One hour','Never reused'],a:1,e:'A long-term home.'}
+],
+refs:[
+'McAlpin, S., Duckett, P. &amp; Stow, A. (2011). Lizards cooperatively tunnel to construct a long-term home for family members. <i>PLoS ONE</i> 6: e19041.'
+]
+});
+
+</script>
+<script>/* s157-hip-pocket-frog.js */
+SPECIES.push({
+id:'hip-pocket-frog',name:'Hip-pocket frog',sci:'Assa darlingtoni',group:'Amphibians',family:'Myobatrachidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A tiny rainforest frog whose dad carries the tadpoles in pockets on his hips.',
+summary:'The hip-pocket frog is one of Australia\'s smallest frogs, only about 2 cm long, living in leaf litter of mountain rainforests on the New South Wales–Queensland border. It never needs a pond. Eggs are laid on moist ground, and when the tadpoles hatch the male sits among them. They wriggle up his body into two skin pouches on his hips, where they develop into tiny froglets. Anstis (2013) describes this unusual form of paternal care.',
+stats:[['Length','about 2 cm'],['Eggs','Laid on land'],['Tadpoles','Carried in hip pouches'],['Habitat','Mountain rainforest leaf litter']],
+range:[],
+points:[[153.0,-28.3,'Border Ranges, NSW–Qld']],
+sections:[
+{h:'Pockets for babies',figs:['pouch'],html:`
+<p>After a female lays a small clutch of eggs in damp leaf litter, the male stays nearby. When the tadpoles hatch he sits in the jelly, and they wriggle up into openings on his sides leading to pouches above his hind legs. Each pouch holds several tadpoles. This is a striking case of <span class="key">paternal care</span>.</p>`},
+{h:'Growing up without water',figs:['cycle'],html:`
+<p>The tadpoles do not feed. They live on the yolk they hatched with while they develop inside the pouches over about two months. They then emerge as tiny froglets. This life without a pond makes the species part of a group of Australian frogs with terrestrial breeding, an adaptation to wet forests where standing water is scarce but the ground stays moist.</p>`},
+{h:'Small and secretive',html:`
+<p>Hip-pocket frogs are rarely seen. They live among leaves and moss on the forest floor, and males call with a soft, repeated "ek-ek-ek" from hidden spots. Their small range in high-altitude rainforest means changes to moisture and temperature could affect them.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Hip pouches',text:'Males carry tadpoles.'},
+{type:'Behavioural',title:'Paternal care',text:'Fathers guard and carry young.'},
+{type:'Behavioural',title:'Land eggs',text:'No pond needed.'},
+{type:'Physiological',title:'Yolk-fed tadpoles',text:'Tadpoles do not feed.'},
+{type:'Structural',title:'Tiny size',text:'Lives in leaf litter.'},
+{type:'Behavioural',title:'Hidden calling',text:'Calls from cover.'}
+],
+diagrams:[
+{id:'pouch',title:'Hip pouches',cap:'Tadpoles enter openings on the male\'s sides and develop in pouches above his hind legs. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Hip-pocket frog pouches">
+<ellipse cx="300" cy="100" rx="120" ry="55" class="ocf"/>
+<text x="300" y="80" class="o" text-anchor="middle">Male frog</text>
+<ellipse cx="220" cy="130" rx="34" ry="16" class="acf"/><ellipse cx="380" cy="130" rx="34" ry="16" class="acf"/>
+<text x="120" y="175" class="a" text-anchor="middle">Left pouch</text><text x="480" y="175" class="a" text-anchor="middle">Right pouch</text>
+<path class="ln" d="M120,165 L200,138 M480,165 L400,138"/>
+</svg>`},
+{id:'cycle',title:'From egg to froglet',cap:'Eggs on land hatch into tadpoles that ride in the pouches until they become froglets. After Anstis (2013). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Hip-pocket frog life cycle">
+<defs><marker id="hpf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">Eggs on land</text><text x="100" y="102" class="s" text-anchor="middle">damp leaf litter</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="ocf"/><text x="300" y="80" class="o" text-anchor="middle">In the pouches</text><text x="300" y="102" class="s" text-anchor="middle">yolk-fed tadpoles</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Froglets</text><text x="500" y="102" class="s" text-anchor="middle">after ~2 months</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#hpf)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#hpf)"/>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'Where do hip-pocket frog tadpoles develop?',o:['In a pond','In pouches on the father\'s hips','In the mother\'s mouth','In tree holes'],a:1,e:'Paternal care.'},
+{q:'What do the tadpoles eat?',o:['Algae','Nothing: they live on yolk','Insects','Their siblings'],a:1,e:'They are yolk-fed.'},
+{q:'About how long is an adult hip-pocket frog?',o:['2 cm','10 cm','20 cm','5 mm'],a:0,e:'One of Australia\'s smallest frogs.'}
+],
+refs:[
+'Anstis, M. (2013). <i>Tadpoles and Frogs of Australia</i>. New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s158-gympie-gympie.js */
+SPECIES.push({
+id:'gympie-gympie',name:'Gympie-gympie stinging tree',sci:'Dendrocnide moroides',group:'Plants',family:'Urticaceae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A rainforest shrub covered in glassy needles that deliver pain lasting days or even weeks.',
+summary:'Gympie-gympie is a shrub of tropical and subtropical rainforests in eastern Australia, with large, heart-shaped leaves. Every leaf, stem and fruit is covered in tiny hollow hairs tipped with silica. A light touch snaps the tips and injects venom into the skin. Gilding et al. (2020) identified the main pain-causing molecules, which they named gympietides. These small proteins act on nerve sodium channels, keeping pain nerves firing for a long time.',
+stats:[['Height','usually 1–2 m, up to ~5 m'],['Leaves','Large, heart-shaped'],['Defence','Silica-tipped stinging hairs'],['Habitat','Rainforest gaps and edges']],
+range:[],
+points:[[145.8,-17.0,'Wet Tropics, Qld'],[152.6,-26.5,'SE Queensland']],
+sections:[
+{h:'Glass needles',figs:['hair'],html:`
+<p>Gympie-gympie leaves are covered with stinging hairs, or <span class="key">trichomes</span>. Each is a hollow tube hardened with silica, with a bulb at the base holding venom. When the brittle tip breaks against skin, the hair works like a hypodermic needle, injecting venom. Broken hairs can stay in the skin and keep causing pain when touched or cooled.</p>`},
+{h:'Pain that lasts',figs:['nerve'],html:`
+<p>Gilding et al. (2020) analysed the venom and found a family of peptides, the gympietides, that act as a <span class="key">neurotoxin</span>. They bind to sodium channels on pain-sensing nerves and stop them from switching off normally, so nerves keep sending pain signals. This explains why a sting can hurt intensely for hours, with flare-ups lasting days or weeks.</p>`},
+{h:'Growing in the gaps',html:`
+<p>Gympie-gympie is a fast-growing plant of sunny gaps where trees have fallen, along tracks and at rainforest edges. Its powerful defence protects its large, soft leaves from many plant-eaters while it grows quickly in the light. Some insects and red-legged pademelons are still able to feed on the leaves.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Stinging hairs',text:'Silica-tipped hollow needles.'},
+{type:'Physiological',title:'Gympietide venom',text:'Keeps pain nerves firing.'},
+{type:'Structural',title:'Large leaves',text:'Capture light in gaps.'},
+{type:'Physiological',title:'Fast growth',text:'Exploits rainforest gaps.'},
+{type:'Structural',title:'Hairs everywhere',text:'Leaves, stems and fruit protected.'},
+{type:'Structural',title:'Breakaway tips',text:'Lodge in skin.'}
+],
+diagrams:[
+{id:'hair',title:'A stinging hair',cap:'A hollow, silica-hardened hair with a venom bulb at the base; the brittle tip breaks and injects venom. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Stinging hair structure">
+<path class="ln" d="M60,170 L540,170"/><text x="70" y="190" class="s">Leaf surface</text>
+<ellipse cx="300" cy="160" rx="34" ry="16" class="ocf"/>
+<path class="acf" d="M292,148 L298,40 L302,40 L308,148 Z"/>
+<text x="360" y="165" class="o">Venom bulb</text>
+<text x="320" y="95" class="a">Hollow silica shaft</text>
+<text x="320" y="45" class="b">Brittle tip snaps</text>
+</svg>`},
+{id:'nerve',title:'Why the pain lasts',cap:'Gympietides hold nerve sodium channels open for longer, so pain signals keep firing. After Gilding et al. (2020). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Neurotoxin action">
+<defs><marker id="gyg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="ocf"/><text x="100" y="80" class="o" text-anchor="middle">Venom injected</text><text x="100" y="102" class="s" text-anchor="middle">gympietides</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="blf"/><text x="300" y="80" class="b" text-anchor="middle">Sodium channels</text><text x="300" y="102" class="s" text-anchor="middle">slow to switch off</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Lasting pain</text><text x="500" y="102" class="s" text-anchor="middle">hours to weeks</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#gyg)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#gyg)"/>
+</svg>`}
+],
+terms:[
+['Trichomes','Hair-like outgrowths on plant surfaces; in stinging plants they inject irritant chemicals.']
+],
+quiz:[
+{q:'What tips gympie-gympie stinging hairs?',o:['Wax','Silica','Iron','Sugar'],a:1,e:'They break like glass.'},
+{q:'What did Gilding et al. (2020) name the pain-causing peptides?',o:['Gympietides','Stingins','Urticols','Dendrotoxins'],a:0,e:'They act on sodium channels.'},
+{q:'Where does gympie-gympie usually grow?',o:['Deep shade only','Sunny gaps and rainforest edges','Desert sand','Salt marsh'],a:1,e:'A fast-growing gap plant.'}
+],
+refs:[
+'Gilding, E.K., Jami, S., Deuis, J.R., Israel, M.R., Harvey, P.J., Poth, A.G., Rehm, F.B.H., Stow, J.L., Robinson, S.D., Yap, K., Craik, D.J., Vetter, I. &amp; Durek, T. (2020). Neurotoxic peptides from the venom of the giant Australian stinging tree. <i>Science Advances</i> 6: eabb8926.'
+]
+});
+
+</script>
 <script>/* s16-redback.js */
 SPECIES.push({
 id:'redback',name:'Redback spider',sci:'Latrodectus hasselti',group:'Spiders',family:'Theridiidae',
