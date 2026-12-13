@@ -33,7 +33,7 @@ svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Triggerplant column movem
 <path class="ac" d="M300,140 Q250,80 230,60" fill="none" stroke-width="3" stroke-dasharray="6 5"/>
 <text x="220" y="50" class="a" text-anchor="end">Fired column</text>
 <ellipse cx="260" cy="110" rx="18" ry="8" class="blf"/>
-<text x="140" y="120" class="b" text-anchor="middle">Insect</text>
+<text x="232" y="114" class="b" text-anchor="end">Insect</text>
 </svg>`},
 {id:'reset',title:'Fire and reset',cap:'Touch fires the column in a fraction of a second; water moves back and it re-cocks within minutes. After Findlay &amp; Findlay (1975). Schematic.',
 svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Fire and reset cycle">
