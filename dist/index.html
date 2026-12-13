@@ -5153,6 +5153,64 @@ refs:[
 });
 
 </script>
+<script>/* s159-great-bowerbird.js */
+SPECIES.push({
+id:'great-bowerbird',name:'Great bowerbird',sci:'Chlamydera nuchalis',group:'Birds',family:'Ptilonorhynchidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A bird that arranges pebbles and bones in careful size order to create an optical illusion for its mate.',
+summary:'Male great bowerbirds of northern Australia build an avenue of sticks and lay a court of grey and white objects, such as stones, bones and shells, at each end. Endler et al. (2010) found that males place small objects close to the avenue and larger ones further away. Seen from inside the bower, where the female stands, this makes the court look evenly patterned, an effect called forced perspective. Kelley and Endler (2012) showed that males whose courts produced a stronger illusion had more mating success.',
+stats:[['Length','about 35 cm'],['Bower','Stick avenue with two courts'],['Decorations','Grey and white objects'],['Range','Tropical northern Australia']],
+range:[],
+points:[[126.5,-17.5,'Kimberley'],[132.0,-14.5,'Top End'],[145.0,-19.5,'North Queensland']],
+sections:[
+{h:'A theatre of stones',figs:['court'],html:`
+<p>The bower is a pair of parallel stick walls forming an avenue, with open courts at each end covered in light-coloured objects. Endler et al. (2010) measured hundreds of objects and found a size gradient: small near the avenue, larger farther out. When objects are later moved, males restore the gradient within days, showing they actively maintain it.</p>`},
+{h:'Forced perspective',figs:['view'],html:`
+<p>From the female's viewing spot inside the avenue, distant objects look smaller. Because the distant ones are actually larger, the objects appear more evenly sized, making the court look smooth and regular. This is forced perspective, the same trick used in theatre and film sets. Kelley and Endler (2012) found that males with more regular-looking courts mated more often, so the illusion seems to matter in <span class="key">sexual selection</span>.</p>`},
+{h:'Colourful extras',html:`
+<p>Besides grey and white items, males add a few coloured objects, often green or red, placed where the female will see them during the display. The male himself has a small lilac crest on the back of his neck, which he flashes while displaying with these objects.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Bower building',text:'Stick avenue with courts.'},
+{type:'Behavioural',title:'Size gradient',text:'Small objects near, large far.'},
+{type:'Behavioural',title:'Court upkeep',text:'Restores the gradient if disturbed.'},
+{type:'Structural',title:'Lilac crest',text:'Flashed during display.'},
+{type:'Behavioural',title:'Coloured objects',text:'Shown to the female.'},
+{type:'Behavioural',title:'Display from the court',text:'Female watches from the avenue.'}
+],
+diagrams:[
+{id:'court',title:'The object gradient',cap:'Objects on the court get larger with distance from the avenue entrance. After Endler et al. (2010). Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Bower court gradient">
+<rect x="40" y="60" width="90" height="60" rx="6" class="ocf"/><text x="85" y="140" class="o" text-anchor="middle">Avenue</text>
+<circle cx="170" cy="90" r="6" class="blf"/><circle cx="220" cy="90" r="9" class="blf"/><circle cx="280" cy="90" r="13" class="blf"/><circle cx="350" cy="90" r="17" class="blf"/><circle cx="430" cy="90" r="21" class="blf"/>
+<text x="300" y="150" class="b" text-anchor="middle">Court objects</text>
+<text x="170" y="60" class="s" text-anchor="middle">small</text><text x="430" y="55" class="s" text-anchor="middle">large</text>
+</svg>`},
+{id:'view',title:'How the female sees it',cap:'From inside the avenue, larger distant objects look about the same size as small near ones, so the court looks even. After Kelley &amp; Endler (2012). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Forced perspective">
+<defs><marker id="gbb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">Size gradient</text><text x="100" y="102" class="s" text-anchor="middle">small near, large far</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="ocf"/><text x="300" y="80" class="o" text-anchor="middle">Female's view</text><text x="300" y="102" class="s" text-anchor="middle">court looks even</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Better illusion</text><text x="500" y="102" class="s" text-anchor="middle">more matings</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#gbb)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#gbb)"/>
+</svg>`}
+],
+terms:[
+['Forced perspective','An optical illusion that makes objects look closer, farther, larger or smaller than they are by changing their size with distance.']
+],
+quiz:[
+{q:'How are objects arranged on a great bowerbird court?',o:['Randomly','Small near the avenue, larger farther away','Largest closest','By colour only'],a:1,e:'Endler et al. (2010).'},
+{q:'What effect does this create for the female?',o:['The court looks even: forced perspective','The court looks empty','The male looks smaller','Nothing'],a:0,e:'A theatrical illusion.'},
+{q:'What did Kelley and Endler (2012) find?',o:['Illusions did not matter','Stronger illusions meant more mating success','Females built the bowers','Males used only coloured objects'],a:1,e:'Illusion quality predicted success.'}
+],
+refs:[
+'Endler, J.A., Endler, L.C. &amp; Doerr, N.R. (2010). Great bowerbirds create theaters with forced perspective when seen by their audience. <i>Current Biology</i> 20: 1679–1684.',
+'Kelley, L.A. &amp; Endler, J.A. (2012). Illusions promote mating success in great bowerbirds. <i>Science</i> 335: 335–338.'
+]
+});
+
+</script>
 <script>/* s16-redback.js */
 SPECIES.push({
 id:'redback',name:'Redback spider',sci:'Latrodectus hasselti',group:'Spiders',family:'Theridiidae',
@@ -5238,6 +5296,303 @@ refs:[
 'Biaggio, M.D., Sandomirsky, I., Lubin, Y., Harari, A.R. &amp; Andrade, M.C.B. (2016). Copulation with immature females increases male fitness in cannibalistic widow spiders. <i>Biology Letters</i> 12: 20160516.',
 'Foelix, R.F. (2011). <i>Biology of Spiders</i>, 3rd edn. Oxford University Press.',
 'Photos and records: <a href="https://bie.ala.org.au/search?q=Latrodectus%20hasselti">Atlas of Living Australia</a>.'
+]
+});
+
+</script>
+<script>/* s160-striped-possum.js */
+SPECIES.push({
+id:'striped-possum',name:'Striped possum',sci:'Dactylopsila trivirgata',group:'Marsupials',family:'Petauridae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A skunk-striped rainforest possum that taps trees and hooks out grubs with an extra-long finger.',
+summary:'The striped possum lives in tropical rainforest in north-eastern Queensland. It has bold black and white stripes and a strong, musky smell. Rawlins and Handasyde (2002) studied its diet in far north Queensland and found it eats mostly insects, especially wood-boring beetle larvae, plus ants, termites and some fruit. To reach grubs hidden in wood, it chisels with its front teeth and probes with a very long, thin fourth finger and long tongue.',
+stats:[['Mass','about 250–550 g'],['Diet','Wood-boring grubs, insects, fruit'],['Special tool','Long fourth finger'],['Activity','Nocturnal']],
+range:[],
+points:[[143.0,-14.0,'Cape York'],[145.6,-17.2,'Wet Tropics']],
+sections:[
+{h:'Hunting grubs in wood',figs:['finger'],html:`
+<p>Beetle larvae tunnel inside branches, out of reach of most animals. Striped possums listen and tap along branches, then bite into the wood with strong, forward-pointing incisors. They push their long fourth finger, which has a hooked claw, into the tunnel and drag the grub out, or use their long tongue. This kind of <span class="key">extractive foraging</span> gives access to rich food other animals cannot reach.</p>`},
+{h:'A high-energy diet',figs:['diet'],html:`
+<p>Rawlins and Handasyde (2002) found that insects made up most of the diet, with wood-boring larvae especially important. Insect larvae are rich in fat and protein, but they are scattered and take effort to extract, so possums travel through the canopy at night checking many branches. Fruit and some leaves fill in when insects are scarcer.</p>`},
+{h:'Stripes and smell',html:`
+<p>The bold stripes and strong odour resemble those of skunks in other parts of the world. They may warn predators that the possum is unpleasant to tackle. Striped possums are also fast and noisy climbers, leaping between branches with loud calls and crashing through the foliage.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Long fourth finger',text:'Hooks grubs out of tunnels.'},
+{type:'Structural',title:'Chisel incisors',text:'Bite open wood.'},
+{type:'Structural',title:'Long tongue',text:'Reaches into holes.'},
+{type:'Behavioural',title:'Tapping and listening',text:'Finds hidden grubs.'},
+{type:'Structural',title:'Bold stripes',text:'Warning colouration.'},
+{type:'Physiological',title:'Strong odour',text:'May deter predators.'}
+],
+diagrams:[
+{id:'finger',title:'Grub extraction',cap:'The possum bites into the branch and hooks a beetle larva out with its long fourth finger. Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Extracting a grub">
+<rect x="40" y="70" width="520" height="50" rx="20" class="ocf"/>
+<path class="ln" d="M200,95 L420,95" stroke-dasharray="6 5"/>
+<ellipse cx="430" cy="95" rx="20" ry="9" class="acf"/>
+<text x="430" y="145" class="a" text-anchor="middle">Beetle larva</text>
+<path class="ac" d="M150,30 L250,90 L400,92" fill="none" stroke-width="3"/>
+<text x="110" y="25" class="b">Long fourth finger</text>
+<text x="300" y="145" class="o" text-anchor="middle">Larva tunnel</text>
+</svg>`},
+{id:'diet',title:'What striped possums eat',cap:'Mostly insects, especially wood-boring larvae, with some fruit and leaves. After Rawlins &amp; Handasyde (2002). Simplified.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Diet composition">
+<rect x="30" y="40" width="360" height="40" rx="8" class="acf"/><text x="210" y="65" class="a" text-anchor="middle">Insects (mostly larvae)</text>
+<rect x="400" y="40" width="100" height="40" rx="8" class="blf"/><text x="450" y="65" class="b" text-anchor="middle">Fruit</text>
+<rect x="510" y="40" width="60" height="40" rx="8" class="ocf"/>
+<text x="540" y="105" class="o" text-anchor="middle">Leaves</text>
+<text x="300" y="140" class="s" text-anchor="middle">Approximate share of diet</text>
+</svg>`}
+],
+terms:[
+['Extractive foraging','Getting food that is hidden inside a covering, such as grubs in wood, by breaking or probing into it.']
+],
+quiz:[
+{q:'What does the striped possum use to pull grubs out of wood?',o:['Its tail','A long fourth finger','Its hind feet','A stick'],a:1,e:'Plus its long tongue.'},
+{q:'What made up most of its diet in Rawlins and Handasyde (2002)?',o:['Leaves','Insects, especially larvae','Seeds','Fish'],a:1,e:'Wood-boring grubs were key.'},
+{q:'What might the bold stripes and smell do?',o:['Attract prey','Warn predators','Keep it cool','Help it swim'],a:1,e:'Like skunks elsewhere.'}
+],
+refs:[
+'Rawlins, D.R. &amp; Handasyde, K.A. (2002). The feeding ecology of the striped possum <i>Dactylopsila trivirgata</i> (Marsupialia: Petauridae) in far north Queensland, Australia. <i>Journal of Zoology</i> 257: 195–206.'
+]
+});
+
+</script>
+<script>/* s161-green-tree-python.js */
+SPECIES.push({
+id:'green-tree-python',name:'Green tree python',sci:'Morelia viridis',group:'Reptiles',family:'Pythonidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A rainforest python that hatches bright yellow or red, then turns emerald green as it grows.',
+summary:'Green tree pythons live in rainforest on Cape York Peninsula and in New Guinea. Adults are bright green and rest coiled over branches. Hatchlings, however, are yellow or red. Wilson, Heinsohn and Endler (2007) radio-tracked young pythons at Iron Range and found that juveniles hunt in open forest edges and gaps, while adults live in the closed canopy. Each colour matches the background where that age group lives, and young snakes turn green as they move into the canopy.',
+stats:[['Length','up to ~1.8 m'],['Hatchling colour','Yellow or red'],['Adult colour','Green'],['Habitat','Rainforest, Cape York']],
+range:[],
+points:[[143.3,-13.6,'Iron Range, Cape York']],
+sections:[
+{h:'A colour change with age',figs:['change'],html:`
+<p>Colour that changes as an animal grows is called <span class="key">ontogenetic colour change</span>. In green tree pythons, the switch from yellow or red to green happens over days to weeks, usually when the snake reaches about half a metre long. Wilson et al. (2007) found the change matched a shift in where the snakes live and what they eat.</p>`},
+{h:'Matching the background',figs:['habitat'],html:`
+<p>Juveniles stayed in forest edges and gaps, close to the ground, where they hunted small lizards and insects among sunlit, yellow-brown and reddish vegetation. Adults moved into the green canopy and ate mainly small mammals and birds. Wilson et al. (2007) concluded that each colour helps camouflage the snake in its age group's habitat, reducing the risk of being seen by predators such as birds of prey.</p>`},
+{h:'Ambush from a branch',html:`
+<p>Green tree pythons are sit-and-wait hunters. They coil over a branch with the head resting in the centre, then strike quickly at passing prey. Heat-sensing pits along the lips help them find warm-blooded prey at night. Juveniles may also wiggle the tail tip to lure small lizards closer.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Colour change',text:'Yellow or red to green with age.'},
+{type:'Structural',title:'Camouflage',text:'Colour matches each life stage\'s habitat.'},
+{type:'Behavioural',title:'Habitat shift',text:'Edges as juveniles, canopy as adults.'},
+{type:'Structural',title:'Heat pits',text:'Detect warm prey.'},
+{type:'Behavioural',title:'Branch coiling',text:'Rests in a saddle coil.'},
+{type:'Behavioural',title:'Ambush strike',text:'Waits for prey to pass.'}
+],
+diagrams:[
+{id:'change',title:'Changing colour',cap:'Hatchlings are yellow or red and turn green at about half a metre long. After Wilson et al. (2007). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Ontogenetic colour change">
+<defs><marker id="gtp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="ocf"/><text x="100" y="80" class="o" text-anchor="middle">Hatchling</text><text x="100" y="102" class="s" text-anchor="middle">yellow or red</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="blf"/><text x="300" y="80" class="b" text-anchor="middle">~0.5 m long</text><text x="300" y="102" class="s" text-anchor="middle">colour changes</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Adult</text><text x="500" y="102" class="s" text-anchor="middle">green</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#gtp)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#gtp)"/>
+</svg>`},
+{id:'habitat',title:'Two habitats, two colours',cap:'Juveniles use sunny edges and gaps; adults live in the green canopy. After Wilson et al. (2007). Conceptual.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Habitat by age">
+<rect x="30" y="30" width="250" height="120" rx="14" class="ocf"/>
+<text x="155" y="65" class="o" text-anchor="middle">Juveniles</text>
+<text x="155" y="95" class="s" text-anchor="middle">forest edges and gaps</text>
+<text x="155" y="118" class="s" text-anchor="middle">lizards and insects</text>
+<rect x="320" y="30" width="250" height="120" rx="14" class="acf"/>
+<text x="445" y="65" class="a" text-anchor="middle">Adults</text>
+<text x="445" y="95" class="s" text-anchor="middle">closed green canopy</text>
+<text x="445" y="118" class="s" text-anchor="middle">mammals and birds</text>
+</svg>`}
+],
+terms:[
+['Ontogenetic colour change','A change in an animal\'s colour as it grows from young to adult.']
+],
+quiz:[
+{q:'What colour are green tree python hatchlings?',o:['Green','Yellow or red','Black','Blue'],a:1,e:'They turn green later.'},
+{q:'Where do juvenile green tree pythons hunt?',o:['Closed canopy','Forest edges and gaps','Underwater','Underground'],a:1,e:'Wilson et al. (2007).'},
+{q:'What helps the python find warm prey at night?',o:['Big ears','Heat-sensing lip pits','Whiskers','Echolocation'],a:1,e:'Pits detect warmth.'}
+],
+refs:[
+'Wilson, D., Heinsohn, R. &amp; Endler, J.A. (2007). The adaptive significance of ontogenetic colour change in a tropical python. <i>Biology Letters</i> 3: 40–43.'
+]
+});
+
+</script>
+<script>/* s162-cleaner-wrasse.js */
+SPECIES.push({
+id:'cleaner-wrasse',name:'Bluestreak cleaner wrasse',sci:'Labroides dimidiatus',group:'Fish',family:'Labridae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A small striped fish that runs a reef "cleaning station", eating parasites off much bigger fish.',
+summary:'The bluestreak cleaner wrasse is a small, blue-and-black striped fish of coral reefs, including the Great Barrier Reef and Ningaloo. It sets up a cleaning station on the reef, where larger fish come to be cleaned. The wrasse picks off parasites, especially tiny crustaceans called gnathiid isopods. Grutter (1999) removed cleaners from small reefs at Lizard Island and found that client fish soon carried many more parasites, showing the cleaning is real. Cleaners sometimes cheat by biting off protective mucus, which they prefer to parasites (Grutter and Bshary 2003).',
+stats:[['Length','up to ~11 cm'],['Diet','Parasites, mucus, dead skin'],['Clients','Many fish species daily'],['Home','Fixed cleaning stations']],
+range:[],
+points:[[145.5,-14.7,'Lizard Island, GBR'],[113.8,-22.5,'Ningaloo Reef']],
+sections:[
+{h:'Open for business',figs:['station'],html:`
+<p>Cleaner wrasse occupy small territories, called cleaning stations, on the reef. A wrasse advertises with a bobbing "dance" and its bold stripes. Client fish visit, hold still, open their mouths and gill covers, and let the cleaner pick over their bodies. This relationship, where both partners benefit, is a classic example of <span class="key">mutualism</span>.</p>`},
+{h:'Proof that cleaning works',figs:['test'],html:`
+<p>Grutter (1999) tested whether cleaners really reduce parasites by removing them from some patch reefs at Lizard Island while leaving others alone. Client fish on reefs without cleaners soon carried many more gnathiid isopods than fish on reefs with cleaners. This showed that cleaner wrasse have a real effect on the health of reef fish.</p>`},
+{h:'Cheats and honest cleaners',html:`
+<p>Grutter and Bshary (2003) offered cleaners a choice of foods and found they prefer client mucus to parasites. Mucus protects the client's skin, so eating it is cheating. Clients respond by jolting or swimming away when bitten, and cleaners that cheat lose customers. Watching clients often see how a cleaner behaves and choose cleaners that treat others well, which helps keep cleaners honest.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Cleaning stations',text:'Fixed spots clients visit.'},
+{type:'Structural',title:'Bold stripes',text:'Advertise cleaning service.'},
+{type:'Behavioural',title:'Cleaning dance',text:'Bobbing signal to clients.'},
+{type:'Structural',title:'Fine pointed mouth',text:'Picks small parasites.'},
+{type:'Behavioural',title:'Partner control',text:'Cheating is punished by clients.'},
+{type:'Behavioural',title:'Many clients',text:'Cleans many species daily.'}
+],
+diagrams:[
+{id:'station',title:'A cleaning visit',cap:'The client poses, the cleaner removes parasites, and both benefit. Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Cleaning interaction">
+<defs><marker id="clw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">Client arrives</text><text x="100" y="102" class="s" text-anchor="middle">poses, mouth open</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="ocf"/><text x="300" y="80" class="o" text-anchor="middle">Wrasse cleans</text><text x="300" y="102" class="s" text-anchor="middle">eats parasites</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Both benefit</text><text x="500" y="102" class="s" text-anchor="middle">food and health</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#clw)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#clw)"/>
+</svg>`},
+{id:'test',title:'The removal experiment',cap:'Fish on reefs without cleaners carried more parasites than fish on reefs with cleaners. After Grutter (1999). Simplified.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Parasite loads with and without cleaners">
+<path class="ln" d="M150,150 L560,150"/>
+<rect x="200" y="110" width="100" height="40" rx="4" class="acf"/><text x="250" y="170" class="s" text-anchor="middle">With cleaners</text>
+<rect x="380" y="40" width="100" height="110" rx="4" class="ocf"/><text x="430" y="170" class="s" text-anchor="middle">Cleaners removed</text>
+<text x="140" y="100" class="s" text-anchor="end">Parasites</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'What do cleaner wrasse eat from client fish?',o:['Scales only','Parasites, and sometimes mucus','Eggs','Fins'],a:1,e:'Mostly gnathiid isopods.'},
+{q:'What did Grutter (1999) find when cleaners were removed?',o:['Fewer parasites','More parasites on client fish','No change','Fish left the reef'],a:1,e:'Cleaning really works.'},
+{q:'What counts as cheating by a cleaner?',o:['Eating parasites','Biting off protective mucus','Dancing','Swimming away'],a:1,e:'Grutter &amp; Bshary (2003).'}
+],
+refs:[
+'Grutter, A.S. (1999). Cleaner fish really do clean. <i>Nature</i> 398: 672–673.',
+'Grutter, A.S. &amp; Bshary, R. (2003). Cleaner wrasse prefer client mucus: support for partner control mechanisms in cleaning interactions. <i>Proceedings of the Royal Society B</i> 270 (Suppl.): S242–S244.'
+]
+});
+
+</script>
+<script>/* s163-giant-burrowing-cockroach.js */
+SPECIES.push({
+id:'giant-burrowing-cockroach',name:'Giant burrowing cockroach',sci:'Macropanesthia rhinoceros',group:'Insects',family:'Blaberidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'The world\'s heaviest cockroach, a wingless digger that raises its young in a family burrow.',
+summary:'The giant burrowing cockroach of tropical Queensland can reach about 8 cm long and 30 g or more, making it the heaviest cockroach known. It is wingless and never invades houses. Instead it digs permanent burrows up to about a metre deep in sandy soil and drags dead leaves down to eat. Rugg and Rose (1991) described its biology: females give birth to live young, which stay in the burrow with their mother for months, fed on leaf litter she collects.',
+stats:[['Length','up to ~8 cm'],['Mass','up to ~35 g'],['Burrow depth','up to ~1 m'],['Diet','Dead eucalypt leaves']],
+range:[],
+points:[[145.5,-17.5,'Atherton Tablelands'],[146.8,-19.5,'Townsville region']],
+sections:[
+{h:'Built to dig',figs:['burrow'],html:`
+<p>The cockroach has a shovel-like, armoured front end and stout, spiny legs for digging. It excavates a deep, permanent burrow in sandy soil. The burrow stays cool and moist even in the tropical dry season, so the insect avoids drying out. As a <span class="key">detritivore</span>, it eats dead leaves, recycling nutrients back into the soil.</p>`},
+{h:'Raising a family',figs:['family'],html:`
+<p>Rugg and Rose (1991) found that females carry eggs inside their bodies and give birth to live nymphs. The young stay with their mother in the burrow for many months, feeding on leaves she gathers from the surface. This extended parental care is rare among insects and protects the slow-growing young from predators and drought.</p>`},
+{h:'Slow and long-lived',html:`
+<p>Giant burrowing cockroaches grow slowly and can live for many years, much longer than pest cockroaches. They collect leaves mostly after rain, when the ground is soft and humid. Because they need undisturbed, sandy woodland soils, land clearing reduces suitable habitat.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Digging armour',text:'Shovel-like head shield.'},
+{type:'Structural',title:'Spiny legs',text:'Dig through sandy soil.'},
+{type:'Behavioural',title:'Deep burrows',text:'Cool, moist shelter.'},
+{type:'Behavioural',title:'Leaf collecting',text:'Drags dead leaves underground.'},
+{type:'Physiological',title:'Live birth',text:'Eggs develop inside the mother.'},
+{type:'Behavioural',title:'Family care',text:'Young stay with mother for months.'}
+],
+diagrams:[
+{id:'burrow',title:'A family burrow',cap:'A permanent burrow up to about a metre deep, stocked with dead leaves. After Rugg &amp; Rose (1991). Schematic.',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Cockroach burrow">
+<path class="ln" d="M20,40 L580,40"/><text x="30" y="30" class="s">Ground surface</text>
+<path class="ac" d="M300,40 Q280,100 310,150 Q330,180 300,200" fill="none" stroke-width="10" stroke-opacity="0.35"/>
+<ellipse cx="300" cy="195" rx="50" ry="16" class="ocf"/>
+<text x="370" y="200" class="o">Chamber: mother + nymphs</text>
+<text x="350" y="110" class="b">Leaves dragged down</text>
+<text x="200" y="120" class="s" text-anchor="end">up to ~1 m</text>
+</svg>`},
+{id:'family',title:'From birth to independence',cap:'Live-born nymphs stay with their mother and eat the leaves she collects. After Rugg &amp; Rose (1991). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Cockroach family life">
+<defs><marker id="gbc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="ocf"/><text x="100" y="80" class="o" text-anchor="middle">Live birth</text><text x="100" y="102" class="s" text-anchor="middle">in the burrow</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="blf"/><text x="300" y="80" class="b" text-anchor="middle">Mother feeds</text><text x="300" y="102" class="s" text-anchor="middle">collects leaves</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Young leave</text><text x="500" y="102" class="s" text-anchor="middle">dig their own</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#gbc)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#gbc)"/>
+</svg>`}
+],
+terms:[
+['Detritivore','An animal that feeds on dead plant or animal material, such as fallen leaves.']
+],
+quiz:[
+{q:'What does the giant burrowing cockroach eat?',o:['Food scraps in houses','Dead leaves','Live insects','Fungi only'],a:1,e:'It drags leaves into its burrow.'},
+{q:'How are its young born?',o:['From egg cases left in cracks','As live nymphs','From eggs in water','By splitting'],a:1,e:'Rugg &amp; Rose (1991).'},
+{q:'How deep can its burrow go?',o:['1 cm','About 1 m','10 m','It does not burrow'],a:1,e:'Deep, permanent burrows.'}
+],
+refs:[
+'Rugg, D. &amp; Rose, H.A. (1991). Biology of <i>Macropanesthia rhinoceros</i> Saussure (Dictyoptera: Blaberidae). <i>Annals of the Entomological Society of America</i> 84: 575–582.'
+]
+});
+
+</script>
+<script>/* s164-triggerplant.js */
+SPECIES.push({
+id:'triggerplant',name:'Triggerplants',sci:'Stylidium spp.',group:'Plants',family:'Stylidiaceae',
+iucn:'Varies by species',epbc:'Varies by species',
+tagline:'Flowers with a spring-loaded arm that whacks visiting insects with pollen in a split second.',
+summary:'Triggerplants are small Australian herbs, with the greatest variety in south-western Western Australia. Each flower has a column, formed by the fused male and female parts, held bent back like a cocked arm. When an insect probes for nectar and touches the sensitive base of the column, it snaps over in a fraction of a second and strikes the insect, dabbing on or picking up pollen. Findlay and Findlay (1975) studied the anatomy behind this movement, which relies on rapid changes of water pressure in cells at the column\'s hinge.',
+stats:[['Species','Over 300, mostly in Australia'],['Column','Fused stamens and style'],['Trigger time','A fraction of a second'],['Reset','Within minutes']],
+range:[],
+points:[[116.5,-32.5,'South-west WA'],[149.0,-35.5,'South-east Australia']],
+sections:[
+{h:'A cocked arm',figs:['trigger'],html:`
+<p>In most flowers, pollen and stigma sit still. In a triggerplant they share one moving column that rests bent back away from the flower's centre. A touch at its sensitive base sets off a rapid swing that slaps the tip of the column onto the visiting insect, usually on its back or head. The insect carries the pollen to the next flower, where the column, now with a receptive stigma, picks it up.</p>`},
+{h:'How it moves',figs:['reset'],html:`
+<p>Findlay and Findlay (1975) described cells at the base of the column that change shape quickly when stimulated, through movement of water in and out of cells. This is a form of <span class="key">thigmonasty</span>, a plant movement triggered by touch. After firing, the column slowly returns to its cocked position over several minutes, ready to strike again.</p>`},
+{h:'Male first, then female',html:`
+<p>Early in a flower's life, the column tip carries pollen. Later, after the pollen has gone, the stigma at the tip becomes receptive. This separation in time helps reduce self-pollination, so pollen tends to move between different flowers and plants.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Moving column',text:'Fused pollen and stigma arm.'},
+{type:'Physiological',title:'Touch-triggered motion',text:'Snaps over in a split second.'},
+{type:'Physiological',title:'Water-pressure hinge',text:'Cells change shape fast.'},
+{type:'Physiological',title:'Reset',text:'Re-cocks within minutes.'},
+{type:'Physiological',title:'Male then female',text:'Pollen first, stigma later.'},
+{type:'Structural',title:'Nectar reward',text:'Draws insects into position.'}
+],
+diagrams:[
+{id:'trigger',title:'The column strike',cap:'The column rests cocked back; a touch at its base swings it over onto the insect. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Triggerplant column movement">
+<circle cx="300" cy="140" r="40" class="ocf"/>
+<text x="300" y="195" class="o" text-anchor="middle">Flower centre (nectar)</text>
+<path class="ln" d="M300,140 Q360,90 420,60" fill="none" stroke-width="3"/>
+<text x="430" y="55" class="s">Cocked column</text>
+<path class="ac" d="M300,140 Q250,80 230,60" fill="none" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="220" y="50" class="a" text-anchor="end">Fired column</text>
+<ellipse cx="260" cy="110" rx="18" ry="8" class="blf"/>
+<text x="140" y="120" class="b" text-anchor="middle">Insect</text>
+</svg>`},
+{id:'reset',title:'Fire and reset',cap:'Touch fires the column in a fraction of a second; water moves back and it re-cocks within minutes. After Findlay &amp; Findlay (1975). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Fire and reset cycle">
+<defs><marker id="trg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">Touch</text><text x="100" y="102" class="s" text-anchor="middle">at column base</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="ocf"/><text x="300" y="80" class="o" text-anchor="middle">Fires</text><text x="300" y="102" class="s" text-anchor="middle">split second</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Resets</text><text x="500" y="102" class="s" text-anchor="middle">within minutes</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#trg)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#trg)"/>
+</svg>`}
+],
+terms:[
+['Thigmonasty','A plant movement in response to touch that does not depend on the direction of the touch.']
+],
+quiz:[
+{q:'What is a triggerplant\'s column?',o:['A leaf','Fused male and female flower parts','A root','A thorn'],a:1,e:'It moves when touched.'},
+{q:'What makes the column swing?',o:['Muscles','Rapid water movement in hinge cells','Wind','Gravity'],a:1,e:'Findlay &amp; Findlay (1975).'},
+{q:'What happens after the column fires?',o:['The flower dies','It resets within minutes','It falls off','It fires forever'],a:1,e:'Ready for the next visitor.'}
+],
+refs:[
+'Findlay, G.P. &amp; Findlay, N. (1975). Anatomy and movement of the column in <i>Stylidium</i>. <i>Australian Journal of Plant Physiology</i> 2: 597–621.'
 ]
 });
 
