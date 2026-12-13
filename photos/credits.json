@@ -1357,5 +1357,13 @@
   "artist": "Allthingsnative",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "ant-mimic-spider": {
+  "file": "Myrmarachne_sp.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Myrmarachne_sp.jpg",
+  "artist": "Muhammad Mahdi Karim",
+  "license": "GFDL 1.2",
+  "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+  "override": "Myrmarachne"
  }
 }
