@@ -1070,5 +1070,40 @@
   "artist": "Bryce Watts-Parker",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "st-andrews-cross-spider": {
+  "file": "Female_St_Andrew's_Cross_Spider_-_Argiope_keyserlingi.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Female_St_Andrew%27s_Cross_Spider_-_Argiope_keyserlingi.jpg",
+  "artist": "James Niland",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "sponging-dolphin": {
+  "file": "Tursiops_aduncus,_Port_River,_Adelaide,_Australia_-_2003.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tursiops_aduncus,_Port_River,_Adelaide,_Australia_-_2003.jpg",
+  "artist": "Aude Steiner",
+  "license": "CC BY-SA 1.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0"
+ },
+ "black-kite": {
+  "file": "Schwarzmilan.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Schwarzmilan.jpg",
+  "artist": "Andreas Trepte",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "hip-pocket-frog": {
+  "file": "Assa_darlingtoni.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Assa_darlingtoni.jpg",
+  "artist": "User:Hexasoft",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "gympie-gympie": {
+  "file": "Dendrocnide_moroides_foliage_SF20326.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dendrocnide_moroides_foliage_SF20326.jpg",
+  "artist": "Steve Fitzgerald",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
