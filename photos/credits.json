@@ -1238,5 +1238,47 @@
   "artist": "Christian Ursilva from København, Danmark",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "palm-cockatoo": {
+  "file": "Palm_Cockatoo_0A2A7769.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palm_Cockatoo_0A2A7769.jpg",
+  "artist": "JJ Harrison",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "blue-tongue-lizard": {
+  "file": "Tiliqua_scincoides_tongue.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tiliqua_scincoides_tongue.jpg",
+  "artist": "Doug Beckers",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "feathertail-glider": {
+  "file": "Acrobates_neuneu.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Acrobates_neuneu.jpg",
+  "artist": "Elias Neideck",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "orange-clownfish": {
+  "file": "A._percula.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:A._percula.jpg",
+  "artist": "CrisisRose",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "green-grocer-cicada": {
+  "file": "Cyclochila_australasiae.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cyclochila_australasiae.jpg",
+  "artist": "Toby Hudson",
+  "license": "CC BY-SA 3.0 au",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en"
+ },
+ "pimpernel-sundew": {
+  "file": "Drummond_reserve_drosera.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Drummond_reserve_drosera.jpg",
+  "artist": "User:JarrahTree",
+  "license": "CC BY 2.5 au",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5/au/deed.en"
  }
 }
