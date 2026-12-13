@@ -1154,5 +1154,47 @@
   "artist": "Mick Stanic from Melbourne, Australia",
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "bar-tailed-godwit": {
+  "file": "Bar-tailed_Godwit.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bar-tailed_Godwit.jpg",
+  "artist": "Andreas Trepte",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "archerfish": {
+  "file": "Toxotes_chatareus_3zz.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Toxotes_chatareus_3zz.jpg",
+  "artist": "Photo by David J. Stang",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "bynoes-gecko": {
+  "file": "Bynoe's_gecko.JPG",
+  "source": "https://commons.wikimedia.org/wiki/File:Bynoe%27s_gecko.JPG",
+  "artist": "JennyKS",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "green-tree-ant": {
+  "file": "Red_Weaver_Ant,_Oecophylla_smaragdina.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_Weaver_Ant,_Oecophylla_smaragdina.jpg",
+  "artist": "Muhammad Mahdi Karim",
+  "license": "GFDL 1.2",
+  "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html"
+ },
+ "underground-orchid": {
+  "file": "Rhizanthella_gardneri_—_Fred_Hort.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Rhizanthella_gardneri_%E2%80%94_Fred_Hort.jpg",
+  "artist": "Jean and Fred Hort",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "ringtail-possum": {
+  "file": "Possum_Ring-tailed444.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Possum_Ring-tailed444.jpg",
+  "artist": "Benjamint444",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
  }
 }
