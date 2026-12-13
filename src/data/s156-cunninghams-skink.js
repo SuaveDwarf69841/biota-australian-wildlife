@@ -41,9 +41,7 @@ svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Wedging into a crevice">
 <path class="ac" d="M182,85 L216,85" marker-end="url(#cks)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#cks)"/>
 </svg>`}
 ],
-terms:[
-['Site fidelity','The tendency of an animal to stay in, or return to, the same place over long periods.']
-],
+terms:[],
 quiz:[
 {q:'How do Cunningham\'s skinks escape predators?',o:['By running into water','By wedging into crevices with spiny scales','By dropping from trees','By playing dead'],a:1,e:'They puff up and lock in.'},
 {q:'What did Stow and Sunnucks (2004) find?',o:['Skinks move every week','Pairs and sites stay the same for years','Skinks live alone','Males raise young alone'],a:1,e:'High mate and site fidelity.'},
