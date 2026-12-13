@@ -2,8 +2,8 @@ SPECIES.push({
 id:'jewel-beetle',name:'Giant jewel beetle',sci:'Julodimorpha bakewelli',group:'Insects',family:'Buprestidae',
 iucn:'Not evaluated',epbc:'Not listed',
 tagline:'A beetle so keen to find a mate that males famously tried to court discarded beer bottles.',
-summary:'The giant jewel beetle is a large, shiny brown beetle of dry country in Western and South Australia. Females are bigger than males and cannot fly well, so flying males search the ground for them. Gwynne and Rentz (1983) noticed males clinging to discarded brown beer bottles, called stubbies, and trying to mate with them. The glossy brown glass, with a row of bumps near the base, looked to a male like an extra-large, extra-shiny female. Their short paper later won an Ig Nobel Prize.',
-stats:[['Length','up to about 4–5 cm'],['Colour','Glossy brown, dimpled'],['Males','Fly in search of females'],['Range','Southern WA and SA']],
+summary:'The giant jewel beetle is a large, glossy orange-brown beetle of dry country in Western and South Australia. Females are bigger than males and cannot fly well, so flying males search the ground for them. Gwynne and Rentz (1983) noticed males clinging to discarded brown beer bottles, called stubbies, and trying to mate with them. The glossy brown glass, with a row of bumps near the base, looked to a male like an extra-large, extra-shiny female. Their short paper later won an Ig Nobel Prize.',
+stats:[['Length','up to about 4–5 cm'],['Colour','Glossy orange-brown'],['Males','Fly in search of females'],['Range','Southern WA and SA']],
 range:[],
 points:[[114.9,-29.3,'Dongara'],[116.0,-31.9,'Perth region'],[135.8,-33.8,'Eyre Peninsula']],
 sections:[

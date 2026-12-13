@@ -41,7 +41,7 @@ svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Iridocytes scattering lig
 <path class="ac" d="M300,10 L300,56" marker-end="url(#gcm)"/>
 <path class="ac" d="M300,80 L200,130" marker-end="url(#gcm)"/><path class="ac" d="M300,80 L400,130" marker-end="url(#gcm)"/>
 <text x="360" y="30" class="s" text-anchor="start">Sunlight</text>
-<text x="70" y="75" class="o" text-anchor="middle">Iridocytes</text>
+<text x="100" y="50" class="o" text-anchor="start">Iridocytes</text>
 <text x="545" y="150" class="a" text-anchor="middle">Algal</text>
 <text x="545" y="170" class="a" text-anchor="middle">pillars</text>
 </svg>`}
