@@ -6047,6 +6047,384 @@ refs:[
 });
 
 </script>
+<script>/* s171-wolf-spider.js */
+SPECIES.push({
+id:'wolf-spider',name:'Garden wolf spider',sci:'Tasmanicosa godeffroyi',group:'Spiders',family:'Lycosidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A night hunter with glowing eyes whose babies ride around on her back.',
+summary:'The garden wolf spider is one of Australia\'s largest and most familiar wolf spiders, found in gardens, grasslands and woodlands across southern and eastern Australia. It builds no web to catch prey. Instead it waits at the mouth of its burrow or roams at night, using large eyes that shine green when torchlight hits them. Females carry their silk egg sac on their spinnerets and then carry the hatched spiderlings on their back. Framenau and Baehr (2016) revised the genus and described how these spiders are identified.',
+stats:[['Body length','up to about 3 cm'],['Web','None, hunts from a burrow'],['Eyes','8, in three rows'],['Activity','Mostly at night']],
+range:[],
+points:[[151.2,-33.9,'Sydney'],[145.0,-37.8,'Melbourne'],[138.6,-34.9,'Adelaide'],[115.9,-31.9,'Perth'],[147.3,-42.9,'Hobart']],
+sections:[
+{h:'Eyes that shine',figs:['eyes'],html:`
+<p>Wolf spiders have eight eyes in three rows. Two of the largest face forward and upward from the top of the head. Behind the retina of these eyes lies a reflective layer, the <span class="key">tapetum lucidum</span>, which bounces light back through the light-sensitive cells for a second chance to be detected (Foelix 2011). This helps the spider see in dim light, and it is why wolf spider eyes glow like tiny green jewels in a torch beam at night.</p>`},
+{h:'Hunting without a web',html:`
+<p>Instead of spinning a snare, the garden wolf spider digs a silk-lined burrow and waits at the entrance, often with its front legs resting on the rim. It is a <span class="key">sit-and-wait predator</span> that also roams on warm nights. Fine sensory hairs on the legs pick up <span class="key">substrate-borne vibration</span> from passing insects, and the spider rushes out to grab them.</p>`},
+{h:'A mother\'s taxi',figs:['ride'],html:`
+<p>The female wraps her eggs in a round silk egg sac and carries it attached to her <span class="key">spinnerets</span>, even dragging it in and out of the burrow to warm it in the sun. When the spiderlings hatch they climb onto her abdomen and cling there in a living cluster. This <span class="key">maternal transport</span> keeps the tiny young protected and close to their mother until they are ready to disperse (Foelix 2011).</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Tapetum lucidum',text:'Reflective layer boosts night vision.'},
+{type:'Structural',title:'Large forward eyes',text:'Spot prey and threats in dim light.'},
+{type:'Behavioural',title:'Burrow ambush',text:'Waits at a silk-lined burrow.'},
+{type:'Structural',title:'Sensory leg hairs',text:'Detect vibrations from prey.'},
+{type:'Behavioural',title:'Egg sac carrying',text:'Sac held on the spinnerets.'},
+{type:'Behavioural',title:'Spiderling transport',text:'Young ride on the mother.'}
+],
+diagrams:[
+{id:'eyes',title:'Why the eyes shine',cap:'Light passing through the retina is reflected by the tapetum lucidum, giving photoreceptors a second chance to catch it. Some of that light escapes back out as eyeshine. Schematic, after Foelix (2011).',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Tapetum lucidum reflecting light">
+<defs><marker id="wsp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<ellipse cx="300" cy="100" rx="70" ry="60" class="blf"/>
+<rect x="340" y="50" width="22" height="100" rx="6" class="acf"/>
+<rect x="364" y="50" width="12" height="100" rx="4" class="ocf"/>
+<path class="ac" d="M60,80 L330,80" marker-end="url(#wsp)"/>
+<path class="ac" d="M330,120 L80,120" marker-end="url(#wsp)"/>
+<text x="150" y="70" class="s" text-anchor="middle">Torchlight in</text>
+<text x="150" y="145" class="s" text-anchor="middle">Eyeshine out</text>
+<text x="300" y="105" class="b" text-anchor="middle">Lens</text>
+<text x="470" y="80" class="a" text-anchor="middle">Retina</text>
+<text x="470" y="130" class="o" text-anchor="middle">Tapetum</text>
+</svg>`},
+{id:'ride',title:'From egg sac to piggyback',cap:'The female carries her egg sac on her spinnerets, then carries the hatched spiderlings on her abdomen until they disperse. Conceptual sequence.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Wolf spider maternal care sequence">
+<defs><marker id="wsq" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="40" width="160" height="80" rx="14" class="blf"/><text x="100" y="75" class="b" text-anchor="middle">Egg sac on</text><text x="100" y="97" class="b" text-anchor="middle">spinnerets</text>
+<rect x="220" y="40" width="160" height="80" rx="14" class="acf"/><text x="300" y="75" class="a" text-anchor="middle">Spiderlings</text><text x="300" y="97" class="a" text-anchor="middle">ride on back</text>
+<rect x="420" y="40" width="160" height="80" rx="14" class="ocf"/><text x="500" y="75" class="o" text-anchor="middle">Young</text><text x="500" y="97" class="o" text-anchor="middle">disperse</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#wsq)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#wsq)"/>
+</svg>`}
+],
+terms:[
+['Tapetum lucidum','A reflective layer behind the retina that sends light back through the photoreceptors, improving vision in dim light and causing eyeshine.'],
+['Maternal transport','Carrying of young on the mother\'s body, such as wolf spiderlings riding on the female\'s abdomen.']
+],
+quiz:[
+{q:'Why do wolf spider eyes glow in torchlight?',o:['They produce their own light','A reflective tapetum bounces light back out','They are wet','They contain fluorescent pigment'],a:1,e:'The tapetum lucidum reflects light.'},
+{q:'How does the garden wolf spider catch prey?',o:['With a sticky orb web','By ambushing from a burrow or roaming','By spitting silk','By filter feeding'],a:1,e:'It builds no capture web.'},
+{q:'Where do newly hatched spiderlings travel?',o:['In the burrow only','On their mother\'s abdomen','On the wind immediately','Inside the egg sac for a year'],a:1,e:'Maternal transport.'}
+],
+refs:[
+'Framenau, V.W. &amp; Baehr, B.C. (2016). Revision of the Australian Union-Jack wolf spiders, genus <i>Tasmanicosa</i> (Araneae, Lycosidae, Lycosinae). <i>Zootaxa</i> 4213: 1–82.',
+'Foelix, R.F. (2011). <i>Biology of Spiders</i>, 3rd edn. Oxford University Press, New York.'
+]
+});
+
+</script>
+<script>/* s172-stonefish.js */
+SPECIES.push({
+id:'stonefish',name:'Estuarine stonefish',sci:'Synanceia horrida',group:'Fish',family:'Synanceiidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A fish that looks exactly like a rock, until you step on its venomous spines.',
+summary:'The estuarine stonefish lives on mud, rubble and reef flats along the tropical coasts of northern Australia. Its lumpy, warty skin, dull colours and habit of lying perfectly still make it almost impossible to tell from a rock. It ambushes small fish and shrimp that swim too close. Along its back it carries 13 sharp spines, each with venom glands, used purely for defence. Poh and colleagues (1991) purified stonustoxin, the main lethal protein in its venom, and Saggiomo and colleagues (2021) reviewed how the venom works and how stings are treated.',
+stats:[['Length','up to about 40 cm'],['Dorsal spines','13, each venomous'],['Hunting','Ambush and suction'],['Habitat','Estuaries, reef flats']],
+range:[],
+points:[[114.2,-21.9,'Exmouth Gulf'],[131.5,-14.2,'Top End coast'],[145.8,-16.9,'Cairns'],[153.1,-27.2,'Moreton Bay']],
+sections:[
+{h:'Hiding in plain sight',figs:['ambush'],html:`
+<p>The stonefish is a master of <span class="key">crypsis</span>. Its skin is covered in warts and flaps, it often gathers a coat of algae and silt, and its mottled brown, grey and orange colours match the rocks around it. It can lie half-buried for hours. When a small fish or shrimp drifts within reach, it uses <span class="key">ambush predation</span>: the huge mouth snaps open in a fraction of a second, and <span class="key">suction feeding</span> pulls the prey in before it can react.</p>`},
+{h:'Spines for defence',figs:['spine'],html:`
+<p>The venom is not used to catch food. It is a defence against predators such as sharks and rays. Each of the 13 dorsal spines has a pair of venom glands lying in grooves along its sides, wrapped in a thin sheath. When something presses down on a spine, the sheath is pushed back, the glands are squeezed, and venom runs up the grooves into the wound (Saggiomo et al. 2021).</p>`},
+{h:'A powerful toxin',html:`
+<p>Poh and colleagues (1991) isolated <span class="key">stonustoxin</span>, a large protein that is the main lethal factor in the venom. It is a <span class="key">pore-forming toxin</span>: it punches holes in cell membranes, causing intense pain, swelling and effects on the heart and blood pressure. Many venom proteins are damaged by heat, which is why hot-water immersion is widely used to ease the pain of a sting, along with medical care and antivenom for serious cases (Saggiomo et al. 2021).</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Warty, rock-like skin',text:'Blends into reef and mud.'},
+{type:'Behavioural',title:'Motionless waiting',text:'Lies still for hours.'},
+{type:'Structural',title:'Upturned huge mouth',text:'Suction strike on prey.'},
+{type:'Structural',title:'Venomous spines',text:'13 dorsal spines with glands.'},
+{type:'Physiological',title:'Stonustoxin',text:'Pore-forming venom protein.'},
+{type:'Structural',title:'Grooved spine sheath',text:'Pressure pushes venom in.'}
+],
+diagrams:[
+{id:'spine',title:'How a spine injects venom',cap:'Pressure on the spine pushes back the sheath, squeezes the paired venom glands and drives venom along grooves into the wound. Schematic, after Saggiomo et al. (2021).',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Stonefish venom spine">
+<defs><marker id="stf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<path d="M300,20 L285,190 L315,190 Z" class="blf"/>
+<ellipse cx="282" cy="140" rx="12" ry="34" class="ocf"/><ellipse cx="318" cy="140" rx="12" ry="34" class="ocf"/>
+<path class="ac" d="M300,215 L300,198" marker-end="url(#stf)"/>
+<path class="ac" d="M270,100 L292,40" marker-end="url(#stf)"/>
+<text x="150" y="60" class="b" text-anchor="middle">Sharp spine tip</text>
+<text x="150" y="140" class="o" text-anchor="middle">Venom gland</text>
+<text x="450" y="80" class="a" text-anchor="middle">Venom flows</text>
+<text x="450" y="102" class="a" text-anchor="middle">up grooves</text>
+<text x="450" y="185" class="s" text-anchor="middle">Pressure from a foot</text>
+</svg>`},
+{id:'ambush',title:'Ambush from the seabed',cap:'Camouflaged and still, the stonefish waits until prey is close, then opens its mouth so fast that water and prey are sucked in. Conceptual sequence.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Stonefish ambush sequence">
+<defs><marker id="stg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="40" width="160" height="80" rx="14" class="blf"/><text x="100" y="75" class="b" text-anchor="middle">Lies still,</text><text x="100" y="97" class="b" text-anchor="middle">camouflaged</text>
+<rect x="220" y="40" width="160" height="80" rx="14" class="ocf"/><text x="300" y="75" class="o" text-anchor="middle">Prey swims</text><text x="300" y="97" class="o" text-anchor="middle">within reach</text>
+<rect x="420" y="40" width="160" height="80" rx="14" class="acf"/><text x="500" y="75" class="a" text-anchor="middle">Mouth opens,</text><text x="500" y="97" class="a" text-anchor="middle">suction strike</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#stg)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#stg)"/>
+</svg>`}
+],
+terms:[
+['Crypsis','Avoiding detection by blending into the background through colour, texture, shape or stillness.'],
+['Stonustoxin','The main lethal protein in stonefish venom; a pore-forming toxin that damages cell membranes.']
+],
+quiz:[
+{q:'What does the stonefish mainly use its venom for?',o:['Catching prey','Defence against predators','Digesting food','Attracting mates'],a:1,e:'Prey is caught by suction, not venom.'},
+{q:'How many venomous dorsal spines does it have?',o:['3','7','13','30'],a:2,e:'Each spine has paired glands.'},
+{q:'How does stonustoxin harm cells?',o:['It blocks sodium channels','It forms pores in cell membranes','It clots blood','It dissolves bone'],a:1,e:'Poh et al. (1991); Saggiomo et al. (2021).'}
+],
+refs:[
+'Poh, C.H., Yuen, R., Khoo, H.E., Chung, M., Gwee, M. &amp; Gopalakrishnakone, P. (1991). Purification and partial characterization of stonustoxin (lethal factor) from <i>Synanceja horrida</i> venom. <i>Comparative Biochemistry and Physiology B</i> 99: 793–798.',
+'Saggiomo, S.L.A., Firth, C., Wilson, D.T., Seymour, J., Miles, J.J. &amp; Wong, Y. (2021). The geographic distribution, venom components, pathology and treatments of stonefish (<i>Synanceia</i> spp.) venom. <i>Marine Drugs</i> 19: 302.'
+]
+});
+
+</script>
+<script>/* s173-spiny-tailed-gecko.js */
+SPECIES.push({
+id:'spiny-tailed-gecko',name:'Eastern spiny-tailed gecko',sci:'Strophurus williamsi',group:'Reptiles',family:'Diplodactylidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A small gecko that fires sticky, smelly goo from its tail at attackers.',
+summary:'The eastern spiny-tailed gecko is a small grey gecko of the dry woodlands and shrublands of inland eastern Australia. Rows of spines line its tail and back, and its eyes are ringed with striking colour. When threatened it opens its bright mouth and squirts a sticky, foul-smelling fluid from glands in its tail. Rosenberg and Russell (1980) dissected these geckos and showed how the tail glands and muscles work to produce this unusual defence.',
+stats:[['Length','about 10–12 cm total'],['Tail','Spiny, holds glands'],['Activity','Nocturnal, climbs shrubs'],['Defence','Tail squirting']],
+range:[],
+points:[[149.0,-24.5,'Central Qld'],[146.5,-31.0,'Western NSW'],[140.6,-28.5,'NE South Australia']],
+sections:[
+{h:'A tail full of glue',figs:['tail'],html:`
+<p>Inside the tail of <i>Strophurus</i> geckos are large <span class="key">caudal glands</span> packed with a thick, sticky secretion. Rosenberg and Russell (1980) showed that the glands sit just under the skin along the top of the tail, surrounded by muscle. When the gecko contracts these muscles, the fluid is forced out through thin spots in the skin and sprays as sticky threads towards the attacker.</p>`},
+{h:'Defence in stages',figs:['defence'],html:`
+<p>A threatened gecko first relies on its grey, bark-like colours and stays still. If that fails it gapes, showing a bright mouth lining in a <span class="key">deimatic display</span> that can startle a predator. The final step is squirting. The sticky, smelly fluid can gum up the eyes and mouth of a bird or spider, giving the gecko time to escape (Rosenberg and Russell 1980).</p>`},
+{h:'Living in the shrubs',html:`
+<p>These geckos are <span class="key">nocturnal</span> and climb through low trees and shrubs to hunt insects and spiders. During the day they rest on branches or under bark, where their colours and the spines on the tail help them pass for a twig.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Caudal glands',text:'Store sticky secretion in the tail.'},
+{type:'Structural',title:'Tail muscles',text:'Squeeze glands to squirt.'},
+{type:'Behavioural',title:'Gape display',text:'Shows a bright mouth lining.'},
+{type:'Structural',title:'Spiny tail',text:'Deters and disguises.'},
+{type:'Structural',title:'Bark-like colours',text:'Blend in on branches.'},
+{type:'Behavioural',title:'Nocturnal hunting',text:'Forages for insects at night.'}
+],
+diagrams:[
+{id:'tail',title:'Inside a squirting tail',cap:'Caudal glands lie under the skin along the top of the tail; muscle contraction forces the secretion out as sticky threads. Schematic, after Rosenberg &amp; Russell (1980).',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Spiny-tailed gecko tail glands">
+<defs><marker id="sgk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<path d="M40,110 Q300,60 470,110 Q300,160 40,110 Z" class="blf"/>
+<ellipse cx="260" cy="98" rx="120" ry="14" class="acf"/>
+<path class="ac" d="M300,84 L330,40" marker-end="url(#sgk)"/><path class="ac" d="M250,84 L250,40" marker-end="url(#sgk)"/>
+<text x="400" y="40" class="a" text-anchor="middle">Sticky threads</text>
+<text x="260" y="150" class="b" text-anchor="middle">Tail muscle</text>
+<text x="530" y="115" class="s" text-anchor="middle">Tail tip</text>
+<text x="100" y="60" class="a" text-anchor="middle">Caudal gland</text>
+</svg>`},
+{id:'defence',title:'Three lines of defence',cap:'The gecko escalates from camouflage to a startling gape display, then to squirting. Conceptual sequence.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Gecko defence sequence">
+<defs><marker id="sgl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="40" width="160" height="80" rx="14" class="blf"/><text x="100" y="75" class="b" text-anchor="middle">Freeze,</text><text x="100" y="97" class="b" text-anchor="middle">look like bark</text>
+<rect x="220" y="40" width="160" height="80" rx="14" class="ocf"/><text x="300" y="75" class="o" text-anchor="middle">Gape, show</text><text x="300" y="97" class="o" text-anchor="middle">bright mouth</text>
+<rect x="420" y="40" width="160" height="80" rx="14" class="acf"/><text x="500" y="75" class="a" text-anchor="middle">Squirt</text><text x="500" y="97" class="a" text-anchor="middle">sticky fluid</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#sgl)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#sgl)"/>
+</svg>`}
+],
+terms:[
+['Caudal glands','Glands in the tail; in Strophurus geckos they store a sticky secretion that can be squirted at predators.']
+],
+quiz:[
+{q:'Where is the gecko\'s defensive fluid stored?',o:['In the cheeks','In glands in the tail','In the stomach','Under the eyes'],a:1,e:'Rosenberg &amp; Russell (1980).'},
+{q:'What makes the fluid squirt out?',o:['Air pressure from the lungs','Contraction of tail muscles','Heat from the sun','Gravity'],a:1,e:'Muscles squeeze the glands.'},
+{q:'What is the gape display for?',o:['Cooling down','Startling predators','Catching insects','Drinking dew'],a:1,e:'A deimatic display.'}
+],
+refs:[
+'Rosenberg, H.I. &amp; Russell, A.P. (1980). Structural and functional aspects of tail squirting: a unique defense mechanism of <i>Diplodactylus</i> (Reptilia: Gekkonidae). <i>Canadian Journal of Zoology</i> 58: 865–881.'
+]
+});
+
+</script>
+<script>/* s174-budgerigar.js */
+SPECIES.push({
+id:'budgerigar',name:'Budgerigar',sci:'Melopsittacus undulatus',group:'Birds',family:'Psittaculidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A desert parrot with glow-in-the-UV feathers that help it win a mate.',
+summary:'The wild budgerigar is a small green and yellow parrot of inland Australia, where huge flocks follow rain across the outback to find seeding grasses. Its yellow crown and cheek feathers do something surprising: they absorb invisible ultraviolet light and give it back as yellow fluorescence. Arnold, Owens and Marshall (2002) blocked this glow with sunscreen and found that budgerigars of both sexes preferred partners whose feathers still fluoresced.',
+stats:[['Length','about 18 cm'],['Mass','about 30 g'],['Diet','Grass seeds'],['Movement','Nomadic flocks']],
+range:[],
+points:[[133.9,-23.7,'Alice Springs'],[121.5,-30.7,'Goldfields'],[141.0,-25.5,'Channel Country'],[146.0,-31.8,'Western NSW']],
+sections:[
+{h:'Glowing crowns',figs:['glow'],html:`
+<p>The yellow feathers on a budgerigar\'s forehead and cheeks show <span class="key">fluorescence</span>: they absorb ultraviolet light and re-emit it as longer-wavelength yellow light. Arnold and colleagues (2002) smeared some birds\' feathers with UV-blocking sunscreen, which stopped the glow without changing how the feathers looked to us. In choice trials, birds of both sexes spent more time near partners whose fluorescence was left intact. This points to fluorescence as a signal shaped by <span class="key">sexual selection</span>.</p>`},
+{h:'Seeing in ultraviolet',figs:['choice'],html:`
+<p>Budgerigars, like many birds, have <span class="key">ultraviolet vision</span>: their eyes contain a cone type sensitive to UV light that humans lack. Patterns invisible to us, such as UV-reflecting cheek patches and fluorescent crowns, are therefore bright and informative to another budgerigar.</p>`},
+{h:'Following the rain',html:`
+<p>In the arid interior, grasses seed only after rain, and rain is patchy. Budgerigars are <span class="key">nomadic</span>, moving in flocks to wherever rain has fallen. They are <span class="key">opportunistic breeding</span> birds that nest in tree hollows as soon as conditions are good, and can raise several broods in a run of good seasons. As <span class="key">granivore</span> specialists they feed on fallen grass seeds and visit waterholes to drink.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Fluorescent crown',text:'Yellow glow under UV light.'},
+{type:'Physiological',title:'UV-sensitive cones',text:'See ultraviolet signals.'},
+{type:'Behavioural',title:'Mate choice',text:'Prefer partners that fluoresce.'},
+{type:'Behavioural',title:'Nomadic flocking',text:'Follow rain across the interior.'},
+{type:'Behavioural',title:'Opportunistic breeding',text:'Nest when seed is plentiful.'},
+{type:'Structural',title:'Seed-husking bill',text:'Cracks small grass seeds.'}
+],
+diagrams:[
+{id:'glow',title:'How a feather fluoresces',cap:'Pigments in yellow crown feathers absorb ultraviolet light and re-emit it as yellow light, making the crown glow to a bird\'s eye. Schematic, after Arnold et al. (2002).',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Fluorescent budgerigar feather">
+<defs><marker id="bdg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="240" y="50" width="120" height="80" rx="16" class="acf"/>
+<text x="300" y="86" class="a" text-anchor="middle">Yellow</text><text x="300" y="108" class="a" text-anchor="middle">feather</text>
+<path class="ac" d="M60,90 L234,90" marker-end="url(#bdg)"/>
+<path class="ac" d="M366,90 L540,90" marker-end="url(#bdg)"/>
+<text x="140" y="75" class="b" text-anchor="middle">UV light in</text>
+<text x="455" y="75" class="o" text-anchor="middle">Yellow glow out</text>
+<text x="300" y="160" class="s" text-anchor="middle">Sunscreen blocks the UV and stops the glow</text>
+</svg>`},
+{id:'choice',title:'What the choice trials found',cap:'Birds spent more time beside a partner with intact fluorescence than beside one whose fluorescence was blocked. Bar heights are illustrative, after Arnold et al. (2002).',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Preference for fluorescent partners">
+<line x1="120" y1="170" x2="500" y2="170" class="ln"/>
+<rect x="170" y="40" width="100" height="130" rx="6" class="acf"/>
+<rect x="350" y="100" width="100" height="70" rx="6" class="ocf"/>
+<text x="220" y="30" class="a" text-anchor="middle">Glowing</text>
+<text x="400" y="90" class="o" text-anchor="middle">Blocked</text>
+<text x="310" y="192" class="s" text-anchor="middle">Time spent near partner</text>
+</svg>`}
+],
+terms:[
+['Fluorescence','Absorption of light at one wavelength (such as ultraviolet) and re-emission at a longer, visible wavelength.'],
+['Ultraviolet vision','The ability to see ultraviolet light, found in many birds, insects and reptiles but not humans.']
+],
+quiz:[
+{q:'What do a budgerigar\'s crown feathers do under UV light?',o:['Turn black','Fluoresce yellow','Reflect only red','Nothing at all'],a:1,e:'Arnold et al. (2002).'},
+{q:'How did researchers block the fluorescence?',o:['Painted feathers green','Applied UV-blocking sunscreen','Plucked the feathers','Kept birds in the dark'],a:1,e:'Sunscreen absorbs the UV.'},
+{q:'Why are wild budgerigars nomadic?',o:['To escape snow','To follow rain and seeding grasses','To find caves','To follow ships'],a:1,e:'Rain in the interior is patchy.'}
+],
+refs:[
+'Arnold, K.E., Owens, I.P.F. &amp; Marshall, N.J. (2002). Fluorescent signaling in parrots. <i>Science</i> 295: 92.'
+]
+});
+
+</script>
+<script>/* s175-spotted-wobbegong.js */
+SPECIES.push({
+id:'spotted-wobbegong',name:'Spotted wobbegong',sci:'Orectolobus maculatus',group:'Sharks',family:'Orectolobidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A flat, bearded carpet shark that lies on the reef and swallows passing fish whole.',
+summary:'The spotted wobbegong is a flattened bottom-dwelling shark of rocky reefs and seagrass along the southern half of Australia. Its back is patterned with pale rings and saddles, and a fringe of branched skin flaps hangs around its mouth like a beard. It spends the day resting on the seafloor, often in caves or under ledges, and ambushes fish, octopus and crustaceans that come close. Last and Stevens (2009) describe its form, habits and biology in their guide to Australian sharks and rays.',
+stats:[['Length','up to about 3 m'],['Body','Flattened, carpet-like'],['Hunting','Ambush at night'],['Young','Born live, large litters']],
+range:[],
+points:[[153.5,-28.0,'Gold Coast'],[151.3,-33.8,'Sydney'],[149.9,-37.1,'Eden'],[138.4,-35.3,'Gulf St Vincent'],[115.7,-32.0,'Perth']],
+sections:[
+{h:'A living carpet',figs:['head'],html:`
+<p>The wobbegong's flat body and blotchy pattern let it disappear against rock, sand and weed. Around its head hangs a fringe of branched <span class="key">dermal lobes</span> that breaks up the outline of the jaw, making the shark look like part of the reef. This <span class="key">crypsis</span> lets it rest in the open without being noticed by prey (Last and Stevens 2009).</p>`},
+{h:'The strike',html:`
+<p>Wobbegongs use <span class="key">ambush predation</span>. They lie still, sometimes for hours, until a fish swims near the mouth. Then they lunge upward, opening the wide mouth so quickly that water and prey are drawn in by <span class="key">suction feeding</span>. Long, fang-like teeth in the front of the jaws grip slippery prey. Most hunting happens at night.</p>`},
+{h:'Breathing while resting',figs:['breath'],html:`
+<p>Many sharks must keep swimming to push water over their gills. Wobbegongs can rest motionless because they pump water instead, using <span class="key">buccal pumping</span>. Large openings called <span class="key">spiracles</span> just behind the eyes let water in from above, so the shark can breathe even when its mouth is pressed against the seafloor. Females give birth to live young after the eggs hatch inside the mother, a form of <span class="key">aplacental viviparity</span>.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Dermal lobes',text:'Beard of skin flaps hides the jaw.'},
+{type:'Structural',title:'Flattened, patterned body',text:'Blends into the seafloor.'},
+{type:'Behavioural',title:'Night ambush',text:'Waits motionless for prey.'},
+{type:'Structural',title:'Fang-like teeth',text:'Grip slippery prey.'},
+{type:'Structural',title:'Spiracles',text:'Take in water from above.'},
+{type:'Physiological',title:'Buccal pumping',text:'Breathes while lying still.'}
+],
+diagrams:[
+{id:'head',title:'A camouflaged head',cap:'Branched dermal lobes fringe the mouth, and spiracles behind the eyes take in water. Schematic, after Last &amp; Stevens (2009).',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Wobbegong head features">
+<ellipse cx="300" cy="100" rx="190" ry="60" class="blf"/>
+<circle cx="250" cy="80" r="8" class="ocf"/><circle cx="350" cy="80" r="8" class="ocf"/>
+<ellipse cx="225" cy="100" rx="9" ry="6" class="acf"/><ellipse cx="375" cy="100" rx="9" ry="6" class="acf"/>
+<path class="ln" d="M130,140 L120,170 M160,150 L152,180 M440,150 L448,180 M470,140 L480,170"/>
+<text x="300" y="140" class="b" text-anchor="middle">Wide mouth</text>
+<text x="300" y="30" class="o" text-anchor="middle">Eyes</text>
+<text x="300" y="110" class="a" text-anchor="middle">Spiracles</text>
+<text x="300" y="192" class="s" text-anchor="middle">Dermal lobes fringe the jaw</text>
+</svg>`},
+{id:'breath',title:'Breathing without swimming',cap:'Water enters through the spiracles and mouth and is pumped out over the gills, so the shark can breathe while lying still. Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Wobbegong buccal pumping">
+<defs><marker id="wob" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="40" width="160" height="80" rx="14" class="acf"/><text x="100" y="75" class="a" text-anchor="middle">Water in via</text><text x="100" y="97" class="a" text-anchor="middle">spiracles</text>
+<rect x="220" y="40" width="160" height="80" rx="14" class="blf"/><text x="300" y="75" class="b" text-anchor="middle">Mouth cavity</text><text x="300" y="97" class="b" text-anchor="middle">pumps</text>
+<rect x="420" y="40" width="160" height="80" rx="14" class="ocf"/><text x="500" y="75" class="o" text-anchor="middle">Out over</text><text x="500" y="97" class="o" text-anchor="middle">the gills</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#wob)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#wob)"/>
+</svg>`}
+],
+terms:[
+['Dermal lobes','Branched flaps of skin around the head of wobbegong sharks that break up the outline of the jaw.'],
+['Spiracles','Openings behind the eyes of some sharks and rays that let water in for breathing.']
+],
+quiz:[
+{q:'What are the wobbegong\'s dermal lobes for?',o:['Smelling','Breaking up the outline of its head','Swimming','Attracting mates only'],a:1,e:'They help with camouflage.'},
+{q:'How can a wobbegong breathe while lying still?',o:['It holds its breath','It pumps water using spiracles and mouth','It breathes air','It absorbs oxygen through its skin'],a:1,e:'Buccal pumping.'},
+{q:'How does the wobbegong catch prey?',o:['Chasing in open water','Ambush and suction','Filter feeding','Electric shocks'],a:1,e:'It waits on the seafloor.'}
+],
+refs:[
+'Last, P.R. &amp; Stevens, J.D. (2009). <i>Sharks and Rays of Australia</i>, 2nd edn. CSIRO Publishing, Melbourne.'
+]
+});
+
+</script>
+<script>/* s176-yellow-footed-rock-wallaby.js */
+SPECIES.push({
+id:'yellow-footed-rock-wallaby',name:'Yellow-footed rock-wallaby',sci:'Petrogale xanthopus',group:'Marsupials',family:'Macropodidae',
+iucn:'Near Threatened',epbc:'Vulnerable',
+tagline:'A striped, ring-tailed wallaby that bounds up cliffs on padded, grippy feet.',
+summary:'The yellow-footed rock-wallaby is one of Australia\'s most colourful marsupials, with yellow-orange limbs, a white cheek stripe and a ringed tail. It lives on rocky ranges and gorges in the semi-arid Flinders and Gawler Ranges of South Australia, western New South Wales and central-western Queensland. Thick, rough pads on its short hind feet grip bare rock, and its long tail helps it balance on ledges. Sharp (1997) followed rock-wallabies in Queensland and found that they depend on caves and crevices to escape the heat.',
+stats:[['Mass','about 6–11 kg'],['Habitat','Rocky ranges, gorges'],['Feet','Rough, padded soles'],['Diet','Grasses, forbs, browse']],
+range:[],
+points:[[138.6,-31.5,'Flinders Ranges'],[145.7,-30.6,'Gundabooka (NSW)'],[145.0,-24.5,'Central-west Qld']],
+sections:[
+{h:'Grip on bare rock',figs:['foot'],html:`
+<p>Rock-wallabies are <span class="key">saxicolous</span>, which means rock-dwelling. Compared with other wallabies their hind feet are short, and the soles are covered with thick, rough, granular pads that grip like the tread of a climbing shoe. The long tail is not used to prop the body but acts as a <span class="key">counterbalance</span> during leaps between ledges, and it is not prehensile.</p>`},
+{h:'Escaping the heat',figs:['shelter'],html:`
+<p>Their ranges are hot and dry in summer. Sharp (1997) found that yellow-footed rock-wallabies spent the hottest part of the day in caves, deep crevices and under overhangs, where the <span class="key">microclimate</span> stays cooler and more humid than the open hillside. This behavioural <span class="key">thermoregulation</span> saves water that would otherwise be lost through panting and licking the forearms. They feed in the cooler evening and night.</p>`},
+{h:'Holding on in the ranges',html:`
+<p>Populations fell after European settlement because of hunting for skins, competition from feral goats and rabbits, and predation by foxes. Fox control and goat removal in the Flinders Ranges have helped colonies recover, showing how much these wallabies depend on safe rocky refuges.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Granular foot pads',text:'Grip bare rock.'},
+{type:'Structural',title:'Short hind feet',text:'Agile on narrow ledges.'},
+{type:'Structural',title:'Long tail',text:'Counterbalance when leaping.'},
+{type:'Behavioural',title:'Rock shelters',text:'Rests in caves in the heat.'},
+{type:'Behavioural',title:'Evening feeding',text:'Forages when it is cooler.'},
+{type:'Structural',title:'Patterned coat',text:'Blends with rock and shadow.'}
+],
+diagrams:[
+{id:'foot',title:'Built for climbing',cap:'Short feet with thick, rough pads grip the rock while the long tail balances the body in a leap. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Rock-wallaby foot and tail">
+<rect x="60" y="60" width="200" height="70" rx="30" class="blf"/>
+<circle cx="100" cy="95" r="10" class="acf"/><circle cx="135" cy="95" r="10" class="acf"/><circle cx="170" cy="95" r="10" class="acf"/><circle cx="205" cy="95" r="10" class="acf"/>
+<text x="160" y="160" class="a" text-anchor="middle">Granular pads</text>
+<text x="160" y="45" class="b" text-anchor="middle">Short hind foot</text>
+<path class="ln" d="M330,150 Q430,40 560,120"/>
+<text x="450" y="160" class="o" text-anchor="middle">Tail counterbalance</text>
+</svg>`},
+{id:'shelter',title:'Cool caves on a hot day',cap:'Caves and crevices stay cooler and more humid than the exposed hillside, so resting there in the heat of the day saves water. Values are illustrative, after Sharp (1997).',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Shelter versus open hillside">
+<line x1="120" y1="170" x2="500" y2="170" class="ln"/>
+<rect x="170" y="40" width="100" height="130" rx="6" class="ocf"/>
+<rect x="350" y="95" width="100" height="75" rx="6" class="acf"/>
+<text x="220" y="30" class="o" text-anchor="middle">Open slope</text>
+<text x="400" y="85" class="a" text-anchor="middle">Cave</text>
+<text x="310" y="192" class="s" text-anchor="middle">Midday temperature</text>
+</svg>`}
+],
+terms:[
+['Saxicolous','Living on or among rocks.']
+],
+quiz:[
+{q:'What helps a rock-wallaby grip bare rock?',o:['Long claws only','Thick, rough foot pads','Sticky toe hairs','A prehensile tail'],a:1,e:'Granular pads act like tread.'},
+{q:'What does the long tail do?',o:['Grips branches','Acts as a counterbalance','Stores fat','Digs burrows'],a:1,e:'It balances leaps.'},
+{q:'Where did Sharp (1997) find rock-wallabies on hot days?',o:['In open grassland','In caves and crevices','In creek water','In tree tops'],a:1,e:'Shelters are cooler.'}
+],
+refs:[
+'Sharp, A. (1997). The use of shelter sites by yellow-footed rock-wallabies, <i>Petrogale xanthopus</i>, in central-western Queensland. <i>Australian Mammalogy</i> 19(2): 239 onwards.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. Reed New Holland, Sydney.'
+]
+});
+
+</script>
 <script>/* s18-box-jellyfish.js */
 SPECIES.push({
 id:'box-jellyfish',name:'Australian box jellyfish',sci:'Chironex fleckeri',group:'Marine invertebrates',family:'Chirodropidae',
