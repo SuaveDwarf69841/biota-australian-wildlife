@@ -27,7 +27,7 @@ diagrams:[
 {id:'web',title:'Fed through a fungus',cap:'Carbon made by the shrub moves through a shared fungus into the orchid. After Bougoure et al. (2010). Schematic.',
 svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Fungal link from shrub to orchid">
 <defs><marker id="ugo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
-<path class="ln" d="M20,70 L580,70"/><text x="30" y="60" class="s">Soil surface</text>
+<path class="ln" d="M20,70 L580,70"/><text x="570" y="62" class="s" text-anchor="end">Soil surface</text>
 <rect x="60" y="10" width="140" height="45" rx="10" class="acf"/><text x="130" y="38" class="a" text-anchor="middle">Broom shrub</text>
 <path class="ln" d="M130,55 L130,130"/>
 <rect x="230" y="120" width="160" height="45" rx="10" class="blf"/><text x="310" y="148" class="b" text-anchor="middle">Shared fungus</text>

@@ -41,7 +41,7 @@ svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Population growth compari
 <path class="ac" d="M80,165 Q330,150 540,40" fill="none" stroke-width="3"/>
 <path class="ac" d="M80,165 Q330,160 540,110" fill="none" stroke-dasharray="6 5"/>
 <text x="460" y="35" class="a" text-anchor="end">All-female</text>
-<text x="540" y="130" class="s" text-anchor="end">Half males</text>
+<text x="540" y="138" class="s" text-anchor="end">Half males</text>
 <text x="320" y="192" class="s" text-anchor="middle">Generations</text>
 </svg>`}
 ],

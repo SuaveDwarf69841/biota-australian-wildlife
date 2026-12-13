@@ -5,7 +5,7 @@ tagline:'Ants that build leaf nests by forming living chains and stitching with 
 summary:'Green tree ants, also called weaver ants, live in trees across tropical northern Australia. Colonies can hold hundreds of thousands of workers spread across many leaf nests in several trees. Hölldobler and Wilson (1977) described how they build: teams of workers grab leaf edges and pull them together, sometimes forming chains of ants to bridge gaps, while other workers hold larvae and use the silk the larvae produce to glue the leaves in place.',
 stats:[['Worker length','about 1 cm'],['Colony','Up to hundreds of thousands'],['Nests','Many leaf nests across trees'],['Abdomen','Green in workers']],
 range:[],
-points:[[126.5,-16.0,'Kimberley'],[131.0,-13.5,'Top End'],[142.5,-14.5,'Cape York'],[146.0,-19.0,'North Queensland']],
+points:[[126.5,-16.0,'Kimberley'],[131.0,-13.5,'Top End'],[146.0,-19.0,'North Queensland']],
 sections:[
 {h:'Building with living chains',figs:['chain'],html:`
 <p>To make a nest, workers line up along a leaf edge and pull it toward another leaf. If the gap is too wide for one ant, they hold onto each other to form a chain that can bend the leaf over. Hölldobler and Wilson (1977) described how many teams work together until the leaves meet and are held in a tent shape.</p>`},
