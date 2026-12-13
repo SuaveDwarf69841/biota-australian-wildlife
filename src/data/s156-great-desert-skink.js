@@ -34,7 +34,7 @@ svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Great desert skink burrow
 <text x="300" y="165" class="a" text-anchor="middle">Shared tunnels, many entrances</text>
 <text x="300" y="185" class="s" text-anchor="middle">Parents + young of several litters</text>
 </svg>`},
-{id:'latrine',title:'Why a shared toilet?',cap:'Latrines at entrances keep the burrow clean and mark an occupied home. Conceptual.',
+{id:'latrine',title:'What latrines are for',cap:'Latrines at entrances keep the burrow clean and mark an occupied home. Conceptual.',
 svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Latrine functions">
 <rect x="30" y="30" width="250" height="120" rx="14" class="acf"/>
 <text x="155" y="65" class="a" text-anchor="middle">Hygiene</text>

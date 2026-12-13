@@ -36,7 +36,7 @@ svg:`<svg viewBox="0 0 600 220" role="img" aria-label="St Andrew's cross web">
 <text x="420" y="115" class="o">Spider at hub</text>
 <text x="420" y="170" class="s">Orb web</text>
 </svg>`},
-{id:'uv',title:'Why decorate?',cap:'Decorations reflect ultraviolet light that attracts insects, and decorated webs caught more prey. After Craig &amp; Bernard (1990) and Herberstein (2000). Schematic.',
+{id:'uv',title:'What the decorations do',cap:'Decorations reflect ultraviolet light that attracts insects, and decorated webs caught more prey. After Craig &amp; Bernard (1990) and Herberstein (2000). Schematic.',
 svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Web decorations attract prey">
 <defs><marker id="sax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
 <rect x="20" y="50" width="160" height="70" rx="10" class="blf"/><text x="100" y="80" class="b" text-anchor="middle">UV-bright silk</text><text x="100" y="102" class="s" text-anchor="middle">decoration</text>

@@ -5,7 +5,7 @@ tagline:'A bird of prey that gathers at bushfires, and is reported to carry burn
 summary:'Black kites are common raptors across much of Australia, especially the north. They flock to bushfires to catch insects, lizards and small mammals fleeing the flames. Bonta et al. (2017) brought together Aboriginal knowledge and eyewitness accounts showing that black kites, whistling kites and brown falcons in northern Australia sometimes pick up burning sticks and drop them in unburnt grass, spreading fire to flush out more prey. These birds are known in English as firehawks.',
 stats:[['Length','about 50–55 cm'],['Tail','Long, slightly forked'],['Diet','Insects, small animals, carrion'],['Fire link','Gathers at fire fronts']],
 range:[],
-points:[[126.5,-17.5,'Kimberley'],[132.0,-14.5,'Top End'],[142.5,-17.5,'Gulf and Cape York']],
+points:[[126.5,-17.5,'Kimberley'],[132.0,-14.5,'Top End'],[145.0,-19.5,'North Queensland']],
 sections:[
 {h:'Following the flames',figs:['front'],html:`
 <p>Fire fronts drive many small animals into the open. Black kites gather in large numbers above fires, swooping on insects in the smoke and catching lizards, frogs and rodents fleeing the flames. They also search freshly burnt ground for animals killed or exposed by the fire. This habit of using fire as a hunting aid is shared with other raptors in northern Australia.</p>`},
