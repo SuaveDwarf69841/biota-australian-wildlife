@@ -5597,6 +5597,305 @@ refs:[
 });
 
 </script>
+<script>/* s165-bar-tailed-godwit.js */
+SPECIES.push({
+id:'bar-tailed-godwit',name:'Bar-tailed godwit',sci:'Limosa lapponica',group:'Birds',family:'Scolopacidae',
+iucn:'Near Threatened',epbc:'Vulnerable to Critically Endangered (by subspecies)',
+tagline:'A shorebird that flies non-stop from Alaska across the Pacific for over a week without eating or resting.',
+summary:'Bar-tailed godwits spend the southern summer on mudflats around Australia and New Zealand and breed in the Arctic. Gill et al. (2009) fitted satellite tags to godwits in Alaska and found they fly south across the Pacific Ocean in a single non-stop flight of more than 10,000 km, lasting around 8 days, the longest non-stop flight then known for any bird. Battley et al. (2012) tracked the return journey, which includes refuelling stops on Yellow Sea mudflats in East Asia.',
+stats:[['Length','about 40 cm'],['Longest flight','over 11,000 km non-stop'],['Flight time','about 8 days'],['Habitat','Coastal mudflats']],
+range:[],
+points:[[153.3,-27.4,'Moreton Bay'],[122.2,-18.0,'Roebuck Bay'],[145.0,-38.2,'Western Port']],
+sections:[
+{h:'The longest flight',figs:['route'],html:`
+<p>Godwits that breed in Alaska head south in autumn on a single flight across the open Pacific. Gill et al. (2009) recorded one female flying over 11,000 km to New Zealand without landing. There is nowhere to stop, so the birds must carry all the fuel they need. This is migration at the extreme limit of what a bird's body can do.</p>`},
+{h:'Packing the fuel tank',figs:['fuel'],html:`
+<p>Before departure, godwits feed heavily on worms and shellfish until fat makes up a large share of their body mass. At the same time, organs not needed in flight, such as the gizzard and intestine, shrink, saving weight. Flight muscles and heart enlarge. After arriving, the digestive organs regrow so the bird can feed again.</p>`},
+{h:'Mudflats matter',html:`
+<p>On the way north to breed, godwits stop to refuel on tidal mudflats around the Yellow Sea (Battley et al. 2012). Loss of these mudflats to land reclamation means birds may not be able to fatten enough to complete the journey. In Australia, godwits need undisturbed roosting and feeding areas such as Moreton Bay and Roebuck Bay to rebuild their reserves.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Huge fat load',text:'Fuel for non-stop flight.'},
+{type:'Physiological',title:'Organ shrinkage',text:'Gut shrinks before departure.'},
+{type:'Structural',title:'Long, pointed wings',text:'Efficient long-distance flight.'},
+{type:'Behavioural',title:'Wind selection',text:'Departs on helpful winds.'},
+{type:'Structural',title:'Long, upturned bill',text:'Probes mud for worms.'},
+{type:'Behavioural',title:'Stopover feeding',text:'Refuels on the way north.'}
+],
+diagrams:[
+{id:'route',title:'A yearly loop',cap:'South across the Pacific in one flight; north via Yellow Sea stopovers. After Gill et al. (2009) and Battley et al. (2012). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Godwit migration loop">
+<defs><marker id="btg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="420" y="20" width="150" height="40" rx="8" class="blf"/><text x="495" y="45" class="b" text-anchor="middle">Alaska (breed)</text>
+<rect x="30" y="80" width="150" height="40" rx="8" class="ocf"/><text x="105" y="105" class="o" text-anchor="middle">Yellow Sea stop</text>
+<rect x="240" y="150" width="200" height="40" rx="8" class="acf"/><text x="340" y="175" class="a" text-anchor="middle">Australia / NZ</text>
+<path class="ac" d="M520,62 Q520,140 442,165" fill="none" marker-end="url(#btg)"/>
+<text x="540" y="120" class="a">non-stop</text>
+<path class="ln" d="M240,165 Q120,150 105,122" fill="none" marker-end="url(#btg)"/>
+<path class="ln" d="M180,92 Q330,40 418,40" fill="none" marker-end="url(#btg)"/>
+</svg>`},
+{id:'fuel',title:'Getting ready to fly',cap:'Fat stores rise and digestive organs shrink before the long flight. Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Pre-flight changes">
+<rect x="30" y="30" width="250" height="110" rx="14" class="acf"/>
+<text x="155" y="65" class="a" text-anchor="middle">Increases</text>
+<text x="155" y="95" class="s" text-anchor="middle">fat, flight muscle, heart</text>
+<rect x="320" y="30" width="250" height="110" rx="14" class="ocf"/>
+<text x="445" y="65" class="o" text-anchor="middle">Decreases</text>
+<text x="445" y="95" class="s" text-anchor="middle">gizzard, intestine, liver</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'How did bar-tailed godwits fly south from Alaska in Gill et al. (2009)?',o:['In short hops along coasts','Non-stop across the Pacific','By following ships','They did not migrate'],a:1,e:'More than 10,000 km in one flight.'},
+{q:'What happens to a godwit\'s gut before the flight?',o:['It grows','It shrinks to save weight','It disappears permanently','No change'],a:1,e:'It regrows after arrival.'},
+{q:'Where do godwits refuel on the way north?',o:['Antarctica','Yellow Sea mudflats','The Sahara','Hawaii only'],a:1,e:'Battley et al. (2012).'}
+],
+refs:[
+'Gill, R.E., Tibbitts, T.L., Douglas, D.C., Handel, C.M., Mulcahy, D.M., Gottschalck, J.C., Warnock, N., McCaffery, B.J., Battley, P.F. &amp; Piersma, T. (2009). Extreme endurance flights by landbirds crossing the Pacific Ocean: ecological corridor rather than barrier? <i>Proceedings of the Royal Society B</i> 276: 447–457.',
+'Battley, P.F., Warnock, N., Tibbitts, T.L., Gill, R.E., Piersma, T., Hassell, C.J., Douglas, D.C., Mulcahy, D.M., Gartrell, B.D., Schuckard, R., Melville, D.S. &amp; Riegen, A.C. (2012). Contrasting extreme long-distance migration patterns in bar-tailed godwits <i>Limosa lapponica</i>. <i>Journal of Avian Biology</i> 43: 21–32.'
+]
+});
+
+</script>
+<script>/* s166-archerfish.js */
+SPECIES.push({
+id:'archerfish',name:'Seven-spot archerfish',sci:'Toxotes chatareus',group:'Fish',family:'Toxotidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A fish that shoots insects off leaves with a jet of water, correcting for the bending of light.',
+summary:'Archerfish live in rivers, billabongs and mangrove creeks of northern Australia. They hunt insects sitting on leaves above the water by spitting a precise jet of water that knocks them down. To aim, they must see through the water surface, which bends light. Schuster et al. (2004) showed that archerfish learn to judge the true size of targets seen from different angles. Rossel et al. (2002) found that, as soon as prey is hit, the fish predict where it will land and race there.',
+stats:[['Length','up to ~40 cm'],['Range of shot','up to about 2 m or more'],['Prey','Insects and spiders above water'],['Habitat','Rivers, billabongs, mangroves']],
+range:[],
+points:[[131.0,-13.5,'Top End'],[126.0,-16.0,'Kimberley'],[141.8,-16.5,'Gulf country']],
+sections:[
+{h:'A water pistol mouth',figs:['shot'],html:`
+<p>The archerfish presses its tongue against a groove in the roof of its mouth, forming a narrow tube. Snapping its gill covers shut forces water through the tube in a fast jet. The jet is shaped so its tail catches up with its front, hitting the prey as a single strong blob. Insects knocked from leaves fall into the water where the fish can eat them.</p>`},
+{h:'Aiming through the surface',figs:['refraction'],html:`
+<p>Light bends as it passes from air into water, a process called <span class="key">refraction</span>, so things above the surface are not where they appear. Archerfish usually line up nearly under their target to reduce this error, but they can shoot from many angles. Schuster et al. (2004) trained fish and found they could judge a target's absolute size regardless of viewing angle, showing they learn to correct for the distortion.</p>`},
+{h:'Racing to the landing spot',html:`
+<p>Other fish quickly gather when prey falls. Rossel et al. (2002) found that within a split second of the prey being hit, the archerfish turns and swims to the exact spot where it will land, using the prey's initial speed and direction. Being first to the landing point beats competitors to the meal.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Mouth groove',text:'Tongue and palate form a tube.'},
+{type:'Behavioural',title:'Water jet',text:'Knocks insects off leaves.'},
+{type:'Behavioural',title:'Refraction correction',text:'Learns true size and position.'},
+{type:'Behavioural',title:'Landing prediction',text:'Races to where prey will fall.'},
+{type:'Structural',title:'Eyes near the top',text:'Good view above the surface.'},
+{type:'Behavioural',title:'Surface patrol',text:'Hunts near overhanging plants.'}
+],
+diagrams:[
+{id:'shot',title:'Shooting a jet',cap:'The archerfish forms a tube with its tongue and palate and fires water at prey above. Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Archerfish shot">
+<path class="ln" d="M20,120 L580,120"/><text x="30" y="112" class="s">Water surface</text>
+<ellipse cx="200" cy="160" rx="70" ry="22" class="blf"/><text x="200" y="165" class="b" text-anchor="middle">Archerfish</text>
+<path class="ac" d="M260,150 L400,45" fill="none" stroke-width="3" stroke-dasharray="3 4"/>
+<path class="ln" d="M340,40 L520,40"/><ellipse cx="410" cy="36" rx="12" ry="6" class="ocf"/>
+<text x="440" y="30" class="o">Insect on leaf</text>
+<text x="350" y="100" class="a">Water jet</text>
+</svg>`},
+{id:'refraction',title:'Light bends at the surface',cap:'The target appears in a different place from where it is, so the fish must correct its aim. After Schuster et al. (2004). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Refraction">
+<path class="ln" d="M20,110 L580,110"/>
+<circle cx="200" cy="170" r="10" class="blf"/><text x="200" y="195" class="b" text-anchor="middle">Eye</text>
+<path class="ac" d="M200,170 L280,110 L360,30" fill="none"/>
+<path class="ln" d="M280,110 L400,30" stroke-dasharray="5 5"/>
+<circle cx="360" cy="30" r="8" class="ocf"/><text x="345" y="22" class="o" text-anchor="end">Real</text>
+<circle cx="400" cy="30" r="8" class="acf"/><text x="415" y="34" class="a">Apparent</text>
+</svg>`}
+],
+terms:[
+['Refraction','The bending of light as it passes between materials such as air and water.']
+],
+quiz:[
+{q:'How does an archerfish catch insects above the water?',o:['By jumping only','By shooting a jet of water','With a sticky tongue','By waiting for wind'],a:1,e:'It knocks them down.'},
+{q:'Why must archerfish correct their aim?',o:['Light bends at the water surface','The water is always muddy','Insects are invisible','They are colour-blind'],a:0,e:'Refraction.'},
+{q:'What did Rossel et al. (2002) find?',o:['Fish wait for prey to sink','Fish predict where prey will land and race there','Fish only eat fish','Fish shoot randomly'],a:1,e:'They beat competitors.'}
+],
+refs:[
+'Schuster, S., Rossel, S., Schmidtmann, A., Jäger, I. &amp; Poralla, J. (2004). Archer fish learn to compensate for complex optical distortions to determine the absolute size of their aerial prey. <i>Current Biology</i> 14: 1565–1568.',
+'Rossel, S., Corlija, J. &amp; Schuster, S. (2002). Predicting three-dimensional target motion: how archer fish determine where to catch their dislodged prey. <i>Journal of Experimental Biology</i> 205: 3321–3326.'
+]
+});
+
+</script>
+<script>/* s167-bynoes-gecko.js */
+SPECIES.push({
+id:'bynoes-gecko',name:'Bynoe\'s gecko',sci:'Heteronotia binoei',group:'Reptiles',family:'Gekkonidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A small, common gecko with all-female populations that reproduce without males.',
+summary:'Bynoe\'s gecko is one of Australia\'s most widespread lizards, found across most of the mainland under rocks, logs and bark. It is small, brown and speckled. Some populations include both males and females, but Moritz (1983) discovered that others in inland Australia are made up entirely of females. These females lay eggs that develop without fertilisation, producing daughters that are genetic copies of their mother. This is parthenogenesis.',
+stats:[['Length','about 10 cm including tail'],['Reproduction','Sexual or all-female, by population'],['Clutch','Usually 2 eggs'],['Habitat','Under rocks, logs and bark']],
+range:[],
+points:[[120.5,-24.0,'WA inland'],[133.9,-23.7,'Central Australia'],[131.0,-14.0,'Top End'],[146.0,-27.5,'Inland Qld'],[142.0,-32.5,'Western NSW']],
+sections:[
+{h:'Daughters without fathers',figs:['repro'],html:`
+<p>Moritz (1983) examined the chromosomes of Bynoe's geckos from across Australia. Most populations had two sets of chromosomes and both sexes. But some inland populations had three sets of chromosomes and contained only females. These females reproduce by <span class="key">parthenogenesis</span>: each egg develops into a daughter without being fertilised, so the young are clones of their mother.</p>`},
+{h:'Why go all-female?',figs:['growth'],html:`
+<p>In an all-female population, every individual can lay eggs, so numbers can grow faster than in a population where half are males. This can help in harsh inland habitats where colonising new areas quickly is useful. The trade-off is that clones are genetically very similar, so a disease or change that harms one may harm them all.</p>`},
+{h:'A night-time hunter',html:`
+<p>Like most geckos, Bynoe's gecko is active at night, hunting small insects and spiders. By day it hides in cool, humid shelters. It can drop its tail to escape predators, and the tail regrows. Its small size and broad habitat use help explain why it is found almost everywhere on the mainland.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Parthenogenesis',text:'Some populations all-female.'},
+{type:'Physiological',title:'Clonal daughters',text:'Copies of their mother.'},
+{type:'Behavioural',title:'Nocturnal hunting',text:'Eats small insects at night.'},
+{type:'Behavioural',title:'Daytime shelter',text:'Hides under rocks and logs.'},
+{type:'Structural',title:'Dropping tail',text:'Escapes predators.'},
+{type:'Structural',title:'Speckled camouflage',text:'Blends with soil and bark.'}
+],
+diagrams:[
+{id:'repro',title:'Two ways to reproduce',cap:'Sexual populations have males and females; parthenogenetic populations are all female and produce clonal daughters. After Moritz (1983). Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Sexual versus parthenogenetic reproduction">
+<rect x="30" y="30" width="250" height="120" rx="14" class="blf"/>
+<text x="155" y="65" class="b" text-anchor="middle">Sexual populations</text>
+<text x="155" y="95" class="s" text-anchor="middle">males + females</text>
+<text x="155" y="118" class="s" text-anchor="middle">2 chromosome sets</text>
+<rect x="320" y="30" width="250" height="120" rx="14" class="acf"/>
+<text x="445" y="65" class="a" text-anchor="middle">All-female populations</text>
+<text x="445" y="95" class="s" text-anchor="middle">daughters are clones</text>
+<text x="445" y="118" class="s" text-anchor="middle">3 chromosome sets</text>
+</svg>`},
+{id:'growth',title:'Faster growth with all females',cap:'If every individual lays eggs, a population can grow faster than one that is half males. Conceptual.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Population growth comparison">
+<path class="ln" d="M80,170 L560,170 M80,170 L80,30"/>
+<path class="ac" d="M80,165 Q330,150 540,40" fill="none" stroke-width="3"/>
+<path class="ac" d="M80,165 Q330,160 540,110" fill="none" stroke-dasharray="6 5"/>
+<text x="460" y="35" class="a" text-anchor="end">All-female</text>
+<text x="540" y="130" class="s" text-anchor="end">Half males</text>
+<text x="320" y="192" class="s" text-anchor="middle">Generations</text>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'What did Moritz (1983) find in some inland Bynoe\'s gecko populations?',o:['Only males','Only females that reproduce without mating','No eggs','Two heads'],a:1,e:'Parthenogenesis.'},
+{q:'How are daughters of a parthenogenetic female related to her?',o:['Unrelated','Genetic clones','Half-siblings','Cousins'],a:1,e:'No father involved.'},
+{q:'When is Bynoe\'s gecko active?',o:['Midday','At night','Only in winter','Never'],a:1,e:'A nocturnal insect hunter.'}
+],
+refs:[
+'Moritz, C. (1983). Parthenogenesis in the endemic Australian lizard <i>Heteronotia binoei</i> (Gekkonidae). <i>Science</i> 220: 735–737.'
+]
+});
+
+</script>
+<script>/* s168-green-tree-ant.js */
+SPECIES.push({
+id:'green-tree-ant',name:'Green tree ant',sci:'Oecophylla smaragdina',group:'Insects',family:'Formicidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'Ants that build leaf nests by forming living chains and stitching with silk from their own larvae.',
+summary:'Green tree ants, also called weaver ants, live in trees across tropical northern Australia. Colonies can hold hundreds of thousands of workers spread across many leaf nests in several trees. Hölldobler and Wilson (1977) described how they build: teams of workers grab leaf edges and pull them together, sometimes forming chains of ants to bridge gaps, while other workers hold larvae and use the silk the larvae produce to glue the leaves in place.',
+stats:[['Worker length','about 1 cm'],['Colony','Up to hundreds of thousands'],['Nests','Many leaf nests across trees'],['Abdomen','Green in workers']],
+range:[],
+points:[[126.5,-16.0,'Kimberley'],[131.0,-13.5,'Top End'],[142.5,-14.5,'Cape York'],[146.0,-19.0,'North Queensland']],
+sections:[
+{h:'Building with living chains',figs:['chain'],html:`
+<p>To make a nest, workers line up along a leaf edge and pull it toward another leaf. If the gap is too wide for one ant, they hold onto each other to form a chain that can bend the leaf over. Hölldobler and Wilson (1977) described how many teams work together until the leaves meet and are held in a tent shape.</p>`},
+{h:'Larvae as glue guns',figs:['silk'],html:`
+<p>Adult weaver ants cannot make silk. Instead, workers carry older larvae to the seam and gently squeeze them, so the larvae release silk threads. The workers move the larvae back and forth like shuttles, weaving a sheet that binds the leaves together. Using the young as tools in this way is a striking example of a <span class="key">eusocial</span> colony working as a single unit.</p>`},
+{h:'Defending the territory',html:`
+<p>Green tree ants are fierce defenders, biting intruders and spraying formic acid into the wound. A colony patrols its trees and attacks other insects, which is why the ants have been used to protect fruit trees from pests. Many Aboriginal people of northern Australia also know them as a food and medicine, licking the sour green abdomen or making a drink from crushed ants.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Living chains',text:'Ants link to bridge gaps.'},
+{type:'Behavioural',title:'Larval silk',text:'Larvae used as glue guns.'},
+{type:'Behavioural',title:'Team building',text:'Many workers pull leaves together.'},
+{type:'Behavioural',title:'Multiple nests',text:'One colony across several trees.'},
+{type:'Physiological',title:'Formic acid',text:'Sprayed into bite wounds.'},
+{type:'Behavioural',title:'Territory patrols',text:'Remove intruding insects.'}
+],
+diagrams:[
+{id:'chain',title:'Pulling leaves together',cap:'Workers link into chains to bend one leaf toward another. After Hölldobler &amp; Wilson (1977). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Ant chain pulling leaves">
+<path class="acf" d="M40,60 Q200,30 280,70 L280,90 Q200,60 40,90 Z"/>
+<path class="acf" d="M320,150 Q420,120 560,140 L560,165 Q420,150 320,175 Z"/>
+<circle cx="285" cy="95" r="6" class="ocf"/><circle cx="295" cy="108" r="6" class="ocf"/><circle cx="303" cy="122" r="6" class="ocf"/><circle cx="312" cy="136" r="6" class="ocf"/><circle cx="320" cy="150" r="6" class="ocf"/>
+<text x="345" y="110" class="o">Chain of workers</text>
+<text x="100" y="110" class="a">Upper leaf</text><text x="440" y="190" class="a" text-anchor="middle">Lower leaf</text>
+</svg>`},
+{id:'silk',title:'Weaving with larvae',cap:'Workers hold larvae at the seam, and the larvae release silk that binds the leaves. After Hölldobler &amp; Wilson (1977). Schematic.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Larval silk weaving">
+<defs><marker id="wva" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="50" width="160" height="70" rx="10" class="ocf"/><text x="100" y="80" class="o" text-anchor="middle">Leaves held</text><text x="100" y="102" class="s" text-anchor="middle">by worker teams</text>
+<rect x="220" y="50" width="160" height="70" rx="10" class="blf"/><text x="300" y="80" class="b" text-anchor="middle">Larva squeezed</text><text x="300" y="102" class="s" text-anchor="middle">releases silk</text>
+<rect x="420" y="50" width="160" height="70" rx="10" class="acf"/><text x="500" y="80" class="a" text-anchor="middle">Seam woven</text><text x="500" y="102" class="s" text-anchor="middle">nest sealed</text>
+<path class="ac" d="M182,85 L216,85" marker-end="url(#wva)"/><path class="ac" d="M382,85 L416,85" marker-end="url(#wva)"/>
+</svg>`}
+],
+terms:[],
+quiz:[
+{q:'Where does the silk for green tree ant nests come from?',o:['Adult workers\' glands','Larvae held by workers','Spiders','Plant sap'],a:1,e:'Hölldobler &amp; Wilson (1977).'},
+{q:'How do workers bridge a wide gap between leaves?',o:['By jumping','By forming living chains','By using sticks','They cannot'],a:1,e:'Ants hold onto each other.'},
+{q:'Why have green tree ants been used in orchards?',o:['To pollinate','To attack pest insects','To make honey','To loosen soil'],a:1,e:'They defend their trees fiercely.'}
+],
+refs:[
+'Hölldobler, B. &amp; Wilson, E.O. (1977). Weaver ants. <i>Scientific American</i> 237(6): 146–154.'
+]
+});
+
+</script>
+<script>/* s169-underground-orchid.js */
+SPECIES.push({
+id:'underground-orchid',name:'Western underground orchid',sci:'Rhizanthella gardneri',group:'Plants',family:'Orchidaceae',
+iucn:'Critically Endangered',epbc:'Critically Endangered',
+tagline:'An orchid that lives and even flowers entirely underground, fed by a fungus linked to a shrub.',
+summary:'The western underground orchid lives its whole life below the soil surface in the Western Australian wheatbelt. It has no green leaves and cannot photosynthesise. Its flower head, a cup of small purplish flowers, opens just beneath the soil or leaf litter, often causing a small crack in the ground. Bougoure et al. (2010) traced labelled carbon and nitrogen and showed the orchid gets its food from a fungus that also connects to the roots of broom honey myrtle shrubs, so it is effectively fed by the shrub through the fungus.',
+stats:[['Size','Flower head about 1.5 cm across'],['Leaves','None green'],['Food','Via fungus from shrubs'],['Known plants','Very few, wheatbelt WA']],
+range:[],
+points:[[117.9,-32.3,'Central wheatbelt, WA']],
+sections:[
+{h:'Life without light',figs:['web'],html:`
+<p>Plants that cannot photosynthesise and instead take food from fungi are called <span class="key">mycoheterotrophs</span>. The underground orchid's fleshy stem is connected to fungal threads in the soil. Bougoure et al. (2010) fed labelled carbon to broom honey myrtle (<i>Melaleuca uncinata</i>) shrubs and found it turned up in the orchid, carried there by the shared fungus. Nitrogen moved the same way.</p>`},
+{h:'Flowering in the dark',figs:['flower'],html:`
+<p>The flower head forms just under the surface in late autumn and winter. It is surrounded by pale bracts and holds up to about a hundred tiny flowers with a sweet scent. Small insects that live in the soil and litter, such as flies and termites, have been suggested as pollinators. Seeds develop in fleshy fruits that may be eaten and spread by small animals.</p>`},
+{h:'One of the rarest plants',html:`
+<p>Because it depends on both a particular fungus and broom honey myrtle, the orchid can only survive where both are present in undisturbed bushland. Clearing for farming has removed most of this habitat, and very few plants are known. Searching for it is slow work, as it is usually found only by carefully scraping back litter where cracks appear.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Mycoheterotrophy',text:'Gets food through a fungus.'},
+{type:'Structural',title:'No green leaves',text:'Does not photosynthesise.'},
+{type:'Structural',title:'Underground flowers',text:'Flowers just below the soil.'},
+{type:'Physiological',title:'Scented flowers',text:'Attract soil-dwelling insects.'},
+{type:'Structural',title:'Fleshy fruit',text:'May be eaten and spread by animals.'},
+{type:'Physiological',title:'Shared fungal network',text:'Linked to broom honey myrtle.'}
+],
+diagrams:[
+{id:'web',title:'Fed through a fungus',cap:'Carbon made by the shrub moves through a shared fungus into the orchid. After Bougoure et al. (2010). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Fungal link from shrub to orchid">
+<defs><marker id="ugo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<path class="ln" d="M20,70 L580,70"/><text x="30" y="60" class="s">Soil surface</text>
+<rect x="60" y="10" width="140" height="45" rx="10" class="acf"/><text x="130" y="38" class="a" text-anchor="middle">Broom shrub</text>
+<path class="ln" d="M130,55 L130,130"/>
+<rect x="230" y="120" width="160" height="45" rx="10" class="blf"/><text x="310" y="148" class="b" text-anchor="middle">Shared fungus</text>
+<rect x="430" y="90" width="140" height="45" rx="10" class="ocf"/><text x="500" y="118" class="o" text-anchor="middle">Orchid</text>
+<path class="ac" d="M135,135 L226,142" marker-end="url(#ugo)"/><path class="ac" d="M392,140 L428,122" marker-end="url(#ugo)"/>
+</svg>`},
+{id:'flower',title:'A buried flower head',cap:'Tiny flowers in a cup of bracts open just beneath the soil or litter. Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Underground flower head">
+<path class="ln" d="M20,50 L580,50"/><text x="30" y="40" class="s">Leaf litter and soil</text>
+<path class="ocf" d="M240,70 Q300,150 360,70 Z"/>
+<circle cx="285" cy="85" r="7" class="acf"/><circle cx="300" cy="80" r="7" class="acf"/><circle cx="315" cy="85" r="7" class="acf"/><circle cx="300" cy="95" r="7" class="acf"/>
+<path class="ln" d="M300,120 L300,170"/>
+<text x="380" y="90" class="a">Tiny flowers</text>
+<text x="380" y="120" class="o">Bract cup</text>
+</svg>`}
+],
+terms:[
+['Mycoheterotrophs','Plants that get their food from fungi rather than by photosynthesis.']
+],
+quiz:[
+{q:'Where does the underground orchid flower?',o:['On tall stems','Just beneath the soil surface','In tree tops','Underwater'],a:1,e:'It lives entirely underground.'},
+{q:'Where does the orchid get its food?',o:['Photosynthesis','From a fungus linked to shrubs','From insects it traps','From rainwater only'],a:1,e:'Bougoure et al. (2010).'},
+{q:'Which shrub is linked to the orchid through the fungus?',o:['Saltbush','Broom honey myrtle','Banksia','Spinifex'],a:1,e:'<i>Melaleuca uncinata</i>.'}
+],
+refs:[
+'Bougoure, J., Brundrett, M., Brown, A. &amp; Grierson, P.F. (2010). Carbon and nitrogen supply to the underground orchid, <i>Rhizanthella gardneri</i>. <i>New Phytologist</i> 186: 947–956.'
+]
+});
+
+</script>
 <script>/* s17-peacock-spider.js */
 SPECIES.push({
 id:'peacock-spider',name:'Peacock spiders',sci:'Maratus spp. (e.g. Maratus volans)',group:'Spiders',family:'Salticidae',
@@ -5680,6 +5979,70 @@ refs:[
 'Nagata, T. et al. (2012). Depth perception from image defocus in a jumping spider. <i>Science</i> 335: 469–471.',
 'Land, M.F. &amp; Nilsson, D.-E. (2012). <i>Animal Eyes</i>, 2nd edn. Oxford University Press.',
 'Photos and records: <a href="https://bie.ala.org.au/search?q=Maratus">Atlas of Living Australia</a>.'
+]
+});
+
+</script>
+<script>/* s170-ringtail-possum.js */
+SPECIES.push({
+id:'ringtail-possum',name:'Common ringtail possum',sci:'Pseudocheirus peregrinus',group:'Marsupials',family:'Pseudocheiridae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A leaf-eating possum that gets twice the goodness from its food by eating special droppings.',
+summary:'The common ringtail possum is a small, leaf-eating possum of eastern Australia and Tasmania, common in gardens as well as forests. It uses its curled, partly bare-tipped tail to grip branches and carry nest material. Eucalypt leaves are tough and low in nutrients. Chilcott and Hume (1985) showed that ringtails produce two kinds of droppings: normal hard pellets, and soft pellets from the caecum, which they eat again. This caecotrophy lets them extract extra protein and vitamins from their leafy diet.',
+stats:[['Mass','about 0.7–1.1 kg'],['Diet','Leaves, flowers, fruit'],['Tail','Prehensile, white tip'],['Nest','Leafy drey or tree hollow']],
+range:[],
+points:[[152.8,-27.5,'SE Queensland'],[151.0,-33.8,'Sydney region'],[145.0,-37.8,'Melbourne region'],[147.3,-42.5,'Tasmania']],
+sections:[
+{h:'A second helping',figs:['gut'],html:`
+<p>Ringtails are <span class="key">folivore</span> specialists that rely on microbes in an enlarged <span class="key">caecum</span> to break down leaf material, a form of <span class="key">hindgut fermentation</span>. Chilcott and Hume (1985) found that fine, nutrient-rich material is held back in the caecum while coarse fibre passes out as hard pellets. During the day, while resting, the possum produces soft caecal pellets and eats them straight from the anus. This is called <span class="key">caecotrophy</span>.</p>`},
+{h:'Why it works',figs:['pellets'],html:`
+<p>Soft caecal pellets are rich in microbial protein and vitamins made by the gut bacteria. Eating them gives the possum a second chance to digest and absorb these nutrients in the stomach and small intestine. This lets a small animal live on leaves that would otherwise be too poor in protein to support it.</p>`},
+{h:'Tail and drey',html:`
+<p>The ringtail's tail is prehensile: it can wrap around branches for grip and curl around bundles of leaves and bark to carry them. With these the possum builds a ball-shaped nest called a drey in dense shrubs or tree forks, or uses a tree hollow. Families may share dreys, and both parents help care for the young.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Caecotrophy',text:'Eats soft caecal pellets.'},
+{type:'Structural',title:'Enlarged caecum',text:'Houses fermenting microbes.'},
+{type:'Physiological',title:'Selective retention',text:'Fine particles held for digestion.'},
+{type:'Structural',title:'Prehensile tail',text:'Grips and carries nest material.'},
+{type:'Behavioural',title:'Drey building',text:'Ball-shaped leaf nests.'},
+{type:'Behavioural',title:'Nocturnal feeding',text:'Forages at night.'}
+],
+diagrams:[
+{id:'gut',title:'Sorting food in the gut',cap:'Coarse fibre passes out as hard pellets; fine, nutritious material is held in the caecum and later eaten as soft pellets. After Chilcott &amp; Hume (1985). Schematic.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Ringtail gut and caecotrophy">
+<defs><marker id="rtp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="70" width="120" height="50" rx="10" class="blf"/><text x="80" y="100" class="b" text-anchor="middle">Stomach</text>
+<rect x="220" y="20" width="160" height="60" rx="10" class="acf"/><text x="300" y="55" class="a" text-anchor="middle">Caecum (fine)</text>
+<rect x="220" y="120" width="160" height="50" rx="10" class="ocf"/><text x="300" y="150" class="o" text-anchor="middle">Colon (coarse)</text>
+<path class="ac" d="M142,90 L216,55" marker-end="url(#rtp)"/><path class="ac" d="M142,100 L216,140" marker-end="url(#rtp)"/>
+<text x="470" y="55" class="a" text-anchor="middle">Soft pellets: eaten</text>
+<text x="470" y="150" class="o" text-anchor="middle">Hard pellets: dropped</text>
+<path class="ac" d="M382,50 L400,50" marker-end="url(#rtp)"/><path class="ac" d="M382,145 L400,145" marker-end="url(#rtp)"/>
+</svg>`},
+{id:'pellets',title:'Two kinds of droppings',cap:'Soft caecal pellets are rich in microbial protein and vitamins; hard pellets are mostly fibre. Conceptual.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Soft versus hard pellets">
+<rect x="30" y="30" width="250" height="120" rx="14" class="acf"/>
+<text x="155" y="65" class="a" text-anchor="middle">Soft pellets</text>
+<text x="155" y="95" class="s" text-anchor="middle">protein, vitamins</text>
+<text x="155" y="118" class="s" text-anchor="middle">eaten again</text>
+<rect x="320" y="30" width="250" height="120" rx="14" class="ocf"/>
+<text x="445" y="65" class="o" text-anchor="middle">Hard pellets</text>
+<text x="445" y="95" class="s" text-anchor="middle">mostly fibre</text>
+<text x="445" y="118" class="s" text-anchor="middle">left behind</text>
+</svg>`}
+],
+terms:[
+['Caecotrophy','Eating soft, nutrient-rich droppings produced by the caecum to absorb more nutrients.']
+],
+quiz:[
+{q:'What is caecotrophy?',o:['Storing food in the cheeks','Eating soft caecal pellets to absorb more nutrients','Sleeping through winter','Climbing with the tail'],a:1,e:'Chilcott &amp; Hume (1985).'},
+{q:'What makes soft caecal pellets valuable?',o:['They are mostly fibre','They contain microbial protein and vitamins','They contain water only','They are sweet'],a:1,e:'Made by gut microbes.'},
+{q:'What does the ringtail use its tail for?',o:['Swimming','Gripping branches and carrying nest material','Digging','Signalling only'],a:1,e:'It is prehensile.'}
+],
+refs:[
+'Chilcott, M.J. &amp; Hume, I.D. (1985). Coprophagy and selective retention of fluid digesta: their role in the nutrition of the common ringtail possum, <i>Pseudocheirus peregrinus</i>. <i>Australian Journal of Zoology</i> 33: 1–15.'
 ]
 });
 
