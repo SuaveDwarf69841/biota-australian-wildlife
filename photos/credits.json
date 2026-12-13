@@ -1112,5 +1112,47 @@
   "artist": "Benjamint444",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "great-bowerbird": {
+  "file": "Chlamydera_nuchalis_by_Bowdler_Sharpe.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chlamydera_nuchalis_by_Bowdler_Sharpe.jpg",
+  "artist": "Richard Bowdler Sharpe",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "striped-possum": {
+  "file": "Striped_Possum_on_bananas_edited.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Striped_Possum_on_bananas_edited.jpg",
+  "artist": "Jacqui Rock",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "green-tree-python": {
+  "file": "M._viridis.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:M._viridis.jpg",
+  "artist": "TarnishedPath",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "cleaner-wrasse": {
+  "file": "Lábrido_limpiador_común_(Labroides_dimidiatus),_mar_Rojo,_Egipto,_2023-04-17,_DD_90.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:L%C3%A1brido_limpiador_com%C3%BAn_(Labroides_dimidiatus),_mar_Rojo,_Egipto,_2023-04-17,_DD_90.jpg",
+  "artist": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "giant-burrowing-cockroach": {
+  "file": "MP_-_Macropanesthia_rhinoceros_2.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:MP_-_Macropanesthia_rhinoceros_2.jpg",
+  "artist": "Mark Pellegrini (Raul654)",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "triggerplant": {
+  "file": "Stylidium_graminifolium_flower_spike.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Stylidium_graminifolium_flower_spike.jpg",
+  "artist": "Mick Stanic from Melbourne, Australia",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
  }
 }
