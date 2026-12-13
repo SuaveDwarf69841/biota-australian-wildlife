@@ -5,7 +5,7 @@ tagline:'A striped, ring-tailed wallaby that bounds up cliffs on padded, grippy 
 summary:'The yellow-footed rock-wallaby is one of Australia\'s most colourful marsupials, with yellow-orange limbs, a white cheek stripe and a ringed tail. It lives on rocky ranges and gorges in the semi-arid Flinders and Gawler Ranges of South Australia, western New South Wales and central-western Queensland. Thick, rough pads on its short hind feet grip bare rock, and its long tail helps it balance on ledges. Sharp (1997) followed rock-wallabies in Queensland and found that they depend on caves and crevices to escape the heat.',
 stats:[['Mass','about 6–11 kg'],['Habitat','Rocky ranges, gorges'],['Feet','Rough, padded soles'],['Diet','Grasses, forbs, browse']],
 range:[],
-points:[[138.6,-31.5,'Flinders Ranges'],[145.7,-30.6,'Gundabooka (NSW)'],[145.0,-24.5,'Central-west Qld']],
+points:[[138.6,-32.4,'Flinders Ranges'],[145.7,-30.6,'Gundabooka (NSW)'],[145.0,-24.5,'Central-west Qld']],
 sections:[
 {h:'Grip on bare rock',figs:['foot'],html:`
 <p>Rock-wallabies are <span class="key">saxicolous</span>, which means rock-dwelling. Compared with other wallabies their hind feet are short, and the soles are covered with thick, rough, granular pads that grip like the tread of a climbing shoe. The long tail is not used to prop the body but acts as a <span class="key">counterbalance</span> during leaps between ledges, and it is not prehensile.</p>`},
