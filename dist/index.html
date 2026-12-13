@@ -7242,6 +7242,63 @@ refs:[
 });
 
 </script>
+<script>/* s189-ant-mimic-spider.js */
+SPECIES.push({
+id:'ant-mimic-spider',name:'Ant-mimicking jumping spider',sci:'Myrmarachne spp.',group:'Spiders',family:'Salticidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A jumping spider disguised as an ant, right down to waving its front legs like antennae.',
+summary:'Myrmarachne jumping spiders of tropical Queensland look astonishingly like ants. Their bodies are narrowed into a fake waist and head, and they move in the jerky, zig-zag way that ants do. Many birds, wasps and spiders avoid ants, which bite, sting or taste bad, so looking like one is good protection. Ceccarelli (2008) filmed several North Queensland species and found that they also copy ant behaviour, holding up their front legs and waving them like antennae as they walk.',
+stats:[['Body length','about 5–8 mm'],['Disguise','Looks and moves like an ant'],['Legs held up','Front pair, like antennae'],['Range','Tropical Queensland']],
+range:[],
+points:[[145.8,-16.9,'Cairns'],[146.8,-19.3,'Townsville'],[153.0,-27.5,'Brisbane']],
+sections:[
+{h:'Dressed as an ant',figs:['body'],html:`
+<p>An ant has three body parts, six legs and two antennae, while a spider has two body parts and eight legs. <i>Myrmarachne</i> closes the gap by having a pinched-in waist on both body parts, so it appears to have three segments. This is <span class="key">Batesian mimicry</span>: a harmless or tasty animal copies a dangerous or distasteful one, so predators that have learned to avoid ants also leave the spider alone.</p>`},
+{h:'Acting the part',figs:['walk'],html:`
+<p>Looks are not enough on their own. Ceccarelli (2008) recorded Queensland <i>Myrmarachne</i> raising their first pair of legs and waving them up and down like ant antennae. They also walked in the stop-start, zig-zag pattern of foraging ants, rather than the smooth movement of most jumping spiders, and often lived close to the ants they resembled.</p>`},
+{h:'Still a jumping spider',html:`
+<p>Underneath the disguise, <i>Myrmarachne</i> has the large forward-facing <span class="key">principal eyes</span> of a jumping spider, giving it sharp vision for spotting prey and predators. Males have long, forward-pointing jaws used in contests with rival males.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Narrow waist',text:'Mimics an ant\'s body.'},
+{type:'Behavioural',title:'Antenna waving',text:'Front legs held up.'},
+{type:'Behavioural',title:'Ant-like walk',text:'Stop-start zig-zag gait.'},
+{type:'Structural',title:'Principal eyes',text:'Sharp jumping-spider vision.'},
+{type:'Behavioural',title:'Lives near ants',text:'Blends into the crowd.'},
+{type:'Structural',title:'Long male jaws',text:'Used in rival contests.'}
+],
+diagrams:[
+{id:'body',title:'Spider versus ant body plan',cap:'Constrictions in the spider\'s body create the look of an ant\'s three segments, and raised front legs stand in for antennae. Schematic, after Ceccarelli (2008).',
+svg:`<svg viewBox="0 0 600 190" role="img" aria-label="Ant mimic body plan">
+<ellipse cx="160" cy="90" rx="30" ry="22" class="blf"/><ellipse cx="215" cy="90" rx="20" ry="16" class="blf"/><ellipse cx="275" cy="90" rx="38" ry="26" class="blf"/>
+<ellipse cx="350" cy="90" rx="30" ry="22" class="acf"/><ellipse cx="405" cy="90" rx="20" ry="16" class="acf"/><ellipse cx="465" cy="90" rx="38" ry="26" class="acf"/>
+<path class="ln" d="M135,80 L110,45 M375,80 L350,45"/>
+<text x="210" y="150" class="b" text-anchor="middle">Ant</text>
+<text x="405" y="150" class="a" text-anchor="middle">Myrmarachne</text>
+<text x="300" y="30" class="s" text-anchor="middle">Antennae or raised front legs</text>
+</svg>`},
+{id:'walk',title:'Moving like an ant',cap:'Mimics combine body shape, leg waving and an ant-like walk. Conceptual, after Ceccarelli (2008).',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Elements of ant mimicry">
+<rect x="20" y="40" width="170" height="80" rx="14" class="blf"/><text x="105" y="75" class="b" text-anchor="middle">Ant-shaped</text><text x="105" y="97" class="b" text-anchor="middle">body</text>
+<rect x="215" y="40" width="170" height="80" rx="14" class="ocf"/><text x="300" y="75" class="o" text-anchor="middle">Front legs</text><text x="300" y="97" class="o" text-anchor="middle">wave like antennae</text>
+<rect x="410" y="40" width="170" height="80" rx="14" class="acf"/><text x="495" y="75" class="a" text-anchor="middle">Zig-zag,</text><text x="495" y="97" class="a" text-anchor="middle">stop-start walk</text>
+</svg>`}
+],
+terms:[
+['Batesian mimicry','Protective resemblance in which a harmless species looks like a harmful or distasteful one, so predators avoid it.']
+],
+quiz:[
+{q:'What does Myrmarachne mimic?',o:['Wasps','Ants','Bird droppings','Leaves'],a:1,e:'Ceccarelli (2008).'},
+{q:'What do its raised front legs imitate?',o:['Wings','Antennae','A sting','Mandibles'],a:1,e:'They wave like ant antennae.'},
+{q:'Why does looking like an ant help?',o:['Ants are easy to catch','Many predators avoid ants','It helps it fly','It makes silk stronger'],a:1,e:'Batesian mimicry.'}
+],
+refs:[
+'Ceccarelli, F.S. (2008). Behavioral mimicry in <i>Myrmarachne</i> species (Araneae, Salticidae) from North Queensland, Australia. <i>Journal of Arachnology</i> 36: 344–351.'
+]
+});
+
+</script>
 <script>/* s19-inland-taipan.js */
 SPECIES.push({
 id:'inland-taipan',name:'Inland taipan',sci:'Oxyuranus microlepidotus',group:'Reptiles',family:'Elapidae',
@@ -7317,6 +7374,303 @@ refs:[
 'Cogger, H.G. (2014). <i>Reptiles and Amphibians of Australia</i>, 7th edn. CSIRO Publishing.',
 'Shine, R. (1991). <i>Australian Snakes: A Natural History</i>. Reed Books.',
 'Photos and records: <a href="https://bie.ala.org.au/search?q=Oxyuranus%20microlepidotus">Atlas of Living Australia</a>.'
+]
+});
+
+</script>
+<script>/* s190-spinifex-pigeon.js */
+SPECIES.push({
+id:'spinifex-pigeon',name:'Spinifex pigeon',sci:'Geophaps plumifera',group:'Birds',family:'Columbidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A crested desert pigeon that keeps its cool on scorching rocky ranges.',
+summary:'The spinifex pigeon is a small, rusty-coloured pigeon with a tall pointed crest and red facial skin, living among the spinifex and rocks of Australia\'s hot, arid north and centre. It feeds on the ground on seeds and must drink, yet it lives where summer air temperatures often exceed body temperature. Withers and Williams (1990) measured its metabolism and breathing and found it has an unusually low metabolic rate and handles heat very well, helping it save both energy and water.',
+stats:[['Length','about 20–22 cm'],['Mass','about 80–100 g'],['Diet','Grass and herb seeds'],['Habitat','Rocky spinifex country']],
+range:[],
+points:[[118.6,-21.5,'Pilbara'],[127.5,-17.5,'Kimberley'],[133.9,-23.7,'Alice Springs'],[139.5,-20.7,'Mount Isa']],
+sections:[
+{h:'A low-energy lifestyle',figs:['bmr'],html:`
+<p>Withers and Williams (1990) found that the spinifex pigeon's <span class="key">basal metabolic rate (BMR)</span> is well below that expected for a bird of its size. Producing less internal heat means less heat to get rid of in hot weather, and less food and water needed overall, an advantage where seeds and water can be patchy.</p>`},
+{h:'Handling the heat',figs:['heat'],html:`
+<p>In the same study, the pigeons coped with high air temperatures at little extra metabolic cost. When they do need to cool, birds lose heat by panting and <span class="key">evaporative cooling</span> from the airways. Pigeons rest in the shade of rocks and spinifex during the hottest hours and feed in the morning and late afternoon.</p>`},
+{h:'Life in the spinifex',html:`
+<p>Their rusty, barred plumage matches red rock and soil, giving good camouflage when they freeze. They run fast between clumps of spinifex rather than flying far, and live in small groups that visit rock pools and soaks to drink each day.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Low metabolic rate',text:'Less heat and water needed.'},
+{type:'Physiological',title:'Heat tolerance',text:'Copes with high air temperatures.'},
+{type:'Physiological',title:'Evaporative cooling',text:'Panting sheds heat.'},
+{type:'Behavioural',title:'Shade seeking',text:'Rests through midday.'},
+{type:'Structural',title:'Rust-coloured plumage',text:'Matches red rocks.'},
+{type:'Behavioural',title:'Daily drinking',text:'Visits rock pools.'}
+],
+diagrams:[
+{id:'bmr',title:'Lower than expected',cap:'The spinifex pigeon\'s basal metabolic rate is below that predicted for a bird of its size. Bar heights are illustrative, after Withers &amp; Williams (1990).',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Metabolic rate comparison">
+<line x1="120" y1="170" x2="500" y2="170" class="ln"/>
+<rect x="170" y="45" width="100" height="125" rx="6" class="ocf"/>
+<rect x="350" y="100" width="100" height="70" rx="6" class="acf"/>
+<text x="220" y="35" class="o" text-anchor="middle">Expected</text>
+<text x="400" y="90" class="a" text-anchor="middle">Spinifex pigeon</text>
+<text x="310" y="192" class="s" text-anchor="middle">Basal metabolic rate</text>
+</svg>`},
+{id:'heat',title:'Ways to stay cool',cap:'Low heat production, tolerance of hot air, evaporative cooling and shade all reduce the cost of desert heat. Conceptual.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Pigeon cooling strategies">
+<rect x="10" y="40" width="135" height="80" rx="14" class="acf"/><text x="77" y="75" class="a" text-anchor="middle">Low</text><text x="77" y="97" class="a" text-anchor="middle">metabolism</text>
+<rect x="160" y="40" width="135" height="80" rx="14" class="ocf"/><text x="227" y="75" class="o" text-anchor="middle">Tolerates</text><text x="227" y="97" class="o" text-anchor="middle">hot air</text>
+<rect x="310" y="40" width="135" height="80" rx="14" class="blf"/><text x="377" y="75" class="b" text-anchor="middle">Panting</text><text x="377" y="97" class="b" text-anchor="middle">when needed</text>
+<rect x="460" y="40" width="130" height="80" rx="14" class="acf"/><text x="525" y="75" class="a" text-anchor="middle">Rests</text><text x="525" y="97" class="a" text-anchor="middle">in shade</text>
+</svg>`}
+],
+terms:[
+['Arid zone','The dry interior of Australia, where low, unreliable rainfall and high temperatures shape how plants and animals live.']
+],
+quiz:[
+{q:'What did Withers and Williams (1990) find about the pigeon\'s metabolism?',o:['It is unusually high','It is lower than expected for its size','It is the same as a mammal\'s','It stops at night'],a:1,e:'A low BMR.'},
+{q:'Why is a low metabolic rate useful in the desert?',o:['It makes feathers grow','Less heat to lose and less food and water needed','It helps swimming','It makes eggs bigger'],a:1,e:'Saves energy and water.'},
+{q:'When are spinifex pigeons most active?',o:['At midday','Morning and late afternoon','Only at night','Only in rain'],a:1,e:'They rest in shade at midday.'}
+],
+refs:[
+'Withers, P.C. &amp; Williams, J.B. (1990). Metabolic and respiratory physiology of an arid-adapted Australian bird, the spinifex pigeon. <i>Condor</i> 92: 961–969.'
+]
+});
+
+</script>
+<script>/* s191-gidgee-skink.js */
+SPECIES.push({
+id:'gidgee-skink',name:'Gidgee skink',sci:'Egernia stokesii',group:'Reptiles',family:'Scincidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A spiny-tailed lizard that lives in family groups, sharing a rock crevice for years.',
+summary:'The gidgee skink is a stocky, spiny lizard of the rocky outcrops and dry woodlands of inland Australia. Unusually for a reptile, it lives in stable groups that share the same rock crevice or log for years. Gardner and colleagues (2001) used genetic tests to show that these groups are mostly families: parents living with offspring from several years. Group members also share the job of watching for danger, a benefit of living together.',
+stats:[['Length','up to about 27 cm'],['Social life','Stable family groups'],['Young','Born live'],['Shelter','Rock crevices, logs']],
+range:[],
+points:[[120.5,-28.5,'Mid-west WA'],[134.5,-29.5,'Central SA'],[143.0,-31.0,'Western NSW']],
+sections:[
+{h:'A lizard family',figs:['family'],html:`
+<p>Most lizards live alone, but gidgee skinks live in groups of a few to more than a dozen. Gardner and colleagues (2001) compared the DNA of group members and found that most groups were made up of an adult pair and their young from several years. Duffield and Bull (2002) followed marked lizards and showed that the same individuals stayed together in the same crevice over years, making these some of the most stable social groups known in reptiles.</p>`},
+{h:'Safety in numbers',figs:['watch'],html:`
+<p>Living together brings shared <span class="key">vigilance</span>: with several pairs of eyes, a predator is more likely to be spotted early. Studies of gidgee skinks found that individuals in groups were quick to react to danger, so each lizard could spend more time basking and feeding. Young skinks also gain from sheltering with their parents rather than facing the world alone.</p>`},
+{h:'Spines and a wedge',html:`
+<p>When threatened, a gidgee skink retreats into a narrow crevice and inflates its body, wedging itself in place. The rough, spiny scales on its short, thick tail face outwards, making it very hard for a predator to pull it out. Females are <span class="key">viviparous</span>, giving birth to live young that join the family group.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Family groups',text:'Parents live with offspring.'},
+{type:'Behavioural',title:'Shared vigilance',text:'Group spots danger sooner.'},
+{type:'Behavioural',title:'Site fidelity',text:'Same crevice for years.'},
+{type:'Structural',title:'Spiny tail',text:'Blocks crevice entrance.'},
+{type:'Behavioural',title:'Wedging defence',text:'Inflates body in a crack.'},
+{type:'Physiological',title:'Live birth',text:'Young join the group.'}
+],
+diagrams:[
+{id:'family',title:'Who lives in a crevice',cap:'A typical group is an adult pair plus young from several years. Conceptual, after Gardner et al. (2001).',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Gidgee skink family group">
+<rect x="40" y="30" width="520" height="120" rx="20" class="lnf"/>
+<ellipse cx="130" cy="90" rx="50" ry="22" class="ocf"/><ellipse cx="250" cy="90" rx="50" ry="22" class="ocf"/>
+<ellipse cx="350" cy="95" rx="30" ry="14" class="acf"/><ellipse cx="420" cy="95" rx="25" ry="12" class="acf"/><ellipse cx="485" cy="95" rx="20" ry="10" class="acf"/>
+<text x="190" y="140" class="o" text-anchor="middle">Adult pair</text>
+<text x="420" y="140" class="a" text-anchor="middle">Young of several years</text>
+<text x="300" y="22" class="s" text-anchor="middle">Shared rock crevice</text>
+</svg>`},
+{id:'watch',title:'More eyes, earlier warning',cap:'In a group, a predator is more likely to be spotted early, so each lizard can spend less time watching. Illustrative.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Group vigilance benefit">
+<line x1="120" y1="170" x2="500" y2="170" class="ln"/>
+<rect x="170" y="100" width="100" height="70" rx="6" class="ocf"/>
+<rect x="350" y="40" width="100" height="130" rx="6" class="acf"/>
+<text x="220" y="90" class="o" text-anchor="middle">Alone</text>
+<text x="400" y="30" class="a" text-anchor="middle">In a group</text>
+<text x="310" y="192" class="s" text-anchor="middle">Chance of early detection</text>
+</svg>`}
+],
+terms:[
+['Family group','A social group made up of parents and their offspring living together.']
+],
+quiz:[
+{q:'What did genetic tests show about gidgee skink groups?',o:['They are random strangers','They are mostly families','They are all males','They are all one age'],a:1,e:'Gardner et al. (2001).'},
+{q:'How does a threatened gidgee skink defend itself?',o:['Sprays venom','Wedges into a crevice and inflates','Drops into water','Glides away'],a:1,e:'Its spiny tail blocks the entrance.'},
+{q:'What is one benefit of living in a group?',o:['Less food','Shared vigilance against predators','Faster swimming','Larger eggs'],a:1,e:'More eyes watching.'}
+],
+refs:[
+'Gardner, M.G., Bull, C.M., Cooper, S.J.B. &amp; Duffield, G.A. (2001). Genetic evidence for a family structure in stable social aggregations of the Australian lizard <i>Egernia stokesii</i>. <i>Molecular Ecology</i> 10.',
+'Duffield, G.A. &amp; Bull, C.M. (2002). Stable social aggregations in an Australian lizard, <i>Egernia stokesii</i>. <i>Naturwissenschaften</i> 89.'
+]
+});
+
+</script>
+<script>/* s192-epaulette-shark.js */
+SPECIES.push({
+id:'epaulette-shark',name:'Epaulette shark',sci:'Hemiscyllium ocellatum',group:'Sharks',family:'Hemiscylliidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A small reef shark that walks on its fins and survives hours with almost no oxygen.',
+summary:'The epaulette shark is a slender, spotted shark about a metre long that lives on the shallow reef flats of the Great Barrier Reef. It has a large black spot ringed in white behind each pectoral fin, like a soldier\'s epaulette. At night, when low tides trap water in isolated pools, oxygen levels can fall to very low levels. Wise, Mulvey and Renshaw (1998) showed that this shark can survive such low oxygen for hours, and it can even crawl between pools on its paddle-like fins.',
+stats:[['Length','up to about 1 m'],['Habitat','Shallow reef flats'],['Movement','Walks on its fins'],['Special skill','Hypoxia tolerance']],
+range:[],
+points:[[145.5,-15.0,'Northern GBR'],[146.8,-19.0,'Townsville reefs'],[151.9,-23.4,'Heron Island']],
+sections:[
+{h:'Surviving with little oxygen',figs:['tide'],html:`
+<p>On a reef flat at night, coral, algae and animals keep using oxygen while photosynthesis stops, so oxygen in trapped tide pools can fall sharply. Wise and colleagues (1998) exposed epaulette sharks to very low oxygen and found they survived for hours. This <span class="key">hypoxia tolerance</span> lets the shark stay and feed in pools that would kill most other sharks.</p>`},
+{h:'Shutting down to save energy',figs:['response'],html:`
+<p>Routley, Nilsson and Renshaw (2002) found that when oxygen falls, the epaulette shark slows its heart and breathing and lowers its energy use, a form of <span class="key">metabolic depression</span>. Using less energy means its oxygen supply lasts much longer. Earlier exposure to low oxygen even made later responses stronger.</p>`},
+{h:'Walking on fins',html:`
+<p>Epaulette sharks often move along the bottom by "walking" on their muscular pectoral and pelvic fins, bending the body from side to side. This lets them clamber over coral and, at very low tide, cross between pools in shallow water. They hunt worms, crabs and small fish in crevices, using their sense of smell and <span class="key">electroreception</span> to find hidden prey.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Hypoxia tolerance',text:'Survives low oxygen for hours.'},
+{type:'Physiological',title:'Metabolic depression',text:'Uses less energy when oxygen is low.'},
+{type:'Behavioural',title:'Fin walking',text:'Crawls over reef and between pools.'},
+{type:'Structural',title:'Paddle-like fins',text:'Muscular for walking.'},
+{type:'Structural',title:'Eyespot markings',text:'Large spots behind fins.'},
+{type:'Physiological',title:'Electroreception',text:'Finds hidden prey.'}
+],
+diagrams:[
+{id:'tide',title:'Night on the reef flat',cap:'At low tide at night, oxygen in trapped pools falls as respiration continues without photosynthesis. Conceptual.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Night low tide oxygen drop">
+<defs><marker id="eps" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="40" width="160" height="80" rx="14" class="blf"/><text x="100" y="75" class="b" text-anchor="middle">Low tide</text><text x="100" y="97" class="b" text-anchor="middle">traps pools</text>
+<rect x="220" y="40" width="160" height="80" rx="14" class="ocf"/><text x="300" y="75" class="o" text-anchor="middle">No sunlight,</text><text x="300" y="97" class="o" text-anchor="middle">no photosynthesis</text>
+<rect x="420" y="40" width="160" height="80" rx="14" class="acf"/><text x="500" y="75" class="a" text-anchor="middle">Oxygen</text><text x="500" y="97" class="a" text-anchor="middle">falls sharply</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#eps)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#eps)"/>
+</svg>`},
+{id:'response',title:'Saving oxygen',cap:'When oxygen falls, heart rate, breathing and energy use all drop, stretching the oxygen supply. Illustrative, after Routley et al. (2002).',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Metabolic response to hypoxia">
+<line x1="120" y1="170" x2="500" y2="170" class="ln"/>
+<rect x="170" y="40" width="100" height="130" rx="6" class="ocf"/>
+<rect x="350" y="105" width="100" height="65" rx="6" class="acf"/>
+<text x="220" y="30" class="o" text-anchor="middle">Normal oxygen</text>
+<text x="400" y="95" class="a" text-anchor="middle">Low oxygen</text>
+<text x="310" y="192" class="s" text-anchor="middle">Energy use</text>
+</svg>`}
+],
+terms:[
+['Hypoxia tolerance','The ability to survive conditions with very little oxygen.']
+],
+quiz:[
+{q:'Why does oxygen fall in reef pools at night?',o:['The water boils','Respiration continues but photosynthesis stops','Sharks breathe it all','Rain dilutes it'],a:1,e:'No sunlight for photosynthesis.'},
+{q:'How does the epaulette shark make its oxygen last?',o:['By swimming faster','By lowering its energy use','By breathing air','By growing gills'],a:1,e:'Metabolic depression.'},
+{q:'How does it move between pools?',o:['It glides','It walks on its fins','It jumps','It is carried by birds'],a:1,e:'Muscular paddle-like fins.'}
+],
+refs:[
+'Wise, G., Mulvey, J.M. &amp; Renshaw, G.M.C. (1998). Hypoxia tolerance in the epaulette shark (<i>Hemiscyllium ocellatum</i>). <i>Journal of Experimental Zoology</i> 281.',
+'Routley, M.H., Nilsson, G.E. &amp; Renshaw, G.M.C. (2002). Exposure to hypoxia primes the respiratory and metabolic responses of the epaulette shark to progressive hypoxia. <i>Comparative Biochemistry and Physiology A</i> 131.'
+]
+});
+
+</script>
+<script>/* s193-plague-locust.js */
+SPECIES.push({
+id:'plague-locust',name:'Australian plague locust',sci:'Chortoicetes terminifera',group:'Insects',family:'Acrididae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A grasshopper that changes its behaviour when crowded and can form swarms of billions.',
+summary:'The Australian plague locust is a small grasshopper of the inland grasslands of eastern and western Australia. Most of the time it lives at low numbers and behaves like an ordinary grasshopper. But after good rains, when numbers build up, the insects begin to crowd together, march in bands and later fly in huge swarms that can damage crops and pasture. Gray and colleagues (2009) showed that crowding alone switches young locusts from avoiding each other to being attracted to each other.',
+stats:[['Length','about 2–4 cm'],['Swarms','Can contain billions'],['Diet','Grasses and crops'],['Trigger','Rain, then crowding']],
+range:[],
+points:[[118.5,-31.5,'WA wheatbelt'],[139.0,-32.5,'Flinders Ranges'],[146.0,-28.5,'SW Queensland'],[146.0,-33.0,'Central-west NSW']],
+sections:[
+{h:'Changing with the crowd',figs:['phase'],html:`
+<p>Locusts show <span class="key">phase polyphenism</span>: the same species can exist in a solitary form and a gregarious, swarming form. Gray and colleagues (2009) kept young Australian plague locusts either alone or in crowds. Isolated locusts tended to avoid others, while crowded ones became more active and were drawn towards other locusts. This <span class="key">phenotypic plasticity</span> in behaviour is the first step towards forming marching bands and swarms.</p>`},
+{h:'From rain to swarm',figs:['cycle'],html:`
+<p>Heavy rain in the inland produces a flush of green grass. Locusts breed fast on this food, laying eggs in bare soil, and numbers can rise very quickly over a few generations. As the grass dries off, the crowded hoppers band together and the winged adults take off in swarms, flying on warm winds to new areas, sometimes hundreds of kilometres away.</p>`},
+{h:'Surviving the dry',html:`
+<p>In dry times, eggs laid in the soil can pause their development in a state of <span class="key">seasonal diapause</span> and wait for rain. This lets the population survive long droughts at low numbers, ready to respond quickly when conditions improve.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Crowding response',text:'Becomes attracted to others.'},
+{type:'Behavioural',title:'Marching bands',text:'Young move together.'},
+{type:'Behavioural',title:'Swarm flight',text:'Adults travel far on winds.'},
+{type:'Physiological',title:'Fast breeding',text:'Numbers rise after rain.'},
+{type:'Physiological',title:'Egg diapause',text:'Eggs wait for rain.'},
+{type:'Structural',title:'Strong jumping legs',text:'Escape and movement.'}
+],
+diagrams:[
+{id:'phase',title:'Solitary versus gregarious',cap:'Isolated young locusts avoid others; crowded ones are attracted to them. Conceptual, after Gray et al. (2009).',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Locust phase change">
+<defs><marker id="apl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="30" y="50" width="200" height="80" rx="14" class="blf"/><text x="130" y="85" class="b" text-anchor="middle">Solitary</text><text x="130" y="107" class="s" text-anchor="middle">avoids others</text>
+<rect x="370" y="50" width="200" height="80" rx="14" class="ocf"/><text x="470" y="85" class="o" text-anchor="middle">Gregarious</text><text x="470" y="107" class="s" text-anchor="middle">joins others</text>
+<path class="ac" d="M232,90 L366,90" marker-end="url(#apl)"/>
+<text x="300" y="80" class="a" text-anchor="middle">crowding</text>
+</svg>`},
+{id:'cycle',title:'How a plague builds',cap:'Rain brings green grass, fast breeding raises numbers, and crowding leads to bands and swarms. Conceptual.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Locust plague build-up">
+<defs><marker id="apm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="40" width="160" height="80" rx="14" class="blf"/><text x="100" y="75" class="b" text-anchor="middle">Rain,</text><text x="100" y="97" class="b" text-anchor="middle">green grass</text>
+<rect x="220" y="40" width="160" height="80" rx="14" class="acf"/><text x="300" y="75" class="a" text-anchor="middle">Fast breeding,</text><text x="300" y="97" class="a" text-anchor="middle">crowding</text>
+<rect x="420" y="40" width="160" height="80" rx="14" class="ocf"/><text x="500" y="75" class="o" text-anchor="middle">Bands</text><text x="500" y="97" class="o" text-anchor="middle">and swarms</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#apm)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#apm)"/>
+</svg>`}
+],
+terms:[
+['Phase polyphenism','The ability of one species to switch between distinct forms, such as solitary and swarming locusts, depending on conditions like crowding.']
+],
+quiz:[
+{q:'What triggers the switch to gregarious behaviour?',o:['Cold weather','Crowding','Moonlight','Salt'],a:1,e:'Gray et al. (2009).'},
+{q:'What usually comes before a locust plague?',o:['Drought only','Heavy rain and green grass','Snow','Bushfire'],a:1,e:'Food lets numbers build up.'},
+{q:'How do eggs survive long dry periods?',o:['They float','They pause in diapause until rain','They hatch early','They are eaten'],a:1,e:'Seasonal diapause.'}
+],
+refs:[
+'Gray, L.J., Sword, G.A., Anstey, M.L., Clissold, F.J. &amp; Simpson, S.J. (2009). Behavioural phase polyphenism in the Australian plague locust (<i>Chortoicetes terminifera</i>). <i>Biology Letters</i> 5: 306–309.'
+]
+});
+
+</script>
+<script>/* s194-fairy-aprons.js */
+SPECIES.push({
+id:'fairy-aprons',name:'Fairy aprons bladderwort',sci:'Utricularia dichotoma',group:'Plants',family:'Lentibulariaceae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A pretty purple flower with underground traps that suck in prey faster than you can blink.',
+summary:'Fairy aprons is a small bladderwort of wet, boggy ground in south-eastern Australia, best known for its purple, apron-shaped flowers. Hidden in the waterlogged soil are its real secret: hundreds of tiny bladders, each a vacuum-powered trap. When a small animal brushes trigger hairs on a bladder\'s door, the trap opens and water rushes in, carrying the prey with it. Vincent and colleagues (2011) filmed bladderwort traps with high-speed cameras and found they fire in less than a millisecond, among the fastest movements known in plants.',
+stats:[['Height','about 5–30 cm'],['Flowers','Purple, apron-shaped'],['Traps','Tiny underground bladders'],['Speed','Fires in under 1 ms']],
+range:[],
+points:[[153.0,-27.5,'Brisbane'],[151.2,-33.9,'Sydney'],[145.0,-37.8,'Melbourne'],[138.6,-34.9,'Adelaide'],[147.3,-42.9,'Hobart']],
+sections:[
+{h:'Setting the trap',figs:['bladder'],html:`
+<p>Each bladder is a <span class="key">bladder trap</span> a few millimetres long. Glands in its wall pump water out, so the walls bend inward and the pressure inside drops below that outside. A watertight door, held shut by its curved shape, keeps the trap set. This <span class="key">carnivorous plant</span> can then wait, loaded like a spring.</p>`},
+{h:'Faster than a blink',figs:['fire'],html:`
+<p>When a tiny animal such as a water flea touches the trigger hairs on the door, the door suddenly buckles inward. Vincent and colleagues (2011) found this happens in less than a millisecond. The bent walls spring back, water rushes in, and the prey is sucked inside before the door closes again. The bladder then digests the prey and resets by pumping out water over the next hour or so.</p>`},
+{h:'Why catch animals',html:`
+<p>Bladderworts grow in wet soils and water that are poor in nitrogen and phosphorus. Trapping tiny animals supplies these nutrients. Fairy aprons has no true roots; its trap-bearing stems spread through the soil while the flowers rise above the ground to attract pollinating insects.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Bladder traps',text:'Vacuum-powered suction traps.'},
+{type:'Physiological',title:'Water pumping',text:'Glands set the trap.'},
+{type:'Structural',title:'Trigger hairs',text:'Detect passing prey.'},
+{type:'Physiological',title:'Ultra-fast firing',text:'Under a millisecond.'},
+{type:'Physiological',title:'Digestive glands',text:'Absorb nutrients from prey.'},
+{type:'Structural',title:'Showy flowers',text:'Attract pollinators.'}
+],
+diagrams:[
+{id:'bladder',title:'A loaded trap',cap:'Pumping water out lowers the pressure inside the bladder, bending its walls inward; the door holds the trap set. Schematic, after Vincent et al. (2011).',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Bladderwort trap set">
+<defs><marker id="utr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<path d="M150,60 Q300,95 450,60 Q480,100 450,140 Q300,105 150,140 Q120,100 150,60 Z" class="blf"/>
+<rect x="440" y="80" width="14" height="40" rx="4" class="ocf"/>
+<path class="ac" d="M300,110 L300,175" marker-end="url(#utr)"/>
+<text x="300" y="40" class="b" text-anchor="middle">Walls bent inward</text>
+<text x="520" y="105" class="o" text-anchor="middle">Door</text>
+<text x="380" y="190" class="a" text-anchor="middle">Water pumped out</text>
+</svg>`},
+{id:'fire',title:'Firing the trap',cap:'Touch on the trigger hairs makes the door buckle; water and prey rush in; the trap resets. Conceptual sequence, after Vincent et al. (2011).',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Bladderwort firing sequence">
+<defs><marker id="uts" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="40" width="160" height="80" rx="14" class="ocf"/><text x="100" y="75" class="o" text-anchor="middle">Prey touches</text><text x="100" y="97" class="o" text-anchor="middle">trigger hairs</text>
+<rect x="220" y="40" width="160" height="80" rx="14" class="acf"/><text x="300" y="75" class="a" text-anchor="middle">Door buckles,</text><text x="300" y="97" class="a" text-anchor="middle">water rushes in</text>
+<rect x="420" y="40" width="160" height="80" rx="14" class="blf"/><text x="500" y="75" class="b" text-anchor="middle">Digest prey,</text><text x="500" y="97" class="b" text-anchor="middle">reset trap</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#uts)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#uts)"/>
+</svg>`}
+],
+terms:[
+['Bladder trap','A small, hollow trap in bladderworts that is set by pumping out water and fires by sucking in prey.']
+],
+quiz:[
+{q:'How is a bladderwort trap set?',o:['By filling with air','By pumping water out to lower the pressure','By growing spikes','By making glue'],a:1,e:'The walls bend inward.'},
+{q:'How fast does the trap fire?',o:['About a second','About a minute','Less than a millisecond','About a day'],a:2,e:'Vincent et al. (2011).'},
+{q:'Why does fairy aprons catch tiny animals?',o:['For water','For nitrogen and phosphorus','For warmth','For colour'],a:1,e:'Its wet soils are nutrient-poor.'}
+],
+refs:[
+'Vincent, O., Weißkopf, C., Poppinga, S., Masselter, T., Speck, T., Joyeux, M., Quilliet, C. &amp; Marmottant, P. (2011). Ultra-fast underwater suction traps. <i>Proceedings of the Royal Society B</i> 278: 2909–2914.'
 ]
 });
 
