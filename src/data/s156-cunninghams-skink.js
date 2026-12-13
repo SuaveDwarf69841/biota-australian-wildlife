@@ -30,7 +30,7 @@ svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Family group on an outcro
 <path class="ln" d="M250,90 L270,160 M360,95 L350,165"/>
 <text x="300" y="40" class="o" text-anchor="middle">Rock outcrop</text>
 <text x="150" y="160" class="a" text-anchor="middle">Adult pair</text>
-<text x="450" y="160" class="a" text-anchor="middle">Young of several years</text>
+<text x="420" y="160" class="a" text-anchor="middle">Young of several years</text>
 </svg>`},
 {id:'wedge',title:'Locking into a crack',cap:'The skink inflates its body and presses spiny scales against the rock. Schematic.',
 svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Wedging into a crevice">
