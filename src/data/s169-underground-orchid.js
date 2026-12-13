@@ -2,7 +2,7 @@ SPECIES.push({
 id:'underground-orchid',name:'Western underground orchid',sci:'Rhizanthella gardneri',group:'Plants',family:'Orchidaceae',
 iucn:'Critically Endangered',epbc:'Critically Endangered',
 tagline:'An orchid that lives and even flowers entirely underground, fed by a fungus linked to a shrub.',
-summary:'The western underground orchid lives its whole life below the soil surface in the Western Australian wheatbelt. It has no green leaves and cannot photosynthesise. Its flower head, a cup of small purplish flowers, opens just beneath the soil or leaf litter, often causing a small crack in the ground. Bougoure et al. (2010) traced labelled carbon and nitrogen and showed the orchid gets its food from a fungus that also connects to the roots of broom honey myrtle shrubs, so it is effectively fed by the shrub through the fungus.',
+summary:'The western underground orchid lives its whole life below the soil surface in the Western Australian wheatbelt. It has no green leaves and cannot photosynthesise. Its flower head, a cup of small reddish-purple flowers, opens just beneath the soil or leaf litter, often causing a small crack in the ground. Bougoure et al. (2010) traced labelled carbon and nitrogen and showed the orchid gets its food from a fungus that also connects to the roots of broom honey myrtle shrubs, so it is effectively fed by the shrub through the fungus.',
 stats:[['Size','Flower head about 1.5 cm across'],['Leaves','None green'],['Food','Via fungus from shrubs'],['Known plants','Very few, wheatbelt WA']],
 range:[],
 points:[[117.9,-32.3,'Central wheatbelt, WA']],
