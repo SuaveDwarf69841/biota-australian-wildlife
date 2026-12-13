@@ -1322,5 +1322,40 @@
   "artist": "User DO'Neil on en.wikipedia",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "spinifex-pigeon": {
+  "file": "Spinifex_Pigeon_0A2A1585.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Spinifex_Pigeon_0A2A1585.jpg",
+  "artist": "JJ Harrison",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "gidgee-skink": {
+  "file": "2009-03-07Egernia_stokesii059.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2009-03-07Egernia_stokesii059.jpg",
+  "artist": "Wildfeuer",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "epaulette-shark": {
+  "file": "Hemiscyllium_ocellatum_060417w1.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Hemiscyllium_ocellatum_060417w1.jpg",
+  "artist": "User:Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "plague-locust": {
+  "file": "Chortoicetes_terminifera_(Walker)_cain629.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chortoicetes_terminifera_(Walker)_cain629.jpg",
+  "artist": "Image in public domain, per http://www.ento.csiro.au/aicn/image.htm",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "fairy-aprons": {
+  "file": "Utricularia_dichotoma_image_01.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Utricularia_dichotoma_image_01.jpg",
+  "artist": "Allthingsnative",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
