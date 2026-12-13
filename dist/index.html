@@ -6874,6 +6874,374 @@ refs:[
 });
 
 </script>
+<script>/* s183-fishing-spider.js */
+SPECIES.push({
+id:'fishing-spider',name:'Australian fishing spider',sci:'Dolomedes facetus',group:'Spiders',family:'Pisauridae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A spider that runs on water, feels ripples with its feet and can catch small fish.',
+summary:'The Australian fishing spider lives along the edges of ponds, creeks and garden water features in eastern Australia. It rests with its front legs on the water surface, sensing the ripples made by struggling insects, tadpoles and even small fish. Water-repellent hairs let it run across the surface and dive underwater wrapped in a film of air. Nyffeler and Pusey (2014) gathered records of fish-eating spiders from every continent except Antarctica and found that Dolomedes species, including Australian ones, are among the most frequent fish hunters.',
+stats:[['Body length','up to about 2 cm'],['Leg span','up to about 6 cm'],['Habitat','Pond and creek edges'],['Prey','Insects, tadpoles, small fish']],
+range:[],
+points:[[145.7,-17.0,'Cairns region'],[153.0,-27.5,'Brisbane'],[151.2,-33.9,'Sydney'],[145.0,-37.8,'Melbourne']],
+sections:[
+{h:'Listening to the water',figs:['ripple'],html:`
+<p>A fishing spider waits at the water's edge with its hind legs on a leaf or rock and its front legs resting lightly on the surface. Prey struggling on or under the water sends out ripples. Sensory hairs and slit organs on the legs pick up these surface waves, much like <span class="key">substrate-borne vibration</span> on land, and tell the spider which direction to run.</p>`},
+{h:'Walking on water',figs:['hairs'],html:`
+<p>The spider's body and legs are covered in dense, water-repellent hairs. Because of <span class="key">surface tension</span>, the water bends under its feet rather than breaking, so the spider can stand and run on the surface. When it dives to escape danger or chase prey, air trapped among the hairs forms a silvery film that keeps it dry and gives it a little oxygen while submerged.</p>`},
+{h:'A fish-eating spider',html:`
+<p>Nyffeler and Pusey (2014) collected reports of spiders catching fish from around the world and found that semi-aquatic spiders like <i>Dolomedes</i> account for most of them. The spider grabs a fish near the surface, injects venom with its fangs, then drags it to land to feed, often on a fish larger than itself. Females carry their round egg sac in their fangs and later build a silk nursery web for the young.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Water-repellent hairs',text:'Let it stand on water.'},
+{type:'Structural',title:'Sensory leg hairs',text:'Detect surface ripples.'},
+{type:'Behavioural',title:'Sit-and-wait fishing',text:'Legs rest on the surface.'},
+{type:'Behavioural',title:'Diving escape',text:'Hides underwater in an air film.'},
+{type:'Physiological',title:'Fast-acting venom',text:'Subdues fish quickly.'},
+{type:'Behavioural',title:'Nursery web',text:'Silk tent guards spiderlings.'}
+],
+diagrams:[
+{id:'ripple',title:'Hunting by ripples',cap:'Ripples from struggling prey reach the spider\'s legs on the surface; it turns and runs toward the source. Schematic, after Foelix (2011).',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Fishing spider sensing ripples">
+<defs><marker id="fsp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<line x1="20" y1="120" x2="580" y2="120" class="ln"/>
+<ellipse cx="140" cy="105" rx="40" ry="16" class="blf"/>
+<circle cx="440" cy="120" r="10" class="ocf"/>
+<path class="ac" d="M410,120 Q400,105 390,120 M380,120 Q365,98 350,120 M340,120 Q320,92 300,120"/>
+<path class="ac" d="M260,150 L190,150" marker-end="url(#fsp)"/>
+<text x="140" y="80" class="b" text-anchor="middle">Spider</text>
+<text x="440" y="155" class="o" text-anchor="middle">Prey</text>
+<text x="350" y="85" class="a" text-anchor="middle">Ripples</text>
+<text x="225" y="175" class="s" text-anchor="middle">Signal reaches legs</text>
+</svg>`},
+{id:'hairs',title:'Standing on the surface',cap:'Water-repellent hairs push down on the water without breaking the surface film; underwater they trap a layer of air. Schematic.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Water-repellent hairs on water">
+<path class="ln" d="M20,110 L200,110 Q300,140 400,110 L580,110"/>
+<rect x="200" y="50" width="200" height="40" rx="18" class="blf"/>
+<path class="ln" d="M230,90 L235,120 M260,90 L265,128 M290,90 L295,132 M320,90 L320,133 M350,90 L345,128 M380,90 L375,120"/>
+<text x="300" y="40" class="b" text-anchor="middle">Leg with dense hairs</text>
+<text x="300" y="165" class="a" text-anchor="middle">Surface film bends, does not break</text>
+</svg>`}
+],
+terms:[
+['Surface tension','The elastic-like force at the surface of water that lets light, water-repellent objects stand on it without sinking.']
+],
+quiz:[
+{q:'How does a fishing spider detect prey on water?',o:['By smell only','By sensing ripples with its legs','By echolocation','By sight only'],a:1,e:'Surface waves reach its legs.'},
+{q:'What lets it stand on water?',o:['Webbed feet','Water-repellent hairs and surface tension','Air bladders','Floating silk'],a:1,e:'The surface bends but does not break.'},
+{q:'What did Nyffeler and Pusey (2014) find?',o:['Spiders never eat fish','Fish-eating spiders occur on every continent except Antarctica','Only tropical spiders swim','Fishing spiders eat plants'],a:1,e:'A global pattern.'}
+],
+refs:[
+'Nyffeler, M. &amp; Pusey, B.J. (2014). Fish predation by semi-aquatic spiders: a global pattern. <i>PLoS ONE</i> 9: e99459.',
+'Foelix, R.F. (2011). <i>Biology of Spiders</i>, 3rd edn. Oxford University Press, New York.'
+]
+});
+
+</script>
+<script>/* s184-eclectus-parrot.js */
+SPECIES.push({
+id:'eclectus-parrot',name:'Eclectus parrot',sci:'Eclectus roratus',group:'Birds',family:'Psittaculidae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A parrot where the female is the flashy one: bright red and blue, while the male is green.',
+summary:'In Australia the eclectus parrot lives only in the rainforests of Cape York. Males and females look so different that early naturalists thought they were separate species: males are bright green, while females are crimson and violet-blue. In most birds the male is the colourful sex. Heinsohn, Legge and Endler (2005) studied wild eclectus and found that the female\'s colours help her advertise ownership of rare nest hollows, while the male\'s green keeps him hidden from predators as he forages and flies back and forth to feed her.',
+stats:[['Length','about 40–45 cm'],['Female','Red and violet-blue'],['Male','Bright green'],['Range','Cape York rainforest']],
+range:[],
+points:[[143.3,-12.8,'Iron Range'],[142.6,-14.6,'McIlwraith Range']],
+sections:[
+{h:'Colours turned around',figs:['sexes'],html:`
+<p>Eclectus show extreme <span class="key">sexual dimorphism</span> in colour, but in reverse. Heinsohn and colleagues (2005) measured the plumage with a spectrometer and modelled how it appears to a bird's eye. The female's red and blue stand out strongly against rainforest leaves, while the male's green blends in, especially when seen from a distance.</p>`},
+{h:'Females compete for hollows',figs:['roles'],html:`
+<p>Good nest hollows high in rainforest trees are scarce. Females spend most of the year at or near a hollow, guarding it from rival females, and may hold one for many years. A conspicuous colour helps a female signal that a hollow is taken. The female rarely forages for herself during breeding; she depends on males to bring food (Heinsohn et al. 2005).</p>`},
+{h:'Males stay hidden',html:`
+<p>Males travel long distances through the canopy to find fruit and seeds, then return to feed females and chicks. Green plumage gives them <span class="key">crypsis</span> against foliage, reducing the risk from hawks during these long, frequent trips. Several males may feed the same female, which is part of why females can afford to stay at the nest.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Structural',title:'Bright female plumage',text:'Advertises hollow ownership.'},
+{type:'Structural',title:'Green male plumage',text:'Camouflage while foraging.'},
+{type:'Behavioural',title:'Hollow guarding',text:'Females hold sites for years.'},
+{type:'Behavioural',title:'Male provisioning',text:'Males feed the female.'},
+{type:'Structural',title:'Strong bill',text:'Opens fruit and seeds.'},
+{type:'Behavioural',title:'Long foraging flights',text:'Males cover wide areas.'}
+],
+diagrams:[
+{id:'sexes',title:'Who is colourful',cap:'In eclectus the female is the conspicuous sex and the male is camouflaged green, the reverse of most birds. Conceptual, after Heinsohn et al. (2005).',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Female versus male eclectus colours">
+<rect x="40" y="40" width="230" height="100" rx="16" class="ocf"/>
+<text x="155" y="80" class="o" text-anchor="middle">Female</text>
+<text x="155" y="105" class="s" text-anchor="middle">red and violet-blue</text>
+<rect x="330" y="40" width="230" height="100" rx="16" class="acf"/>
+<text x="445" y="80" class="a" text-anchor="middle">Male</text>
+<text x="445" y="105" class="s" text-anchor="middle">leaf green</text>
+<text x="300" y="168" class="s" text-anchor="middle">Usually males are brighter; here it is reversed</text>
+</svg>`},
+{id:'roles',title:'Different jobs, different colours',cap:'Females guard scarce hollows and benefit from being seen; males forage widely and benefit from being hidden. After Heinsohn et al. (2005).',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Eclectus roles">
+<defs><marker id="ecl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="30" y="40" width="200" height="80" rx="14" class="acf"/><text x="130" y="75" class="a" text-anchor="middle">Male forages,</text><text x="130" y="97" class="a" text-anchor="middle">stays hidden</text>
+<rect x="370" y="40" width="200" height="80" rx="14" class="ocf"/><text x="470" y="75" class="o" text-anchor="middle">Female guards</text><text x="470" y="97" class="o" text-anchor="middle">the hollow</text>
+<path class="ac" d="M232,80 L366,80" marker-end="url(#ecl)"/>
+<text x="300" y="70" class="s" text-anchor="middle">brings food</text>
+</svg>`}
+],
+terms:[
+['Reversed sexual dichromatism','A colour difference between the sexes in which the female, not the male, is the more brightly coloured.']
+],
+quiz:[
+{q:'Which eclectus sex is bright red and blue?',o:['Male','Female','Both','Neither'],a:1,e:'The reverse of most birds.'},
+{q:'Why might bright colours help females?',o:['To find fruit','To advertise ownership of scarce nest hollows','To attract insects','To keep warm'],a:1,e:'Heinsohn et al. (2005).'},
+{q:'Why are males green?',o:['To match the female','For camouflage while foraging','Because of their diet only','To scare rivals'],a:1,e:'They make long trips through the canopy.'}
+],
+refs:[
+'Heinsohn, R., Legge, S. &amp; Endler, J.A. (2005). Extreme reversed sexual dichromatism in a bird without sex role reversal. <i>Science</i> 309: 617–619.'
+]
+});
+
+</script>
+<script>/* s185-brushtail-possum.js */
+SPECIES.push({
+id:'brushtail-possum',name:'Common brushtail possum',sci:'Trichosurus vulpecula',group:'Marsupials',family:'Phalangeridae',
+iucn:'Least Concern',epbc:'Not listed',
+tagline:'A bold, adaptable possum that lives in roofs, and in the west can eat plants that would poison a sheep.',
+summary:'The common brushtail possum is Australia\'s most widespread possum, found from tropical woodlands to Tasmanian forests, and is a familiar visitor to suburban roofs and gardens. It eats leaves, flowers, fruit and the occasional egg. In south-west Western Australia, many native plants called poison peas contain fluoroacetate, a toxin that blocks energy production in cells. Twigg and King (1991) reviewed how brushtails and other animals that live alongside these plants have become far more tolerant of the toxin than populations elsewhere.',
+stats:[['Mass','about 1.5–4.5 kg'],['Diet','Leaves, flowers, fruit'],['Dens','Tree hollows, roofs'],['Tail','Bushy, prehensile tip']],
+range:[],
+points:[[116.0,-32.5,'South-west WA'],[133.9,-23.7,'Central Australia'],[151.2,-33.9,'Sydney'],[145.0,-37.8,'Melbourne'],[147.3,-42.9,'Hobart']],
+sections:[
+{h:'Living with poison plants',figs:['toxin'],html:`
+<p>Dozens of species of <i>Gastrolobium</i> and related plants in south-west WA make <span class="key">fluoroacetate</span>. Inside the body it is converted into a compound that jams the cell's energy cycle. Twigg and King (1991) reviewed tests showing that brushtail possums from this region can survive doses many times higher than possums from eastern Australia, where these plants do not grow. Local tolerance lets western brushtails feed on foliage that would kill other animals.</p>`},
+{h:'A flexible diet',figs:['diet'],html:`
+<p>Brushtails are generalist <span class="key">folivore</span> feeders that mix leaves with flowers, fruit, buds and sometimes insects or bird eggs. Microbes in an enlarged <span class="key">caecum</span> help ferment tough plant material through <span class="key">hindgut fermentation</span>. Because they can switch foods, brushtails cope with many habitats, including cities.</p>`},
+{h:'At home in the suburbs',html:`
+<p>Brushtails den in tree hollows, but readily use roof spaces, sheds and nest boxes. They are <span class="key">nocturnal</span>, and their sharp claws and strong, partly bare tail tip let them climb fences, wires and trunks. Marking with scent glands helps them keep spacing between neighbours.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Fluoroacetate tolerance',text:'Western possums resist the toxin.'},
+{type:'Structural',title:'Enlarged caecum',text:'Ferments plant material.'},
+{type:'Behavioural',title:'Flexible diet',text:'Switches between foods.'},
+{type:'Behavioural',title:'Uses roofs as dens',text:'Thrives in suburbs.'},
+{type:'Structural',title:'Sharp claws',text:'Climbs trunks and fences.'},
+{type:'Behavioural',title:'Scent marking',text:'Signals to neighbours.'}
+],
+diagrams:[
+{id:'toxin',title:'Tolerance where the plants grow',cap:'Brushtails from south-west WA, where fluoroacetate plants grow, tolerate far higher doses than eastern populations. Bar heights are illustrative, after Twigg &amp; King (1991).',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Fluoroacetate tolerance comparison">
+<line x1="120" y1="170" x2="500" y2="170" class="ln"/>
+<rect x="170" y="35" width="100" height="135" rx="6" class="acf"/>
+<rect x="350" y="135" width="100" height="35" rx="6" class="ocf"/>
+<text x="220" y="25" class="a" text-anchor="middle">South-west WA</text>
+<text x="400" y="125" class="o" text-anchor="middle">Eastern Australia</text>
+<text x="310" y="192" class="s" text-anchor="middle">Dose tolerated</text>
+</svg>`},
+{id:'diet',title:'A mixed menu',cap:'Leaves form the bulk of the diet, topped up with flowers, fruit and occasional animal food. Proportions are illustrative.',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Brushtail diet mix">
+<rect x="40" y="60" width="300" height="50" class="acf"/>
+<rect x="340" y="60" width="120" height="50" class="ocf"/>
+<rect x="460" y="60" width="70" height="50" class="blf"/>
+<rect x="530" y="60" width="30" height="50" class="lnf"/>
+<text x="190" y="90" class="a" text-anchor="middle">Leaves</text>
+<text x="400" y="90" class="o" text-anchor="middle">Flowers</text>
+<text x="495" y="140" class="b" text-anchor="middle">Fruit</text>
+<text x="545" y="45" class="s" text-anchor="middle">Other</text>
+</svg>`}
+],
+terms:[
+['Fluoroacetate','A toxin made by some plants, including poison peas of south-west WA, that blocks energy production in cells; the basis of the pesticide 1080.']
+],
+quiz:[
+{q:'What toxin do poison peas in south-west WA contain?',o:['Cyanide','Fluoroacetate','Nicotine','Caffeine'],a:1,e:'Twigg &amp; King (1991).'},
+{q:'Which brushtails tolerate it best?',o:['Tasmanian possums','Eastern possums','Possums from south-west WA','None of them'],a:2,e:'They live alongside the plants.'},
+{q:'Why do brushtails do well in cities?',o:['They eat only grass','They use roofs as dens and eat varied foods','They hibernate','They cannot climb'],a:1,e:'Flexible diet and den use.'}
+],
+refs:[
+'Twigg, L.E. &amp; King, D.R. (1991). The impact of fluoroacetate-bearing vegetation on native Australian fauna: a review. <i>Oikos</i> 61: 412–430.',
+'Van Dyck, S. &amp; Strahan, R. (eds) (2008). <i>The Mammals of Australia</i>, 3rd edn. Reed New Holland, Sydney.'
+]
+});
+
+</script>
+<script>/* s186-giant-clam.js */
+SPECIES.push({
+id:'giant-clam',name:'Giant clam',sci:'Tridacna gigas',group:'Marine invertebrates',family:'Cardiidae',
+iucn:'Critically Endangered',epbc:'Not listed',
+tagline:'The world\'s largest clam runs a solar farm of algae inside its glittering lips.',
+summary:'The giant clam is the largest living bivalve, growing over a metre across and weighing more than 200 kg. On the Great Barrier Reef it sits open to the sun, its fleshy mantle lit with shimmering blues and greens. Inside the mantle live single-celled algae that photosynthesise and share their sugars with the clam. Holt and colleagues (2014) showed that tiny reflective cells in the mantle scatter sunlight deep into the tissue, spreading it evenly over columns of algae so that they can use bright tropical light efficiently.',
+stats:[['Width','over 1 m'],['Mass','over 200 kg'],['Food','Algal sugars plus plankton'],['Lifespan','Many decades']],
+range:[],
+points:[[145.45,-14.7,'Lizard Island'],[145.8,-16.9,'Cairns reefs'],[148.9,-20.3,'Whitsundays']],
+sections:[
+{h:'A farm in the mantle',figs:['farm'],html:`
+<p>The clam's mantle holds dense populations of <span class="key">zooxanthellae</span>, the same kind of symbiotic algae found in corals. In this <span class="key">mutualism</span> the algae get a safe, sunlit home and nutrients from the clam's waste, while the clam receives sugars made by photosynthesis. Filter feeding on plankton supplies the rest of its needs.</p>`},
+{h:'Spreading the light',figs:['iridocytes'],html:`
+<p>Tropical sunlight is so strong that algae at the surface of the mantle could be overwhelmed while those deeper down get too little. Holt and colleagues (2014) found that the mantle's top layer contains <span class="key">iridocytes</span>, cells packed with reflective platelets. These scatter light sideways and downward into the tissue, where the algae are arranged in vertical pillars. The result is gentler, more even lighting across many layers of algae, boosting how much sunlight the clam\'s partners can use.</p>`},
+{h:'Big, slow and vulnerable',html:`
+<p>Giant clams settle as tiny larvae, then stay in one place for life, growing slowly over decades. Their size and fixed position made them easy targets for harvesting, and populations have disappeared from many reefs in the Indo-Pacific. The Great Barrier Reef remains one of their strongholds.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Physiological',title:'Algal partnership',text:'Gets sugars from zooxanthellae.'},
+{type:'Structural',title:'Iridocytes',text:'Scatter light into the tissue.'},
+{type:'Structural',title:'Algal pillars',text:'Algae stacked in columns.'},
+{type:'Behavioural',title:'Opens to the sun',text:'Exposes mantle in daylight.'},
+{type:'Physiological',title:'Filter feeding',text:'Also strains plankton.'},
+{type:'Structural',title:'Massive shell',text:'Protects the soft body.'}
+],
+diagrams:[
+{id:'farm',title:'Trading with algae',cap:'The clam provides shelter and nutrients; the algae provide sugars from photosynthesis. Conceptual.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Giant clam and algae mutualism">
+<defs><marker id="gcl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="30" y="50" width="200" height="80" rx="14" class="blf"/><text x="130" y="95" class="b" text-anchor="middle">Giant clam</text>
+<rect x="370" y="50" width="200" height="80" rx="14" class="acf"/><text x="470" y="95" class="a" text-anchor="middle">Zooxanthellae</text>
+<path class="ac" d="M232,75 L366,75" marker-end="url(#gcl)"/><path class="ac" d="M368,110 L234,110" marker-end="url(#gcl)"/>
+<text x="300" y="65" class="s" text-anchor="middle">shelter, nutrients</text>
+<text x="300" y="132" class="s" text-anchor="middle">sugars</text>
+</svg>`},
+{id:'iridocytes',title:'Light scattering into the mantle',cap:'Iridocytes near the surface scatter sunlight sideways and down, spreading it over vertical pillars of algae. Schematic, after Holt et al. (2014).',
+svg:`<svg viewBox="0 0 600 220" role="img" aria-label="Iridocytes scattering light">
+<defs><marker id="gcm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="100" y="60" width="400" height="20" class="ocf"/>
+<rect x="140" y="90" width="20" height="110" class="acf"/><rect x="220" y="90" width="20" height="110" class="acf"/><rect x="300" y="90" width="20" height="110" class="acf"/><rect x="380" y="90" width="20" height="110" class="acf"/><rect x="460" y="90" width="20" height="110" class="acf"/>
+<path class="ac" d="M300,10 L300,56" marker-end="url(#gcm)"/>
+<path class="ac" d="M300,80 L200,130" marker-end="url(#gcm)"/><path class="ac" d="M300,80 L400,130" marker-end="url(#gcm)"/>
+<text x="360" y="30" class="s" text-anchor="start">Sunlight</text>
+<text x="70" y="75" class="o" text-anchor="middle">Iridocytes</text>
+<text x="545" y="150" class="a" text-anchor="middle">Algal</text>
+<text x="545" y="170" class="a" text-anchor="middle">pillars</text>
+</svg>`}
+],
+terms:[
+['Iridocytes','Cells containing stacks of reflective platelets that scatter or reflect light, producing iridescent colours.']
+],
+quiz:[
+{q:'What lives inside the giant clam\'s mantle?',o:['Fungi','Symbiotic algae','Parasitic worms','Fish eggs'],a:1,e:'Zooxanthellae.'},
+{q:'What do iridocytes do?',o:['Make venom','Scatter sunlight deeper into the tissue','Digest plankton','Build the shell'],a:1,e:'Holt et al. (2014).'},
+{q:'Why is spreading light useful?',o:['It cools the water','It gives many layers of algae gentler, more even light','It attracts mates','It scares predators'],a:1,e:'Strong sun is spread out.'}
+],
+refs:[
+'Holt, A.L., Vahidinia, S., Gagnon, Y.L., Morse, D.E. &amp; Sweeney, A.M. (2014). Photosymbiotic giant clams are transformers of solar flux. <i>Journal of the Royal Society Interface</i> 11: 20140678.'
+]
+});
+
+</script>
+<script>/* s187-jewel-beetle.js */
+SPECIES.push({
+id:'jewel-beetle',name:'Giant jewel beetle',sci:'Julodimorpha bakewelli',group:'Insects',family:'Buprestidae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A beetle so keen to find a mate that males famously tried to court discarded beer bottles.',
+summary:'The giant jewel beetle is a large, shiny brown beetle of dry country in Western and South Australia. Females are bigger than males and cannot fly well, so flying males search the ground for them. Gwynne and Rentz (1983) noticed males clinging to discarded brown beer bottles, called stubbies, and trying to mate with them. The glossy brown glass, with a row of bumps near the base, looked to a male like an extra-large, extra-shiny female. Their short paper later won an Ig Nobel Prize.',
+stats:[['Length','up to about 4–5 cm'],['Colour','Glossy brown, dimpled'],['Males','Fly in search of females'],['Range','Southern WA and SA']],
+range:[],
+points:[[114.9,-29.3,'Dongara'],[116.0,-31.9,'Perth region'],[135.8,-33.8,'Eyre Peninsula']],
+sections:[
+{h:'Searching by sight',figs:['cues'],html:`
+<p>Male jewel beetles find females mainly by sight, flying low over the ground and looking for the right size, colour and shine. A female's wing covers are glossy, brown and covered with small dimples that reflect light. These are the cues a male's eyes are tuned to recognise.</p>`},
+{h:'The bottle that was too good',figs:['bigger'],html:`
+<p>Gwynne and Rentz (1983) found males mounting brown stubbies along roadsides near Dongara, WA. The bottles were the right colour, very glossy, and had a band of raised dots that looked like a female's dimpled surface, only bigger and shinier. Many insects respond more strongly to an exaggerated version of a natural signal than to the real thing; this is called a <span class="key">supernormal stimulus</span>. Males sometimes refused to leave the bottles and were attacked by ants while stuck in place.</p>`},
+{h:'Big females, flying males',html:`
+<p>As in many beetles, there is <span class="key">sexual dimorphism</span> in size: females are larger, with heavy bodies full of eggs, and fly little. Males are smaller and fly well. Larvae bore into the roots of trees and shrubs, and adults emerge in spring and early summer to mate.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Visual mate search',text:'Males scan the ground.'},
+{type:'Structural',title:'Glossy wing covers',text:'Shine signals to males.'},
+{type:'Structural',title:'Dimpled surface',text:'Bumps catch the light.'},
+{type:'Structural',title:'Large females',text:'Carry many eggs.'},
+{type:'Behavioural',title:'Flying males',text:'Cover large areas.'},
+{type:'Behavioural',title:'Root-boring larvae',text:'Feed inside roots.'}
+],
+diagrams:[
+{id:'cues',title:'What a male looks for',cap:'Brown colour, strong shine and a dimpled surface identify a female. Conceptual, after Gwynne &amp; Rentz (1983).',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Visual cues used by male jewel beetles">
+<rect x="20" y="40" width="170" height="80" rx="14" class="ocf"/><text x="105" y="85" class="o" text-anchor="middle">Brown colour</text>
+<rect x="215" y="40" width="170" height="80" rx="14" class="acf"/><text x="300" y="85" class="a" text-anchor="middle">Glossy shine</text>
+<rect x="410" y="40" width="170" height="80" rx="14" class="blf"/><text x="495" y="85" class="b" text-anchor="middle">Dimpled surface</text>
+<text x="300" y="150" class="s" text-anchor="middle">All three together say: female</text>
+</svg>`},
+{id:'bigger',title:'A supernormal stimulus',cap:'A brown stubby is bigger and shinier than a real female, so it triggers an even stronger response. Response strength is illustrative.',
+svg:`<svg viewBox="0 0 600 200" role="img" aria-label="Male response to female versus bottle">
+<line x1="120" y1="170" x2="500" y2="170" class="ln"/>
+<rect x="170" y="90" width="100" height="80" rx="6" class="ocf"/>
+<rect x="350" y="35" width="100" height="135" rx="6" class="acf"/>
+<text x="220" y="80" class="o" text-anchor="middle">Real female</text>
+<text x="400" y="25" class="a" text-anchor="middle">Beer bottle</text>
+<text x="310" y="192" class="s" text-anchor="middle">Male response</text>
+</svg>`}
+],
+terms:[
+['Supernormal stimulus','An exaggerated version of a natural signal that triggers a stronger response than the real thing.']
+],
+quiz:[
+{q:'What did male jewel beetles try to mate with?',o:['Leaves','Brown beer bottles','Rocks','Other males only'],a:1,e:'Gwynne &amp; Rentz (1983).'},
+{q:'Why were the bottles so attractive?',o:['They smelled of females','They were brown, glossy and dimpled, but bigger','They were warm','They made sounds'],a:1,e:'A supernormal stimulus.'},
+{q:'How do males mainly find females?',o:['By sight while flying','By sound','By taste','By vibrations'],a:0,e:'They scan the ground.'}
+],
+refs:[
+'Gwynne, D.T. &amp; Rentz, D.C.F. (1983). Beetles on the bottle: male buprestids mistake stubbies for females (Coleoptera). <i>Journal of the Australian Entomological Society</i> 22: 79–80.'
+]
+});
+
+</script>
+<script>/* s188-moreton-bay-fig.js */
+SPECIES.push({
+id:'moreton-bay-fig',name:'Moreton Bay fig',sci:'Ficus macrophylla',group:'Plants',family:'Moraceae',
+iucn:'Not evaluated',epbc:'Not listed',
+tagline:'A giant fig that can start life high in another tree and send roots all the way to the ground.',
+summary:'The Moreton Bay fig is a huge evergreen tree of the rainforests of eastern Australia, famous for its massive buttress roots and spreading crown. Its seeds, spread by birds and fruit bats, can sprout on the branch of another tree. The seedling then sends roots down to the soil, thickens, and may eventually surround its host. Each fig is really an enclosed flower cluster, pollinated only by a tiny wasp that lives and breeds inside it. Janzen (1979) described this remarkable partnership in his classic review, How to be a fig.',
+stats:[['Height','up to about 50 m'],['Roots','Buttresses and aerial roots'],['Pollinator','Tiny fig wasp'],['Fruit eaters','Birds, flying-foxes']],
+range:[],
+points:[[153.0,-27.5,'Brisbane'],[152.6,-30.8,'Mid-north coast NSW'],[151.2,-33.9,'Sydney']],
+sections:[
+{h:'Starting at the top',figs:['strangle'],html:`
+<p>Many figs begin life as <span class="key">hemiepiphyte</span>s: the seed germinates in a fork of a host tree, where there is more light than on the dark forest floor. Long <span class="key">adventitious roots</span> grow down the host's trunk to the soil. Once rooted, the fig grows quickly, its roots thicken and join into a lattice, and its crown can shade the host. Putz and Holbrook (1986) described how this strategy lets hemiepiphytes escape the competition for light near the ground.</p>`},
+{h:'A flower inside out',figs:['wasp'],html:`
+<p>A fig is not a true fruit but a hollow bundle of tiny flowers, open only through a narrow hole. A female fig wasp, carrying pollen, squeezes through the hole, pollinates the flowers and lays eggs in some of them. Her young hatch inside, mate, and new females leave carrying pollen to another fig. Each fig species depends on its own wasp, and the wasp depends on the fig: a tight <span class="key">mutualism</span> (Janzen 1979).</p>`},
+{h:'A keystone fruit tree',html:`
+<p>Moreton Bay figs fruit heavily and at different times from many other trees, so they feed birds and flying-foxes when other food is scarce. These animals then spread the seeds widely, including onto the branches of other trees, beginning the cycle again. Huge buttress roots help support the tree's weight in shallow rainforest soils.</p>`},
+{h:'Adaptations at a glance',adapt:true,html:`<p>Grouped by level of organisation.</p>`}
+],
+adaptations:[
+{type:'Behavioural',title:'Starts high in a host',text:'Seedlings get more light.'},
+{type:'Structural',title:'Aerial roots',text:'Grow down to the soil.'},
+{type:'Structural',title:'Buttress roots',text:'Support a huge trunk.'},
+{type:'Structural',title:'Enclosed flowers',text:'Only fig wasps can enter.'},
+{type:'Physiological',title:'Wasp partnership',text:'Pollination by one wasp.'},
+{type:'Structural',title:'Abundant fruit',text:'Attracts seed dispersers.'}
+],
+diagrams:[
+{id:'strangle',title:'From seed to giant',cap:'A seed sprouts high in a host tree, sends roots down to the soil, then thickens and may engulf the host. Conceptual sequence, after Putz &amp; Holbrook (1986).',
+svg:`<svg viewBox="0 0 600 170" role="img" aria-label="Hemiepiphyte growth sequence">
+<defs><marker id="mbf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="20" y="40" width="160" height="80" rx="14" class="blf"/><text x="100" y="75" class="b" text-anchor="middle">Seed sprouts</text><text x="100" y="97" class="b" text-anchor="middle">in a host tree</text>
+<rect x="220" y="40" width="160" height="80" rx="14" class="ocf"/><text x="300" y="75" class="o" text-anchor="middle">Roots grow</text><text x="300" y="97" class="o" text-anchor="middle">to the soil</text>
+<rect x="420" y="40" width="160" height="80" rx="14" class="acf"/><text x="500" y="75" class="a" text-anchor="middle">Fig thickens,</text><text x="500" y="97" class="a" text-anchor="middle">surrounds host</text>
+<path class="ac" d="M182,80 L216,80" marker-end="url(#mbf)"/><path class="ac" d="M382,80 L416,80" marker-end="url(#mbf)"/>
+</svg>`},
+{id:'wasp',title:'The fig and its wasp',cap:'Wasps pollinate the hidden flowers and breed inside the fig; their daughters carry pollen to the next fig. After Janzen (1979). Conceptual.',
+svg:`<svg viewBox="0 0 600 180" role="img" aria-label="Fig and fig wasp mutualism">
+<defs><marker id="mbg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ac)"/></marker></defs>
+<rect x="30" y="50" width="200" height="80" rx="14" class="acf"/><text x="130" y="95" class="a" text-anchor="middle">Fig flowers</text>
+<rect x="370" y="50" width="200" height="80" rx="14" class="ocf"/><text x="470" y="95" class="o" text-anchor="middle">Fig wasp</text>
+<path class="ac" d="M232,75 L366,75" marker-end="url(#mbg)"/><path class="ac" d="M368,110 L234,110" marker-end="url(#mbg)"/>
+<text x="300" y="65" class="s" text-anchor="middle">nursery for young</text>
+<text x="300" y="132" class="s" text-anchor="middle">pollination</text>
+</svg>`}
+],
+terms:[
+['Hemiepiphyte','A plant that spends part of its life growing on another plant and part rooted in the ground, such as many figs.']
+],
+quiz:[
+{q:'Where can a Moreton Bay fig seed sprout?',o:['Only in sand','On the branch of another tree','In water','Inside a fig wasp'],a:1,e:'It can start life as a hemiepiphyte.'},
+{q:'What pollinates figs?',o:['Bees','Tiny fig wasps','Wind','Bats'],a:1,e:'Janzen (1979).'},
+{q:'Why are fig trees important to wildlife?',o:['They have no fruit','They fruit heavily, feeding birds and flying-foxes','They are poisonous','They are always leafless'],a:1,e:'Key food when other fruit is scarce.'}
+],
+refs:[
+'Janzen, D.H. (1979). How to be a fig. <i>Annual Review of Ecology and Systematics</i> 10: 13–51.',
+'Putz, F.E. &amp; Holbrook, N.M. (1986). Notes on the natural history of hemiepiphytes. <i>Selbyana</i> 9(1).'
+]
+});
+
+</script>
 <script>/* s19-inland-taipan.js */
 SPECIES.push({
 id:'inland-taipan',name:'Inland taipan',sci:'Oxyuranus microlepidotus',group:'Reptiles',family:'Elapidae',
